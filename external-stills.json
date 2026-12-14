@@ -400,11 +400,57 @@
       "artist": "",
       "license": "외부 작품 사진 · 재사용 권리 미확인",
       "verification": "source_caption"
+    },
+    "1990:Kathy Bates": {
+      "url": "https://wexarts.org/sites/default/files/2018-07/fv_misery_2_1100x600.jpg",
+      "source": "https://wexarts.org/film-video/misery",
+      "film": "Misery",
+      "filmYear": 1990,
+      "kind": "role",
+      "artist": "Warner Bros. Entertainment / Wexner Center for the Arts",
+      "license": "외부 작품 사진 · 재사용 권리 미확인",
+      "verification": "source_caption",
+      "evidence": "Film still of Kathy Bates as Annie Wilkes with a hammer in hand",
+      "alternates": [
+        {
+          "url": "https://prdaficalmjediwestussa.blob.core.windows.net/images/2020/09/AFI20_MISERY_Social-Assets_B_v1_1-BLOG.jpg",
+          "source": "https://www.afi.com/news/afi-movie-club-misery/",
+          "film": "Misery",
+          "filmYear": 1990,
+          "kind": "role",
+          "artist": "AFI",
+          "license": "외부 작품 사진 · 재사용 권리 미확인",
+          "verification": "source_caption"
+        }
+      ]
+    },
+    "1991:Kathy Bates": {
+      "url": "https://wexarts.org/sites/default/files/2018-07/fv_misery_2_1100x600.jpg",
+      "source": "https://wexarts.org/film-video/misery",
+      "film": "Misery",
+      "filmYear": 1990,
+      "kind": "role",
+      "artist": "Warner Bros. Entertainment / Wexner Center for the Arts",
+      "license": "외부 작품 사진 · 재사용 권리 미확인",
+      "verification": "source_caption",
+      "evidence": "Film still of Kathy Bates as Annie Wilkes with a hammer in hand",
+      "alternates": [
+        {
+          "url": "https://prdaficalmjediwestussa.blob.core.windows.net/images/2020/09/AFI20_MISERY_Social-Assets_B_v1_1-BLOG.jpg",
+          "source": "https://www.afi.com/news/afi-movie-club-misery/",
+          "film": "Misery",
+          "filmYear": 1990,
+          "kind": "role",
+          "artist": "AFI",
+          "license": "외부 작품 사진 · 재사용 권리 미확인",
+          "verification": "source_caption"
+        }
+      ]
     }
   },
   "coverage": {
     "cards": 1170,
-    "externalLinks": 23
+    "externalLinks": 25
   },
   "source": "Source-attributed external URLs"
 }
