@@ -7,6 +7,20 @@
       "license": "CC BY 2.5",
       "kind": "profile"
     },
+    "Anthony Wong": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Anthony_Wong_Chau-sang_2022-09-02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "source": "https://commons.wikimedia.org/wiki/File:Anthony_Wong_Chau-sang_2022-09-02.jpg",
+      "artist": "am730",
+      "license": "CC BY 3.0",
+      "kind": "profile"
+    },
+    "Barry Pepper": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/77/Barry_Pepper.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "source": "https://commons.wikimedia.org/wiki/File:Barry_Pepper.jpg",
+      "artist": "Zak Cassar",
+      "license": "CC BY-SA 3.0",
+      "kind": "profile"
+    },
     "Bette Davis": {
       "url": "https://upload.wikimedia.org/wikipedia/commons/4/46/BetteDavis1935.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
       "source": "https://commons.wikimedia.org/wiki/File:BetteDavis1935.jpg",
@@ -14,18 +28,18 @@
       "license": "Public domain",
       "kind": "profile"
     },
-    "Billy Bob Thornton": {
-      "url": "https://upload.wikimedia.org/wikipedia/commons/0/00/Billy_Bob_Thornton_2017_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-      "source": "https://commons.wikimedia.org/wiki/File:Billy_Bob_Thornton_2017_(cropped).jpg",
-      "artist": "Emmanuelle CHOUSSY",
-      "license": "CC BY-SA 4.0",
-      "kind": "profile"
-    },
     "Brie Larson": {
       "url": "https://upload.wikimedia.org/wikipedia/commons/7/72/Brie_Larson_at_29th_Critics%27_Choice_Awards_%28brightened%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
       "source": "https://commons.wikimedia.org/wiki/File:Brie_Larson_at_29th_Critics%27_Choice_Awards_(brightened).jpg",
       "artist": "The CW Network",
       "license": "CC BY 3.0",
+      "kind": "profile"
+    },
+    "Catherine O'Hara": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/16/CATHERINE_OHARA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "source": "https://commons.wikimedia.org/wiki/File:CATHERINE_OHARA.jpg",
+      "artist": "Jerry Avenaim at English Wikipedia",
+      "license": "CC BY-SA 3.0",
       "kind": "profile"
     },
     "Christopher Plummer": {
@@ -49,6 +63,27 @@
       "license": "CC BY-SA 4.0",
       "kind": "profile"
     },
+    "Daryl Hannah": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/20/Daryl_Hannah_by_Dana_Fineman.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "source": "https://commons.wikimedia.org/wiki/File:Daryl_Hannah_by_Dana_Fineman.jpg",
+      "artist": "Dana Fineman Photography",
+      "license": "CC BY-SA 4.0",
+      "kind": "profile"
+    },
+    "David Harbour": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/32/David_Harbour_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "source": "https://commons.wikimedia.org/wiki/File:David_Harbour_2025.jpg",
+      "artist": "PelucheEn ElEstuche",
+      "license": "CC BY 3.0",
+      "kind": "profile"
+    },
+    "Dennis Hopper": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Dennis_Hopper_Cannes_2008_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "source": "https://commons.wikimedia.org/wiki/File:Dennis_Hopper_Cannes_2008_(cropped).jpg",
+      "artist": "Georges Biard",
+      "license": "CC BY-SA 3.0",
+      "kind": "profile"
+    },
     "Emma Watson": {
       "url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Emma_Watson_2013.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
       "source": "https://commons.wikimedia.org/wiki/File:Emma_Watson_2013.jpg",
@@ -70,10 +105,143 @@
       "license": "CC BY 2.0",
       "kind": "profile"
     },
+    "Greta Garbo": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/57/Garbo_in_Inspiration.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "source": "https://commons.wikimedia.org/wiki/File:Garbo_in_Inspiration.jpg",
+      "artist": "Metro-Goldwyn-Mayer (work for hire)",
+      "license": "Public domain",
+      "kind": "profile"
+    },
+    "Gwilym Lee": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Gwilym_Lee_on_MTV_Movies.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "source": "https://commons.wikimedia.org/wiki/File:Gwilym_Lee_on_MTV_Movies.jpg",
+      "artist": "MTV UK",
+      "license": "CC BY 3.0",
+      "kind": "profile"
+    },
+    "Han Suk-kyu": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/190702_%ED%95%9C%EC%84%9D%EA%B7%9C.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "source": "https://commons.wikimedia.org/wiki/File:190702_%ED%95%9C%EC%84%9D%EA%B7%9C.jpg",
+      "artist": "NewsInStar",
+      "license": "CC BY 3.0",
+      "kind": "profile"
+    },
+    "Hayao Miyazaki": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/HayaoMiyazakiCCJuly09.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "source": "https://commons.wikimedia.org/wiki/File:HayaoMiyazakiCCJuly09.jpg",
+      "artist": "Natasha Baucas",
+      "license": "CC BY 2.0",
+      "kind": "profile"
+    },
+    "Hong Chau": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Hong_Chau%2C_MTV_2018.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "source": "https://commons.wikimedia.org/wiki/File:Hong_Chau,_MTV_2018.png",
+      "artist": "MTV UK",
+      "license": "CC BY 3.0",
+      "kind": "profile"
+    },
+    "Jaclyn Jose": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Jaclyn_Jose_2017_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "source": "https://commons.wikimedia.org/wiki/File:Jaclyn_Jose_2017_(cropped).jpg",
+      "artist": "National Commission for Culture and the Arts",
+      "license": "Public domain",
+      "kind": "profile"
+    },
+    "James Franco": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/cf/James_Franco_4%2C_2013.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "source": "https://commons.wikimedia.org/wiki/File:James_Franco_4,_2013.jpg",
+      "artist": "Angela George",
+      "license": "CC BY-SA 3.0",
+      "kind": "profile"
+    },
+    "Jean Dujardin": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/96/Christophe_Lambert_et_Jean_Dujardin_%28Cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "source": "https://commons.wikimedia.org/wiki/File:Christophe_Lambert_et_Jean_Dujardin_(Cropped).jpg",
+      "artist": "Georges Biard",
+      "license": "CC BY 3.0",
+      "kind": "profile"
+    },
+    "Jeanne Tripplehorn": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Jeanne_Tripplehorn_1980s.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "source": "https://commons.wikimedia.org/wiki/File:Jeanne_Tripplehorn_1980s.jpg",
+      "artist": "Unknown authorUnknown author",
+      "license": "Public domain",
+      "kind": "profile"
+    },
+    "Joe Pantoliano": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/JoePantolianoFeb2009_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "source": "https://commons.wikimedia.org/wiki/File:JoePantolianoFeb2009_(cropped).jpg",
+      "artist": "Justin Hoch",
+      "license": "CC BY 2.0",
+      "kind": "profile"
+    },
     "Johnny Depp": {
       "url": "https://upload.wikimedia.org/wikipedia/commons/2/21/Johnny_Depp_2020.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
       "source": "https://commons.wikimedia.org/wiki/File:Johnny_Depp_2020.jpg",
       "artist": "Harald Krichel",
+      "license": "CC BY-SA 3.0",
+      "kind": "profile"
+    },
+    "Kang Hye-jung": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Kang_Hye-jung_%282012%2C_cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "source": "https://commons.wikimedia.org/wiki/File:Kang_Hye-jung_(2012,_cropped).jpg",
+      "artist": "ACROFAN",
+      "license": "CC BY-SA 3.0",
+      "kind": "profile"
+    },
+    "Kelly Macdonald": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/41/Kelly_Macdonald_at_Brave_premiere_%287399126166%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "source": "https://commons.wikimedia.org/wiki/File:Kelly_Macdonald_at_Brave_premiere_(7399126166)_(cropped).jpg",
+      "artist": "Scottish Government",
+      "license": "CC BY 2.0",
+      "kind": "profile"
+    },
+    "KiKi Layne": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/68/Kiki_Layne_Oscars_2019.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "source": "https://commons.wikimedia.org/wiki/File:Kiki_Layne_Oscars_2019.png",
+      "artist": "Cal Laird",
+      "license": "CC BY-SA 3.0",
+      "kind": "profile"
+    },
+    "Kim Hye-ja": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Kim_Hye-ja_in_Feb_2019.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "source": "https://commons.wikimedia.org/wiki/File:Kim_Hye-ja_in_Feb_2019.png",
+      "artist": "뉴스인스타",
+      "license": "CC BY 3.0",
+      "kind": "profile"
+    },
+    "Kim Roi-ha": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/98/Kim_Roi-ha_at_BIFF_2013.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "source": "https://commons.wikimedia.org/wiki/File:Kim_Roi-ha_at_BIFF_2013.jpg",
+      "artist": "문화포털 (Official blog)",
+      "license": "CC BY 2.0 kr",
+      "kind": "profile"
+    },
+    "Kim Yoon-seok": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/99/%28%ED%83%80%EC%A7%9C-%EC%8B%A0%EC%9D%98_%EC%86%90%29_%EC%B5%9C%EC%8A%B9%ED%98%84_%EC%BA%90%EC%8A%A4%ED%8C%85_%EB%B9%84%ED%95%98%EC%9D%B8%EB%93%9C_%EC%98%81%EC%83%81_Kim_Yoon-seok.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "source": "https://commons.wikimedia.org/wiki/File:(%ED%83%80%EC%A7%9C-%EC%8B%A0%EC%9D%98_%EC%86%90)_%EC%B5%9C%EC%8A%B9%ED%98%84_%EC%BA%90%EC%8A%A4%ED%8C%85_%EB%B9%84%ED%95%98%EC%9D%B8%EB%93%9C_%EC%98%81%EC%83%81_Kim_Yoon-seok.jpg",
+      "artist": "롯데엔터테인먼트",
+      "license": "CC BY 3.0",
+      "kind": "profile"
+    },
+    "Kodi Smit-McPhee": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Actor_Kodi_Smit-McPhee_at_81st_Venice_International_Film_Festival.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "source": "https://commons.wikimedia.org/wiki/File:Actor_Kodi_Smit-McPhee_at_81st_Venice_International_Film_Festival.jpg",
+      "artist": "Harald Krichel",
+      "license": "CC BY-SA 4.0",
+      "kind": "profile"
+    },
+    "Leslie Cheung": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/95/Leslie_Cheung.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "source": "https://commons.wikimedia.org/wiki/File:Leslie_Cheung.jpg",
+      "artist": "Rubyran",
+      "license": "CC BY-SA 2.0",
+      "kind": "profile"
+    },
+    "Mathieu Kassovitz": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/54/Mathieu_Kassovitz_Cannes_2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "source": "https://commons.wikimedia.org/wiki/File:Mathieu_Kassovitz_Cannes_2017.jpg",
+      "artist": "Georges Biard",
       "license": "CC BY-SA 3.0",
       "kind": "profile"
     },
@@ -82,6 +250,13 @@
       "source": "https://commons.wikimedia.org/wiki/File:Max_von_Sydow_1992.jpg",
       "artist": "LJP assistant",
       "license": "Public domain",
+      "kind": "profile"
+    },
+    "Mike Faist": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/56/Mike_Faist_2024_%28cropped-J1%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "source": "https://commons.wikimedia.org/wiki/File:Mike_Faist_2024_(cropped-J1).jpg",
+      "artist": "Sam Rubin",
+      "license": "CC BY 3.0",
       "kind": "profile"
     },
     "Nancy Meyers": {
@@ -112,18 +287,32 @@
       "license": "CC BY-SA 4.0",
       "kind": "profile"
     },
+    "River Phoenix": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/RIVERP1989.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "source": "https://commons.wikimedia.org/wiki/File:RIVERP1989.jpg",
+      "artist": "Alekassoul",
+      "license": "CC BY-SA 4.0",
+      "kind": "profile"
+    },
+    "Robin Wright": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Robin_Wright_Cannes_2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "source": "https://commons.wikimedia.org/wiki/File:Robin_Wright_Cannes_2017.jpg",
+      "artist": "Georges Biard",
+      "license": "CC BY-SA 3.0",
+      "kind": "profile"
+    },
+    "Sadie Sink": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Sadie_Sink_in_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "source": "https://commons.wikimedia.org/wiki/File:Sadie_Sink_in_2022.jpg",
+      "artist": "Pietro Luca Cassarino",
+      "license": "CC BY-SA 4.0",
+      "kind": "profile"
+    },
     "Setsuko Hara": {
       "url": "https://upload.wikimedia.org/wikipedia/commons/1/17/Setsuko_Hara_in_Late_Spring_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
       "source": "https://commons.wikimedia.org/wiki/File:Setsuko_Hara_in_Late_Spring_2.jpg",
       "artist": "Unknown authorUnknown author",
       "license": "Public domain",
-      "kind": "profile"
-    },
-    "Takeshi Kaneshiro": {
-      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Takeshi_Kaneshiro_at_BIFF_Square%2C_2011_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-      "source": "https://commons.wikimedia.org/wiki/File:Takeshi_Kaneshiro_at_BIFF_Square,_2011_(cropped).jpg",
-      "artist": "Jens-Olaf Walter",
-      "license": "CC BY-SA 2.0",
       "kind": "profile"
     },
     "Thomas Vinterberg": {
@@ -133,6 +322,27 @@
       "license": "CC BY 3.0",
       "kind": "profile"
     },
+    "Thora Birch": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/38/Thora_Birch_-_Autograph.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "source": "https://commons.wikimedia.org/wiki/File:Thora_Birch_-_Autograph.jpg",
+      "artist": "Donmike10",
+      "license": "CC BY-SA 4.0",
+      "kind": "profile"
+    },
+    "Tom Sizemore": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Tom_Sizemore_by_Jean_Claude_Vera_in_April_2011_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "source": "https://commons.wikimedia.org/wiki/File:Tom_Sizemore_by_Jean_Claude_Vera_in_April_2011_(cropped).jpg",
+      "artist": "Jean Claude Vera",
+      "license": "CC BY-SA 2.0",
+      "kind": "profile"
+    },
+    "Trevante Rhodes": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Trevante_Rhodes_%2832303509424%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "source": "https://commons.wikimedia.org/wiki/File:Trevante_Rhodes_(32303509424).jpg",
+      "artist": "Gordon  Correll",
+      "license": "CC BY-SA 2.0",
+      "kind": "profile"
+    },
     "Troy Kotsur": {
       "url": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Troy_kotsur_2022_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
       "source": "https://commons.wikimedia.org/wiki/File:Troy_kotsur_2022_1.jpg",
@@ -140,11 +350,25 @@
       "license": "CC BY 3.0",
       "kind": "profile"
     },
-    "Ving Rhames": {
-      "url": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Ving_Rhames_2010_%284710601891%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-      "source": "https://commons.wikimedia.org/wiki/File:Ving_Rhames_2010_(4710601891)_(cropped).jpg",
-      "artist": "Chris Yarzab",
-      "license": "CC BY 2.0",
+    "Val Kilmer": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/22/Val_Kilmer_Cannes.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "source": "https://commons.wikimedia.org/wiki/File:Val_Kilmer_Cannes.jpg",
+      "artist": "Georges Biard",
+      "license": "CC BY-SA 3.0",
+      "kind": "profile"
+    },
+    "Won Bin": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/62/Won_Bin_from_acrofan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "source": "https://commons.wikimedia.org/wiki/File:Won_Bin_from_acrofan.jpg",
+      "artist": "ACROFAN",
+      "license": "CC BY-SA 3.0",
+      "kind": "profile"
+    },
+    "Yalitza Aparicio": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/48/Yalitza_Aparicio_Oscars_2019_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "source": "https://commons.wikimedia.org/wiki/File:Yalitza_Aparicio_Oscars_2019_(cropped).jpg",
+      "artist": "Cal Laird",
+      "license": "CC BY-SA 3.0",
       "kind": "profile"
     },
     "Yasujiro Ozu": {
@@ -152,6 +376,13 @@
       "source": "https://commons.wikimedia.org/wiki/File:Yasujiro_Ozu_01.jpg",
       "artist": "Unknown authorUnknown author",
       "license": "Public domain",
+      "kind": "profile"
+    },
+    "Yoo Ah-in": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/00/Yoo_Ah-In_%EC%9C%A0%EC%95%84%EC%9D%B8_20181206.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "source": "https://commons.wikimedia.org/wiki/File:Yoo_Ah-In_%EC%9C%A0%EC%95%84%EC%9D%B8_20181206.jpg",
+      "artist": "NewsInStar",
+      "license": "CC BY 3.0",
       "kind": "profile"
     }
   },
@@ -161,104 +392,110 @@
       "source": "https://commons.wikimedia.org/wiki/File:Mel_Gibson_on_the_set_of_Braveheart,_1995_(cropped).jpg",
       "artist": "Scott Neeson",
       "license": "CC BY-SA 3.0",
-      "kind": "role"
+      "kind": "role",
+      "film": "Braveheart"
     },
-    "2001:Daniel Radcliffe": {
-      "url": "https://upload.wikimedia.org/wikipedia/commons/9/99/Daniel_Radcliffe_as_Harry_Potter.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-      "source": "https://commons.wikimedia.org/wiki/File:Daniel_Radcliffe_as_Harry_Potter.jpg",
-      "artist": "Dee Jarvis, Panache Imagery",
+    "2008:Sean Penn": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Sean_Penn_Filming_Milk_in_2008.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "source": "https://commons.wikimedia.org/wiki/File:Sean_Penn_Filming_Milk_in_2008.jpg",
+      "artist": "Rhughes2270 at English Wikipedia",
       "license": "CC BY-SA 3.0",
-      "kind": "role"
+      "kind": "role",
+      "film": "Milk"
     },
     "2008:Benicio del Toro": {
       "url": "https://upload.wikimedia.org/wikipedia/commons/3/31/2008-05-21_%C3%89quipe_du_film_Che_%28Benicio_del_Toro%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
       "source": "https://commons.wikimedia.org/wiki/File:2008-05-21_%C3%89quipe_du_film_Che_(Benicio_del_Toro).jpg",
       "artist": "Étienne ANDRÉ",
       "license": "CC BY 3.0",
-      "kind": "role"
+      "kind": "role",
+      "film": "Che"
+    },
+    "2008:Gwyneth Paltrow": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/62/Gwyneth_Paltrow_avp_Iron_Man_3_Paris_2_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "source": "https://commons.wikimedia.org/wiki/File:Gwyneth_Paltrow_avp_Iron_Man_3_Paris_2_(cropped).jpg",
+      "artist": "Georges Biard",
+      "license": "CC BY-SA 3.0",
+      "kind": "role",
+      "film": "Iron Man"
     },
     "2009:Sean Penn": {
       "url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Sean_Penn_Filming_Milk_in_2008.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
       "source": "https://commons.wikimedia.org/wiki/File:Sean_Penn_Filming_Milk_in_2008.jpg",
       "artist": "Rhughes2270 at English Wikipedia",
       "license": "CC BY-SA 3.0",
-      "kind": "role"
+      "kind": "role",
+      "film": "Milk"
+    },
+    "2010:Vincent Cassel": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/55/Vincent_Cassel_with_Black_Swan_cast_2010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "source": "https://commons.wikimedia.org/wiki/File:Vincent_Cassel_with_Black_Swan_cast_2010.jpg",
+      "artist": "Bex Walton",
+      "license": "CC BY 2.0",
+      "kind": "role",
+      "film": "Black Swan"
+    },
+    "2013:Sandra Bullock": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Sandra_Bullock_for_Gravity.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "source": "https://commons.wikimedia.org/wiki/File:Sandra_Bullock_for_Gravity.png",
+      "artist": "Gage Skidmore",
+      "license": "CC BY-SA 2.0",
+      "kind": "role",
+      "film": "Gravity"
+    },
+    "2017:Harrison Ford": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Harrison_Ford%2C_Blade_Runner_2049.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "source": "https://commons.wikimedia.org/wiki/File:Harrison_Ford,_Blade_Runner_2049.jpg",
+      "artist": "Gage Skidmore",
+      "license": "CC BY-SA 4.0",
+      "kind": "role",
+      "film": "Blade Runner 2049"
+    },
+    "2022:Sadie Sink": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Sadie_Sink_The_Whale_Venice_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "source": "https://commons.wikimedia.org/wiki/File:Sadie_Sink_The_Whale_Venice_(cropped).jpg",
+      "artist": "Pietro Luca Cassarino",
+      "license": "CC BY-SA 4.0",
+      "kind": "role",
+      "film": "The Whale"
     },
     "2023:Lily Gladstone": {
       "url": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Lily_Gladstone_Killers_of_the_Flower_Moon_Cannes_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
       "source": "https://commons.wikimedia.org/wiki/File:Lily_Gladstone_Killers_of_the_Flower_Moon_Cannes_(cropped).jpg",
       "artist": "Canal22",
       "license": "CC BY 3.0",
-      "kind": "role"
+      "kind": "role",
+      "film": "Killers of the Flower Moon"
     },
-    "2024:Ariana Grande": {
-      "url": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Ariana_Grande_promoting_Wicked_%282024%29_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-      "source": "https://commons.wikimedia.org/wiki/File:Ariana_Grande_promoting_Wicked_(2024)_3.jpg",
-      "artist": "Barbie Simons",
-      "license": "CC BY 3.0",
-      "kind": "role"
-    },
-    "CLASSIC:James Stewart": {
-      "url": "https://upload.wikimedia.org/wikipedia/commons/9/9c/It%27s_a_Wonderful_Life_%28film%29_1946_Frank_Capra%2C_director_L_to_R_James_Stewart%2C_Gloria_Grahame.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-      "source": "https://commons.wikimedia.org/wiki/File:It%27s_a_Wonderful_Life_(film)_1946_Frank_Capra,_director_L_to_R_James_Stewart,_Gloria_Grahame.jpg",
-      "artist": "Liberty Films/RKO, Frank Capra",
+    "2026:Ryan Gosling": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Ryan_Gosling_at_NASA%2C_2026_%28inside-project-hail-mary%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "source": "https://commons.wikimedia.org/wiki/File:Ryan_Gosling_at_NASA,_2026_(inside-project-hail-mary).jpg",
+      "artist": "NASA/Dan Goods",
       "license": "Public domain",
-      "kind": "role"
-    },
-    "CLASSIC:Humphrey Bogart": {
-      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Humphrey_Bogart_Ingrid_Bergman_Casablanca_Promo_Still.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-      "source": "https://commons.wikimedia.org/wiki/File:Humphrey_Bogart_Ingrid_Bergman_Casablanca_Promo_Still.jpg",
-      "artist": "Warner Bros.",
-      "license": "Public domain",
-      "kind": "role"
-    },
-    "CLASSIC:Cary Grant": {
-      "url": "https://upload.wikimedia.org/wikipedia/commons/0/08/Cary_Grant_Eva_Marie_Saint_Still_North_by_Northwest.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-      "source": "https://commons.wikimedia.org/wiki/File:Cary_Grant_Eva_Marie_Saint_Still_North_by_Northwest.jpg",
-      "artist": "Metro-Goldwyn-Mayer",
-      "license": "Public domain",
-      "kind": "role"
-    },
-    "CLASSIC:Audrey Hepburn": {
-      "url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Audrey_Hepburn_in_Roman_Holiday_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-      "source": "https://commons.wikimedia.org/wiki/File:Audrey_Hepburn_in_Roman_Holiday_(cropped).jpg",
-      "artist": "unknown (Paramount Pictures)",
-      "license": "Public domain",
-      "kind": "role"
-    },
-    "CLASSIC:Gregory Peck": {
-      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Gregory_Peck_To_Kill_a_Mockingbird_still.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-      "source": "https://commons.wikimedia.org/wiki/File:Gregory_Peck_To_Kill_a_Mockingbird_still.jpg",
-      "artist": "Unknown authorUnknown author, distributed by: Universal Pictures",
-      "license": "Public domain",
-      "kind": "role"
-    },
-    "CLASSIC:Ingrid Bergman": {
-      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Humphrey_Bogart_Ingrid_Bergman_Casablanca_Promo_Still.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-      "source": "https://commons.wikimedia.org/wiki/File:Humphrey_Bogart_Ingrid_Bergman_Casablanca_Promo_Still.jpg",
-      "artist": "Warner Bros.",
-      "license": "Public domain",
-      "kind": "role"
+      "kind": "role",
+      "film": "Project Hail Mary"
     },
     "CLASSIC:Clark Gable": {
       "url": "https://upload.wikimedia.org/wikipedia/commons/6/64/Clark_Gable_as_Rhett_Butler_in_Gone_With_the_Wind_trailer_cropped.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
       "source": "https://commons.wikimedia.org/wiki/File:Clark_Gable_as_Rhett_Butler_in_Gone_With_the_Wind_trailer_cropped.jpg",
       "artist": "Trailer screenshot Licencing information :https://web.archive.org/web/20080321033709/http://www.sabucat.com/?pg=copyright and http://www.creativeclearance.com/guidelines.html#D2",
       "license": "Public domain",
-      "kind": "role"
+      "kind": "role",
+      "film": "Gone with the Wind"
     },
     "CLASSIC:Toshiro Mifune": {
       "url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Toshiro_Mifune_in_Seven_Samurai_%281954%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
       "source": "https://commons.wikimedia.org/wiki/File:Toshiro_Mifune_in_Seven_Samurai_(1954)_(cropped).jpg",
       "artist": "Copyright © 1954 by en:Toho Studios.",
       "license": "Public domain",
-      "kind": "role"
+      "kind": "role",
+      "film": "Seven Samurai"
     }
   },
   "coverage": {
-    "people": 536,
-    "profiles": 22,
+    "people": 687,
+    "profiles": 55,
     "cards": 1170,
-    "rolePhotos": 14
+    "rolePhotos": 13
   }
 }
