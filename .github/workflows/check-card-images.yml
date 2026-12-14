@@ -6,6 +6,7 @@ on:
       - 'index.html'
       - 'api/images.json'
       - 'image-catalogue.json'
+      - 'external-stills.json'
       - 'cached-photos.json'
       - 'assets/photos/**'
       - '.github/workflows/check-card-images.yml'
@@ -54,6 +55,13 @@ jobs:
               assert page.locator(".photoCard").count()==12
               assert page.evaluate("document.documentElement.scrollWidth <= innerWidth")
               page.screenshot(path='/tmp/class-cards.png',full_page=True)
+              page.wait_for_function("Object.keys(externalStills).length >= 4")
+              page.evaluate("""() => {document.getElementById('app').innerHTML='<div class="grid">'+['2021:Frances McDormand','2021:Daniel Kaluuya','2021:Will Smith','2021:Benedict Cumberbatch'].map(id=>collectible(actor(id),'void(0)','test')).join('')+'</div>';showPhotos()}""")
+              try:
+                  page.wait_for_function("""() => [...document.querySelectorAll('#app img')].every(i=>i.complete&&i.naturalWidth>0&&!i.hidden)""",timeout=25000)
+              finally:
+                  print("2021 screenshot cards:",page.locator('#app img').evaluate_all("(imgs)=>imgs.map(i=>({id:i.closest('[data-photo-id]').dataset.photoId,loaded:i.complete&&i.naturalWidth>0&&!i.hidden,src:i.currentSrc}))"),flush=True)
+                  page.screenshot(path='/tmp/2021-cards.png',full_page=True)
               # Render every card with actual saved local files, in batches.
               from pathlib import Path
               if Path('cached-photos.json').exists():
