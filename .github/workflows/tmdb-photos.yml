@@ -1,0 +1,85 @@
+name: TMDB photo integration
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/tmdb-photos.yml'
+      - 'tools/build_tmdb_photos.py'
+concurrency:
+  group: tmdb-photo-catalogue
+  cancel-in-progress: false
+permissions:
+  contents: write
+jobs:
+  acquire:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Verify secret and TMDB authentication
+        env:
+          TMDB_READ_TOKEN: ${{ secrets.TMDB_READ_TOKEN }}
+        run: |
+          python - <<'PY'
+          import os,sys,urllib.request,urllib.error,json
+          token=os.environ.get('TMDB_READ_TOKEN','').strip()
+          if not token:sys.exit('TMDB_READ_TOKEN missing or empty')
+          try:
+              req=urllib.request.Request('https://api.themoviedb.org/3/configuration',headers={'Authorization':'Bearer '+token,'Accept':'application/json'})
+              with urllib.request.urlopen(req,timeout=20) as r:
+                  j=json.load(r)
+                  assert j.get('images',{}).get('secure_base_url')
+                  print('TMDB secret verified: HTTP 200')
+          except urllib.error.HTTPError as e:sys.exit('TMDB authentication check HTTP '+str(e.code))
+          PY
+      - run: python -m pip install Pillow
+      - name: Resolve identities and decode actual images
+        env:
+          TMDB_READ_TOKEN: ${{ secrets.TMDB_READ_TOKEN }}
+        run: python tools/build_tmdb_photos.py
+      - name: Publish verified photo catalogue
+        run: |
+          git config user.name "cinema-legacy catalogue"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add tmdb-photos.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Publish verified TMDB profile images"
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi
+      - name: Install browser test
+        run: |
+          pip install playwright
+          python -m playwright install chromium
+      - name: Render active cards and audit coverage
+        run: |
+          python -m http.server 8000 >/tmp/http.log 2>&1 &
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          from playwright.sync_api import sync_playwright
+          cat=json.loads(Path('tmdb-photos.json').read_text())
+          print('TMDB final coverage',cat['coverage'],flush=True)
+          with sync_playwright() as p:
+              browser=p.chromium.launch()
+              page=browser.new_page(viewport={'width':390,'height':844})
+              page.goto('http://127.0.0.1:8000/index.html')
+              page.wait_for_function('tmdbPhotos.coverage !== null',timeout=30000)
+              page.evaluate("""() => {document.getElementById('app').innerHTML='<div class="grid">'+['2021:Frances McDormand','2021:Daniel Kaluuya','2021:Will Smith','2021:Benedict Cumberbatch'].map(id=>collectible(actor(id),'void(0)','test')).join('')+'</div>';showPhotos()}""")
+              try:
+                  page.wait_for_function("""() => [...document.querySelectorAll('#app img')].every(i=>i.complete&&i.naturalWidth>0&&!i.hidden)""",timeout=25000)
+              finally:
+                  print('2021 screenshot cards',page.locator('#app img').evaluate_all("(imgs)=>imgs.map(i=>({id:i.closest('[data-photo-id]').dataset.photoId,loaded:i.complete&&i.naturalWidth>0&&!i.hidden,src:i.currentSrc}))"),flush=True)
+                  page.screenshot(path='/tmp/tmdb-2021.png',full_page=True)
+              browser.close()
+          assert cat['coverage']['actors']['missing']==0 and cat['coverage']['directors']['missing']==0, 'TMDB profile coverage incomplete'
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: tmdb-photo-audit
+          path: |
+            tmdb-photos.json
+            /tmp/tmdb-2021.png
