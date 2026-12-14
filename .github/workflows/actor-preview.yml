@@ -1,0 +1,43 @@
+name: Actor preview browser check
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/actor-preview.yml'
+permissions:
+  contents: read
+jobs:
+  preview:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install playwright
+      - run: python -m playwright install chromium
+      - name: Verify six real cards
+        run: |
+          python -m http.server 8000 >/tmp/http.log 2>&1 &
+          python - <<'PY'
+          from playwright.sync_api import sync_playwright
+          with sync_playwright() as p:
+              browser=p.chromium.launch()
+              page=browser.new_page(viewport={'width':390,'height':844},device_scale_factor=2)
+              page.goto('http://127.0.0.1:8000/?preview=actors',wait_until='domcontentloaded')
+              page.wait_for_function('tmdbPhotos.coverage!==null',timeout=30000)
+              assert page.locator('#app .photoCard').count()==6
+              try:
+                  page.wait_for_function("""() => [...document.querySelectorAll('#app .photoCard img')].every(i=>i.complete&&i.naturalWidth>0&&!i.hidden)""",timeout=30000)
+              finally:
+                  print('PREVIEW',page.locator('#app .photoCard img').evaluate_all("(imgs)=>imgs.map(i=>({id:i.closest('[data-photo-id]').dataset.photoId,loaded:!!i.naturalWidth&&!i.hidden,url:i.currentSrc,kind:i.closest('.photoCard').querySelector('.miniPhotoStatus').textContent}))"),flush=True)
+                  page.screenshot(path='/tmp/actor-preview.png',full_page=True)
+              page.locator('#app .photoCard button').first.click()
+              page.locator('#sampleDetail .cinemaDetail').wait_for()
+              page.wait_for_function("""() => {const i=document.querySelector('#sampleDetail img');return i&&i.naturalWidth>0&&!i.hidden}""")
+              page.locator('#sampleDetail').screenshot(path='/tmp/oscar-detail.png')
+              browser.close()
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: real-actor-preview
+          path: /tmp/*.png
