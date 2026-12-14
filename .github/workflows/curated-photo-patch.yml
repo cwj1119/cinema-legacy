@@ -1,0 +1,110 @@
+name: Patch missing and curated actor photos
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/curated-photo-patch.yml'
+      - 'external-stills.json'
+permissions:
+  contents: write
+concurrency:
+  group: curated-photo-patch
+  cancel-in-progress: false
+jobs:
+  patch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - run: pip install Pillow playwright
+      - name: Download and validate sourced images
+        run: |
+          python - <<'PY'
+          import json, re, io, hashlib, concurrent.futures, urllib.request
+          from pathlib import Path
+          from PIL import Image
+          db=json.loads(re.search(r'<script[^>]*id="data"[^>]*>(.*?)</script>',Path('index.html').read_text(),re.S).group(1))
+          m=Path('all-card-photos.json')
+          data=json.loads(m.read_text())
+          allcards=db['cards']+db['directors']+db.get('retiredCards',[])
+          cards={a['id']:a for a in allcards}
+          candidates=json.loads(Path('external-stills.json').read_text())['roles']
+          def acquire(item):
+              id,p=item
+              a=cards.get(id)
+              if not a or id in data['roles'] or p.get('film')!=a.get('film') or p.get('filmYear')!=a.get('filmYear') or p.get('kind')!='role':return id,None
+              for q in [p,*p.get('alternates',[])]:
+                  url=q['url']
+                  for agent,ref in [('Mozilla/5.0',q['source']),('Mozilla/5.0',''),('CinemaLegacy/1.0',q['source'])]:
+                      try:
+                          headers={'User-Agent':agent,'Accept':'image/*'}
+                          if ref:headers['Referer']=ref
+                          with urllib.request.urlopen(urllib.request.Request(url,headers=headers),timeout=16) as r:b=r.read(16_000_001)
+                          assert len(b)<16_000_001
+                          with Image.open(io.BytesIO(b)) as im:
+                              im.load()
+                              assert min(im.size)>=120
+                              im.thumbnail((1000,1000))
+                              key=hashlib.sha256(url.encode()).hexdigest()[:24]+'.jpg'
+                              path=Path('assets/photos')/key
+                              im.convert('RGB').save(path,'JPEG',quality=87,optimize=True)
+                          with Image.open(path) as im:im.verify()
+                          return id,{k:v for k,v in {**q,'url':'./'+path.as_posix(),'originalUrl':url}.items() if k!='alternates'}
+                      except Exception as e:print('Retry',id,type(e).__name__,flush=True)
+              return id,None
+          with concurrent.futures.ThreadPoolExecutor(max_workers=6) as ex:
+              for id,p in ex.map(acquire,candidates.items()):
+                  if p:data['roles'][id]=p;print('PATCHED',id,p['url'],flush=True)
+          def count(cards):
+              return dict(cards=len(cards),curated=sum(a['id'] in data['roles'] for a in cards),tagged=sum(a['id'] not in data['roles'] and a['id'] in data['tagged'] for a in cards),profileOnly=sum(a['id'] not in data['roles'] and a['id'] not in data['tagged'] and a['name'] in data['profiles'] for a in cards),missing=sum(a['id'] not in data['roles'] and a['id'] not in data['tagged'] and a['name'] not in data['profiles'] for a in cards))
+          data['coverage'].update(actors=count(db['cards']),directors=count(db['directors']),retired=count(db.get('retiredCards',[])))
+          m.write_text(json.dumps(data,ensure_ascii=False,separators=(',',':')))
+          gaps=[{'id':a['id'],'name':a['name'],'film':a.get('film'),'filmYear':a.get('filmYear'),'status':'tagged' if a['id'] in data['tagged'] else 'profile' if a['name'] in data['profiles'] else 'missing'} for a in db['cards'] if a['id'] not in data['roles']]
+          Path('card-photo-gaps.json').write_text(json.dumps(gaps,ensure_ascii=False,indent=2))
+          print('PATCH COVERAGE',data['coverage'],flush=True)
+          print('EMPTY ACTOR CARDS',[x for x in gaps if x['status']=='missing'],flush=True)
+          PY
+      - name: Publish same-origin photo patch
+        run: |
+          git config user.name "cinema-legacy catalogue"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/photos all-card-photos.json card-photo-gaps.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Patch remaining empty actor cards using sourced local film images"
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi
+      - run: python -m playwright install --with-deps webkit
+      - name: Verify patched actor cards with external images blocked
+        run: |
+          python -m http.server 8000 >/tmp/http.log 2>&1 &
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          from playwright.sync_api import sync_playwright
+          data=json.loads(Path('all-card-photos.json').read_text())
+          targets=json.loads(Path('external-stills.json').read_text())['roles']
+          ids=[id for id in targets if id in data['roles']]
+          with sync_playwright() as p:
+              browser=p.webkit.launch()
+              page=browser.new_page(**p.devices['iPhone 13'])
+              page.route('**/*',lambda r:r.continue_() if r.request.url.startswith('http://127.0.0.1:8000/') else r.abort())
+              page.goto('http://127.0.0.1:8000/?preview=all')
+              page.wait_for_function('allCardPhotos.coverage!==null')
+              page.evaluate("""ids=>{document.getElementById('app').innerHTML='<div class="grid">'+ids.map(id=>collectible(actor(id),'void(0)','test')).join('')+'</div>';showPhotos()}""",ids)
+              page.wait_for_function("""n=>{let imgs=[...document.querySelectorAll('#app .photoCard img')];return imgs.length===n&&imgs.every(i=>i.naturalWidth>0&&!i.hidden&&i.currentSrc.includes('/assets/photos/'))}""",arg=len(ids),timeout=30000)
+              print('PATCH WEBKIT PASS',len(ids),flush=True)
+              page.screenshot(path='/tmp/patch-preview.png',full_page=True)
+              browser.close()
+          assert data['coverage']['actors']['missing']==0,'Some active actor cards still lack a local image'
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: patch-photo-audit
+          path: |
+            /tmp/patch-preview.png
+            card-photo-gaps.json
+            all-card-photos.json
