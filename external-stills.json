@@ -35,11 +35,20 @@
       "artist": "Chiabella James",
       "kind": "role",
       "license": "외부 공개 작품 사진 링크 · 재사용 권리 미확인"
+    },
+    "2013:Leonardo DiCaprio": {
+      "url": "https://screenmusings.org/movie/blu-ray/The-Wolf-of-Wall-Street/images/The-Wolf-of-Wall-Street-1150.jpg",
+      "source": "https://screenmusings.org/movie/blu-ray/The-Wolf-of-Wall-Street/pages/The-Wolf-of-Wall-Street-1150.htm",
+      "film": "The Wolf of Wall Street",
+      "filmYear": 2013,
+      "kind": "role",
+      "artist": "Paramount Pictures / Screenmusings",
+      "license": "외부 작품 사진 링크 · 재사용 권리 미확인"
     }
   },
   "coverage": {
     "cards": 1170,
-    "externalLinks": 4
+    "externalLinks": 5
   },
   "source": "Source-attributed external URLs"
 }
