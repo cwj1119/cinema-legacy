@@ -21,13 +21,6 @@
     "status": "profile"
   },
   {
-    "id": "1990:Kathy Bates",
-    "name": "Kathy Bates",
-    "film": "Misery",
-    "filmYear": 1990,
-    "status": "profile"
-  },
-  {
     "id": "1990:Robin Williams",
     "name": "Robin Williams",
     "film": "Awakenings",
@@ -171,13 +164,6 @@
     "id": "1991:Jeremy Irons",
     "name": "Jeremy Irons",
     "film": "Reversal of Fortune",
-    "filmYear": 1990,
-    "status": "profile"
-  },
-  {
-    "id": "1991:Kathy Bates",
-    "name": "Kathy Bates",
-    "film": "Misery",
     "filmYear": 1990,
     "status": "profile"
   },
