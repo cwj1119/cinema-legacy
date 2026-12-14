@@ -1,58 +1,106 @@
-name: Check card image rendering
+name: Studio UI and image audit
 on:
   workflow_dispatch:
   push:
     paths:
+      - 'index.html'
+      - 'api/images.json'
+      - 'image-catalogue.json'
       - '.github/workflows/check-card-images.yml'
 permissions:
   contents: read
 jobs:
-  check:
+  ui:
     runs-on: ubuntu-latest
     timeout-minutes: 8
     steps:
       - uses: actions/checkout@v4
-        with:
-          ref: main
-      - name: Check image HTTP responses
-        shell: python
-        run: |
-          import json,re,urllib.request
-          from pathlib import Path
-          db=json.loads(re.search(r'<script[^>]*id="data"[^>]*>(.*?)</script>',Path('index.html').read_text(),re.S).group(1))
-          for a in db['cards']:
-              if a['name']!='Edward Norton':continue
-              for p in [a['roleImage']]+a.get('roleAlternates',[]):
-                  try:
-                      req=urllib.request.Request(p['url'],headers={'User-Agent':'Mozilla/5.0','Accept':'image/*'})
-                      with urllib.request.urlopen(req,timeout=12) as r:
-                          b=r.read(32)
-                          print(a['id'],r.status,r.headers.get('Content-Type'),len(b),flush=True)
-                  except Exception as e:print(a['id'],'HTTP check failed',str(e),flush=True)
-      - name: Install browser test dependency
-        run: |
-          python -m pip install playwright
-          python -m playwright install chromium
-      - name: Test actual card rendering
-        shell: bash
+      - run: python -m pip install playwright
+      - run: python -m playwright install chromium
+      - name: Browser UI tests
         run: |
           python -m http.server 8000 > /tmp/cinema-http.log 2>&1 &
           python - <<'PY'
           from playwright.sync_api import sync_playwright
           with sync_playwright() as p:
               browser=p.chromium.launch(headless=True)
-              page=browser.new_page(viewport={"width":430,"height":932})
+              page=browser.new_page(viewport={"width":390,"height":844})
+              errors=[]
+              page.on("pageerror",lambda e:errors.append(str(e)))
               page.goto('http://127.0.0.1:8000/index.html',wait_until='domcontentloaded')
-              page.evaluate("""() => { const a=actor('1998:Edward Norton'); document.getElementById('app').innerHTML=actorDetails(a);showPhotos(); }""")
-              try:
-                  page.wait_for_function("""() => { const i=document.querySelector('[data-photo-id="1998:Edward Norton"] img');return i && i.complete && i.naturalWidth>0 && !i.hidden }""",timeout=25000)
-                  print("PASS: Norton 1998 actual image rendered",page.locator('[data-photo-id="1998:Edward Norton"] img').first.evaluate('(i)=>({url:i.currentSrc,width:i.naturalWidth,height:i.naturalHeight})'),flush=True)
-              finally:
-                  page.screenshot(path='/tmp/norton-card.png',full_page=True)
-                  browser.close()
+              page.get_by_role("button",name="캐스팅 시작").click()
+              page.get_by_role("button",name="연도 룰렛 돌리기").click()
+              page.locator(".photoCard").first.wait_for()
+              assert page.locator(".photoCard").count()==20
+              assert page.locator(".miniTop").count()==20
+              page.once("dialog",lambda d:d.dismiss())
+              page.locator("#newGame").click()
+              assert page.evaluate("F().phase")=="cast"
+              page.screenshot(path='/tmp/casting-cards.png',full_page=True)
+              page.once("dialog",lambda d:d.accept())
+              page.locator("#newGame").click()
+              assert page.evaluate("F()===null")
+              page.get_by_role("button",name="캐스팅 시작").wait_for()
+              page.get_by_role("button",name="캐스팅 시작").click()
+              page.get_by_role("button",name="연도 룰렛 돌리기").click()
+              page.once("dialog",lambda d:d.accept())
+              page.locator("#newGame").click()
+              page.wait_for_timeout(1400)
+              assert page.evaluate("F()===null && !spinning")
+              page.evaluate("""() => {document.getElementById('app').innerHTML='<div class="grid">'+['OSCAR','FESTIVAL','ICONIC','TRANSFORMATION','BREAKOUT','PRIME','NORMAL','CHARACTER ACTOR','SCENE STEALER','COMEBACK','CLASSIC LEGEND','MODERN LEGEND'].map(cls=>collectible(DB.cards.find(a=>a.cls===cls),'void(0)','test')).join('')+'</div>';hydratePortraits();hydrateRoles()}""")
+              assert page.locator(".miniMark svg").count()==2
+              assert page.locator(".photoCard").count()==12
+              assert page.evaluate("document.documentElement.scrollWidth <= innerWidth")
+              page.screenshot(path='/tmp/class-cards.png',full_page=True)
+              assert not errors,errors
+              print("PASS mobile navigation, reset confirmation, roulette interruption, all 12 classes")
+              browser.close()
           PY
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: norton-card-render
-          path: /tmp/norton-card.png
+          name: mobile-ui
+          path: /tmp/*cards.png
+  images:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Audit every current actor and director card
+        shell: python
+        run: |
+          import json,re,urllib.request,concurrent.futures
+          from pathlib import Path
+          db=json.loads(re.search(r'<script[^>]*id="data"[^>]*>(.*?)</script>',Path('index.html').read_text(),re.S).group(1))
+          api=json.loads(Path('api/images.json').read_text())
+          cat=json.loads(Path('image-catalogue.json').read_text())
+          ext=json.loads(Path('external-stills.json').read_text()).get('roles',{})
+          cards=db['cards']+db['directors']
+          def valid(p,a):
+              return p and p.get('url','').startswith('https://') and p.get('kind') not in ('candidate','profile') and p.get('film')==a.get('film') and (not p.get('filmYear') or p.get('filmYear')==a.get('filmYear'))
+          rows=[]
+          for a in cards:
+              roles=[p['url'] for p in [a.get('roleImage'),*a.get('roleAlternates',[]),api['roles'].get(a['id']),ext.get(a['id']),cat['roles'].get(a['id'])] if valid(p,a)]
+              profile=cat['profiles'].get(a['name'],{}).get('url')
+              rows.append(dict(id=a['id'],name=a['name'],film=a.get('film'),roles=list(dict.fromkeys(roles)),profile=profile))
+          urls=set(u for r in rows for u in r['roles']+([r['profile']] if r['profile'] else []))
+          def test(url):
+              try:
+                  req=urllib.request.Request(url,headers={'User-Agent':'Mozilla/5.0','Accept':'image/*'})
+                  with urllib.request.urlopen(req,timeout=12) as r:
+                      return url, r.headers.get('Content-Type','').startswith('image/') and bool(r.read(32))
+              except Exception: return url,False
+          with concurrent.futures.ThreadPoolExecutor(max_workers=8) as pool: results=dict(pool.map(test,urls))
+          for r in rows:
+              r['roleHTTP']=any(results.get(u,False) for u in r['roles'])
+              r['profileHTTP']=results.get(r['profile'],False)
+          summary=dict(cards=len(rows),actorCards=len(db['cards']),directorCards=len(db['directors']),roleLinks=sum(bool(r['roles']) for r in rows),roleHTTP=sum(r['roleHTTP'] for r in rows),anyHTTP=sum(r['roleHTTP'] or r['profileHTTP'] for r in rows),missingRole=sum(not r['roleHTTP'] for r in rows))
+          Path('image-audit.json').write_text(json.dumps(dict(summary=summary,cards=rows),ensure_ascii=False,indent=2))
+          print(summary,flush=True)
+          print('HTTP success does not prove the pictured character is correct.')
+          assert summary['missingRole']==0, 'Incomplete exact-film image coverage; see audit artifact'
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: full-image-audit
+          path: image-audit.json
