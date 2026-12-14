@@ -5,6 +5,9 @@ on:
     paths:
       - '.github/workflows/image-catalogue.yml'
       - 'tools/build_image_catalogue.py'
+concurrency:
+  group: cinema-image-catalogue
+  cancel-in-progress: true
 permissions:
   contents: write
 jobs:
@@ -19,4 +22,5 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add image-catalogue.json
           git diff --cached --quiet || git commit -m "Build verified-source image catalogue"
-          git push
+          git pull --rebase origin main
+          git push origin HEAD:main
