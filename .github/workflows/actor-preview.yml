@@ -5,6 +5,7 @@ on:
     paths:
       - '.github/workflows/actor-preview.yml'
       - 'external-stills.json'
+      - 'index.html'
 permissions:
   contents: read
 jobs:
@@ -14,15 +15,16 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: pip install playwright
-      - run: python -m playwright install chromium
+      - run: python -m playwright install --with-deps chromium webkit
       - name: Verify six real cards
         run: |
           python -m http.server 8000 >/tmp/http.log 2>&1 &
           python - <<'PY'
           from playwright.sync_api import sync_playwright
           with sync_playwright() as p:
-              browser=p.chromium.launch()
-              page=browser.new_page(viewport={'width':390,'height':844},device_scale_factor=2)
+            for engine in ('chromium','webkit'):
+              browser=getattr(p,engine).launch()
+              page=browser.new_page(**p.devices['iPhone 13']) if engine=='webkit' else browser.new_page(viewport={'width':390,'height':844},device_scale_factor=2)
               page.goto('http://127.0.0.1:8000/?preview=actors',wait_until='domcontentloaded')
               page.wait_for_function('tmdbPhotos.coverage!==null',timeout=30000)
               assert page.locator('#app .photoCard').count()==6
@@ -30,12 +32,19 @@ jobs:
                   page.wait_for_function("""() => [...document.querySelectorAll('#app .photoCard img')].every(i=>i.complete&&i.naturalWidth>0&&!i.hidden)""",timeout=30000)
               finally:
                   print('PREVIEW',page.locator('#app .photoCard img').evaluate_all("(imgs)=>imgs.map(i=>({id:i.closest('[data-photo-id]').dataset.photoId,loaded:!!i.naturalWidth&&!i.hidden,url:i.currentSrc,kind:i.closest('.photoCard').querySelector('.miniPhotoStatus').textContent}))"),flush=True)
-                  page.screenshot(path='/tmp/actor-preview.png',full_page=True)
+                  page.screenshot(path='/tmp/actor-preview-'+engine+'.png',full_page=True)
               assert page.locator('#app .miniPhotoStatus').all_text_contents()==['작품 사진']*6, 'One or more preview cards fell back to profile photos'
+              wolf=page.locator('[data-photo-id="2013:Leonardo DiCaprio"] img').first
+              assert 'The-Wolf-of-Wall-Street-1150.jpg' in wolf.evaluate('(i)=>i.currentSrc')
+              page.locator('#app .photoCard').filter(has=page.locator('[data-photo-id="2013:Leonardo DiCaprio"]')).locator('button').click()
+              page.locator('#sampleDetail img').wait_for()
+              page.wait_for_function("""() => {const i=document.querySelector('#sampleDetail img');return i&&i.naturalWidth>0&&!i.hidden&&i.currentSrc.includes('The-Wolf-of-Wall-Street-1150.jpg')}""")
+              print('WOLF ROLE IMAGE PASS',engine,flush=True)
+              page.screenshot(path='/tmp/wolf-'+engine+'.png',full_page=True)
               page.locator('#app .photoCard button').first.click()
               page.locator('#sampleDetail .cinemaDetail').wait_for()
               page.wait_for_function("""() => {const i=document.querySelector('#sampleDetail img');return i&&i.naturalWidth>0&&!i.hidden}""")
-              page.locator('#sampleDetail').screenshot(path='/tmp/oscar-detail.png')
+              page.locator('#sampleDetail').screenshot(path='/tmp/oscar-detail-'+engine+'.png')
               browser.close()
           PY
       - uses: actions/upload-artifact@v4
