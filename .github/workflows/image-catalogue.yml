@@ -1,0 +1,21 @@
+name: Build image catalogue
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/image-catalogue.yml'
+permissions:
+  contents: write
+jobs:
+  catalogue:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 tools/build_image_catalogue.py
+      - run: |
+          git config user.name "cinema-legacy catalogue"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add image-catalogue.json
+          git diff --cached --quiet || git commit -m "Build verified-source image catalogue"
+          git push
