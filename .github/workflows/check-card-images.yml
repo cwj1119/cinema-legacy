@@ -1,0 +1,58 @@
+name: Check card image rendering
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/check-card-images.yml'
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Check image HTTP responses
+        shell: python
+        run: |
+          import json,re,urllib.request
+          from pathlib import Path
+          db=json.loads(re.search(r'<script[^>]*id="data"[^>]*>(.*?)</script>',Path('index.html').read_text(),re.S).group(1))
+          for a in db['cards']:
+              if a['name']!='Edward Norton':continue
+              for p in [a['roleImage']]+a.get('roleAlternates',[]):
+                  try:
+                      req=urllib.request.Request(p['url'],headers={'User-Agent':'Mozilla/5.0','Accept':'image/*'})
+                      with urllib.request.urlopen(req,timeout=12) as r:
+                          b=r.read(32)
+                          print(a['id'],r.status,r.headers.get('Content-Type'),len(b),flush=True)
+                  except Exception as e:print(a['id'],'HTTP check failed',str(e),flush=True)
+      - name: Install browser test dependency
+        run: |
+          python -m pip install playwright
+          python -m playwright install chromium
+      - name: Test actual card rendering
+        shell: bash
+        run: |
+          python -m http.server 8000 > /tmp/cinema-http.log 2>&1 &
+          python - <<'PY'
+          from playwright.sync_api import sync_playwright
+          with sync_playwright() as p:
+              browser=p.chromium.launch(headless=True)
+              page=browser.new_page(viewport={"width":430,"height":932})
+              page.goto('http://127.0.0.1:8000/index.html',wait_until='domcontentloaded')
+              page.evaluate("""() => { const a=actor('1998:Edward Norton'); document.getElementById('app').innerHTML=actorDetails(a);showPhotos(); }""")
+              try:
+                  page.wait_for_function("""() => { const i=document.querySelector('[data-photo-id="1998:Edward Norton"] img');return i && i.complete && i.naturalWidth>0 && !i.hidden }""",timeout=25000)
+                  print("PASS: Norton 1998 actual image rendered",page.locator('[data-photo-id="1998:Edward Norton"] img').first.evaluate('(i)=>({url:i.currentSrc,width:i.naturalWidth,height:i.naturalHeight})'),flush=True)
+              finally:
+                  page.screenshot(path='/tmp/norton-card.png',full_page=True)
+                  browser.close()
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: norton-card-render
+          path: /tmp/norton-card.png
