@@ -1,0 +1,60 @@
+name: Build card image API
+on:
+  workflow_dispatch:
+    inputs:
+      provider:
+        description: 'Image provider (Brave requires a licensed storage plan)'
+        type: choice
+        options:
+          - openverse
+          - brave
+          - seed
+        default: openverse
+      limit:
+        description: 'Maximum search requests (Openverse capped at 150)'
+        type: number
+        default: 20
+      retry:
+        description: 'Retry previously unmatched searches'
+        type: boolean
+        default: false
+  push:
+    paths:
+      - '.github/workflows/card-image-api.yml'
+      - 'tools/build_image_api.py'
+permissions:
+  contents: write
+concurrency:
+  group: cinema-card-image-api
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    env:
+      BRAVE_SEARCH_API_KEY: ${{ secrets.BRAVE_SEARCH_API_KEY }}
+      BRAVE_STORAGE_AUTHORIZED: ${{ vars.BRAVE_STORAGE_AUTHORIZED }}
+      PROVIDER: ${{ inputs.provider || 'openverse' }}
+      LIMIT: ${{ inputs.limit || 6 }}
+      RETRY: ${{ inputs.retry || false }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Test and build
+        shell: bash
+        run: |
+          python3 tools/build_image_api.py --self-test
+          opts=()
+          if [ "$RETRY" = "true" ]; then opts+=(--retry); fi
+          python3 tools/build_image_api.py --provider "$PROVIDER" --limit "$LIMIT" "${opts[@]}"
+      - name: Publish image index
+        run: |
+          git config user.name "cinema-legacy catalogue"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add api/images.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Update card image API catalogue"
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi
