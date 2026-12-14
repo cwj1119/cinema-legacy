@@ -79,7 +79,7 @@ output()
 with cf.ThreadPoolExecutor(max_workers=3) as pool:
     cards=[a for a in DB["cards"] if a.get("film")]
     for i,(id,v) in enumerate(pool.map(role,cards),1):
-        if v:roles[id]=v
+        if v:roles[id]=dict(v,film=cards[i-1]["film"])
         if i%20==0:output();print("role candidates",i,"/",len(cards),"matches",len(roles),flush=True)
 output()
 print("finished",len(profiles),len(roles),flush=True)
