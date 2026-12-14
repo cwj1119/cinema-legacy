@@ -1,0 +1,139 @@
+name: DiCaprio full local photo preview
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/leo-local-photos.yml'
+permissions:
+  contents: write
+jobs:
+  photos:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - run: pip install Pillow playwright
+      - name: Acquire all existing DiCaprio film stills
+        run: |
+          python - <<'PY'
+          import hashlib,io,json,re,urllib.request,concurrent.futures,time
+          from pathlib import Path
+          from PIL import Image,ImageOps,ImageDraw
+          path=Path('index.html')
+          html=path.read_text()
+          m=re.search(r'(<script[^>]*id="data"[^>]*>)(.*?)(</script>)',html,re.S)
+          db=json.loads(m.group(2))
+          cards=[a for a in db['cards'] if a['name']=='Leonardo DiCaprio']
+          assert len(cards)==15
+          def acquire(a):
+              for p in [a.get('roleImage'),*a.get('roleAlternates',[])]:
+                  if not p or p.get('kind')!='role' or p.get('film')!=a['film']:continue
+                  u=p['url']
+                  if u.startswith('./assets/photos/'):
+                      try:
+                          with Image.open(u[2:]) as im:im.load()
+                          return a['id'],p
+                      except Exception:continue
+                  for agent in ('Mozilla/5.0','CinemaLegacy/1.0'):
+                      try:
+                          req=urllib.request.Request(u,headers={'User-Agent':agent,'Accept':'image/*','Referer':p.get('source','')})
+                          with urllib.request.urlopen(req,timeout=20) as r:b=r.read(20_000_001)
+                          assert len(b)<20_000_001
+                          key=hashlib.sha256(b).hexdigest()[:24]+'.jpg'
+                          file=Path('assets/photos')/key
+                          file.parent.mkdir(parents=True,exist_ok=True)
+                          with Image.open(io.BytesIO(b)) as im:
+                              im.load()
+                              assert min(im.size)>=150
+                              im.thumbnail((1600,1600))
+                              out=io.BytesIO()
+                              im.convert('RGB').save(out,'JPEG',quality=88,optimize=True)
+                              file.write_bytes(out.getvalue())
+                          with Image.open(file) as im:im.verify()
+                          return a['id'],{**p,'url':'./assets/photos/'+key,'originalUrl':u,'filmYear':a['filmYear']}
+                      except Exception as e:print('retry',a['id'],type(e).__name__,flush=True)
+              return a['id'],None
+          with concurrent.futures.ThreadPoolExecutor(max_workers=5) as ex:
+              photos=dict(ex.map(acquire,cards))
+          missing=[]
+          for a in cards:
+              p=photos[a['id']]
+              if p:
+                  old=a.get('roleImage')
+                  if old and old['url']!=p['url']:a['roleAlternates']=[old,*a.get('roleAlternates',[])]
+                  a['roleImage']=p
+                  print('LOCAL',a['id'],p['url'],flush=True)
+              else:missing.append(a['id'])
+          print('Local film photos:',len(cards)-len(missing),'/',len(cards),'missing:',missing,flush=True)
+          assert not missing,'Some film photos are missing'
+          html=html[:m.start(2)]+json.dumps(db,ensure_ascii=False,separators=(',',':')).replace('<',r'\u003c')+html[m.end(2):]
+          html=html.replace('v0.6.4 · LOCAL PHOTO','v0.6.5 · ACTOR ARCHIVE')
+          assert 'v0.6.5 · ACTOR ARCHIVE' in html
+          path.write_text(html)
+          sheet=Image.new('RGB',(960,1240),'#172131')
+          draw=ImageDraw.Draw(sheet)
+          for i,a in enumerate(cards):
+              x=(i%4)*240;y=(i//4)*310
+              with Image.open(a['roleImage']['url'][2:]) as im:
+                  sheet.paste(ImageOps.fit(im.convert('RGB'),(228,264),centering=(.5,.4)),(x+6,y+6))
+              draw.text((x+8,y+274),str(a['year'])+' | '+a['cls'],fill='white')
+              draw.text((x+8,y+288),a['film'][:34],fill='#d7c28b')
+          out=Path('assets/previews/leo-photo-audit.jpg');out.parent.mkdir(parents=True,exist_ok=True);sheet.save(out,quality=90)
+          PY
+      - run: python -m playwright install --with-deps webkit
+      - name: Verify all 15 local photos and annual credits
+        run: |
+          python -m http.server 8000 >/tmp/http.log 2>&1 &
+          python - <<'PY'
+          from playwright.sync_api import sync_playwright
+          with sync_playwright() as p:
+              browser=p.webkit.launch()
+              page=browser.new_page(**p.devices['iPhone 13'])
+              page.route('**/*',lambda r:r.continue_() if r.request.url.startswith('http://127.0.0.1:8000/') else r.abort())
+              page.goto('http://127.0.0.1:8000/?preview=leo')
+              page.wait_for_function("""() => {const a=[...document.querySelectorAll('#app .photoCard img')];return a.length===15&&a.every(i=>i.complete&&i.naturalWidth>0&&!i.hidden&&i.currentSrc.includes('/assets/photos/'))}""",timeout=30000)
+              assert page.locator('#app .miniPhotoStatus').all_text_contents()==['작품 사진']*15
+              for title in ['셔터 아일랜드','위대한 개츠비','블러드 다이아몬드','갱스 오브 뉴욕','마빈의 방','이 소년의 삶']:
+                  assert title in page.locator('#app').inner_text()
+              page.screenshot(path='/tmp/leo-15-local.png',full_page=True)
+              print('LOCAL 15/15 PASS, annual films PASS',flush=True)
+              browser.close()
+          PY
+      - name: Publish verified images and actual card data
+        run: |
+          git config user.name "cinema-legacy catalogue"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add index.html assets/photos assets/previews
+          if ! git diff --cached --quiet; then
+            git commit -m "Publish all 15 DiCaprio local role images and annual film credits"
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi
+      - name: Verify public mobile preview with external servers blocked
+        run: |
+          python - <<'PY'
+          import time
+          from playwright.sync_api import sync_playwright
+          base='https://cwj1119.github.io/cinema-legacy/'
+          with sync_playwright() as p:
+              browser=p.webkit.launch()
+              page=browser.new_page(**p.devices['iPhone 13'])
+              page.route('**/*',lambda r:r.continue_() if r.request.url.startswith(base) else r.abort())
+              for i in range(35):
+                  page.goto(base+'?preview=leo&rev=065&check='+str(int(time.time())),wait_until='domcontentloaded')
+                  if 'v0.6.5' in page.locator('header').first.inner_text():break
+                  time.sleep(5)
+              else:raise AssertionError('Public version not yet visible')
+              page.wait_for_function("""() => {const a=[...document.querySelectorAll('#app .photoCard img')];return a.length===15&&a.every(i=>i.complete&&i.naturalWidth>0&&!i.hidden&&i.currentSrc.startsWith(location.origin+'/cinema-legacy/assets/photos/'))}""",timeout=30000)
+              assert page.locator('#app .miniPhotoStatus').all_text_contents()==['작품 사진']*15
+              print('PUBLIC LOCAL 15/15 PASS',page.locator('#app .photoCard img').evaluate_all("(imgs)=>imgs.map(i=>({id:i.closest('[data-photo-id]').dataset.photoId,src:i.currentSrc,w:i.naturalWidth,h:i.naturalHeight}))"),flush=True)
+              page.screenshot(path='/tmp/leo-15-public.png',full_page=True)
+              browser.close()
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: leo-full-preview
+          path: /tmp/leo-*.png
