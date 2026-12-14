@@ -6342,13 +6342,6 @@
     "status": "profile"
   },
   {
-    "id": "2022:Kang Dong-won",
-    "name": "Kang Dong-won",
-    "film": "Broker",
-    "filmYear": 2022,
-    "status": "missing"
-  },
-  {
     "id": "2022:Frankie Corio",
     "name": "Frankie Corio",
     "film": "Aftersun",
@@ -7187,13 +7180,6 @@
     "film": "It's a Wonderful Life",
     "filmYear": 1946,
     "status": "profile"
-  },
-  {
-    "id": "CLASSIC:Humphrey Bogart",
-    "name": "Humphrey Bogart",
-    "film": "Casablanca",
-    "filmYear": 1942,
-    "status": "missing"
   },
   {
     "id": "CLASSIC:Cary Grant",
