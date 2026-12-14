@@ -1,0 +1,82 @@
+# year|film|Korean|genres|actor=role
+2020|Nomadland|노매드랜드|드라마|Frances McDormand=Fern/David Strathairn=Dave
+2020|The Father|더 파더|드라마|Anthony Hopkins=Anthony/Olivia Colman=Anne/Mark Gatiss~마크 게이티스=The Man
+2020|Sound of Metal|사운드 오브 메탈|드라마|Riz Ahmed=Ruben Stone/Olivia Cooke~올리비아 쿡=Lou/Paul Raci~폴 레이시=Joe
+2020|Minari|미나리|드라마|Steven Yeun=Jacob/Han Ye-ri~한예리=Monica/Youn Yuh-jung=Soon-ja/Alan Kim~앨런 김=David
+2020|Tenet|테넷|SF,액션|John David Washington=Protagonist/Robert Pattinson=Neil/Elizabeth Debicki~엘리자베스 데비키=Kat/Kenneth Branagh=Andrei Sator
+2020|Mank|맹크|드라마|Gary Oldman=Herman Mankiewicz/Amanda Seyfried=Marion Davies/Lily Collins~릴리 콜린스=Rita
+2020|Promising Young Woman|프라미싱 영 우먼|스릴러,드라마|Carey Mulligan=Cassie/Bo Burnham~보 번햄=Ryan
+2020|Ma Rainey's Black Bottom|마 레이니: 그녀가 블루스|드라마|Viola Davis=Ma Rainey/Chadwick Boseman=Levee/Colman Domingo=Cutler
+2020|The Trial of the Chicago 7|트라이얼 오브 더 시카고 7|드라마|Eddie Redmayne=Tom Hayden/Sacha Baron Cohen=Abbie Hoffman/Mark Rylance=William Kunstler/Joseph Gordon-Levitt=Richard Schultz
+2020|Another Round|어나더 라운드|드라마,코미디|Mads Mikkelsen=Martin/Thomas Bo Larsen=Tommy
+2020|Da 5 Bloods|Da 5 블러드|드라마|Delroy Lindo~델로이 린도=Paul/Jonathan Majors=David/Clarke Peters~클라크 피터스=Otis
+2020|The Invisible Man|인비저블맨|공포,스릴러|Elisabeth Moss~엘리자베스 모스=Cecilia/Aldis Hodge~앨디스 호지=James
+2021|Dune|듄|SF,액션|Timothee Chalamet=Paul Atreides/Rebecca Ferguson=Lady Jessica/Oscar Isaac=Duke Leto/Jason Momoa~제이슨 모모아=Duncan Idaho/Javier Bardem=Stilgar
+2021|The Power of the Dog|파워 오브 도그|드라마|Benedict Cumberbatch~베네딕트 컴버배치=Phil Burbank/Kirsten Dunst=Rose/Kodi Smit-McPhee~코디 스밋맥피=Peter/Jesse Plemons=George
+2021|King Richard|킹 리차드|드라마|Will Smith=Richard Williams/Aunjanue Ellis-Taylor~온저뉴 엘리스테일러=Oracene
+2021|Tick, Tick... Boom!|틱, 틱... 붐!|드라마|Andrew Garfield=Jonathan Larson/Alexandra Shipp~알렉산드라 쉽=Susan
+2021|West Side Story|웨스트 사이드 스토리|로맨스,드라마|Rachel Zegler=María/Ansel Elgort~안셀 엘고트=Tony/Ariana DeBose=Anita/Mike Faist~마이크 파이스트=Riff
+2021|CODA|코다|드라마|Emilia Jones~에밀리아 존스=Ruby/Troy Kotsur=Frank/Marlee Matlin~마리 매트린=Jackie
+2021|The Worst Person in the World|사랑할 땐 누구나 최악이 된다|로맨스,드라마|Renate Reinsve~레나테 레인스베=Julie/Anders Danielsen Lie~안데르스 다니엘센 리=Aksel
+2021|Spencer|스펜서|드라마|Kristen Stewart=Diana/Timothy Spall~티모시 스폴=Major Gregory
+2021|No Time to Die|007 노 타임 투 다이|액션,스릴러|Daniel Craig=James Bond/Léa Seydoux~레아 세두=Madeleine/Rami Malek=Safin
+2021|The Lost Daughter|로스트 도터|드라마|Olivia Colman=Leda/Jessie Buckley=Young Leda/Dakota Johnson=Nina
+2021|Drive My Car|드라이브 마이 카|드라마|Hidetoshi Nishijima~니시지마 히데토시=Yusuke/Toko Miura~미우라 토코=Misaki
+2022|Everything Everywhere All at Once|에브리씽 에브리웨어 올 앳 원스|SF,드라마|Michelle Yeoh=Evelyn/Ke Huy Quan=Waymond/Stephanie Hsu=Joy/Jamie Lee Curtis=Deirdre
+2022|Top Gun: Maverick|탑건: 매버릭|액션,드라마|Tom Cruise=Pete Mitchell/Miles Teller=Rooster/Jennifer Connelly=Penny/Glen Powell=Hangman
+2022|The Whale|더 웨일|드라마|Brendan Fraser=Charlie/Sadie Sink~세이디 싱크=Ellie/Hong Chau~홍 차우=Liz
+2022|Elvis|엘비스|드라마|Austin Butler=Elvis Presley/Tom Hanks=Colonel Tom Parker
+2022|Tár|타르|드라마|Cate Blanchett=Lydia Tár/Nina Hoss~니나 호스=Sharon/Noémie Merlant=Francesca
+2022|The Banshees of Inisherin|이니셰린의 밴시|드라마,코미디|Colin Farrell=Pádraic/Brendan Gleeson=Colm/Kerry Condon~케리 콘돈=Siobhán/Barry Keoghan=Dominic
+2022|The Batman|더 배트맨|범죄,액션|Robert Pattinson=Bruce Wayne/Zoë Kravitz~조이 크래비츠=Selina Kyle/Paul Dano=Riddler/Jeffrey Wright=James Gordon
+2022|Decision to Leave|헤어질 결심|로맨스,스릴러|Tang Wei=서래/Park Hae-il=해준
+2022|Broker|브로커|드라마|Song Kang-ho=상현/Kang Dong-won~강동원=동수/Bae Doona=수진/Lee Ji-eun~이지은=소영
+2022|Aftersun|애프터썬|드라마|Paul Mescal~폴 메스칼=Calum/Frankie Corio~프랭키 코리오=Sophie
+2022|Holy Spider|성스러운 거미|범죄,스릴러|Zar Amir Ebrahimi=Rahimi/Mehdi Bajestani~메흐디 바제스타니=Saeed
+2023|Oppenheimer|오펜하이머|드라마|Cillian Murphy=J. Robert Oppenheimer/Robert Downey Jr.=Lewis Strauss/Emily Blunt=Kitty/Matt Damon=Leslie Groves/Florence Pugh=Jean Tatlock
+2023|Barbie|바비|코미디,판타지|Margot Robbie=Barbie/Ryan Gosling=Ken/America Ferrera~아메리카 페레라=Gloria
+2023|Killers of the Flower Moon|플라워 킬링 문|범죄,드라마|Leonardo DiCaprio=Ernest Burkhart/Robert De Niro=William Hale/Lily Gladstone=Mollie
+2023|Poor Things|가여운 것들|판타지,드라마|Emma Stone=Bella Baxter/Mark Ruffalo=Duncan Wedderburn/Willem Dafoe=Godwin Baxter
+2023|The Holdovers|바튼 아카데미|드라마,코미디|Paul Giamatti=Paul Hunham/Da'Vine Joy Randolph=Mary Lamb/Dominic Sessa~도미닉 세사=Angus
+2023|Past Lives|패스트 라이브즈|드라마,로맨스|Greta Lee=Nora/Teo Yoo~유태오=Hae Sung/John Magaro~존 마가로=Arthur
+2023|Anatomy of a Fall|추락의 해부|범죄,드라마|Sandra Hüller~산드라 휠러=Sandra/Milo Machado-Graner~밀로 마차도 그라너=Daniel
+2023|May December|메이 디셈버|드라마|Natalie Portman=Elizabeth/Julianne Moore=Gracie/Charles Melton~찰스 멜튼=Joe
+2023|Perfect Days|퍼펙트 데이즈|드라마|Koji Yakusho=Hirayama
+2023|John Wick: Chapter 4|존 윅 4|액션,범죄|Keanu Reeves=John Wick/Donnie Yen~견자단=Caine/Bill Skarsgård~빌 스카르스고르드=Marquis
+2023|The Zone of Interest|존 오브 인터레스트|드라마|Christian Friedel~크리스티안 프리델=Rudolf Höss
+2023|12.12: The Day|서울의 봄|드라마,스릴러|Hwang Jung-min=전두광/Jung Woo-sung=이태신
+2024|Dune: Part Two|듄: 파트 2|SF,액션|Timothee Chalamet=Paul Atreides/Zendaya=Chani/Austin Butler=Feyd-Rautha/Rebecca Ferguson=Lady Jessica
+2024|Anora|아노라|드라마,로맨스|Mikey Madison=Ani/Mark Eydelshteyn~마크 에이델슈테인=Vanya/Yura Borisov~유라 보리소프=Igor
+2024|The Substance|서브스턴스|공포,드라마|Demi Moore=Elisabeth Sparkle/Margaret Qualley~마거릿 퀄리=Sue/Dennis Quaid~데니스 퀘이드=Harvey
+2024|The Brutalist|브루탈리스트|드라마|Adrien Brody=László Tóth/Felicity Jones=Erzsébet/Guy Pearce=Harrison Lee Van Buren
+2024|Conclave|콘클라베|드라마,스릴러|Ralph Fiennes=Cardinal Lawrence/Stanley Tucci=Bellini/Isabella Rossellini~이사벨라 로셀리니=Sister Agnes/John Lithgow~존 리스고=Tremblay
+2024|Wicked|위키드|판타지,로맨스|Cynthia Erivo=Elphaba/Ariana Grande=Glinda/Jonathan Bailey=Fiyero
+2024|A Real Pain|리얼 페인|드라마,코미디|Jesse Eisenberg=David/Kieran Culkin=Benji
+2024|Challengers|챌린저스|드라마,로맨스|Josh O'Connor~조시 오코너=Patrick/Mike Faist=Art
+2024|Sing Sing|싱 싱|드라마|Colman Domingo=Divine G/Clarence Maclin~클래런스 맥클린=Divine Eye
+2024|Emilia Pérez|에밀리아 페레즈|드라마,범죄|Karla Sofía Gascón~카를라 소피아 가스콘=Emilia/Zoe Saldana=Rita/Selena Gomez~셀레나 고메즈=Jessi
+2024|A Complete Unknown|컴플리트 언노운|드라마|Edward Norton=Pete Seeger/Elle Fanning~엘 패닝=Sylvie/Monica Barbaro~모니카 바바로=Joan Baez
+2024|Exhuma|파묘|공포,스릴러|Choi Min-sik=김상덕/Kim Go-eun~김고은=이화림/Yoo Hae-jin~유해진=고영근/Lee Do-hyun~이도현=윤봉길
+2025|One Battle After Another|원 배틀 애프터 어나더|액션,드라마|Leonardo DiCaprio=Bob Ferguson/Sean Penn=Steven Lockjaw/Benicio del Toro=Sensei/Teyana Taylor~테야나 테일러=Perfidia/Chase Infiniti~체이스 인피니티=Willa
+2025|Sinners|씨너스|공포,드라마|Michael B Jordan=Smoke and Stack/Hailee Steinfeld=Mary/Jack O'Connell~잭 오코넬=Remmick/Miles Caton~마일스 케이턴=Sammie/Delroy Lindo=Delta Slim
+2025|Hamnet|햄넷|드라마|Jessie Buckley=Agnes/Paul Mescal=William Shakespeare
+2025|Weapons|웨폰|공포,스릴러|Amy Madigan=Gladys/Julia Garner~줄리아 가너=Justine/Josh Brolin=Archer/Alden Ehrenreich~올든 에런라이크=Paul
+2025|Superman|슈퍼맨|SF,액션|David Corenswet=Clark Kent/Rachel Brosnahan~레이첼 브로스나한=Lois Lane/Nicholas Hoult=Lex Luthor
+2025|Wicked: For Good|위키드: 포 굿|판타지,드라마|Cynthia Erivo=Elphaba/Ariana Grande=Glinda/Jonathan Bailey=Fiyero
+2025|Mission: Impossible – The Final Reckoning|미션 임파서블: 파이널 레코닝|액션,스릴러|Tom Cruise=Ethan Hunt/Hayley Atwell~헤일리 앳웰=Grace/Ving Rhames=Luther/Simon Pegg~사이먼 페그=Benji
+2025|F1|F1 더 무비|액션,드라마|Brad Pitt=Sonny Hayes/Damson Idris~댐슨 이드리스=Joshua Pearce/Javier Bardem=Ruben Cervantes/Kerry Condon=Kate
+2025|The Fantastic Four: First Steps|판타스틱 4: 새로운 출발|SF,액션|Pedro Pascal=Reed Richards/Vanessa Kirby=Sue Storm/Joseph Quinn~조셉 퀸=Johnny Storm/Ebon Moss-Bachrach~에번 모스배크랙=Ben Grimm
+2025|The Phoenician Scheme|페니키안 스킴|코미디,드라마|Mia Threapleton~미아 스리플턴=Liesl/Michael Cera=Bjorn
+2025|Mickey 17|미키 17|SF,코미디|Robert Pattinson=Mickey/Naomi Ackie~나오미 애키=Nasha/Mark Ruffalo=Kenneth Marshall/Toni Collette=Ylfa
+2026|The Odyssey|오디세이|드라마,액션|Matt Damon=Odysseus/Tom Holland~톰 홀랜드=Telemachus/Anne Hathaway=Penelope/Robert Pattinson=Antinous/Lupita Nyong'o=Helen
+2026|Spider-Man: Brand New Day|스파이더맨: 브랜드 뉴 데이|SF,액션|Zendaya=MJ/Sadie Sink/Jon Bernthal~존 번탈=Frank Castle/Mark Ruffalo=Bruce Banner
+2026|Project Hail Mary|프로젝트 헤일메리|SF,드라마|Ryan Gosling=Ryland Grace/Sandra Hüller=Eva Stratt
+2026|The Mandalorian and Grogu|만달로리안과 그로구|SF,액션|Pedro Pascal=Din Djarin/Sigourney Weaver
+2026|The Devil Wears Prada 2|악마는 프라다를 입는다 2|코미디,드라마|Meryl Streep=Miranda Priestly/Emily Blunt=Emily Charlton/Stanley Tucci=Nigel
+2026|The Gallerist|더 갤러리스트|코미디,스릴러|Natalie Portman/Jenna Ortega~제나 오르테가/Sterling K. Brown
+2026|Violent Night 2|바이올런트 나이트 2|액션,코미디|David Harbour~데이비드 하버=Santa Claus/Kristen Bell~크리스틴 벨
+2026|Ink|잉크|드라마|Guy Pearce/Jack O'Connell/Claire Foy~클레어 포이
+2026|Above The Below|어보브 더 빌로우|SF,스릴러|Idris Elba/Caitlin FitzGerald~케이틀린 피츠제럴드
+2026|Behemoth!|베헤모스|드라마|Olivia Wilde~올리비아 와일드/Matthew Lillard~매튜 릴라드
+2026|Elsinore|엘시노어|드라마|Andrew Scott~앤드류 스콧/Olivia Colman/Billie Piper~빌리 파이퍼
+2026|The Debut|더 데뷔|드라마|Julianne Moore/Paul Giamatti/Halle Bailey~핼리 베일리
