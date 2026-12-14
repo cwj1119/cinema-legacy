@@ -61,18 +61,39 @@ def store(p):
                     im.convert('RGB').save(file,'JPEG',quality=84,optimize=True)
                 break
             except Exception:continue
+    if not file.exists() and p.get('originalFile','').startswith('https://upload.wikimedia.org/') and p['originalFile']!=url:
+        return store({**p,'url':p['originalFile'],'originalFile':''})
     if file.exists():return {**p,'originalUrl':url,'url':'./assets/photos/'+key}
     return None
 def batch(names):
-    q=api('en.wikipedia.org',titles='|'.join(ALIASES.get(n,n) for n in names),redirects=1,prop='pageimages|pageprops|pageterms',piprop='name|thumbnail',pithumbsize=500,pilicense='free',pilimit=50,wbptterms='description')
+    q=api('en.wikipedia.org',titles='|'.join(ALIASES.get(n,n) for n in names),redirects=1,prop='pageimages|pageprops|pageterms',piprop='name|thumbnail',pithumbsize=480,pilicense='free',pilimit=50,wbptterms='description')
     files={}
     for n in names:
         p=resolve(q,ALIASES.get(n,n))
         desc=' '.join(p.get('terms',{}).get('description',[]))
         if p.get('pageimage') and 'disambiguation' not in p.get('pageprops',{}) and PERSON.search(desc):
             files[n]='File:'+p['pageimage'].replace('_',' ')
+    # Independent source: Wikidata P18 tied to the English Wikipedia sitelink.
+    missing=[n for n in names if n not in files]
+    if missing:
+        try:
+            titles={ALIASES.get(n,n).replace('_',' '):n for n in missing}
+            url='https://www.wikidata.org/w/api.php?'+urllib.parse.urlencode(dict(action='wbgetentities',sites='enwiki',titles='|'.join(titles),props='claims|descriptions|sitelinks',languages='en',sitefilter='enwiki',redirects='yes',format='json'))
+            with req(url) as r: wd=json.load(r)
+            for ent in wd.get('entities',{}).values():
+                title=ent.get('sitelinks',{}).get('enwiki',{}).get('title')
+                n=titles.get(title)
+                if not n:continue
+                desc=ent.get('descriptions',{}).get('en',{}).get('value','')
+                if not PERSON.search(desc):continue
+                claims=ent.get('claims',{})
+                if not any(x.get('mainsnak',{}).get('datavalue',{}).get('value',{}).get('id')=='Q5' for x in claims.get('P31',[])):continue
+                for x in claims.get('P18',[]):
+                    val=x.get('mainsnak',{}).get('datavalue',{}).get('value')
+                    if isinstance(val,str) and val:files[n]='File:'+val;break
+        except Exception as e:print('Wikidata fallback unavailable',type(e).__name__,flush=True)
     if not files:return {}
-    c=api('commons.wikimedia.org',titles='|'.join(dict.fromkeys(files.values())),redirects=1,prop='imageinfo',iiprop='url|extmetadata',iiurlwidth=500,iiextmetadatafilter='Artist|Attribution|LicenseShortName|LicenseUrl|NonFree',iiextmetadatalanguage='en')
+    c=api('commons.wikimedia.org',titles='|'.join(dict.fromkeys(files.values())),redirects=1,prop='imageinfo',iiprop='url|extmetadata',iiurlwidth=480,iiextmetadatafilter='Artist|Attribution|LicenseShortName|LicenseUrl|NonFree',iiextmetadatalanguage='en')
     out={}
     for n,f in files.items():
         p=resolve(c,f);i=(p.get('imageinfo') or [{}])[0];m=i.get('extmetadata',{})
@@ -82,7 +103,7 @@ def batch(names):
         if license.startswith('CC BY') and not artist:continue
         url=i.get('thumburl') or i.get('url','');source=i.get('descriptionurl','')
         if not url.startswith('https://upload.wikimedia.org/wikipedia/commons/') or not source.startswith('https://commons.wikimedia.org/'):continue
-        out[n]=dict(url=url,source=source,artist=artist,license=license,licenseUrl=val('LicenseUrl'),kind='profile')
+        out[n]=dict(url=url,source=source,artist=artist,license=license,licenseUrl=val('LicenseUrl'),originalFile=i.get('url',''),kind='profile')
     return out
 profiles={n:p for n,p in OLD.get('profiles',{}).items() if n in PEOPLE and cached(p)}
 roles={a['id']:OLD['roles'][a['id']] for a in ALL if a['id'] in OLD.get('roles',{}) and cached(OLD['roles'][a['id']]) and OLD['roles'][a['id']].get('film')==a.get('film')}
