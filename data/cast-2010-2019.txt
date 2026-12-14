@@ -1,0 +1,112 @@
+# year|film|Korean|genres|actor=role
+2010|Inception|인셉션|SF,스릴러|Leonardo DiCaprio=Dom Cobb/Joseph Gordon-Levitt=Arthur/Tom Hardy=Eames/Elliot Page=Ariadne/Marion Cotillard=Mal
+2010|Black Swan|블랙 스완|스릴러,드라마|Natalie Portman=Nina Sayers/Mila Kunis~밀라 쿠니스=Lily/Vincent Cassel=Thomas Leroy/Barbara Hershey~바버라 허시=Erica
+2010|The Social Network|소셜 네트워크|드라마|Jesse Eisenberg=Mark Zuckerberg/Andrew Garfield=Eduardo Saverin/Justin Timberlake~저스틴 팀버레이크=Sean Parker/Armie Hammer~아미 해머=Winklevoss twins
+2010|The King's Speech|킹스 스피치|드라마|Colin Firth=George VI/Geoffrey Rush=Lionel Logue/Helena Bonham Carter=Queen Elizabeth
+2010|True Grit|더 브레이브|액션,드라마|Jeff Bridges=Rooster Cogburn/Hailee Steinfeld~헤일리 스타인펠드=Mattie Ross/Matt Damon=LaBoeuf/Josh Brolin=Tom Chaney
+2010|The Fighter|파이터|드라마|Mark Wahlberg=Micky Ward/Christian Bale=Dicky Eklund/Amy Adams=Charlene/Melissa Leo=Alice Ward
+2010|Shutter Island|셔터 아일랜드|스릴러,드라마|Mark Ruffalo=Chuck Aule/Ben Kingsley=Dr. Cawley/Michelle Williams=Dolores
+2010|The Kids Are All Right|에브리바디 올라잇|코미디,드라마|Annette Bening=Nic/Julianne Moore=Jules/Mia Wasikowska=Joni
+2010|Winter's Bone|윈터스 본|드라마,스릴러|Jennifer Lawrence=Ree Dolly/John Hawkes~존 호크스=Teardrop
+2010|I Saw the Devil|악마를 보았다|스릴러,범죄|Lee Byung-hun=김수현/Choi Min-sik=장경철
+2010|The Man from Nowhere|아저씨|액션,범죄|Won Bin=차태식/Kim Sae-ron~김새론=정소미
+2011|Drive|드라이브|범죄,스릴러|Ryan Gosling=Driver/Carey Mulligan=Irene/Albert Brooks~앨버트 브룩스=Bernie Rose/Oscar Isaac=Standard
+2011|The Girl with the Dragon Tattoo|밀레니엄: 여자를 증오한 남자들|범죄,스릴러|Rooney Mara=Lisbeth Salander/Daniel Craig=Mikael Blomkvist/Christopher Plummer=Henrik Vanger/Stellan Skarsgard=Martin Vanger
+2011|Shame|셰임|드라마|Michael Fassbender=Brandon Sullivan
+2011|The Artist|아티스트|드라마,로맨스|Jean Dujardin=George Valentin/Bérénice Bejo~베레니스 베조=Peppy Miller/John Goodman=Al Zimmer
+2011|Hugo|휴고|판타지,드라마|Asa Butterfield~에이사 버터필드=Hugo Cabret/Ben Kingsley=Georges Méliès/Chloë Grace Moretz~클로이 모레츠=Isabelle/Sacha Baron Cohen~사샤 바론 코헨=Station Inspector
+2011|Moneyball|머니볼|드라마|Brad Pitt=Billy Beane/Jonah Hill=Peter Brand/Philip Seymour Hoffman=Art Howe
+2011|The Help|헬프|드라마|Viola Davis=Aibileen/Octavia Spencer=Minny/Emma Stone=Skeeter/Jessica Chastain=Celia Foote
+2011|The Descendants|디센던트|드라마,코미디|George Clooney=Matt King/Shailene Woodley~셰일린 우들리=Alexandra
+2011|Harry Potter and the Deathly Hallows: Part 2|해리 포터와 죽음의 성물 2부|판타지,액션|Daniel Radcliffe=Harry Potter/Emma Watson=Hermione/Rupert Grint=Ron/Alan Rickman=Severus Snape/Ralph Fiennes=Voldemort
+2011|A Separation|씨민과 나데르의 별거|드라마|Leila Hatami~레일라 하타미=Simin/Peyman Moaadi~페이만 모아디=Nader
+2011|The Tree of Life|트리 오브 라이프|드라마|Sean Penn=Jack
+2012|Django Unchained|장고: 분노의 추적자|범죄,액션|Jamie Foxx=Django/Christoph Waltz=Dr. King Schultz/Leonardo DiCaprio=Calvin Candie/Kerry Washington=Broomhilda/Samuel L Jackson=Stephen
+2012|Lincoln|링컨|드라마|Daniel Day-Lewis=Abraham Lincoln/Sally Field=Mary Todd Lincoln/Tommy Lee Jones=Thaddeus Stevens/Joseph Gordon-Levitt=Robert Lincoln
+2012|The Hunt|더 헌트|드라마,스릴러|Mads Mikkelsen=Lucas/Thomas Bo Larsen~토마스 보 라르센=Theo
+2012|The Hunger Games|헝거게임: 판엠의 불꽃|SF,액션|Jennifer Lawrence=Katniss Everdeen/Josh Hutcherson~조시 허처슨=Peeta Mellark/Woody Harrelson=Haymitch
+2012|Skyfall|007 스카이폴|액션,스릴러|Daniel Craig=James Bond/Javier Bardem=Raoul Silva/Judi Dench=M/Naomie Harris~나오미 해리스=Eve
+2012|The Dark Knight Rises|다크 나이트 라이즈|액션,범죄|Christian Bale=Bruce Wayne/Tom Hardy=Bane/Anne Hathaway=Selina Kyle/Gary Oldman=James Gordon
+2012|The Master|마스터|드라마|Joaquin Phoenix=Freddie Quell/Philip Seymour Hoffman=Lancaster Dodd/Amy Adams=Peggy Dodd
+2012|Les Misérables|레미제라블|드라마,로맨스|Hugh Jackman=Jean Valjean/Russell Crowe=Javert/Eddie Redmayne=Marius/Amanda Seyfried=Cosette
+2012|Amour|아무르|드라마,로맨스|Jean-Louis Trintignant~장루이 트랭티냥=Georges/Emmanuelle Riva~에마뉘엘 리바=Anne/Isabelle Huppert=Eva
+2012|The Avengers|어벤져스|액션,SF|Robert Downey Jr.=Tony Stark/Chris Evans=Steve Rogers/Scarlett Johansson=Natasha Romanoff/Mark Ruffalo=Bruce Banner
+2013|The Wolf of Wall Street|더 울프 오브 월스트리트|범죄,코미디|Leonardo DiCaprio=Jordan Belfort/Jonah Hill=Donnie Azoff/Margot Robbie=Naomi Lapaglia
+2013|Dallas Buyers Club|달라스 바이어스 클럽|드라마|Matthew McConaughey=Ron Woodroof/Jared Leto=Rayon/Jennifer Garner=Eve Saks
+2013|Her|그녀|로맨스,SF|Joaquin Phoenix=Theodore Twombly/Scarlett Johansson=Samantha/Amy Adams=Amy
+2013|12 Years a Slave|노예 12년|드라마|Chiwetel Ejiofor=Solomon Northup/Lupita Nyong'o=Patsey/Michael Fassbender=Edwin Epps/Paul Dano=John Tibeats
+2013|Gravity|그래비티|SF,스릴러|Sandra Bullock=Ryan Stone/George Clooney=Matt Kowalski
+2013|Prisoners|프리즈너스|범죄,스릴러|Hugh Jackman=Keller Dover/Jake Gyllenhaal=Detective Loki/Viola Davis=Nancy Birch/Melissa Leo=Holly Jones
+2013|Blue Jasmine|블루 재스민|드라마|Cate Blanchett=Jasmine/Sally Hawkins~샐리 호킨스=Ginger/Bobby Cannavale~보비 카나베일=Chili
+2013|Captain Phillips|캡틴 필립스|스릴러,드라마|Tom Hanks=Richard Phillips/Barkhad Abdi~바크하드 압디=Abduwali Muse
+2013|Before Midnight|비포 미드나잇|로맨스,드라마|Ethan Hawke=Jesse/Julie Delpy=Céline
+2013|Snowpiercer|설국열차|SF,액션|Chris Evans=Curtis/Song Kang-ho=남궁민수/Tilda Swinton=Mason/Ko Ah-sung~고아성=요나
+2013|Inside Llewyn Davis|인사이드 르윈|드라마|Oscar Isaac=Llewyn Davis/Carey Mulligan=Jean/John Goodman=Roland Turner
+2014|Interstellar|인터스텔라|SF,드라마|Matthew McConaughey=Cooper/Anne Hathaway=Brand/Jessica Chastain=Murph/Michael Caine=Professor Brand
+2014|Whiplash|위플래쉬|드라마|Miles Teller=Andrew Neiman/J. K. Simmons=Terence Fletcher
+2014|Gone Girl|나를 찾아줘|범죄,스릴러|Ben Affleck=Nick Dunne/Rosamund Pike=Amy Dunne/Neil Patrick Harris~닐 패트릭 해리스=Desi Collings/Tyler Perry~타일러 페리=Tanner Bolt
+2014|Birdman|버드맨|드라마,코미디|Michael Keaton=Riggan Thomson/Edward Norton=Mike Shiner/Emma Stone=Sam Thomson/Naomi Watts=Lesley
+2014|The Grand Budapest Hotel|그랜드 부다페스트 호텔|코미디,드라마|Ralph Fiennes=M. Gustave/Tony Revolori~토니 레볼로리=Zero/Saoirse Ronan=Agatha/Adrien Brody=Dmitri
+2014|The Theory of Everything|사랑에 대한 모든 것|드라마,로맨스|Eddie Redmayne=Stephen Hawking/Felicity Jones=Jane Hawking
+2014|Nightcrawler|나이트크롤러|범죄,스릴러|Jake Gyllenhaal=Lou Bloom/Rene Russo~르네 루소=Nina/Riz Ahmed=Rick
+2014|Boyhood|보이후드|드라마|Patricia Arquette=Olivia/Ethan Hawke=Mason Sr./Ellar Coltrane~엘라 콜트레인=Mason Jr.
+2014|Foxcatcher|폭스캐처|드라마,스릴러|Steve Carell=John du Pont/Channing Tatum~채닝 테이텀=Mark Schultz/Mark Ruffalo=Dave Schultz
+2014|Still Alice|스틸 앨리스|드라마|Julianne Moore=Alice Howland/Kristen Stewart=Lydia
+2014|The Admiral: Roaring Currents|명량|액션,드라마|Choi Min-sik=이순신/Ryu Seung-ryong~류승룡=구루지마
+2015|The Revenant|레버넌트: 죽음에서 돌아온 자|드라마,스릴러|Leonardo DiCaprio=Hugh Glass/Tom Hardy=John Fitzgerald/Domhnall Gleeson~도널 글리슨=Andrew Henry/Will Poulter~윌 폴터=Jim Bridger
+2015|Mad Max: Fury Road|매드 맥스: 분노의 도로|액션,SF|Charlize Theron=Furiosa/Nicholas Hoult=Nux/Hugh Keays-Byrne~휴 키스번=Immortan Joe
+2015|Room|룸|드라마|Brie Larson=Joy Newsome/Jacob Tremblay~제이컵 트렘블레이=Jack/Joan Allen=Nancy
+2015|The Martian|마션|SF,드라마|Matt Damon=Mark Watney/Jessica Chastain=Melissa Lewis/Chiwetel Ejiofor=Vincent Kapoor
+2015|Spotlight|스포트라이트|드라마|Mark Ruffalo=Michael Rezendes/Michael Keaton=Walter Robinson/Rachel McAdams=Sacha Pfeiffer/Liev Schreiber~리브 슈라이버=Marty Baron
+2015|Star Wars: The Force Awakens|스타워즈: 깨어난 포스|SF,액션|Daisy Ridley=Rey/John Boyega=Finn/Adam Driver=Kylo Ren/Oscar Isaac=Poe Dameron/Harrison Ford=Han Solo
+2015|Sicario|시카리오: 암살자의 도시|범죄,스릴러|Emily Blunt=Kate Macer/Benicio del Toro=Alejandro/Josh Brolin=Matt Graver
+2015|Carol|캐롤|로맨스,드라마|Cate Blanchett=Carol Aird/Rooney Mara=Therese Belivet
+2015|The Danish Girl|대니쉬 걸|드라마,로맨스|Eddie Redmayne=Lili Elbe/Alicia Vikander=Gerda Wegener
+2015|The Hateful Eight|헤이트풀8|범죄,스릴러|Samuel L Jackson=Major Marquis Warren/Kurt Russell~커트 러셀=John Ruth/Jennifer Jason Leigh=Daisy Domergue/Walton Goggins~월턴 고긴스=Chris Mannix
+2015|Veteran|베테랑|액션,범죄|Hwang Jung-min=서도철/Yoo Ah-in~유아인=조태오
+2016|La La Land|라라랜드|로맨스,드라마|Ryan Gosling=Sebastian/Emma Stone=Mia/John Legend~존 레전드=Keith
+2016|Arrival|컨택트|SF,드라마|Amy Adams=Louise Banks/Jeremy Renner=Ian Donnelly/Forest Whitaker=Colonel Weber
+2016|Manchester by the Sea|맨체스터 바이 더 씨|드라마|Casey Affleck=Lee Chandler/Michelle Williams=Randi/Lucas Hedges~루카스 헤지스=Patrick
+2016|Moonlight|문라이트|드라마|Mahershala Ali=Juan/Naomie Harris=Paula/Trevante Rhodes~트레반테 로즈=Black/Janelle Monáe~자넬 모네=Teresa
+2016|The Handmaiden|아가씨|스릴러,로맨스|Kim Min-hee=히데코/Kim Tae-ri~김태리=숙희/Ha Jung-woo=후지와라 백작/Cho Jin-woong~조진웅=코우즈키
+2016|Lion|라이언|드라마|Dev Patel=Saroo Brierley/Nicole Kidman=Sue Brierley/Sunny Pawar~써니 파와르=Young Saroo
+2016|Fences|펜스|드라마|Denzel Washington=Troy Maxson/Viola Davis=Rose Maxson
+2016|Hacksaw Ridge|핵소 고지|드라마,액션|Andrew Garfield=Desmond Doss/Teresa Palmer~테레사 팔머=Dorothy/Hugo Weaving=Tom Doss
+2016|Hell or High Water|로스트 인 더스트|범죄,드라마|Jeff Bridges=Marcus Hamilton/Chris Pine~크리스 파인=Toby Howard/Ben Foster=Tanner Howard
+2016|Train to Busan|부산행|액션,공포|Gong Yoo~공유=석우/Ma Dong-seok~마동석=상화/Jung Yu-mi~정유미=성경
+2016|Paterson|패터슨|드라마,로맨스|Adam Driver=Paterson/Golshifteh Farahani~골쉬프테 파라하니=Laura
+2016|Nocturnal Animals|녹터널 애니멀스|스릴러,드라마|Jake Gyllenhaal=Tony Hastings/Michael Shannon=Bobby Andes/Aaron Taylor-Johnson~애런 테일러존슨=Ray Marcus
+2017|Three Billboards Outside Ebbing, Missouri|쓰리 빌보드|범죄,드라마|Frances McDormand=Mildred Hayes/Sam Rockwell=Jason Dixon/Woody Harrelson=Bill Willoughby
+2017|Call Me by Your Name|콜 미 바이 유어 네임|로맨스,드라마|Timothee Chalamet=Elio/Armie Hammer=Oliver/Michael Stuhlbarg=Mr. Perlman
+2017|Get Out|겟 아웃|공포,스릴러|Daniel Kaluuya=Chris Washington/Allison Williams~앨리슨 윌리엄스=Rose Armitage/Bradley Whitford~브래들리 휘트퍼드=Dean/Lakeith Stanfield=Andre
+2017|Logan|로건|액션,SF|Hugh Jackman=Logan/Patrick Stewart=Charles Xavier/Dafne Keen~다프네 킨=Laura
+2017|Lady Bird|레이디 버드|코미디,드라마|Saoirse Ronan=Lady Bird/Laurie Metcalf~로리 멧캐프=Marion/Tracy Letts~트레이시 레츠=Larry
+2017|The Shape of Water|셰이프 오브 워터: 사랑의 모양|판타지,로맨스|Sally Hawkins=Elisa/Michael Shannon=Strickland/Richard Jenkins~리처드 젠킨스=Giles/Octavia Spencer=Zelda
+2017|Dunkirk|덩케르크|액션,드라마|Fionn Whitehead~핀 화이트헤드=Tommy/Tom Hardy=Farrier/Mark Rylance=Mr. Dawson/Kenneth Branagh~케네스 브래너=Commander Bolton
+2017|Darkest Hour|다키스트 아워|드라마|Gary Oldman=Winston Churchill/Kristin Scott Thomas=Clementine Churchill
+2017|Blade Runner 2049|블레이드 러너 2049|SF,스릴러|Ryan Gosling=K/Harrison Ford=Rick Deckard/Ana de Armas=Joi/Sylvia Hoeks~실비아 획스=Luv
+2017|The Florida Project|플로리다 프로젝트|드라마|Willem Dafoe=Bobby/Brooklynn Prince~브루클린 프린스=Moonee
+2017|A Taxi Driver|택시운전사|드라마|Song Kang-ho=김만섭/Thomas Kretschmann=Peter
+2018|Bohemian Rhapsody|보헤미안 랩소디|드라마|Rami Malek=Freddie Mercury/Lucy Boynton~루시 보인턴=Mary Austin/Gwilym Lee~귈림 리=Brian May
+2018|Black Panther|블랙 팬서|액션,SF|Chadwick Boseman=T'Challa/Michael B Jordan=Killmonger/Lupita Nyong'o=Nakia/Danai Gurira=Okoye
+2018|A Star Is Born|스타 이즈 본|로맨스,드라마|Bradley Cooper=Jackson Maine/Lady Gaga=Ally/Sam Elliott~샘 엘리엇=Bobby
+2018|The Favourite|더 페이버릿: 여왕의 여자|드라마,코미디|Olivia Colman=Queen Anne/Emma Stone=Abigail/Rachel Weisz=Sarah Churchill
+2018|Green Book|그린 북|드라마,코미디|Viggo Mortensen=Tony Lip/Mahershala Ali=Don Shirley
+2018|Roma|로마|드라마|Yalitza Aparicio~얄리차 아파리시오=Cleo/Marina de Tavira~마리나 데 타비라=Sofía
+2018|Hereditary|유전|공포,드라마|Toni Collette=Annie Graham/Alex Wolff~알렉스 울프=Peter/Gabriel Byrne=Steve
+2018|A Quiet Place|콰이어트 플레이스|공포,스릴러|Emily Blunt=Evelyn/John Krasinski~존 크래신스키=Lee/Millicent Simmonds~밀리센트 시먼스=Regan
+2018|Burning|버닝|드라마,스릴러|Yoo Ah-in=종수/Steven Yeun=벤/Jeon Jong-seo~전종서=해미
+2018|If Beale Street Could Talk|빌 스트리트가 말할 수 있다면|로맨스,드라마|Regina King=Sharon Rivers/KiKi Layne~키키 레인=Tish/Stephan James~스테판 제임스=Fonny
+2018|Mission: Impossible – Fallout|미션 임파서블: 폴아웃|액션,스릴러|Tom Cruise=Ethan Hunt/Henry Cavill~헨리 카빌=August Walker/Rebecca Ferguson=Ilsa Faust
+2018|Shoplifters|어느 가족|드라마|Lily Franky~릴리 프랭키=Osamu/Sakura Ando~안도 사쿠라=Nobuyo/Kirin Kiki~키키 키린=Hatsue
+2019|Parasite|기생충|드라마,스릴러|Song Kang-ho=김기택/Choi Woo-shik~최우식=기우/Park So-dam~박소담=기정/Cho Yeo-jeong~조여정=연교/Lee Sun-kyun~이선균=박동익
+2019|Joker|조커|범죄,드라마|Joaquin Phoenix=Arthur Fleck/Robert De Niro=Murray Franklin/Zazie Beetz~재지 비츠=Sophie
+2019|Once Upon a Time in Hollywood|원스 어폰 어 타임 인 할리우드|드라마,코미디|Leonardo DiCaprio=Rick Dalton/Brad Pitt=Cliff Booth/Margot Robbie=Sharon Tate
+2019|Marriage Story|결혼 이야기|드라마,로맨스|Adam Driver=Charlie/Scarlett Johansson=Nicole/Laura Dern=Nora Fanshaw
+2019|The Irishman|아이리시맨|범죄,드라마|Al Pacino=Jimmy Hoffa/Joe Pesci=Russell Bufalino
+2019|1917|1917|드라마,액션|George MacKay~조지 맥케이=Schofield/Dean-Charles Chapman~딘찰스 채프먼=Blake
+2019|Little Women|작은 아씨들|드라마,로맨스|Saoirse Ronan=Jo March/Florence Pugh=Amy March/Emma Watson=Meg March/Timothee Chalamet=Laurie
+2019|Uncut Gems|언컷 젬스|범죄,스릴러|Adam Sandler=Howard Ratner/Lakeith Stanfield=Demany/Julia Fox~줄리아 폭스=Julia
+2019|Knives Out|나이브스 아웃|범죄,코미디|Daniel Craig=Benoit Blanc/Ana de Armas=Marta Cabrera/Chris Evans=Ransom/Christopher Plummer=Harlan
+2019|The Lighthouse|라이트하우스|공포,드라마|Willem Dafoe=Thomas Wake/Robert Pattinson=Ephraim Winslow
+2019|Portrait of a Lady on Fire|타오르는 여인의 초상|드라마,로맨스|Noémie Merlant~노에미 메를랑=Marianne/Adèle Haenel~아델 에넬=Héloïse
