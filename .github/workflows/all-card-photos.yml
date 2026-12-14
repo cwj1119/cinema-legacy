@@ -1,0 +1,96 @@
+name: All card photos and annual film credits
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/all-card-photos.yml'
+      - 'tools/build_all_card_photos.py'
+concurrency:
+  group: all-card-photos
+  cancel-in-progress: false
+permissions:
+  contents: write
+jobs:
+  acquire:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - run: pip install Pillow playwright
+      - name: Resolve all card images and yearly credits
+        env:
+          TMDB_READ_TOKEN: ${{ secrets.TMDB_READ_TOKEN }}
+        run: python tools/build_all_card_photos.py
+      - name: Check each local image and report coverage
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          from PIL import Image
+          data=json.loads(Path('all-card-photos.json').read_text())
+          for kind in ['roles','tagged','profiles']:
+              for key,p in data[kind].items():
+                  assert p['url'].startswith('./assets/photos/'),key
+                  with Image.open(p['url'][2:]) as im:im.verify()
+          print('ALL FILES DECODED',data['coverage'],flush=True)
+          PY
+      - name: Publish local assets, annual credits and coverage
+        run: |
+          git config user.name "cinema-legacy catalogue"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/photos all-card-photos.json card-photo-gaps.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Publish full roster image catalogue with explicit role verification status"
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi
+      - run: python -m playwright install --with-deps webkit
+      - name: Verify all active cards in mobile WebKit with third-party requests blocked
+        run: |
+          python -m http.server 8000 >/tmp/http.log 2>&1 &
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          from playwright.sync_api import sync_playwright
+          data=json.loads(Path('all-card-photos.json').read_text())
+          rows=[]
+          with sync_playwright() as p:
+              browser=p.webkit.launch()
+              page=browser.new_page(**p.devices['iPhone 13'])
+              page.route('**/*',lambda r:r.continue_() if r.request.url.startswith('http://127.0.0.1:8000/') else r.abort())
+              page.goto('http://127.0.0.1:8000/')
+              page.wait_for_function('allCardPhotos.coverage !== null',timeout=30000)
+              count=page.evaluate('DB.cards.length+DB.directors.length')
+              for start in range(0,count,40):
+                  expected=page.evaluate("""start=>{let cards=[...DB.cards,...DB.directors].slice(start,start+40);document.getElementById('app').innerHTML='<div class="grid">'+cards.map(a=>collectible(a,'void(0)','test')).join('')+'</div>';showPhotos();return cards.filter(a=>allCardPhotos.roles[a.id]||allCardPhotos.tagged[a.id]||allCardPhotos.profiles[a.name]).length}""",start)
+                  try:
+                      page.wait_for_function("""n=>[...document.querySelectorAll('#app .photoCard img')].filter(i=>i.complete&&i.naturalWidth>0&&!i.hidden&&i.currentSrc.includes('/assets/photos/')).length>=n""",arg=expected,timeout=12000)
+                  except Exception:pass
+                  rows.extend(page.locator('#app .photoCard img').evaluate_all("""imgs=>imgs.map(i=>({id:i.closest('[data-photo-id]').dataset.photoId,loaded:!!i.naturalWidth&&!i.hidden&&i.currentSrc.includes('/assets/photos/'),kind:i.closest('.photoCard').querySelector('.miniPhotoStatus').textContent,src:i.currentSrc}))"""))
+              browser.close()
+          report={'cards':count,'loaded':sum(r['loaded'] for r in rows),'role':sum(r['loaded'] and r['kind']=='작품 사진' for r in rows),'tagged':sum(r['loaded'] and '작품 태그' in r['kind'] for r in rows),'rows':rows}
+          Path('all-card-render-audit.json').write_text(json.dumps(report,ensure_ascii=False))
+          print('MOBILE RENDER SUMMARY', {k:v for k,v in report.items() if k!='rows'},flush=True)
+          assert len(rows)==count
+          assert report['loaded']==count,'Some active cards still have no same-origin image'
+          PY
+      - name: Enforce actual role still coverage separately
+        if: always()
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          c=json.loads(Path('all-card-photos.json').read_text())['coverage']['actors']
+          print('CURATED ROLE COVERAGE',c,flush=True)
+          assert c['curated']==c['cards'],'Profile and TMDB tag candidates are not verified character stills'
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: all-card-photo-audit
+          path: |
+            all-card-photos.json
+            card-photo-gaps.json
+            all-card-render-audit.json
