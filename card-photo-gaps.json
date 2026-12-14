@@ -7,13 +7,6 @@
     "status": "profile"
   },
   {
-    "id": "1990:Brenda Fricker",
-    "name": "Brenda Fricker",
-    "film": "My Left Foot",
-    "filmYear": 1989,
-    "status": "missing"
-  },
-  {
     "id": "1990:Johnny Depp",
     "name": "Johnny Depp",
     "film": "Edward Scissorhands",
@@ -47,13 +40,6 @@
     "film": "Total Recall",
     "filmYear": 1990,
     "status": "profile"
-  },
-  {
-    "id": "1990:Maggie Cheung",
-    "name": "Maggie Cheung",
-    "film": "Days of Being Wild",
-    "filmYear": 1990,
-    "status": "missing"
   },
   {
     "id": "1990:Macaulay Culkin",
@@ -1659,13 +1645,6 @@
     "status": "profile"
   },
   {
-    "id": "1999:Roberto Benigni",
-    "name": "Roberto Benigni",
-    "film": "Life Is Beautiful",
-    "filmYear": 1998,
-    "status": "missing"
-  },
-  {
     "id": "1999:Judi Dench",
     "name": "Judi Dench",
     "film": "Shakespeare in Love",
@@ -1902,13 +1881,6 @@
     "film": "Gladiator",
     "filmYear": 2000,
     "status": "profile"
-  },
-  {
-    "id": "2000:Maggie Cheung",
-    "name": "Maggie Cheung",
-    "film": "In the Mood for Love",
-    "filmYear": 2000,
-    "status": "missing"
   },
   {
     "id": "2000:Willem Dafoe",
@@ -2191,13 +2163,6 @@
     "status": "profile"
   },
   {
-    "id": "2001:Rupert Grint",
-    "name": "Rupert Grint",
-    "film": "Harry Potter and the Sorcerer's Stone",
-    "filmYear": 2001,
-    "status": "missing"
-  },
-  {
     "id": "2001:Matt Damon",
     "name": "Matt Damon",
     "film": "Ocean's Eleven",
@@ -2245,13 +2210,6 @@
     "film": "The Lord of the Rings: The Fellowship of the Ring",
     "filmYear": 2001,
     "status": "profile"
-  },
-  {
-    "id": "2001:Alan Rickman",
-    "name": "Alan Rickman",
-    "film": "Harry Potter and the Sorcerer's Stone",
-    "filmYear": 2001,
-    "status": "missing"
   },
   {
     "id": "2002:Denzel Washington",
@@ -2448,13 +2406,6 @@
     "film": "Spider-Man",
     "filmYear": 2002,
     "status": "profile"
-  },
-  {
-    "id": "2002:Eric Tsang",
-    "name": "Eric Tsang",
-    "film": "Infernal Affairs",
-    "filmYear": 2002,
-    "status": "missing"
   },
   {
     "id": "2003:Adrien Brody",
@@ -2693,13 +2644,6 @@
     "film": "Mystic River",
     "filmYear": 2003,
     "status": "profile"
-  },
-  {
-    "id": "2004:Maggie Cheung",
-    "name": "Maggie Cheung",
-    "film": "Clean",
-    "filmYear": 2004,
-    "status": "missing"
   },
   {
     "id": "2004:Christian Bale",
@@ -3001,13 +2945,6 @@
     "film": "A History of Violence",
     "filmYear": 2005,
     "status": "profile"
-  },
-  {
-    "id": "2005:Lee Young-ae",
-    "name": "Lee Young-ae",
-    "film": "Sympathy for Lady Vengeance",
-    "filmYear": 2005,
-    "status": "missing"
   },
   {
     "id": "2005:Liam Neeson",
@@ -3759,13 +3696,6 @@
     "status": "profile"
   },
   {
-    "id": "2009:Gabourey Sidibe",
-    "name": "Gabourey Sidibe",
-    "film": "Precious",
-    "filmYear": 2009,
-    "status": "missing"
-  },
-  {
     "id": "2009:Kim Hye-ja",
     "name": "Kim Hye-ja",
     "film": "Mother",
@@ -3815,20 +3745,6 @@
     "status": "profile"
   },
   {
-    "id": "2009:Anthony Mackie",
-    "name": "Anthony Mackie",
-    "film": "The Hurt Locker",
-    "filmYear": 2009,
-    "status": "missing"
-  },
-  {
-    "id": "2009:Mo'Nique",
-    "name": "Mo'Nique",
-    "film": "Precious",
-    "filmYear": 2009,
-    "status": "missing"
-  },
-  {
     "id": "2009:Mélanie Laurent",
     "name": "Mélanie Laurent",
     "film": "Inglourious Basterds",
@@ -3869,13 +3785,6 @@
     "film": "Crazy Heart",
     "filmYear": 2009,
     "status": "profile"
-  },
-  {
-    "id": "2010:Mo'Nique",
-    "name": "Mo'Nique",
-    "film": "Precious",
-    "filmYear": 2009,
-    "status": "missing"
   },
   {
     "id": "2010:Christoph Waltz",
@@ -5999,13 +5908,6 @@
     "status": "profile"
   },
   {
-    "id": "2020:David Strathairn",
-    "name": "David Strathairn",
-    "film": "Nomadland",
-    "filmYear": 2020,
-    "status": "missing"
-  },
-  {
     "id": "2020:Olivia Cooke",
     "name": "Olivia Cooke",
     "film": "Sound of Metal",
@@ -6114,13 +6016,6 @@
     "id": "2021:Timothee Chalamet",
     "name": "Timothee Chalamet",
     "film": "Dune",
-    "filmYear": 2021,
-    "status": "profile"
-  },
-  {
-    "id": "2021:Benedict Cumberbatch",
-    "name": "Benedict Cumberbatch",
-    "film": "The Power of the Dog",
     "filmYear": 2021,
     "status": "profile"
   },
@@ -7336,25 +7231,11 @@
     "status": "profile"
   },
   {
-    "id": "CLASSIC:Katharine Hepburn",
-    "name": "Katharine Hepburn",
-    "film": "The African Queen",
-    "filmYear": 1951,
-    "status": "missing"
-  },
-  {
     "id": "CLASSIC:Gregory Peck",
     "name": "Gregory Peck",
     "film": "To Kill a Mockingbird",
     "filmYear": 1962,
     "status": "profile"
-  },
-  {
-    "id": "CLASSIC:Ingrid Bergman",
-    "name": "Ingrid Bergman",
-    "film": "Casablanca",
-    "filmYear": 1942,
-    "status": "missing"
   },
   {
     "id": "CLASSIC:Lauren Bacall",
