@@ -1,0 +1,107 @@
+name: Fix Wolf of Wall Street local photo
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/wolf-local-photo.yml'
+permissions:
+  contents: write
+jobs:
+  photo:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - run: pip install Pillow playwright
+      - name: Download and embed the selected film still
+        run: |
+          python - <<'PY'
+          import hashlib,io,json,re,urllib.request
+          from pathlib import Path
+          from PIL import Image
+          root=Path('.')
+          path=root/'index.html'
+          html=path.read_text()
+          pattern=r'(<script[^>]*id="data"[^>]*>)(.*?)(</script>)'
+          m=re.search(pattern,html,re.S)
+          db=json.loads(m.group(2))
+          a=next(x for x in db['cards'] if x['id']=='2013:Leonardo DiCaprio')
+          old=a['roleImage']
+          url='https://screenmusings.org/movie/blu-ray/The-Wolf-of-Wall-Street/images/The-Wolf-of-Wall-Street-1150.jpg'
+          req=urllib.request.Request(url,headers={'User-Agent':'Mozilla/5.0','Accept':'image/*'})
+          with urllib.request.urlopen(req,timeout=30) as r:
+              b=r.read(20_000_001)
+          assert len(b)<20_000_001
+          with Image.open(io.BytesIO(b)) as im:
+              im.load()
+              assert min(im.size)>=300
+              print('Downloaded actual still:',im.size,flush=True)
+              im.thumbnail((1600,1600))
+              key=hashlib.sha256(b).hexdigest()[:24]+'.jpg'
+              file=root/'assets'/'photos'/key
+              file.parent.mkdir(parents=True,exist_ok=True)
+              im.convert('RGB').save(file,'JPEG',quality=90,optimize=True)
+          with Image.open(file) as im: im.verify()
+          a['roleImage']={**old,'url':'./assets/photos/'+key,'originalUrl':url,'film':'The Wolf of Wall Street','filmYear':2013,'kind':'role'}
+          a['roleAlternates']=[{**old,'url':url}]+[p for p in a.get('roleAlternates',[]) if p.get('url')!=url and p.get('url')!=old.get('url')]
+          html=html[:m.start(2)]+json.dumps(db,ensure_ascii=False,separators=(',',':')).replace('<',r'\u003c')+html[m.end(2):]
+          html=html.replace('v0.6.3 · PHOTO FIX','v0.6.4 · LOCAL PHOTO')
+          assert 'v0.6.4 · LOCAL PHOTO' in html
+          path.write_text(html)
+          print('Embedded local path:',a['roleImage']['url'], 'bytes:',file.stat().st_size,flush=True)
+          PY
+      - run: python -m playwright install --with-deps webkit
+      - name: Test preview while blocking all third-party images
+        run: |
+          python -m http.server 8000 >/tmp/http.log 2>&1 &
+          python - <<'PY'
+          from playwright.sync_api import sync_playwright
+          with sync_playwright() as p:
+              browser=p.webkit.launch()
+              page=browser.new_page(**p.devices['iPhone 13'])
+              page.route('**/*',lambda route: route.continue_() if route.request.url.startswith('http://127.0.0.1:8000/') else route.abort())
+              page.goto('http://127.0.0.1:8000/?preview=actors')
+              wolf=page.locator('[data-photo-id="2013:Leonardo DiCaprio"] img').first
+              page.wait_for_function("""() => {const i=document.querySelector('[data-photo-id="2013:Leonardo DiCaprio"] img');return i&&i.naturalWidth>0&&!i.hidden&&i.currentSrc.startsWith(location.origin+'/assets/photos/')}""",timeout=30000)
+              print('OFFLINE THIRD-PARTY BLOCKED PASS',wolf.evaluate('(i)=>({src:i.currentSrc,w:i.naturalWidth,h:i.naturalHeight})'),flush=True)
+              page.locator('#app .photoCard').filter(has=page.locator('[data-photo-id="2013:Leonardo DiCaprio"]')).screenshot(path='/tmp/wolf-local.png')
+              browser.close()
+          PY
+      - name: Publish local file and card data
+        run: |
+          git config user.name "cinema-legacy catalogue"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add index.html assets/photos
+          if ! git diff --cached --quiet; then
+            git commit -m "Serve Wolf of Wall Street card photo directly from game origin"
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi
+      - name: Verify public deployment with third-party images blocked
+        run: |
+          python - <<'PY'
+          import time
+          from playwright.sync_api import sync_playwright
+          base='https://cwj1119.github.io/cinema-legacy/'
+          with sync_playwright() as p:
+              browser=p.webkit.launch()
+              page=browser.new_page(**p.devices['iPhone 13'])
+              page.route('**/*',lambda route:route.continue_() if route.request.url.startswith(base) else route.abort())
+              for attempt in range(35):
+                  page.goto(base+'?preview=actors&rev=064&check='+str(int(time.time())),wait_until='domcontentloaded')
+                  if 'v0.6.4' in page.locator('header').first.inner_text():break
+                  time.sleep(5)
+              else:raise AssertionError('Latest public deployment not visible')
+              wolf=page.locator('[data-photo-id="2013:Leonardo DiCaprio"] img').first
+              page.wait_for_function("""() => {const i=document.querySelector('[data-photo-id="2013:Leonardo DiCaprio"] img');return i&&i.naturalWidth>0&&!i.hidden&&i.currentSrc.startsWith(location.origin+'/cinema-legacy/assets/photos/')}""",timeout=30000)
+              print('PUBLIC SAME ORIGIN PASS',wolf.evaluate('(i)=>({src:i.currentSrc,w:i.naturalWidth,h:i.naturalHeight})'),flush=True)
+              page.locator('#app .photoCard').filter(has=page.locator('[data-photo-id="2013:Leonardo DiCaprio"]')).screenshot(path='/tmp/wolf-public.png')
+              browser.close()
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: wolf-local-photo-proof
+          path: /tmp/wolf-*.png
