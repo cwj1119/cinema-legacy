@@ -4,6 +4,7 @@ on:
   push:
     paths:
       - '.github/workflows/actor-preview.yml'
+      - 'external-stills.json'
 permissions:
   contents: read
 jobs:
@@ -30,6 +31,7 @@ jobs:
               finally:
                   print('PREVIEW',page.locator('#app .photoCard img').evaluate_all("(imgs)=>imgs.map(i=>({id:i.closest('[data-photo-id]').dataset.photoId,loaded:!!i.naturalWidth&&!i.hidden,url:i.currentSrc,kind:i.closest('.photoCard').querySelector('.miniPhotoStatus').textContent}))"),flush=True)
                   page.screenshot(path='/tmp/actor-preview.png',full_page=True)
+              assert page.locator('#app .miniPhotoStatus').all_text_contents()==['작품 사진']*6, 'One or more preview cards fell back to profile photos'
               page.locator('#app .photoCard button').first.click()
               page.locator('#sampleDetail .cinemaDetail').wait_for()
               page.wait_for_function("""() => {const i=document.querySelector('#sampleDetail img');return i&&i.naturalWidth>0&&!i.hidden}""")
