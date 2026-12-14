@@ -1,8 +1,45 @@
 {
-  "roles": {},
+  "roles": {
+    "2021:Frances McDormand": {
+      "film": "Nomadland",
+      "filmYear": 2020,
+      "url": "https://cdn.craft.cloud/019dbb1d-e294-7306-bc26-5fd6f719e05c/assets/film/nomadland/026_NML_00360_R.jpg",
+      "source": "https://press.searchlightpictures.com/nomadland/",
+      "artist": "Joshua James Richards / Searchlight Pictures",
+      "kind": "role",
+      "license": "외부 공개 작품 사진 링크 · 재사용 권리 미확인"
+    },
+    "2021:Daniel Kaluuya": {
+      "film": "Judas and the Black Messiah",
+      "filmYear": 2020,
+      "url": "https://thumbnails.thecrimson.com/photos/2021/02/04/204206_1348103.jpg.1500x782_q95_crop-smart_upscale.jpg",
+      "source": "https://www.thecrimson.com/image/2021/2/5/judas-and-the-black-messiah-review-image/",
+      "artist": "Warner Bros.",
+      "kind": "role",
+      "license": "외부 공개 작품 사진 링크 · 재사용 권리 미확인"
+    },
+    "2021:Benedict Cumberbatch": {
+      "film": "The Power of the Dog",
+      "filmYear": 2021,
+      "url": "https://coyotepr.uk/wp-content/uploads/2021/08/TPOTD_R1_003_STILL_R709_G24_FULL_FRAME_RANGE_Rv2.jpg",
+      "source": "https://coyotepr.uk/film/the-power-of-the-dog/attachment/tpotd_r1_003_still_r709_g24_full_frame_range_rv2/",
+      "artist": "Kirsty Griffin / Netflix",
+      "kind": "role",
+      "license": "외부 공개 작품 사진 링크 · 재사용 권리 미확인"
+    },
+    "2021:Will Smith": {
+      "film": "King Richard",
+      "filmYear": 2021,
+      "url": "https://i.guim.co.uk/img/media/b6645d957c575e4afd31f0fbe5d86426bebd868f/256_272_1909_1146/master/1909.jpg?crop=none&dpr=1&s=none&width=465",
+      "source": "https://www.theguardian.com/film/2021/nov/21/king-richard-richard-williams-biopic-will-smith-tennis-coach-father-serena-venus",
+      "artist": "Chiabella James",
+      "kind": "role",
+      "license": "외부 공개 작품 사진 링크 · 재사용 권리 미확인"
+    }
+  },
   "coverage": {
     "cards": 1170,
-    "externalLinks": 0
+    "externalLinks": 4
   },
-  "source": "https://www.atogt.com"
+  "source": "Source-attributed external URLs"
 }
