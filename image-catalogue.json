@@ -403,22 +403,6 @@
       "kind": "role",
       "film": "Milk"
     },
-    "2008:Benicio del Toro": {
-      "url": "https://upload.wikimedia.org/wikipedia/commons/3/31/2008-05-21_%C3%89quipe_du_film_Che_%28Benicio_del_Toro%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-      "source": "https://commons.wikimedia.org/wiki/File:2008-05-21_%C3%89quipe_du_film_Che_(Benicio_del_Toro).jpg",
-      "artist": "Étienne ANDRÉ",
-      "license": "CC BY 3.0",
-      "kind": "role",
-      "film": "Che"
-    },
-    "2008:Gwyneth Paltrow": {
-      "url": "https://upload.wikimedia.org/wikipedia/commons/6/62/Gwyneth_Paltrow_avp_Iron_Man_3_Paris_2_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-      "source": "https://commons.wikimedia.org/wiki/File:Gwyneth_Paltrow_avp_Iron_Man_3_Paris_2_(cropped).jpg",
-      "artist": "Georges Biard",
-      "license": "CC BY-SA 3.0",
-      "kind": "role",
-      "film": "Iron Man"
-    },
     "2009:Sean Penn": {
       "url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Sean_Penn_Filming_Milk_in_2008.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
       "source": "https://commons.wikimedia.org/wiki/File:Sean_Penn_Filming_Milk_in_2008.jpg",
@@ -426,54 +410,6 @@
       "license": "CC BY-SA 3.0",
       "kind": "role",
       "film": "Milk"
-    },
-    "2010:Vincent Cassel": {
-      "url": "https://upload.wikimedia.org/wikipedia/commons/5/55/Vincent_Cassel_with_Black_Swan_cast_2010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-      "source": "https://commons.wikimedia.org/wiki/File:Vincent_Cassel_with_Black_Swan_cast_2010.jpg",
-      "artist": "Bex Walton",
-      "license": "CC BY 2.0",
-      "kind": "role",
-      "film": "Black Swan"
-    },
-    "2013:Sandra Bullock": {
-      "url": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Sandra_Bullock_for_Gravity.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-      "source": "https://commons.wikimedia.org/wiki/File:Sandra_Bullock_for_Gravity.png",
-      "artist": "Gage Skidmore",
-      "license": "CC BY-SA 2.0",
-      "kind": "role",
-      "film": "Gravity"
-    },
-    "2017:Harrison Ford": {
-      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Harrison_Ford%2C_Blade_Runner_2049.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-      "source": "https://commons.wikimedia.org/wiki/File:Harrison_Ford,_Blade_Runner_2049.jpg",
-      "artist": "Gage Skidmore",
-      "license": "CC BY-SA 4.0",
-      "kind": "role",
-      "film": "Blade Runner 2049"
-    },
-    "2022:Sadie Sink": {
-      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Sadie_Sink_The_Whale_Venice_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-      "source": "https://commons.wikimedia.org/wiki/File:Sadie_Sink_The_Whale_Venice_(cropped).jpg",
-      "artist": "Pietro Luca Cassarino",
-      "license": "CC BY-SA 4.0",
-      "kind": "role",
-      "film": "The Whale"
-    },
-    "2023:Lily Gladstone": {
-      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Lily_Gladstone_Killers_of_the_Flower_Moon_Cannes_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-      "source": "https://commons.wikimedia.org/wiki/File:Lily_Gladstone_Killers_of_the_Flower_Moon_Cannes_(cropped).jpg",
-      "artist": "Canal22",
-      "license": "CC BY 3.0",
-      "kind": "role",
-      "film": "Killers of the Flower Moon"
-    },
-    "2026:Ryan Gosling": {
-      "url": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Ryan_Gosling_at_NASA%2C_2026_%28inside-project-hail-mary%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-      "source": "https://commons.wikimedia.org/wiki/File:Ryan_Gosling_at_NASA,_2026_(inside-project-hail-mary).jpg",
-      "artist": "NASA/Dan Goods",
-      "license": "Public domain",
-      "kind": "role",
-      "film": "Project Hail Mary"
     },
     "CLASSIC:Clark Gable": {
       "url": "https://upload.wikimedia.org/wikipedia/commons/6/64/Clark_Gable_as_Rhett_Butler_in_Gone_With_the_Wind_trailer_cropped.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
@@ -496,6 +432,8 @@
     "people": 687,
     "profiles": 55,
     "cards": 1170,
-    "rolePhotos": 13
+    "rolePhotos": 5,
+    "note": "Some Commons images previously returned by filename are festival or publicity photos, not character stills. Removed those entries; the remaining entries include on-set costume images.",
+    "directRoleLinks": 21
   }
 }
