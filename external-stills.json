@@ -318,24 +318,68 @@
       "verification": "source_caption"
     },
     "2022:Kang Dong-won": {
-      "url": "https://www.wowkeren.com/display/images/photo/2022/06/23/00435593.jpg",
-      "source": "https://www.wowkeren.com/berita/tampil/00435593.html",
+      "url": "https://media.gqjapan.jp/photos/62b3b72a6f5253fbed609b38/master/w_1600%2Cc_limit/BABY-BROKER-10.jpg",
+      "source": "https://www.gqjapan.jp/culture/article/20220701-babybroker-gang-dong-won",
       "film": "Broker",
       "filmYear": 2022,
       "kind": "role",
       "artist": "",
       "license": "외부 작품 사진 · 재사용 권리 미확인",
-      "verification": "source_caption"
+      "verification": "source_caption",
+      "alternates": [
+        {
+          "url": "https://m.media-amazon.com/images/M/MV5BMmI5YTc1YWUtNzE0Yi00ZDA4LWFmMjktNDNmMzQ5N2I4ZWUxXkEyXkFqcGc%40._V1_FMjpg_UX1000_.jpg",
+          "source": "https://www.imdb.com/title/tt13056052/mediaviewer/rm685576193/",
+          "film": "Broker",
+          "filmYear": 2022,
+          "kind": "role",
+          "artist": "",
+          "license": "외부 작품 사진 · 재사용 권리 미확인",
+          "verification": "source_caption"
+        },
+        {
+          "url": "https://www.wowkeren.com/display/images/photo/2022/06/23/00435593.jpg",
+          "source": "https://www.wowkeren.com/berita/tampil/00435593.html",
+          "film": "Broker",
+          "filmYear": 2022,
+          "kind": "role",
+          "artist": "",
+          "license": "외부 작품 사진 · 재사용 권리 미확인",
+          "verification": "source_caption"
+        }
+      ]
     },
     "CLASSIC:Humphrey Bogart": {
-      "url": "https://www.highdefdigest.com/uploads/jb/Casablanca-4K-Humphrey-Bogart-6.jpg",
-      "source": "https://ultrahd.highdefdigest.com/109964/casablanca4kultrahdbluray.html",
+      "url": "https://books.openbookpublishers.com/10.11647/obp.0283/image/fig-15.jpg",
+      "source": "https://books.openbookpublishers.com/10.11647/obp.0283/ch6a.xhtml",
       "film": "Casablanca",
       "filmYear": 1942,
       "kind": "role",
       "artist": "",
       "license": "외부 작품 사진 · 재사용 권리 미확인",
-      "verification": "source_caption"
+      "verification": "source_caption",
+      "alternates": [
+        {
+          "url": "https://the-take.com/assets/img/article/ced5f0985642870cee9b31685027542d_large.jpg",
+          "source": "https://the-take.com/watch/who-is-the-true-hero-of-casablanca",
+          "film": "Casablanca",
+          "filmYear": 1942,
+          "kind": "role",
+          "artist": "",
+          "license": "외부 작품 사진 · 재사용 권리 미확인",
+          "verification": "source_caption"
+        },
+        {
+          "url": "https://www.highdefdigest.com/uploads/jb/Casablanca-4K-Humphrey-Bogart-6.jpg",
+          "source": "https://ultrahd.highdefdigest.com/109964/casablanca4kultrahdbluray.html",
+          "film": "Casablanca",
+          "filmYear": 1942,
+          "kind": "role",
+          "artist": "",
+          "license": "외부 작품 사진 · 재사용 권리 미확인",
+          "verification": "source_caption"
+        }
+      ]
     },
     "CLASSIC:Katharine Hepburn": {
       "url": "https://www.fineartstorehouse.com/p/629/katharine-hepburn-african-queen-39182529.jpg.webp",
