@@ -91,9 +91,13 @@ def build(args):
         try:
             found=next(iter(openverse_results(a) if args.provider=="openverse" else brave_results(a,key)),None)
         except urllib.error.HTTPError as e:
-            print("provider HTTP",e.code,flush=True);status="rate_limited" if e.code==429 else "provider_error";break
+            print("provider HTTP",e.code,flush=True)
+            if e.code in (401,403,429):status="rate_limited" if e.code==429 else "provider_error";break
+            status="partial_provider_error"
+            if e.code>=500:time.sleep(5)
+            continue
         except (OSError,ValueError,TimeoutError) as e:
-            print("provider unavailable",type(e).__name__,flush=True);status="provider_error";break
+            print("provider unavailable",type(e).__name__,flush=True);status="partial_provider_error";continue
         attempts.setdefault(group,{})[args.provider]="matched" if found else "no_match"
         if found:
             for c in members:roles.setdefault(c["id"],dict(found,filmYear=c.get("filmYear")))
