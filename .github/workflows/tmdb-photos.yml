@@ -23,9 +23,10 @@ jobs:
           TMDB_READ_TOKEN: ${{ secrets.TMDB_READ_TOKEN }}
         run: |
           python - <<'PY'
-          import os,sys,urllib.request,urllib.error,json
+          import os,sys,re,urllib.request,urllib.error,json
           token=os.environ.get('TMDB_READ_TOKEN','').strip()
           if not token:sys.exit('TMDB_READ_TOKEN missing or empty')
+          if not re.fullmatch(r'[A-Za-z0-9_-]+\.[A-Za-z0-9_-]+\.[A-Za-z0-9_-]+',token):sys.exit('TMDB_READ_TOKEN has invalid format. Copy the API Read Access Token (JWT), not its label or API key. The secret value is not logged.')
           try:
               req=urllib.request.Request('https://api.themoviedb.org/3/configuration',headers={'Authorization':'Bearer '+token,'Accept':'application/json'})
               with urllib.request.urlopen(req,timeout=20) as r:
@@ -73,7 +74,18 @@ jobs:
               finally:
                   print('2021 screenshot cards',page.locator('#app img').evaluate_all("(imgs)=>imgs.map(i=>({id:i.closest('[data-photo-id]').dataset.photoId,loaded:i.complete&&i.naturalWidth>0&&!i.hidden,src:i.currentSrc}))"),flush=True)
                   page.screenshot(path='/tmp/tmdb-2021.png',full_page=True)
+              failures=[]
+              count=page.evaluate("DB.cards.length+DB.directors.length")
+              for start in range(0,count,40):
+                  page.evaluate("""start => {document.getElementById('app').innerHTML=[...DB.cards,...DB.directors].slice(start,start+40).map(a=>collectible(a,'void(0)','test')).join('');showPhotos()}""",start)
+                  try:
+                      page.wait_for_function("""() => [...document.querySelectorAll('#app img')].every(i=>i.complete&&i.naturalWidth>0&&!i.hidden)""",timeout=12000)
+                  except Exception:
+                      failures.extend(page.locator('#app img').evaluate_all("(imgs)=>imgs.filter(i=>!i.complete||!i.naturalWidth||i.hidden).map(i=>i.closest('[data-photo-id]').dataset.photoId)"))
+              Path('tmdb-render-audit.json').write_text(json.dumps({'cards':count,'rendered':count-len(failures),'missing':failures},ensure_ascii=False))
+              print('All-card browser audit:',count-len(failures),'/',count,flush=True)
               browser.close()
+              assert not failures,'Some cards failed browser rendering'
           assert cat['coverage']['actors']['missing']==0 and cat['coverage']['directors']['missing']==0, 'TMDB profile coverage incomplete'
           PY
       - uses: actions/upload-artifact@v4
@@ -83,3 +95,4 @@ jobs:
           path: |
             tmdb-photos.json
             /tmp/tmdb-2021.png
+            tmdb-render-audit.json
