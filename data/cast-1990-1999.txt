@@ -1,0 +1,114 @@
+# Year | English film | Korean film | genres | actor=role (separated by /; new names use English~Korean)
+1990|Goodfellas|좋은 친구들|범죄,드라마|Robert De Niro=Jimmy Conway/Ray Liotta=Henry Hill/Joe Pesci=Tommy DeVito/Lorraine Bracco~로레인 브라코=Karen Hill
+1990|Total Recall|토탈 리콜|액션,SF|Arnold Schwarzenegger=Douglas Quaid/Sharon Stone=Lori/Rachel Ticotin~레이첼 티코틴=Melina
+1990|Edward Scissorhands|가위손|판타지,로맨스|Johnny Depp=Edward/Winona Ryder=Kim Boggs/Dianne Wiest=Peg Boggs
+1990|Ghost|사랑과 영혼|로맨스,판타지|Patrick Swayze=Sam Wheat/Demi Moore=Molly Jensen/Whoopi Goldberg=Oda Mae Brown
+1990|Pretty Woman|귀여운 여인|로맨스,코미디|Julia Roberts=Vivian Ward/Richard Gere=Edward Lewis
+1990|Home Alone|나 홀로 집에|코미디|Macaulay Culkin=Kevin McCallister/Daniel Stern~다니엘 스턴=Marv/Catherine O'Hara~캐서린 오하라=Kate McCallister
+1990|Presumed Innocent|의혹|스릴러,드라마|Harrison Ford=Rusty Sabich/Greta Scacchi~그레타 스카키=Carolyn Polhemus/Brian Dennehy~브라이언 데너히=Raymond Horgan
+1990|Misery|미저리|스릴러,공포|Kathy Bates=Annie Wilkes/James Caan~제임스 칸=Paul Sheldon
+1990|Miller's Crossing|밀러스 크로싱|범죄,드라마|Gabriel Byrne~가브리엘 번=Tom Reagan/John Turturro=Bernie Bernbaum/Albert Finney~앨버트 피니=Leo O'Bannon
+1990|Awakenings|사랑의 기적|드라마|Robin Williams=Dr. Malcolm Sayer
+1990|The Grifters|그리프터스|범죄,스릴러|John Cusack=Roy Dillon/Anjelica Huston~안젤리카 휴스턴=Lilly Dillon/Annette Bening=Myra Langtry
+1990|Days of Being Wild|아비정전|드라마,로맨스|Leslie Cheung~장국영=Yuddy/Maggie Cheung=Su Li-zhen/Andy Lau=Tide
+1990|The Hunt for Red October|붉은 10월|스릴러,액션|Sean Connery=Marko Ramius/Alec Baldwin~알렉 볼드윈=Jack Ryan
+1991|The Silence of the Lambs|양들의 침묵|스릴러,범죄|Anthony Hopkins=Hannibal Lecter/Jodie Foster=Clarice Starling/Ted Levine~테드 레빈=Buffalo Bill
+1991|Terminator 2: Judgment Day|터미네이터 2|액션,SF|Arnold Schwarzenegger=T-800/Linda Hamilton=Sarah Connor/Edward Furlong=John Connor/Robert Patrick~로버트 패트릭=T-1000
+1991|Point Break|폭풍 속으로|액션,범죄|Keanu Reeves=Johnny Utah/Patrick Swayze=Bodhi/Lori Petty~로리 페티=Tyler
+1991|Thelma & Louise|델마와 루이스|드라마,범죄|Susan Sarandon=Louise Sawyer/Geena Davis=Thelma Dickinson/Brad Pitt=J.D./Harvey Keitel=Hal Slocumb
+1991|JFK|JFK|드라마,스릴러|Kevin Costner=Jim Garrison/Gary Oldman=Lee Harvey Oswald/Tommy Lee Jones=Clay Shaw
+1991|Cape Fear|케이프 피어|스릴러,범죄|Robert De Niro=Max Cady/Nick Nolte~닉 놀테=Sam Bowden/Jessica Lange=Leigh Bowden/Juliette Lewis~줄리엣 루이스=Danielle Bowden
+1991|Barton Fink|바톤 핑크|드라마,스릴러|John Turturro=Barton Fink/John Goodman=Charlie Meadows
+1991|The Fisher King|피셔 킹|드라마,판타지|Robin Williams=Parry/Jeff Bridges=Jack Lucas/Mercedes Ruehl=Anne
+1991|Boyz n the Hood|보이즈 앤 후드|드라마,범죄|Cuba Gooding Jr.=Tre Styles/Laurence Fishburne=Furious Styles/Ice Cube~아이스 큐브=Doughboy
+1991|Raise the Red Lantern|홍등|드라마|Gong Li=Songlian
+1991|Once Upon a Time in China|황비홍|액션|Jet Li~이연걸=Wong Fei-hung
+1991|My Own Private Idaho|아이다호|드라마|River Phoenix~리버 피닉스=Mike Waters
+1992|Unforgiven|용서받지 못한 자|드라마,액션|Clint Eastwood=William Munny/Gene Hackman=Little Bill Daggett/Morgan Freeman=Ned Logan/Richard Harris~리처드 해리스=English Bob
+1992|Basic Instinct|원초적 본능|스릴러,범죄|Michael Douglas=Nick Curran/Sharon Stone=Catherine Tramell/Jeanne Tripplehorn~진 트리플혼=Beth Garner
+1992|Batman Returns|배트맨 2|액션,판타지|Michael Keaton=Bruce Wayne/Michelle Pfeiffer=Selina Kyle/Danny DeVito=Penguin/Christopher Walken=Max Shreck
+1992|A Few Good Men|어 퓨 굿 맨|드라마,스릴러|Tom Cruise=Daniel Kaffee/Jack Nicholson=Nathan Jessup/Demi Moore=JoAnne Galloway/Kevin Bacon=Jack Ross
+1992|Reservoir Dogs|저수지의 개들|범죄,스릴러|Harvey Keitel=Mr. White/Tim Roth=Mr. Orange/Steve Buscemi=Mr. Pink/Michael Madsen=Mr. Blonde
+1992|Scent of a Woman|여인의 향기|드라마|Al Pacino=Frank Slade/Chris O'Donnell=Charlie Simms
+1992|Bram Stoker's Dracula|드라큘라|공포,로맨스|Gary Oldman=Count Dracula/Winona Ryder=Mina Harker/Keanu Reeves=Jonathan Harker
+1992|Malcolm X|말콤 X|드라마|Denzel Washington=Malcolm X/Angela Bassett~안젤라 바셋=Betty Shabazz
+1992|Hard Boiled|첩혈쌍웅 2: 랄수신탐|액션,범죄|Chow Yun-fat=Tequila/Tony Leung=Alan
+1992|The Bodyguard|보디가드|로맨스,스릴러|Kevin Costner=Frank Farmer/Whitney Houston~휘트니 휴스턴=Rachel Marron
+1992|The Last of the Mohicans|라스트 모히칸|액션,로맨스|Daniel Day-Lewis=Hawkeye/Madeleine Stowe~매들린 스토우=Cora Munro
+1993|Schindler's List|쉰들러 리스트|드라마|Liam Neeson=Oskar Schindler/Ralph Fiennes=Amon Göth/Ben Kingsley~벤 킹슬리=Itzhak Stern
+1993|Philadelphia|필라델피아|드라마|Tom Hanks=Andrew Beckett/Denzel Washington=Joe Miller/Antonio Banderas=Miguel Alvarez
+1993|The Fugitive|도망자|액션,스릴러|Harrison Ford=Richard Kimble/Tommy Lee Jones=Samuel Gerard/Joe Pantoliano~조 판토리아노=Cosmo Renfro
+1993|Jurassic Park|쥬라기 공원|SF,액션|Sam Neill~샘 닐=Alan Grant/Laura Dern=Ellie Sattler/Jeff Goldblum=Ian Malcolm/Richard Attenborough~리처드 애튼버러=John Hammond
+1993|The Piano|피아노|드라마,로맨스|Holly Hunter=Ada McGrath/Harvey Keitel=George Baines/Anna Paquin=Flora
+1993|Groundhog Day|사랑의 블랙홀|코미디,로맨스|Bill Murray=Phil Connors/Andie MacDowell=Rita Hanson
+1993|What's Eating Gilbert Grape|길버트 그레이프|드라마|Johnny Depp=Gilbert Grape/Leonardo DiCaprio=Arnie Grape/Juliette Lewis=Becky
+1993|True Romance|트루 로맨스|범죄,로맨스|Christian Slater~크리스천 슬레이터=Clarence Worley/Patricia Arquette=Alabama Whitman/Brad Pitt=Floyd/Gary Oldman=Drexl
+1993|Carlito's Way|칼리토|범죄,드라마|Sean Penn=David Kleinfeld/Penelope Ann Miller~페넬로페 앤 밀러=Gail
+1993|Farewell My Concubine|패왕별희|드라마,로맨스|Leslie Cheung=Cheng Dieyi/Gong Li=Juxian/Zhang Fengyi~장풍의=Duan Xiaolou
+1993|In the Name of the Father|아버지의 이름으로|드라마|Daniel Day-Lewis=Gerry Conlon/Pete Postlethwaite~피트 포슬스웨이트=Giuseppe Conlon
+1994|Pulp Fiction|펄프 픽션|범죄,드라마|John Travolta=Vincent Vega/Samuel L Jackson=Jules Winnfield/Uma Thurman=Mia Wallace/Bruce Willis=Butch Coolidge
+1994|The Shawshank Redemption|쇼생크 탈출|드라마,범죄|Tim Robbins=Andy Dufresne/Morgan Freeman=Red/Bob Gunton~밥 건턴=Warden Norton
+1994|Forrest Gump|포레스트 검프|드라마,로맨스|Robin Wright~로빈 라이트=Jenny Curran/Gary Sinise=Lieutenant Dan/Sally Field~샐리 필드=Mrs. Gump
+1994|Léon: The Professional|레옹|범죄,액션|Jean Reno=Léon/Natalie Portman=Mathilda/Gary Oldman=Norman Stansfield
+1994|Speed|스피드|액션,스릴러|Keanu Reeves=Jack Traven/Sandra Bullock=Annie Porter/Dennis Hopper~데니스 호퍼=Howard Payne
+1994|The Mask|마스크|코미디,판타지|Jim Carrey=Stanley Ipkiss/Cameron Diaz=Tina Carlyle
+1994|Interview with the Vampire|뱀파이어와의 인터뷰|공포,드라마|Tom Cruise=Lestat/Brad Pitt=Louis/Kirsten Dunst=Claudia/Antonio Banderas=Armand
+1994|Chungking Express|중경삼림|로맨스,드라마|Tony Leung=Cop 663/Takeshi Kaneshiro=Cop 223/Faye Wong~왕페이=Faye/Brigitte Lin~임청하=Woman in blonde wig
+1994|Ed Wood|에드 우드|드라마,코미디|Johnny Depp=Ed Wood/Martin Landau=Bela Lugosi
+1994|Quiz Show|퀴즈 쇼|드라마|Ralph Fiennes=Charles Van Doren/John Turturro=Herb Stempel
+1994|Natural Born Killers|올리버 스톤의 킬러|범죄,스릴러|Woody Harrelson~우디 해럴슨=Mickey Knox/Juliette Lewis=Mallory Knox
+1995|Heat|히트|범죄,스릴러|Robert De Niro=Neil McCauley/Al Pacino=Vincent Hanna/Val Kilmer~발 킬머=Chris Shiherlis/Tom Sizemore~톰 사이즈모어=Michael Cheritto
+1995|Se7en|세븐|스릴러,범죄|Brad Pitt=David Mills/Morgan Freeman=William Somerset/Kevin Spacey=John Doe/Gwyneth Paltrow=Tracy Mills
+1995|Braveheart|브레이브하트|액션,드라마|Mel Gibson=William Wallace/Sophie Marceau~소피 마르소=Princess Isabella
+1995|The Usual Suspects|유주얼 서스펙트|범죄,스릴러|Gabriel Byrne=Dean Keaton/Benicio del Toro=Fred Fenster/Stephen Baldwin~스티븐 볼드윈=Michael McManus/Chazz Palminteri~채즈 팰민테리=Dave Kujan
+1995|Casino|카지노|범죄,드라마|Joe Pesci=Nicky Santoro/Sharon Stone=Ginger McKenna
+1995|Before Sunrise|비포 선라이즈|로맨스,드라마|Ethan Hawke=Jesse/Julie Delpy=Céline
+1995|Sense and Sensibility|센스 앤 센서빌리티|로맨스,드라마|Emma Thompson=Elinor Dashwood/Kate Winslet=Marianne Dashwood/Hugh Grant=Edward Ferrars/Alan Rickman~앨런 릭먼=Colonel Brandon
+1995|Apollo 13|아폴로 13|드라마,스릴러|Kevin Bacon=Jack Swigert/Bill Paxton=Fred Haise/Ed Harris=Gene Kranz
+1995|Twelve Monkeys|12 몽키즈|SF,스릴러|Bruce Willis=James Cole/Madeleine Stowe=Kathryn Railly
+1995|Dead Man Walking|데드 맨 워킹|드라마|Sean Penn=Matthew Poncelet/Susan Sarandon=Helen Prejean
+1995|Leaving Las Vegas|라스베가스를 떠나며|드라마,로맨스|Nicolas Cage=Ben Sanderson/Elisabeth Shue~엘리자베스 슈=Sera
+1995|GoldenEye|007 골든 아이|액션,스릴러|Pierce Brosnan~피어스 브로스넌=James Bond/Sean Bean=Alec Trevelyan
+1996|Mission: Impossible|미션 임파서블|액션,스릴러|Tom Cruise=Ethan Hunt/Jon Voight~존 보이트=Jim Phelps/Emmanuelle Béart~엠마누엘 베아르=Claire Phelps/Jean Reno=Franz Krieger
+1996|Fargo|파고|범죄,드라마|Frances McDormand=Marge Gunderson/William H. Macy=Jerry Lundegaard/Steve Buscemi=Carl Showalter/Peter Stormare~피터 스토메어=Gaear Grimsrud
+1996|Romeo + Juliet|로미오와 줄리엣|로맨스,드라마|Leonardo DiCaprio=Romeo Montague/Claire Danes=Juliet Capulet/John Leguizamo~존 레귀자모=Tybalt
+1996|The English Patient|잉글리쉬 페이션트|드라마,로맨스|Ralph Fiennes=Count Almásy/Kristin Scott Thomas~크리스틴 스콧 토머스=Katharine Clifton/Juliette Binoche=Hana/Willem Dafoe=Caravaggio
+1996|Trainspotting|트레인스포팅|드라마,범죄|Ewan McGregor=Mark Renton/Robert Carlyle~로버트 칼라일=Begbie/Jonny Lee Miller~조니 리 밀러=Sick Boy/Ewen Bremner~유언 브렘너=Spud
+1996|Jerry Maguire|제리 맥과이어|로맨스,드라마|Renee Zellweger=Dorothy Boyd/Cuba Gooding Jr.=Rod Tidwell
+1996|The Rock|더 록|액션,스릴러|Sean Connery=John Mason/Ed Harris=General Hummel
+1996|Scream|스크림|공포,스릴러|Neve Campbell~니브 캠벨=Sidney Prescott/Courteney Cox~코트니 콕스=Gale Weathers/Drew Barrymore~드루 배리모어=Casey Becker
+1996|Primal Fear|프라이멀 피어|범죄,스릴러|Richard Gere=Martin Vail/Edward Norton=Aaron Stampler
+1996|Independence Day|인디펜던스 데이|SF,액션|Will Smith=Steven Hiller/Jeff Goldblum=David Levinson/Bill Pullman~빌 풀먼=President Whitmore
+1996|Secrets & Lies|비밀과 거짓말|드라마|Brenda Blethyn~브렌다 블레신=Cynthia Purley/Marianne Jean-Baptiste~메리앤 장바티스트=Hortense Cumberbatch
+1997|Titanic|타이타닉|로맨스,드라마|Leonardo DiCaprio=Jack Dawson/Kate Winslet=Rose DeWitt Bukater/Billy Zane~빌리 제인=Cal Hockley/Kathy Bates=Molly Brown
+1997|Men in Black|맨 인 블랙|SF,코미디|Will Smith=Agent J/Tommy Lee Jones=Agent K/Vincent D'Onofrio~빈센트 도노프리오=Edgar
+1997|Good Will Hunting|굿 윌 헌팅|드라마|Matt Damon=Will Hunting/Robin Williams=Sean Maguire/Ben Affleck=Chuckie Sullivan/Minnie Driver=Skylar
+1997|L.A. Confidential|LA 컨피덴셜|범죄,스릴러|Russell Crowe=Bud White/Guy Pearce=Ed Exley/Kevin Spacey=Jack Vincennes/Kim Basinger=Lynn Bracken
+1997|Jackie Brown|재키 브라운|범죄,드라마|Pam Grier~팸 그리어=Jackie Brown/Samuel L Jackson=Ordell Robbie/Robert Forster~로버트 포스터=Max Cherry/Robert De Niro=Louis Gara
+1997|Face/Off|페이스 오프|액션,스릴러|John Travolta=Sean Archer/Nicolas Cage=Castor Troy/Joan Allen~조앤 앨런=Eve Archer
+1997|Boogie Nights|부기 나이트|드라마|Mark Wahlberg~마크 월버그=Dirk Diggler/Julianne Moore=Amber Waves/Burt Reynolds~버트 레이놀즈=Jack Horner/Philip Seymour Hoffman=Scotty J.
+1997|As Good as It Gets|이보다 더 좋을 순 없다|로맨스,코미디|Jack Nicholson=Melvin Udall/Helen Hunt=Carol Connelly/Greg Kinnear~그레그 키니어=Simon Bishop
+1997|The Fifth Element|제5원소|SF,액션|Bruce Willis=Korben Dallas/Milla Jovovich~밀라 요보비치=Leeloo/Gary Oldman=Zorg
+1997|Happy Together|해피 투게더|로맨스,드라마|Tony Leung=Lai Yiu-fai/Leslie Cheung=Ho Po-wing
+1998|Saving Private Ryan|라이언 일병 구하기|드라마,액션|Tom Hanks=John Miller/Matt Damon=James Ryan/Tom Sizemore=Horvath/Barry Pepper~배리 페퍼=Jackson
+1998|The Truman Show|트루먼 쇼|드라마,SF|Jim Carrey=Truman Burbank/Laura Linney~로라 리니=Meryl/Ed Harris=Christof
+1998|American History X|아메리칸 히스토리 X|드라마,범죄|Edward Norton=Derek Vinyard/Edward Furlong=Danny Vinyard/Beverly D'Angelo~비벌리 디앤젤로=Doris
+1998|The Big Lebowski|위대한 레보스키|코미디,범죄|Jeff Bridges=The Dude/John Goodman=Walter Sobchak/Steve Buscemi=Donny/Julianne Moore=Maude Lebowski
+1998|There's Something About Mary|메리에겐 뭔가 특별한 것이 있다|코미디,로맨스|Cameron Diaz=Mary Jensen/Ben Stiller=Ted Stroehmann/Matt Dillon~맷 딜런=Pat Healy
+1998|Shakespeare in Love|셰익스피어 인 러브|로맨스,드라마|Gwyneth Paltrow=Viola de Lesseps/Joseph Fiennes~조셉 파인즈=William Shakespeare/Judi Dench=Queen Elizabeth
+1998|The Thin Red Line|씬 레드 라인|드라마|Sean Penn=Welsh/Jim Caviezel~짐 카비젤=Witt/Nick Nolte=Tall
+1998|Out of Sight|표적|범죄,로맨스|George Clooney=Jack Foley/Jennifer Lopez~제니퍼 로페즈=Karen Sisco/Don Cheadle=Buddy Bragg
+1998|The Siege|비상계엄|액션,스릴러|Denzel Washington=Anthony Hubbard/Annette Bening=Elise Kraft/Bruce Willis=General Devereaux
+1998|Rush Hour|러시아워|액션,코미디|Jackie Chan=Lee/Chris Tucker~크리스 터커=James Carter
+1998|Elizabeth|엘리자베스|드라마|Cate Blanchett=Elizabeth I/Geoffrey Rush=Francis Walsingham
+1999|The Matrix|매트릭스|SF,액션|Keanu Reeves=Neo/Laurence Fishburne=Morpheus/Carrie-Anne Moss=Trinity/Hugo Weaving=Agent Smith
+1999|Fight Club|파이트 클럽|드라마,스릴러|Brad Pitt=Tyler Durden/Edward Norton=Narrator/Helena Bonham Carter=Marla Singer/Meat Loaf~미트 로프=Bob
+1999|The Sixth Sense|식스 센스|스릴러,공포|Bruce Willis=Malcolm Crowe/Haley Joel Osment~헤일리 조엘 오스먼트=Cole Sear/Toni Collette=Lynn Sear
+1999|Notting Hill|노팅 힐|로맨스,코미디|Julia Roberts=Anna Scott/Hugh Grant=William Thacker/Rhys Ifans~리스 이판=Spike
+1999|American Beauty|아메리칸 뷰티|드라마|Kevin Spacey=Lester Burnham/Annette Bening=Carolyn Burnham/Thora Birch~소라 버치=Jane Burnham/Chris Cooper=Colonel Fitts
+1999|The Green Mile|그린 마일|드라마,판타지|Tom Hanks=Paul Edgecomb/Michael Clarke Duncan~마이클 클라크 덩컨=John Coffey/Sam Rockwell=Wild Bill
+1999|Magnolia|매그놀리아|드라마|Tom Cruise=Frank T.J. Mackey/Julianne Moore=Linda Partridge/Philip Seymour Hoffman=Phil Parma/John C. Reilly=Jim Kurring
+1999|The Talented Mr. Ripley|리플리|범죄,스릴러|Matt Damon=Tom Ripley/Jude Law~주드 로=Dickie Greenleaf/Gwyneth Paltrow=Marge Sherwood
+1999|Being John Malkovich|존 말코비치 되기|코미디,판타지|John Cusack=Craig Schwartz/Cameron Diaz=Lotte Schwartz/John Malkovich=John Malkovich
+1999|Eyes Wide Shut|아이즈 와이드 셧|드라마,스릴러|Nicole Kidman=Alice Harford
+1999|Shiri|쉬리|액션,스릴러|Han Suk-kyu~한석규=유중원/Choi Min-sik=박무영/Song Kang-ho=이장길/Kim Yun-jin~김윤진=이방희
