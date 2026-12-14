@@ -4,12 +4,13 @@ on:
   push:
     paths:
       - '.github/workflows/image-catalogue.yml'
+      - 'tools/build_image_catalogue.py'
 permissions:
   contents: write
 jobs:
   catalogue:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 25
     steps:
       - uses: actions/checkout@v4
       - run: python3 tools/build_image_catalogue.py
