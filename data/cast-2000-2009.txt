@@ -1,0 +1,113 @@
+# year|film|Korean|genres|actor=role
+2000|Gladiator|글래디에이터|액션,드라마|Russell Crowe=Maximus/Joaquin Phoenix=Commodus/Connie Nielsen~코니 닐슨=Lucilla/Oliver Reed~올리버 리드=Proximo
+2000|Cast Away|캐스트 어웨이|드라마|Tom Hanks=Chuck Noland/Helen Hunt=Kelly Frears
+2000|In the Mood for Love|화양연화|로맨스,드라마|Tony Leung=Chow Mo-wan/Maggie Cheung=Su Li-zhen
+2000|American Psycho|아메리칸 사이코|스릴러,범죄|Christian Bale=Patrick Bateman/Willem Dafoe=Donald Kimball/Jared Leto=Paul Allen
+2000|Requiem for a Dream|레퀴엠|드라마|Ellen Burstyn~엘런 버스틴=Sara Goldfarb/Jennifer Connelly=Marion Silver/Marlon Wayans~말론 웨이언스=Tyrone
+2000|Traffic|트래픽|범죄,드라마|Benicio del Toro=Javier Rodriguez/Michael Douglas=Robert Wakefield/Catherine Zeta-Jones=Helena Ayala/Don Cheadle=Montel Gordon
+2000|Crouching Tiger, Hidden Dragon|와호장룡|액션,로맨스|Chow Yun-fat=Li Mu Bai/Michelle Yeoh=Yu Shu Lien/Zhang Ziyi~장쯔이=Jen Yu/Chang Chen~장첸=Lo
+2000|Erin Brockovich|에린 브로코비치|드라마|Julia Roberts=Erin Brockovich/Albert Finney=Ed Masry
+2000|Memento|메멘토|스릴러,범죄|Guy Pearce=Leonard Shelby/Carrie-Anne Moss=Natalie/Joe Pantoliano=Teddy
+2000|Unbreakable|언브레이커블|스릴러,판타지|Bruce Willis=David Dunn/Samuel L Jackson=Elijah Price
+2000|Joint Security Area|공동경비구역 JSA|드라마,스릴러|Song Kang-ho=오경필/Lee Byung-hun=이수혁/Lee Young-ae~이영애=소피 장/Shin Ha-kyun~신하균=정우진
+2001|The Lord of the Rings: The Fellowship of the Ring|반지의 제왕: 반지 원정대|판타지,액션|Elijah Wood=Frodo Baggins/Ian McKellen=Gandalf/Viggo Mortensen=Aragorn/Sean Astin=Samwise Gamgee/Sean Bean=Boromir
+2001|Amélie|아멜리에|로맨스,코미디|Audrey Tautou=Amélie Poulain/Mathieu Kassovitz~마티유 카소비츠=Nino
+2001|Training Day|트레이닝 데이|범죄,스릴러|Denzel Washington=Alonzo Harris/Ethan Hawke=Jake Hoyt
+2001|Moulin Rouge!|물랑 루즈|로맨스,드라마|Nicole Kidman=Satine/Ewan McGregor=Christian/John Leguizamo=Toulouse-Lautrec
+2001|A Beautiful Mind|뷰티풀 마인드|드라마|Jennifer Connelly=Alicia Nash/Ed Harris=William Parcher/Paul Bettany~폴 베타니=Charles Herman
+2001|Harry Potter and the Sorcerer's Stone|해리 포터와 마법사의 돌|판타지|Daniel Radcliffe=Harry Potter/Emma Watson=Hermione Granger/Rupert Grint=Ron Weasley/Alan Rickman=Severus Snape
+2001|Ocean's Eleven|오션스 일레븐|범죄,코미디|George Clooney=Danny Ocean/Brad Pitt=Rusty Ryan/Matt Damon=Linus Caldwell/Andy Garcia=Terry Benedict
+2001|Mulholland Drive|멀홀랜드 드라이브|스릴러,드라마|Naomi Watts=Betty Elms/Laura Harring~로라 해링=Rita/Justin Theroux~저스틴 서룩스=Adam Kesher
+2001|The Royal Tenenbaums|로얄 테넌바움|코미디,드라마|Gene Hackman=Royal Tenenbaum/Gwyneth Paltrow=Margot Tenenbaum/Ben Stiller=Chas Tenenbaum/Luke Wilson~루크 윌슨=Richie Tenenbaum
+2001|The Piano Teacher|피아니스트|드라마,로맨스|Isabelle Huppert=Erika Kohut/Benoît Magimel~브누아 마지멜=Walter Klemmer
+2001|My Sassy Girl|엽기적인 그녀|로맨스,코미디|Jun Ji-hyun~전지현=그녀/Cha Tae-hyun~차태현=견우
+2002|Catch Me If You Can|캐치 미 이프 유 캔|범죄,드라마|Leonardo DiCaprio=Frank Abagnale Jr./Tom Hanks=Carl Hanratty/Christopher Walken=Frank Abagnale Sr.
+2002|Spider-Man|스파이더맨|액션,판타지|Tobey Maguire=Peter Parker/Kirsten Dunst=Mary Jane Watson/Willem Dafoe=Norman Osborn/James Franco~제임스 프랭코=Harry Osborn
+2002|The Pianist|피아니스트|드라마|Adrien Brody=Władysław Szpilman/Thomas Kretschmann~토마스 크레치만=Wilm Hosenfeld
+2002|The Lord of the Rings: The Two Towers|반지의 제왕: 두 개의 탑|판타지,액션|Viggo Mortensen=Aragorn/Andy Serkis=Gollum/Bernard Hill~버나드 힐=Théoden/Orlando Bloom=Legolas
+2002|Infernal Affairs|무간도|범죄,스릴러|Tony Leung=Chan Wing-yan/Andy Lau=Lau Kin-ming/Anthony Wong~황추생=Wong Chi-shing/Eric Tsang~증지위=Hon Sam
+2002|Chicago|시카고|범죄,드라마|Renee Zellweger=Roxie Hart/Catherine Zeta-Jones=Velma Kelly/Richard Gere=Billy Flynn/Queen Latifah~퀸 라티파=Matron Morton
+2002|The Hours|디 아워스|드라마|Nicole Kidman=Virginia Woolf/Meryl Streep=Clarissa Vaughan/Julianne Moore=Laura Brown
+2002|The Bourne Identity|본 아이덴티티|액션,스릴러|Matt Damon=Jason Bourne/Franka Potente~프랑카 포텐테=Marie/Chris Cooper=Conklin
+2002|Oasis|오아시스|드라마,로맨스|Sol Kyung-gu=홍종두/Moon So-ri=한공주
+2002|Minority Report|마이너리티 리포트|SF,스릴러|Tom Cruise=John Anderton/Colin Farrell~콜린 패럴=Danny Witwer/Samantha Morton~서맨사 모턴=Agatha
+2002|Gangs of New York|갱스 오브 뉴욕|범죄,드라마|Daniel Day-Lewis=Bill the Butcher/Cameron Diaz=Jenny Everdeane
+2003|Oldboy|올드보이|스릴러,범죄|Choi Min-sik=오대수/Yoo Ji-tae~유지태=이우진/Kang Hye-jung~강혜정=미도
+2003|Memories of Murder|살인의 추억|범죄,드라마|Song Kang-ho=박두만/Kim Sang-kyung~김상경=서태윤/Kim Roi-ha~김뢰하=조용구
+2003|Pirates of the Caribbean: The Curse of the Black Pearl|캐리비안의 해적: 블랙 펄의 저주|액션,판타지|Johnny Depp=Jack Sparrow/Orlando Bloom=Will Turner/Keira Knightley=Elizabeth Swann/Geoffrey Rush=Barbossa
+2003|Kill Bill: Vol. 1|킬 빌 1부|액션,범죄|Uma Thurman=The Bride/Lucy Liu~루시 리우=O-Ren Ishii/Vivica A. Fox~비비카 A. 폭스=Vernita Green/Daryl Hannah~대릴 해나=Elle Driver
+2003|Lost in Translation|사랑도 통역이 되나요?|로맨스,드라마|Bill Murray=Bob Harris/Scarlett Johansson=Charlotte
+2003|The Lord of the Rings: The Return of the King|반지의 제왕: 왕의 귀환|판타지,액션|Elijah Wood=Frodo Baggins/Viggo Mortensen=Aragorn/Ian McKellen=Gandalf/Sean Astin=Samwise Gamgee/Miranda Otto~미란다 오토=Éowyn
+2003|Mystic River|미스틱 리버|범죄,드라마|Sean Penn=Jimmy Markum/Tim Robbins=Dave Boyle/Kevin Bacon=Sean Devine/Laura Linney=Annabeth
+2003|Monster|몬스터|범죄,드라마|Charlize Theron=Aileen Wuornos/Christina Ricci~크리스티나 리치=Selby Wall
+2003|Master and Commander: The Far Side of the World|마스터 앤드 커맨더: 위대한 정복자|액션,드라마|Russell Crowe=Jack Aubrey/Paul Bettany=Stephen Maturin
+2003|Cold Mountain|콜드 마운틴|로맨스,드라마|Jude Law=Inman/Renee Zellweger=Ruby Thewes/Nicole Kidman=Ada Monroe
+2003|Love Actually|러브 액츄얼리|로맨스,코미디|Hugh Grant=David/Emma Thompson=Karen/Colin Firth=Jamie
+2004|Eternal Sunshine of the Spotless Mind|이터널 선샤인|로맨스,드라마|Jim Carrey=Joel Barish/Kate Winslet=Clementine Kruczynski/Kirsten Dunst=Mary/Mark Ruffalo=Stan
+2004|The Aviator|에비에이터|드라마|Leonardo DiCaprio=Howard Hughes/Cate Blanchett=Katharine Hepburn/Kate Beckinsale~케이트 베킨세일=Ava Gardner
+2004|Million Dollar Baby|밀리언 달러 베이비|드라마|Clint Eastwood=Frankie Dunn/Hilary Swank=Maggie Fitzgerald/Morgan Freeman=Eddie Dupris
+2004|The Machinist|머시니스트|스릴러,드라마|Christian Bale=Trevor Reznik/Jennifer Jason Leigh=Stevie
+2004|Ray|레이|드라마|Jamie Foxx=Ray Charles/Kerry Washington~케리 워싱턴=Della Bea
+2004|Collateral|콜래트럴|범죄,스릴러|Tom Cruise=Vincent/Jada Pinkett Smith~제이다 핀켓 스미스=Annie
+2004|Before Sunset|비포 선셋|로맨스,드라마|Ethan Hawke=Jesse/Julie Delpy=Céline
+2004|Sideways|사이드웨이|코미디,드라마|Paul Giamatti=Miles Raymond/Thomas Haden Church~토머스 헤이든 처치=Jack/Virginia Madsen~버지니아 매드슨=Maya/Sandra Oh~샌드라 오=Stephanie
+2004|Spider-Man 2|스파이더맨 2|액션,판타지|Tobey Maguire=Peter Parker/Alfred Molina~알프리드 몰리나=Otto Octavius/James Franco=Harry Osborn
+2004|Hotel Rwanda|호텔 르완다|드라마|Don Cheadle=Paul Rusesabagina/Sophie Okonedo~소피 오코네도=Tatiana
+2004|Clean|클린|드라마|Maggie Cheung=Emily Wang/Nick Nolte=Albrecht
+2004|House of Flying Daggers|연인|액션,로맨스|Zhang Ziyi=Mei/Takeshi Kaneshiro=Jin/Andy Lau=Leo
+2005|Batman Begins|배트맨 비긴즈|액션,범죄|Christian Bale=Bruce Wayne/Michael Caine=Alfred/Liam Neeson=Henri Ducard/Cillian Murphy=Jonathan Crane/Gary Oldman=James Gordon
+2005|Brokeback Mountain|브로크백 마운틴|로맨스,드라마|Heath Ledger=Ennis Del Mar/Jake Gyllenhaal=Jack Twist/Michelle Williams~미셸 윌리엄스=Alma/Anne Hathaway=Lureen
+2005|Pride & Prejudice|오만과 편견|로맨스,드라마|Keira Knightley=Elizabeth Bennet/Matthew Macfadyen~매튜 맥퍼딘=Mr. Darcy/Rosamund Pike=Jane Bennet
+2005|Capote|카포티|드라마,범죄|Philip Seymour Hoffman=Truman Capote/Catherine Keener=Nelle Harper Lee/Clifton Collins Jr.~클리프턴 콜린스 주니어=Perry Smith
+2005|Walk the Line|앙코르|드라마,로맨스|Joaquin Phoenix=Johnny Cash/Reese Witherspoon=June Carter
+2005|Syriana|시리아나|스릴러,드라마|George Clooney=Bob Barnes/Matt Damon=Bryan Woodman/Jeffrey Wright~제프리 라이트=Bennett Holiday
+2005|The Constant Gardener|콘스탄트 가드너|스릴러,드라마|Ralph Fiennes=Justin Quayle/Rachel Weisz=Tessa Quayle
+2005|Munich|뮌헨|스릴러,드라마|Eric Bana~에릭 바나=Avner/Daniel Craig=Steve/Geoffrey Rush=Ephraim
+2005|A History of Violence|폭력의 역사|범죄,스릴러|Viggo Mortensen=Tom Stall/Maria Bello~마리아 벨로=Edie Stall/Ed Harris=Carl Fogarty/William Hurt~윌리엄 허트=Richie Cusack
+2005|A Bittersweet Life|달콤한 인생|범죄,액션|Lee Byung-hun=김선우/Kim Yeong-cheol~김영철=강 사장/Shin Min-a~신민아=희수
+2005|Sympathy for Lady Vengeance|친절한 금자씨|범죄,드라마|Lee Young-ae=이금자/Choi Min-sik=백 선생
+2006|The Departed|디파티드|범죄,스릴러|Leonardo DiCaprio=Billy Costigan/Matt Damon=Colin Sullivan/Jack Nicholson=Frank Costello/Mark Wahlberg=Dignam/Vera Farmiga~베라 파미가=Madolyn
+2006|Casino Royale|007 카지노 로얄|액션,스릴러|Daniel Craig=James Bond/Eva Green~에바 그린=Vesper Lynd/Mads Mikkelsen=Le Chiffre
+2006|The Devil Wears Prada|악마는 프라다를 입는다|코미디,드라마|Meryl Streep=Miranda Priestly/Anne Hathaway=Andy Sachs/Emily Blunt~에밀리 블런트=Emily/Stanley Tucci~스탠리 투치=Nigel
+2006|The Prestige|프레스티지|스릴러,드라마|Christian Bale=Alfred Borden/Hugh Jackman=Robert Angier/Scarlett Johansson=Olivia/Michael Caine=Cutter
+2006|Children of Men|칠드런 오브 맨|SF,스릴러|Clive Owen~클라이브 오웬=Theo Faron/Julianne Moore=Julian Taylor/Chiwetel Ejiofor~치웨텔 에지오포=Luke
+2006|The Queen|더 퀸|드라마|Helen Mirren=Elizabeth II/Michael Sheen~마이클 쉰=Tony Blair
+2006|Little Miss Sunshine|미스 리틀 선샤인|코미디,드라마|Abigail Breslin~애비게일 브레스린=Olive/Steve Carell~스티브 카렐=Frank/Alan Arkin=Grandpa/Toni Collette=Sheryl
+2006|Pan's Labyrinth|판의 미로|판타지,드라마|Ivana Baquero~이바나 바케로=Ofelia/Sergi López~세르지 로페스=Vidal/Maribel Verdú~마리벨 베르두=Mercedes
+2006|The Last King of Scotland|라스트 킹|드라마,스릴러|Forest Whitaker=Idi Amin/James McAvoy=Nicholas Garrigan
+2006|The Host|괴물|SF,스릴러|Song Kang-ho=박강두/Bae Doona=박남주/Byun Hee-bong~변희봉=박희봉/Park Hae-il=박남일
+2007|No Country for Old Men|노인을 위한 나라는 없다|범죄,스릴러|Javier Bardem=Anton Chigurh/Josh Brolin=Llewelyn Moss/Tommy Lee Jones=Ed Tom Bell/Kelly Macdonald~켈리 맥도널드=Carla Jean
+2007|There Will Be Blood|데어 윌 비 블러드|드라마|Daniel Day-Lewis=Daniel Plainview/Paul Dano~폴 다노=Eli Sunday
+2007|Zodiac|조디악|범죄,스릴러|Jake Gyllenhaal=Robert Graysmith/Mark Ruffalo=Dave Toschi/Robert Downey Jr.=Paul Avery
+2007|Atonement|어톤먼트|로맨스,드라마|Keira Knightley=Cecilia Tallis/James McAvoy=Robbie Turner/Saoirse Ronan=Briony Tallis
+2007|Juno|주노|코미디,드라마|Elliot Page=Juno MacGuff/Michael Cera~마이클 세라=Paulie Bleeker/Jennifer Garner~제니퍼 가너=Vanessa
+2007|Michael Clayton|마이클 클레이튼|스릴러,드라마|George Clooney=Michael Clayton/Tilda Swinton=Karen Crowder/Tom Wilkinson~톰 윌킨슨=Arthur Edens
+2007|The Bourne Ultimatum|본 얼티메이텀|액션,스릴러|Matt Damon=Jason Bourne/Julia Stiles~줄리아 스타일스=Nicky Parsons/David Strathairn~데이비드 스트라선=Noah Vosen
+2007|La Vie en Rose|라 비 앙 로즈|드라마|Marion Cotillard=Édith Piaf
+2007|Secret Sunshine|밀양|드라마|Jeon Do-yeon=이신애/Song Kang-ho=김종찬
+2007|Eastern Promises|이스턴 프라미스|범죄,스릴러|Viggo Mortensen=Nikolai/Naomi Watts=Anna/Vincent Cassel~뱅상 카셀=Kirill
+2007|3:10 to Yuma|3:10 투 유마|액션,드라마|Russell Crowe=Ben Wade/Christian Bale=Dan Evans/Ben Foster~벤 포스터=Charlie Prince
+2007|Into the Wild|인투 더 와일드|드라마|Emile Hirsch~에밀 허쉬=Chris McCandless/Hal Holbrook~할 홀브룩=Ron Franz
+2008|The Dark Knight|다크 나이트|액션,범죄|Christian Bale=Bruce Wayne/Heath Ledger=Joker/Aaron Eckhart~애런 에크하트=Harvey Dent/Gary Oldman=James Gordon/Maggie Gyllenhaal~매기 질렌할=Rachel Dawes
+2008|Iron Man|아이언맨|액션,SF|Robert Downey Jr.=Tony Stark/Gwyneth Paltrow=Pepper Potts/Jeff Bridges=Obadiah Stane/Terrence Howard~테런스 하워드=James Rhodes
+2008|The Wrestler|더 레슬러|드라마|Mickey Rourke=Randy Robinson/Marisa Tomei=Cassidy/Evan Rachel Wood~에반 레이첼 우드=Stephanie
+2008|Slumdog Millionaire|슬럼독 밀리어네어|드라마,로맨스|Dev Patel=Jamal Malik/Freida Pinto~프리다 핀토=Latika/Irrfan Khan~이르판 칸=Police Inspector
+2008|The Curious Case of Benjamin Button|벤자민 버튼의 시간은 거꾸로 간다|드라마,판타지|Brad Pitt=Benjamin Button/Cate Blanchett=Daisy/Taraji P. Henson~타라지 P. 헨슨=Queenie
+2008|In Bruges|킬러들의 도시|범죄,코미디|Colin Farrell=Ray/Brendan Gleeson=Ken/Ralph Fiennes=Harry
+2008|Doubt|다우트|드라마|Meryl Streep=Sister Aloysius/Philip Seymour Hoffman=Father Flynn/Amy Adams=Sister James/Viola Davis=Mrs. Miller
+2008|Milk|밀크|드라마|Sean Penn=Harvey Milk/Josh Brolin=Dan White/James Franco=Scott Smith
+2008|The Reader|더 리더: 책 읽어주는 남자|드라마,로맨스|Kate Winslet=Hanna Schmitz/David Kross~다비드 크로스=Young Michael Berg
+2008|The Chaser|추격자|범죄,스릴러|Kim Yoon-seok~김윤석=엄중호/Ha Jung-woo=지영민
+2008|Tropic Thunder|트로픽 썬더|액션,코미디|Ben Stiller=Tugg Speedman/Jack Black=Jeff Portnoy
+2009|Inglourious Basterds|바스터즈: 거친 녀석들|액션,드라마|Brad Pitt=Aldo Raine/Christoph Waltz=Hans Landa/Mélanie Laurent~멜라니 로랑=Shosanna/Diane Kruger=Bridget von Hammersmark/Michael Fassbender=Archie Hicox
+2009|Avatar|아바타|SF,액션|Sam Worthington=Jake Sully/Zoe Saldana=Neytiri/Sigourney Weaver=Grace Augustine/Stephen Lang~스티븐 랭=Miles Quaritch
+2009|District 9|디스트릭트 9|SF,스릴러|Sharlto Copley=Wikus van de Merwe
+2009|A Serious Man|시리어스 맨|코미디,드라마|Michael Stuhlbarg~마이클 스털버그=Larry Gopnik/Richard Kind~리처드 카인드=Arthur
+2009|Up in the Air|인 디 에어|드라마,코미디|George Clooney=Ryan Bingham/Vera Farmiga=Alex Goran/Anna Kendrick~안나 켄드릭=Natalie Keener
+2009|Crazy Heart|크레이지 하트|드라마,로맨스|Jeff Bridges=Bad Blake/Maggie Gyllenhaal=Jean Craddock/Colin Farrell=Tommy Sweet
+2009|The Hurt Locker|허트 로커|스릴러,드라마|Jeremy Renner=William James/Anthony Mackie=J. T. Sanborn/Brian Geraghty~브라이언 게러티=Owen Eldridge
+2009|Precious|프레셔스|드라마|Gabourey Sidibe~가보레이 시디베=Precious/Mo'Nique=Mary
+2009|An Education|언 애듀케이션|로맨스,드라마|Carey Mulligan=Jenny Mellor/Peter Sarsgaard=David Goldman
+2009|Thirst|박쥐|공포,드라마|Song Kang-ho=상현/Kim Ok-vin~김옥빈=태주
+2009|Mother|마더|범죄,드라마|Kim Hye-ja~김혜자=엄마/Won Bin~원빈=도준/Jin Goo~진구=진태
+2009|A Single Man|싱글 맨|드라마,로맨스|Colin Firth=George Falconer/Julianne Moore=Charley/Nicholas Hoult=Kenny
