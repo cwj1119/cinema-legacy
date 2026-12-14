@@ -6,6 +6,8 @@ on:
       - 'index.html'
       - 'api/images.json'
       - 'image-catalogue.json'
+      - 'cached-photos.json'
+      - 'assets/photos/**'
       - '.github/workflows/check-card-images.yml'
 permissions:
   contents: read
@@ -52,6 +54,17 @@ jobs:
               assert page.locator(".photoCard").count()==12
               assert page.evaluate("document.documentElement.scrollWidth <= innerWidth")
               page.screenshot(path='/tmp/class-cards.png',full_page=True)
+              # Render every card with actual saved local files, in batches.
+              from pathlib import Path
+              if Path('cached-photos.json').exists():
+                  page.wait_for_function("cachedPhotos.coverage !== null")
+                  checked=0
+                  for start in range(0,1290,60):
+                      expected=page.evaluate("""start => {const cards=[...DB.cards,...DB.directors].slice(start,start+60).filter(a=>cachedPhotos.roles[a.id]||cachedPhotos.profiles[a.name]);document.getElementById('app').innerHTML=cards.map(a=>collectible(a,'void(0)','test')).join('');showPhotos();return cards.length}""",start)
+                      if expected:
+                          page.wait_for_function("""n => [...document.querySelectorAll('#app img')].filter(i=>i.complete&&i.naturalWidth>0&&!i.hidden).length===n""",arg=expected,timeout=30000)
+                          checked+=expected
+                  print("Browser actual photo rendering:",checked,"/ 1290",flush=True)
               assert not errors,errors
               print("PASS mobile navigation, reset confirmation, roulette interruption, all 12 classes")
               browser.close()
@@ -75,17 +88,20 @@ jobs:
           api=json.loads(Path('api/images.json').read_text())
           cat=json.loads(Path('image-catalogue.json').read_text())
           ext=json.loads(Path('external-stills.json').read_text()).get('roles',{})
+          cache=json.loads(Path('cached-photos.json').read_text()) if Path('cached-photos.json').exists() else {'roles':{},'profiles':{}}
           cards=db['cards']+db['directors']
           def valid(p,a):
-              return p and p.get('url','').startswith('https://') and p.get('kind') not in ('candidate','profile') and p.get('film')==a.get('film') and (not p.get('filmYear') or p.get('filmYear')==a.get('filmYear'))
+              return p and p.get('url','').startswith(('https://','./assets/photos/')) and p.get('kind') not in ('candidate','profile') and p.get('film')==a.get('film') and (not p.get('filmYear') or p.get('filmYear')==a.get('filmYear'))
           rows=[]
           for a in cards:
-              roles=[p['url'] for p in [a.get('roleImage'),*a.get('roleAlternates',[]),api['roles'].get(a['id']),ext.get(a['id']),cat['roles'].get(a['id'])] if valid(p,a)]
-              profile=cat['profiles'].get(a['name'],{}).get('url')
+              roles=[p['url'] for p in [cache['roles'].get(a['id']),a.get('roleImage'),*a.get('roleAlternates',[]),api['roles'].get(a['id']),ext.get(a['id']),cat['roles'].get(a['id'])] if valid(p,a)]
+              profile=(cache['profiles'].get(a['name']) or cat['profiles'].get(a['name'],{})).get('url')
               rows.append(dict(id=a['id'],name=a['name'],film=a.get('film'),roles=list(dict.fromkeys(roles)),profile=profile))
           urls=set(u for r in rows for u in r['roles']+([r['profile']] if r['profile'] else []))
           def test(url):
               try:
+                  if url.startswith('./assets/photos/'):
+                      return url,Path(url[2:]).is_file() and Path(url[2:]).stat().st_size>300
                   req=urllib.request.Request(url,headers={'User-Agent':'Mozilla/5.0','Accept':'image/*'})
                   with urllib.request.urlopen(req,timeout=12) as r:
                       return url, r.headers.get('Content-Type','').startswith('image/') and bool(r.read(32))
