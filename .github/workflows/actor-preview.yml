@@ -47,6 +47,25 @@ jobs:
               page.locator('#sampleDetail').screenshot(path='/tmp/oscar-detail-'+engine+'.png')
               browser.close()
           PY
+      - name: Verify deployed Pages in mobile WebKit
+        run: |
+          python - <<'PY'
+          import time
+          from playwright.sync_api import sync_playwright
+          with sync_playwright() as p:
+              browser=p.webkit.launch()
+              page=browser.new_page(**p.devices['iPhone 13'])
+              for attempt in range(30):
+                  page.goto('https://cwj1119.github.io/cinema-legacy/?preview=actors&rev=063&check='+str(int(time.time())),wait_until='domcontentloaded')
+                  if page.locator('header').first.inner_text().find('v0.6.3')>=0:break
+                  time.sleep(4)
+              else:raise AssertionError('Latest Pages version not visible')
+              wolf=page.locator('[data-photo-id="2013:Leonardo DiCaprio"] img').first
+              page.wait_for_function("""() => {const i=document.querySelector('[data-photo-id="2013:Leonardo DiCaprio"] img');return i&&i.naturalWidth>0&&!i.hidden&&i.currentSrc.includes('The-Wolf-of-Wall-Street-1150.jpg')}""",timeout=30000)
+              print('LIVE WEBKIT WOLF PASS',wolf.evaluate('(i)=>({src:i.currentSrc,w:i.naturalWidth,h:i.naturalHeight})'),flush=True)
+              page.screenshot(path='/tmp/live-wolf-webkit.png',full_page=True)
+              browser.close()
+          PY
       - uses: actions/upload-artifact@v4
         if: always()
         with:
