@@ -5264,6 +5264,20 @@
       "license": "외부 작품 사진 · 재사용 권리 미확인",
       "verification": "local_jpeg_decoded",
       "reviewRevision": "1997-1"
+    },
+    "1997:Jack Nicholson": {
+      "url": "./assets/photos/6a64615d781773e27fa10544.jpg",
+      "source": "https://uk.pinterest.com/pin/jack-nicholson-as-melvin-udall-in-as-good-as-it-gets-1997--505106914439745231/",
+      "position": "50% 25%",
+      "zoom": 1,
+      "originalUrl": "https://i.pinimg.com/originals/69/a8/f0/69a8f01688b13cf51dde4714a1422aac.jpg",
+      "film": "As Good as It Gets",
+      "filmYear": 1997,
+      "kind": "role",
+      "artist": "",
+      "license": "외부 작품 사진 · 재사용 권리 미확인",
+      "verification": "local_jpeg_decoded",
+      "reviewRevision": "1997-2"
     }
   },
   "tagged": {},
