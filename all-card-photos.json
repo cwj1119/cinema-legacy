@@ -829,7 +829,9 @@
       "originalUrl": "https://wenhui.whb.cn/u/cms/www/201806/261639181uwy.jpg",
       "evidence": "Su Li-zhen by green blinds, floral blouse",
       "reviewRevision": "1990-2",
-      "position": "32% 32%"
+      "position": "0% 25%",
+      "zoom": 1.42,
+      "origin": "15% 35%"
     },
     "1999:Roberto Benigni": {
       "url": "./assets/photos/cb241ec13b829a79b9592fe4.jpg",
@@ -1574,18 +1576,20 @@
       "originalUrl": "https://cdn.mos.cms.futurecdn.net/mLk8AEEmVmpAmGbvP2yQDP.jpg"
     },
     "1990:Leslie Cheung": {
-      "url": "./assets/photos/d19900000000000000000003.jpg",
-      "source": "https://www.savoirtw.org/article/4457",
+      "url": "https://notesonmovies.com/wp-content/uploads/2021/07/Days-of-Being-Wild-Filmgrab-1.jpg",
+      "source": "https://notesonmovies.com/a-fei-zheng-chuan-review/",
       "film": "Days of Being Wild",
       "filmYear": 1990,
       "kind": "role",
       "artist": "",
       "license": "외부 작품 사진 · 재사용 권리 미확인",
       "verification": "reviewed_source",
-      "evidence": "Yuddy in gray shirt with loose tie",
+      "evidence": "Days of Being Wild film still, front-facing close-up",
       "originalUrl": "https://img.savoirtw.org/images/article/1668582865_daysofbeingwild04.jpg",
       "reviewRevision": "1990-2",
-      "position": "50% 25%"
+      "position": "50% 25%",
+      "zoom": 1.18,
+      "origin": "50% 30%"
     },
     "1991:Keanu Reeves": {
       "url": "./assets/photos/309634116374c0aa10e5fcfb.jpg",
