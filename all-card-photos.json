@@ -4205,6 +4205,45 @@
       "license": "외부 작품 사진 · 재사용 권리 미확인",
       "verification": "local_jpeg_decoded",
       "reviewRevision": "1994-1"
+    },
+    "1994:Ralph Fiennes": {
+      "url": "./assets/photos/043640cbc76167d4bad702ee.jpg",
+      "source": "https://www.waltdisneystudios.jp/studio/others/0163",
+      "position": "65% 20%",
+      "originalUrl": "https://lumiere-a.akamaihd.net/v1/images/wdsjp_quizshow_web_scene1_rgb_marquee_1024_768_280e41d8.jpeg?region=0%2C0%2C1024%2C768&width=960",
+      "film": "Quiz Show",
+      "filmYear": 1994,
+      "kind": "role",
+      "artist": "",
+      "license": "외부 작품 사진 · 재사용 권리 미확인",
+      "verification": "local_jpeg_decoded",
+      "reviewRevision": "1994-1"
+    },
+    "1994:John Travolta": {
+      "url": "./assets/photos/10ee33d27cbb1ad1577d6982.jpg",
+      "source": "https://wegotthiscovered.com/movies/how-old-was-john-travolta-in-pulp-fiction/",
+      "position": "50% 25%",
+      "originalUrl": "https://wegotthiscovered.com/wp-content/uploads/2023/10/Untitled-design-95.png?w=1200",
+      "film": "Pulp Fiction",
+      "filmYear": 1994,
+      "kind": "role",
+      "artist": "",
+      "license": "외부 작품 사진 · 재사용 권리 미확인",
+      "verification": "local_jpeg_decoded",
+      "reviewRevision": "1994-1"
+    },
+    "1994:Dennis Hopper": {
+      "url": "./assets/photos/7c02bb4aedea66d145572e92.jpg",
+      "source": "https://www.imdb.com/de/title/tt0111257/characters/nm0000454/",
+      "position": "50% 25%",
+      "originalUrl": "https://m.media-amazon.com/images/M/MV5BNTNmMjdlOGQtMTg2Ny00YjJmLWE3ZTctNWE0NmM1MTA0YTYxXkEyXkFqcGc%40._V1_.jpg",
+      "film": "Speed",
+      "filmYear": 1994,
+      "kind": "role",
+      "artist": "",
+      "license": "외부 작품 사진 · 재사용 권리 미확인",
+      "verification": "local_jpeg_decoded",
+      "reviewRevision": "1994-1"
     }
   },
   "tagged": {},
