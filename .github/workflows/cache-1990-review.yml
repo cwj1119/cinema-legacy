@@ -1,4 +1,4 @@
-name: Cache reviewed 1990 film stills
+name: Cache and test repaired 1990 stills
 on:
   push:
     branches: [main]
@@ -11,37 +11,79 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - run: pip install pillow requests
-      - name: Download verified source stills
+      - run: pip install pillow requests playwright
+      - name: Download and validate two film stills
         run: |
           python - <<'PY'
           import json, io, pathlib, requests
           from PIL import Image, ImageOps
-          roles=json.load(open('all-card-photos.json'))['roles']
-          for name in ['Johnny Depp','Maggie Cheung','Leslie Cheung','Joe Pesci']:
-              p=roles['1990:'+name]
-              if p.get('reviewRevision')!='1990-2': continue
+          ids=['1990:Winona Ryder','1990:Kevin Bacon']
+          m=pathlib.Path('all-card-photos.json')
+          data=json.loads(m.read_text())
+          report=pathlib.Path('release-year-fill-report.json')
+          fill=json.loads(report.read_text())
+          failed=[]
+          for id in ids:
+              p=data['roles'][id]
               path=pathlib.Path(p['url'])
-              try:
-                  r=requests.get(p['originalUrl'],headers={'User-Agent':'Mozilla/5.0','Accept':'image/*'},timeout=30)
-                  r.raise_for_status()
-                  im=ImageOps.exif_transpose(Image.open(io.BytesIO(r.content))).convert('RGB')
-                  if min(im.size)<160: raise ValueError('image too small')
-                  im.thumbnail((1200,1200),Image.Resampling.LANCZOS)
-                  path.parent.mkdir(parents=True,exist_ok=True)
-                  im.save(path,'JPEG',quality=90,optimize=True)
-                  print(name, im.size)
-              except Exception as e: print('FAILED',name,e)
+              ok=False
+              for candidate in [{'url':p['originalUrl'],'source':p['source']},p['fallback']]:
+                  try:
+                      r=requests.get(candidate['url'],headers={'User-Agent':'Mozilla/5.0','Accept':'image/*'},timeout=20)
+                      r.raise_for_status()
+                      im=ImageOps.exif_transpose(Image.open(io.BytesIO(r.content))).convert('RGB')
+                      if min(im.size)<160: raise ValueError('image too small')
+                      im.thumbnail((1200,1200),Image.Resampling.LANCZOS)
+                      path.parent.mkdir(parents=True,exist_ok=True)
+                      im.save(path,'JPEG',quality=90,optimize=True)
+                      with Image.open(path) as check: check.verify()
+                      p.update(originalUrl=candidate['url'],source=candidate['source'],verification='source_download_validated')
+                      for c in fill['newCards']:
+                          if c['id']==id: c.update(cacheStatus='cached',source=candidate['source'])
+                      print('CACHED',id,path,im.size,flush=True)
+                      ok=True
+                      break
+                  except Exception as e: print('FAILED CANDIDATE',id,e,flush=True)
+              if not ok: failed.append(id)
+          m.write_text(json.dumps(data,ensure_ascii=False,indent=2)+'\n')
+          report.write_text(json.dumps(fill,ensure_ascii=False,indent=2)+'\n')
+          pathlib.Path('/tmp/failed-stills.json').write_text(json.dumps(failed))
           PY
-      - name: Commit available images
+      - name: Commit valid JPEGs
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add assets/photos/
+          git add assets/photos all-card-photos.json release-year-fill-report.json
           if ! git diff --cached --quiet; then
-            git commit -m 'Cache four reviewed 1990 film stills'
-            git push
+            git commit -m 'Cache repaired 1990 stills as validated JPEG assets'
+            git push origin HEAD:main
           fi
+      - run: python -m playwright install --with-deps webkit
+      - name: Verify actual iPhone WebKit rendering without external images
+        run: |
+          python -m http.server 8000 >/tmp/http.log 2>&1 &
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          from playwright.sync_api import sync_playwright
+          failed=json.loads(Path('/tmp/failed-stills.json').read_text())
+          assert not failed, failed
+          ids=['1990:Winona Ryder','1990:Kevin Bacon']
+          with sync_playwright() as p:
+              browser=p.webkit.launch()
+              page=browser.new_page(**p.devices['iPhone 13'])
+              page.route('**/*',lambda r:r.continue_() if r.request.url.startswith('http://127.0.0.1:8000/') else r.abort())
+              for path,selector in [('index.html?preview=1990','[data-photo-id]'),('review-1990.html','[data-card-id]')]:
+                  page.goto('http://127.0.0.1:8000/'+path,wait_until='domcontentloaded')
+                  for id in ids:
+                      loc=page.locator(selector+'="'+id+'"'+'] img') if False else page.locator(selector[:-1]+'="'+id+'"] img').first
+                      loc.wait_for(state='attached',timeout=20000)
+                      page.wait_for_function("(s)=>{let i=document.querySelector(s);return i&&i.naturalWidth>0&&i.currentSrc.includes('/assets/photos/199006')}",arg=selector[:-1]+'="'+id+'"] img',timeout=20000)
+                      print('WEBKIT PASS',path,id,loc.evaluate('(i)=>i.currentSrc'),flush=True)
+              browser.close()
+          PY

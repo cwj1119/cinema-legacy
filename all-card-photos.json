@@ -911,30 +911,29 @@
       "originalUrl": "https://picfiles.alphacoders.com/465/thumb-1920-465308.jpg"
     },
     "1990:Winona Ryder": {
-      "url": "https://i.pinimg.com/originals/b3/ea/a3/b3eaa366171e84279fc3cf048d0614ae.jpg",
-      "source": "https://au.pinterest.com/pin/7529524372789668/",
+      "url": "./assets/photos/199006000000000000000001.jpg",
+      "source": "https://www.pinterest.com/pin/224687468886608399/",
       "film": "Edward Scissorhands",
       "filmYear": 1990,
       "kind": "role",
       "artist": "",
       "license": "외부 작품 사진 · 재사용 권리 미확인",
-      "verification": "visual_source_review",
-      "evidence": "Kim in the snowfall sequence, blonde hair and white dress",
-      "originalUrl": "https://i.pinimg.com/originals/b3/ea/a3/b3eaa366171e84279fc3cf048d0614ae.jpg",
-      "position": "50% 35%",
+      "verification": "source_image_found_cache_pending",
+      "evidence": "Kim Boggs snowfall sequence",
+      "originalUrl": "https://i.pinimg.com/originals/cd/8a/01/cd8a0129c2b1235f1315274ffe1104c9.jpg",
+      "position": "50% 25%",
       "zoom": 1,
       "origin": "center",
       "reviewRevision": "1990-6",
       "fallback": {
-        "url": "https://pbs.twimg.com/media/F98d9cOXEAAyJjb.jpg",
-        "source": "https://x.com/BESTOFWlNONA/status/1720126534726418640",
-        "position": "50% 35%",
+        "url": "https://i.pinimg.com/474x/c6/05/95/c605950f03623fc3edb662c1a7657cd6.jpg",
+        "source": "https://www.pinterest.com/pin/oldage-makeups--27584616459992775/",
+        "position": "50% 25%",
         "zoom": 1
       },
       "alternates": [
         {
           "url": "./assets/photos/ec42c68dee5bd0e0cf6f3d91.jpg",
-          "source": "https://www.cinemablend.com/movies/actresses-in-truly-iconic-90s-movie-roles",
           "position": "50% 25%",
           "zoom": 1
         }
@@ -1529,26 +1528,27 @@
       "zoom": 1
     },
     "1990:Kevin Bacon": {
-      "url": "https://i.pinimg.com/736x/b3/34/83/b33483e60c503ae845bacd71ecb91b70.jpg",
-      "originalUrl": "https://i.pinimg.com/736x/b3/34/83/b33483e60c503ae845bacd71ecb91b70.jpg",
-      "source": "https://www.pinterest.com/pin/kevin-bacon-tremors--446419381819471503/",
+      "url": "./assets/photos/199006000000000000000002.jpg",
+      "originalUrl": "https://hips.hearstapps.com/es.h-cdn.co/fotoes/images/cinefilia/la-lista-definitiva-de-las-10-mejores-peliculas-de-kevin-bacon/10.-temblores-ron-underwood-1990/85785236-1-esl-ES/10.-Temblores-Ron-Underwood-1990.png",
+      "source": "https://www.fotogramas.es/noticias-cine/g12229128/la-lista-definitiva-de-las-10-mejores-peliculas-de-kevin-bacon/",
       "film": "Tremors",
       "filmYear": 1990,
       "kind": "role",
       "artist": "",
       "license": "외부 작품 사진 링크 · 재사용 권리 미확인",
-      "verification": "visual_source_review",
+      "verification": "source_image_found_cache_pending",
       "reviewRevision": "new-card-stills-v1",
-      "position": "50% 15%",
-      "zoom": 1.12,
-      "origin": "50% 15%",
-      "evidence": "Valentine McKee in cowboy hat and white shirt",
+      "position": "50% 25%",
+      "zoom": 1,
+      "origin": "center",
+      "evidence": "Fotogramas Tremors 1990 film still",
       "fallback": {
-        "url": "https://www.etonline.com/sites/default/files/styles/1280x720/public/images/2015-11/640_kevin_bacon_tremors.jpg?crop=1125%3A633%24&width=1125",
+        "url": "https://www.etonline.com/sites/default/files/styles/1280x720/public/images/2015-11/640_kevin_bacon_tremors.jpg?width=753",
         "source": "https://www.etonline.com/tv/176895_kevin_bacon_bringing_tremors_back_25_years_later_shares_amazing_throwback_pic_to_celebrate",
         "position": "50% 25%",
         "zoom": 1
-      }
+      },
+      "alternates": []
     },
     "1990:Anjelica Huston": {
       "url": "https://4.bp.blogspot.com/-oZj2eGrmKjw/UbnJnJRyiPI/AAAAAAAAAhQ/pi0MSgvcHtA/s1600/grifterslilly.jpg",
