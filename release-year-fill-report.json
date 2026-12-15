@@ -47,168 +47,189 @@
       "film": "Miller's Crossing",
       "role": "Mink",
       "tier": "C",
-      "photoStatus": "pending",
-      "source": null
+      "photoStatus": "linked",
+      "source": "https://www.imdb.com/title/tt0100150/mediaviewer/rm4039390464/",
+      "url": "https://m.media-amazon.com/images/M/MV5BNDgxZTk2Y2QtNDExNy00YjQzLWExYmItY2ZmMmY0YzliMTM1XkEyXkFqcGc%40._V1_.jpg"
     },
     {
       "id": "1990:Kevin Bacon",
       "film": "Tremors",
       "role": "Valentine McKee",
       "tier": "B",
-      "photoStatus": "pending",
-      "source": null
+      "photoStatus": "linked",
+      "source": "https://www.framerated.co.uk/tremors-1990/",
+      "url": "https://www.framerated.co.uk/frwpcontent/uploads/2020/01/tremors03.jpg"
     },
     {
       "id": "1990:Anjelica Huston",
       "film": "The Grifters",
       "role": "Lilly Dillon",
       "tier": "A",
-      "photoStatus": "pending",
-      "source": null
+      "photoStatus": "linked",
+      "source": "https://btchflcks.com/2013/06/the-grifters-yeuch.html",
+      "url": "https://4.bp.blogspot.com/-oZj2eGrmKjw/UbnJnJRyiPI/AAAAAAAAAhQ/pi0MSgvcHtA/s1600/grifterslilly.jpg"
     },
     {
       "id": "1991:Michelle Pfeiffer",
       "film": "Frankie and Johnny",
       "role": "Frankie",
       "tier": "A",
-      "photoStatus": "pending",
-      "source": null
+      "photoStatus": "linked",
+      "source": "https://m.imdb.com/title/tt0101912/mediaviewer/rm2389107457/",
+      "url": "https://m.media-amazon.com/images/M/MV5BMjc4YWU2NmYtNzA2NC00MDY4LWExYTMtM2RkN2IwZTdjYjkwXkEyXkFqcGc%40._V1_.jpg"
     },
     {
       "id": "1991:Val Kilmer",
       "film": "The Doors",
       "role": "Jim Morrison",
       "tier": "A",
-      "photoStatus": "pending",
-      "source": null
+      "photoStatus": "linked",
+      "source": "https://www.articulo14.es/cultura/las-10-mejores-peliculas-de-val-kilmer-y-donde-verlas-20250402.html",
+      "url": "https://sta.articulo14.es/main-files/uploads/2025/04/val-kilmer-the-doors-1991-768x432.jpg"
     },
     {
       "id": "1992:Jackie Chan",
       "film": "Police Story 3: Super Cop",
       "role": "Chan Ka-kui",
       "tier": "A",
-      "photoStatus": "pending",
-      "source": null
+      "photoStatus": "linked",
+      "source": "https://www.imdb.com/title/tt0104558/mediaviewer/rm1339201792/",
+      "url": "https://m.media-amazon.com/images/M/MV5BMmI3ZTI2NjQtZmE1ZS00NjY2LWIyYWYtYzZkN2VkYTkzN2JkXkEyXkFqcGc%40._V1_.jpg"
     },
     {
       "id": "1992:Robin Williams",
       "film": "Toys",
       "role": "Leslie Zevo",
       "tier": "B",
-      "photoStatus": "pending",
-      "source": null
+      "photoStatus": "linked",
+      "source": "https://www.imdb.com/title/tt0105629/",
+      "url": "https://m.media-amazon.com/images/M/MV5BMjEyOTc0MjI0NF5BMl5BanBnXkFtZTcwNTA4NTQ4Mw%40%40._V1_.jpg"
     },
     {
       "id": "1993:David Thewlis",
       "film": "Naked",
       "role": "Johnny",
       "tier": "B",
-      "photoStatus": "pending",
-      "source": null
+      "photoStatus": "linked",
+      "source": "https://earlygame.com/guides/shows-movies/great-movies-about-terrible-people",
+      "url": "https://prod.assets.earlygamecdn.com/images/Naked-1993-johnny.jpg?transform=Gallery+Item+Webp"
     },
     {
       "id": "1993:Robin Williams",
       "film": "Mrs. Doubtfire",
       "role": "Daniel Hillard / Mrs. Doubtfire",
       "tier": "A",
-      "photoStatus": "pending",
-      "source": null
+      "photoStatus": "linked",
+      "source": "https://www.gamereactor.pt/a-co-estrela-de-robin-williams-sra-doubtfire-quer-ressuscitar-o-ator-de-comedia-como-a-voz-da-ia-1416223/",
+      "url": "https://www.gamereactor.pt/media/86/robinwilliamsu2019mrs_4618623b.jpg"
     },
     {
       "id": "1993:Tom Cruise",
       "film": "The Firm",
       "role": "Mitch McDeere",
       "tier": "A",
-      "photoStatus": "pending",
-      "source": null
+      "photoStatus": "linked",
+      "source": "https://www.televizier.nl/kijktips/the-firm-tom-cruise-topadvocaat-een-belgie",
+      "url": "https://assets.televizier.nl/upload/t/t/the-firm-404614231.jpg"
     },
     {
       "id": "1993:Anthony Hopkins",
       "film": "The Remains of the Day",
       "role": "James Stevens",
       "tier": "A",
-      "photoStatus": "pending",
-      "source": null
+      "photoStatus": "linked",
+      "source": "https://www.musicboxtheatre.com/films-and-events/the-remains-of-the-day",
+      "url": "https://www.musicboxtheatre.com/sites/default/files/styles/page_images/public/reday-stl-18-h.jpg?itok=NcpbFNvo"
     },
     {
       "id": "1994:Winona Ryder",
       "film": "Little Women",
       "role": "Jo March",
       "tier": "B",
-      "photoStatus": "pending",
-      "source": null
+      "photoStatus": "linked",
+      "source": "https://www.vogue.com/article/little-women-best-christmas-movie-winona-ryder",
+      "url": "https://assets.vogue.com/photos/58912d2823f9887c0e0df615/16%3A9/w_1280%2Cc_limit/little-women.jpg"
     },
     {
       "id": "1995:Salma Hayek",
       "film": "Desperado",
       "role": "Carolina",
       "tier": "C",
-      "photoStatus": "pending",
-      "source": null
+      "photoStatus": "linked",
+      "source": "https://www.imdb.com/title/tt0112851/mediaviewer/rm369905921",
+      "url": "https://m.media-amazon.com/images/M/MV5BNmM4NzFmYTMtNDQ2Mi00YjEwLTk5NmQtZjYxOWUxOTliMDFkXkEyXkFqcGc%40._V1_.jpg"
     },
     {
       "id": "1995:Antonio Banderas",
       "film": "Desperado",
       "role": "El Mariachi",
       "tier": "B",
-      "photoStatus": "pending",
-      "source": null
+      "photoStatus": "linked",
+      "source": "https://nofilmschool.com/robert-rodriguez-action-movies",
+      "url": "https://nofilmschool.com/media-library/what-does-robert-rodriguez-think-makes-the-best-action-movies-ever.jpg?coordinates=18%2C0%2C19%2C0&height=700&id=60070878&width=1245"
     },
     {
       "id": "1996:Jim Carrey",
       "film": "The Cable Guy",
       "role": "Chip Douglas",
       "tier": "A",
-      "photoStatus": "pending",
-      "source": null
+      "photoStatus": "linked",
+      "source": "https://www.pinterest.com/pin/the-cable-guy-movie-still-1996-jim-carrey-as-ernie-chip-douglas-in-2025--3659243441014285/",
+      "url": "https://i.pinimg.com/736x/c2/d0/80/c2d080e5f013c2e5e87f1ce3e470273a.jpg"
     },
     {
       "id": "1996:Brad Pitt",
       "film": "Sleepers",
       "role": "Michael Sullivan",
       "tier": "A",
-      "photoStatus": "pending",
-      "source": null
+      "photoStatus": "linked",
+      "source": "https://www.adorocinema.com/noticias/filmes/noticia-1000155721/",
+      "url": "https://br.web.img2.acsta.net/img/bb/13/bb1319ac830dca1855ca4224977d01f7.jpg"
     },
     {
       "id": "1997:Julia Roberts",
       "film": "My Best Friend's Wedding",
       "role": "Julianne Potter",
       "tier": "A",
-      "photoStatus": "pending",
-      "source": null
+      "photoStatus": "linked",
+      "source": "https://www.independent.co.uk/arts-entertainment/films/features/romcoms-valentines-day-pretty-woman-bridget-jones-b2920386.html",
+      "url": "https://static.independent.co.uk/2025/02/11/16/07/shutterstock_editorial_826939a.jpeg"
     },
     {
       "id": "1997:Jodie Foster",
       "film": "Contact",
       "role": "Ellie Arroway",
       "tier": "A",
-      "photoStatus": "pending",
-      "source": null
+      "photoStatus": "linked",
+      "source": "https://www.anothermag.com/design-living/9428/how-five-women-in-space-changed-gender-norms-forever",
+      "url": "https://images-prod.anothermag.com/1050/azure/another-prod/360/1/361763.jpg"
     },
     {
       "id": "1997:Milla Jovovich",
       "film": "The Fifth Element",
       "role": "Leeloo",
       "tier": "B",
-      "photoStatus": "pending",
-      "source": null
+      "photoStatus": "linked",
+      "source": "https://wexarts.org/film-video/fifth-element",
+      "url": "https://wexarts.org/sites/default/files/2018-07/fv_fifthelement_1_1200x675.jpg"
     },
     {
       "id": "1998:Meg Ryan",
       "film": "You've Got Mail",
       "role": "Kathleen Kelly",
       "tier": "A",
-      "photoStatus": "pending",
-      "source": null
+      "photoStatus": "linked",
+      "source": "https://www.vogue.co.jp/lifestyle/article/travel-meg-ryan-love-comedy",
+      "url": "https://media.vogue.co.jp/photos/5f0d46dc0ea231a77b473751/1%3A1/w_801%2Ch_801%2Cc_limit/VJ-travel-meg-ryan-love-comedy-01.jpg"
     },
     {
       "id": "1999:Brendan Fraser",
       "film": "The Mummy",
       "role": "Rick O'Connell",
       "tier": "B",
-      "photoStatus": "pending",
-      "source": null
+      "photoStatus": "linked",
+      "source": "https://bamfstyle.com/2023/01/28/mummy-fraser/",
+      "url": "https://i0.wp.com/bamfstyle.com/wp-content/uploads/2023/01/MummyBF-MAIN1.jpg?fit=500%2C875&ssl=1"
     },
     {
       "id": "2000:Javier Bardem",
@@ -915,5 +936,7 @@
       "source": "https://www.rottentomatoes.com/m/the_odyssey_2026/cast-and-crew"
     }
   ],
-  "note": "New cards are editorial selections. Historical credits not individually externally audited; no unverified photos inserted."
+  "note": "New cards are editorial selections. Historical credits not individually externally audited; no unverified photos inserted.",
+  "photoLinked": 21,
+  "photoPending": 88
 }
