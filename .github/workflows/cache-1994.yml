@@ -11,12 +11,12 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: python -m pip install pillow
-      - name: Download two replacement stills
+      - name: Restore Tony Leung and download Gary Oldman still
         run: |
           python - <<'PY'
           import json, urllib.request, io, pathlib, hashlib, concurrent.futures
           from PIL import Image
-          candidates=json.loads(r'''[{"id":"1994:Tony Leung","film":"Chungking Express","filmYear":1994,"candidates":[{"url":"https://acmi-website-media-prod.s3.amazonaws.com/media/images/Chungking_Express_1080x1080.width-552.jpg","source":"https://www.acmi.net.au/whats-on/focus-on-tony-leung-chiu-wai/chungking-express/","position":"50% 25%"}]},{"id":"1994:Tom Cruise","film":"Interview with the Vampire","filmYear":1994,"candidates":[{"url":"https://m.media-amazon.com/images/M/MV5BMTY0MTI4NzQ4OF5BMl5BanBnXkFtZTcwNzkwNDU4Mw%40%40._V1_.jpg","source":"https://www.imdb.com/media/rm3711028224/tt0110148","position":"50% 25%"}]}]''')
+          candidates=json.loads(r'''[{"id":"1994:Tony Leung","film":"Chungking Express","filmYear":1994,"candidates":[{"url":"./assets/photos/0b284ecffd6bad3c890b6f8e.jpg","source":"https://www.tatlerasia.com/lifestyle/entertainment/movie-quotes-zh-hant","position":"50% 15%","originalUrl":"https://cdn.tatlerasia.com/tatlerasia/i/2023/09/05214449-%E9%87%8D%E6%85%B6_cover_852x566.jpg","film":"Chungking Express","filmYear":1994,"kind":"role","artist":"","license":"외부 작품 사진 · 재사용 권리 미확인","verification":"local_jpeg_decoded","reviewRevision":"1994-1"}]},{"id":"1994:Gary Oldman","film":"Léon: The Professional","filmYear":1994,"candidates":[{"url":"https://m.natemat.pl/45859cf53337b1c742fcd8390ad60626%2C1920%2C1080%2C0%2C0.webp","source":"https://rozrywka.natemat.pl/635687%2Ckultowy-film-dzis-w-telewizji-polacy-go-uwielbiaja-ale-budzi-kontrowersje","position":"50% 25%"},{"url":"https://img1.daumcdn.net/thumb/R1280x0.fwebp/?fname=http%3A%2F%2Ft1.daumcdn.net%2Fbrunch%2Fservice%2Fuser%2FVqh%2Fimage%2FEhkaudegad0L34USckaEI6q165o","source":"https://brunch.co.kr/%40rkaehduq45/24","position":"50% 25%"}]}]''')
           p=pathlib.Path('all-card-photos.json')
           j=json.loads(p.read_text())
           def cache(a):
@@ -33,16 +33,16 @@ jobs:
                           if min(im.size)<200: raise ValueError('image too small')
                           im.thumbnail((960,960))
                           size=im.size
-                          dest=pathlib.Path('assets/photos/'+hashlib.sha256((a['id']+'-revision2').encode()).hexdigest()[:24]+'.jpg')
+                          dest=pathlib.Path('assets/photos/'+hashlib.sha256((a['id']+'-revision3').encode()).hexdigest()[:24]+'.jpg')
                           dest.parent.mkdir(parents=True,exist_ok=True)
                           im.convert('RGB').save(dest,quality=90)
                       if min(size)<200: raise ValueError('image too small')
-                      return a['id'],dict(c,url='./'+str(dest),originalUrl=c.get('originalUrl',url),film=a['film'],filmYear=a['filmYear'],kind='role',artist='',license='외부 작품 사진 · 재사용 권리 미확인',verification='local_jpeg_decoded',reviewRevision='1994-2'),str(size)
+                      return a['id'],dict(c,url='./'+str(dest),originalUrl=c.get('originalUrl',url),film=a['film'],filmYear=a['filmYear'],kind='role',artist='',license='외부 작품 사진 · 재사용 권리 미확인',verification='local_jpeg_decoded',reviewRevision='1994-3'),str(size)
                   except Exception as e: print('SOURCE FAIL',a['id'],url,str(e),flush=True)
               return a['id'],None,'FAILED'
           with concurrent.futures.ThreadPoolExecutor(max_workers=10) as pool: results=list(pool.map(cache,candidates))
           for id,result,size in results:
-              if result: j['roles'][id]=result
+              if result: j['roles'][id]=result if id!='1994:Tony Leung' else candidates[0]['candidates'][0]
               print(id,size,flush=True)
           p.write_text(json.dumps(j,ensure_ascii=False,indent=2)+'\n')
           print('SUCCESS',sum(bool(x[1]) for x in results),'OF',len(candidates))
@@ -52,5 +52,5 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add assets/photos all-card-photos.json
-          git diff --cached --quiet || git commit -m "Replace only Tony Leung and Tom Cruise 1994 images"
+          git diff --cached --quiet || git commit -m "Restore original Tony Leung and replace Gary Oldman still"
           git push origin HEAD:main
