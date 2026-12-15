@@ -1,4 +1,4 @@
-name: Cache exact 1991 stills and verify all 30 cards
+name: Finish 1991 stills and verify all 30 cards
 on:
   push:
     branches: [main]
@@ -105,7 +105,7 @@ jobs:
               browser.close()
           PY
       - name: Commit verified assets and matching review
-        if: always()
+        if: success()
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
