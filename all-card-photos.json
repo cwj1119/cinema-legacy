@@ -911,16 +911,34 @@
       "originalUrl": "https://picfiles.alphacoders.com/465/thumb-1920-465308.jpg"
     },
     "1990:Winona Ryder": {
-      "url": "./assets/photos/ec42c68dee5bd0e0cf6f3d91.jpg",
-      "source": "https://www.cinemablend.com/movies/actresses-in-truly-iconic-90s-movie-roles",
+      "url": "https://i.pinimg.com/originals/b3/ea/a3/b3eaa366171e84279fc3cf048d0614ae.jpg",
+      "source": "https://au.pinterest.com/pin/7529524372789668/",
       "film": "Edward Scissorhands",
       "filmYear": 1990,
       "kind": "role",
       "artist": "",
       "license": "외부 작품 사진 · 재사용 권리 미확인",
-      "verification": "source_caption",
-      "evidence": "Winona Ryder — Kim Boggs — Edward Scissorhands",
-      "originalUrl": "https://cdn.mos.cms.futurecdn.net/d6VpZSyxms6sa5NB6dRNyK.png"
+      "verification": "visual_source_review",
+      "evidence": "Kim in the snowfall sequence, blonde hair and white dress",
+      "originalUrl": "https://i.pinimg.com/originals/b3/ea/a3/b3eaa366171e84279fc3cf048d0614ae.jpg",
+      "position": "50% 35%",
+      "zoom": 1,
+      "origin": "center",
+      "reviewRevision": "1990-6",
+      "fallback": {
+        "url": "https://pbs.twimg.com/media/F98d9cOXEAAyJjb.jpg",
+        "source": "https://x.com/BESTOFWlNONA/status/1720126534726418640",
+        "position": "50% 35%",
+        "zoom": 1
+      },
+      "alternates": [
+        {
+          "url": "./assets/photos/ec42c68dee5bd0e0cf6f3d91.jpg",
+          "source": "https://www.cinemablend.com/movies/actresses-in-truly-iconic-90s-movie-roles",
+          "position": "50% 25%",
+          "zoom": 1
+        }
+      ]
     },
     "1990:Demi Moore": {
       "url": "./assets/photos/a286594b710209f7747211a6.jpg",
@@ -1511,18 +1529,26 @@
       "zoom": 1
     },
     "1990:Kevin Bacon": {
-      "url": "https://www.framerated.co.uk/frwpcontent/uploads/2020/01/tremors03.jpg",
-      "originalUrl": "https://www.framerated.co.uk/frwpcontent/uploads/2020/01/tremors03.jpg",
-      "source": "https://www.framerated.co.uk/tremors-1990/",
+      "url": "https://i.pinimg.com/736x/b3/34/83/b33483e60c503ae845bacd71ecb91b70.jpg",
+      "originalUrl": "https://i.pinimg.com/736x/b3/34/83/b33483e60c503ae845bacd71ecb91b70.jpg",
+      "source": "https://www.pinterest.com/pin/kevin-bacon-tremors--446419381819471503/",
       "film": "Tremors",
       "filmYear": 1990,
       "kind": "role",
       "artist": "",
       "license": "외부 작품 사진 링크 · 재사용 권리 미확인",
-      "verification": "source_matched",
+      "verification": "visual_source_review",
       "reviewRevision": "new-card-stills-v1",
-      "position": "50% 25%",
-      "zoom": 1
+      "position": "50% 15%",
+      "zoom": 1.12,
+      "origin": "50% 15%",
+      "evidence": "Valentine McKee in cowboy hat and white shirt",
+      "fallback": {
+        "url": "https://www.etonline.com/sites/default/files/styles/1280x720/public/images/2015-11/640_kevin_bacon_tremors.jpg?crop=1125%3A633%24&width=1125",
+        "source": "https://www.etonline.com/tv/176895_kevin_bacon_bringing_tremors_back_25_years_later_shares_amazing_throwback_pic_to_celebrate",
+        "position": "50% 25%",
+        "zoom": 1
+      }
     },
     "1990:Anjelica Huston": {
       "url": "https://4.bp.blogspot.com/-oZj2eGrmKjw/UbnJnJRyiPI/AAAAAAAAAhQ/pi0MSgvcHtA/s1600/grifterslilly.jpg",
