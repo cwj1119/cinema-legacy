@@ -1,0 +1,49 @@
+name: Cache Hawkeye still
+on:
+  push:
+    paths:
+      - '.github/workflows/cache-hawkeye.yml'
+permissions:
+  contents: write
+jobs:
+  cache:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python -m pip install pillow
+      - name: Download and validate film still
+        run: |
+          python - <<'PY'
+          import json, urllib.request, io, pathlib
+          from PIL import Image
+          p=pathlib.Path('all-card-photos.json')
+          j=json.loads(p.read_text())
+          a=j['roles']['1992:Daniel Day-Lewis']
+          for candidate in [a,*a.get('alternates',[])]:
+              try:
+                  req=urllib.request.Request(candidate['url'],headers={'User-Agent':'Mozilla/5.0'})
+                  with urllib.request.urlopen(req,timeout=15) as response:
+                      data=response.read(10000000)
+                  image=Image.open(io.BytesIO(data))
+                  image.load()
+                  if min(image.size)<240: raise ValueError('image too small')
+                  image.thumbnail((960,960))
+                  dest=pathlib.Path('assets/photos/d19920000000000000000001.jpg')
+                  dest.parent.mkdir(parents=True,exist_ok=True)
+                  image.convert('RGB').save(dest,quality=90)
+                  a.update(originalUrl=candidate['url'],source=candidate['source'],url='./'+str(dest),position=candidate.get('position','50% 25%'),zoom=1,verification='local_jpeg_decoded',evidence='Downloaded and decoded film still using Pillow')
+                  p.write_text(json.dumps(j,ensure_ascii=False,indent=2)+'\n')
+                  print('Validated:', image.size, dest)
+                  break
+              except Exception as e:
+                  print(candidate['url'],str(e))
+          else:
+              raise SystemExit('No valid image downloaded')
+          PY
+      - name: Commit only the image and mapping
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/photos/d19920000000000000000001.jpg all-card-photos.json
+          git commit -m "Cache validated Hawkeye JPEG locally"
+          git push origin HEAD:main
