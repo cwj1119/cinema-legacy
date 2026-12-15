@@ -1,0 +1,89 @@
+name: Cache 1997 class film stills
+on:
+  push:
+    paths:
+      - '.github/workflows/cache-1997.yml'
+permissions:
+  contents: write
+jobs:
+  cache:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python -m pip install pillow
+      - name: Download 1997 class role stills
+        run: |
+          python - <<'PY'
+          import json, urllib.request, io, pathlib, hashlib, concurrent.futures
+          from PIL import Image
+          candidates=json.loads(r'''[{"id":"1997:Jack Nicholson","film":"As Good as It Gets","filmYear":1997,"candidates":[{"url":"https://entertainment.time.com/wp-content/uploads/sites/3/2012/04/as-good-as-it-gets.jpg?crop=1&h=480&w=720","source":"https://entertainment.time.com/2012/04/20/happy-75th-birthday-jack-nicholson-the-iconic-actors-best-lines/slide/as-melvin-udall-in-as-good-as-it-gets/","position":"35% 25%","zoom":1}]},{"id":"1997:Robin Williams","film":"Good Will Hunting","filmYear":1997,"candidates":[{"url":"https://imgix.bustle.com/rehost/2016/9/13/c43b052d-54d5-4730-86a7-766f4d102a13.jpg?auto=format&crop=faces&fit=crop&h=546&q=70&w=970","source":"https://www.bustle.com/articles/35348-robin-williams-good-will-hunting-its-not-your-fault-scene-is-an-emotional-tribute-video","position":"50% 25%","zoom":1}]},{"id":"1997:Kim Basinger","film":"L.A. Confidential","filmYear":1997,"candidates":[{"url":"https://m.media-amazon.com/images/M/MV5BNTllYTIyOWMtY2IzMS00Y2QxLTk2NTQtZjNlNmQwZTY0OGJiXkEyXkFqcGc%40._V1_FMjpg_UX1000_.jpg","source":"https://www.imdb.com/title/tt0119488/mediaviewer/rm2633541889/","position":"50% 25%","zoom":1}]},{"id":"1997:Helen Hunt","film":"As Good as It Gets","filmYear":1997,"candidates":[{"url":"https://cdn.lecturernews.com/news/photo/202401/145357_393853_126.jpg","source":"https://www.lecturernews.com/news/articleView.html?idxno=145357","position":"50% 25%","zoom":1}]},{"id":"1997:Kate Winslet","film":"Titanic","filmYear":1997,"candidates":[{"url":"https://i.pinimg.com/originals/fe/ba/cf/febacf776d325278e1f218a6ee88102c.jpg","source":"https://www.pinterest.com/pin/417568196693087290/","position":"50% 25%","zoom":1}]},{"id":"1997:Matt Damon","film":"Good Will Hunting","filmYear":1997,"candidates":[{"url":"https://m.media-amazon.com/images/M/MV5BNDdiMWZlY2YtM2JiNC00NDM1LWI0YzItMDQ0OTVlZTJiNTAyXkEyXkFqcGc%40._V1_.jpg","source":"https://www.imdb.com/title/tt0119217/mediaviewer/rm3384491264/","position":"50% 25%","zoom":1}]},{"id":"1997:Tony Leung","film":"Happy Together","filmYear":1997,"candidates":[{"url":"https://i.pinimg.com/originals/98/0a/58/980a58e3a8c84abeae6aacc8c68ed7b6.jpg","source":"https://www.pinterest.com/pin/tony-leung--290341507213347568/","position":"50% 25%","zoom":1}]},{"id":"1997:Will Smith","film":"Men in Black","filmYear":1997,"candidates":[{"url":"https://i.insider.com/62bc43dd2224c30018141e20?auto=webp&format=jpeg&width=800","source":"https://www.businessinsider.com/men-in-black-will-smith-barry-sonnenfeld-michael-jackson-director-interview-2022-7","position":"50% 25%","zoom":1}]},{"id":"1997:Russell Crowe","film":"L.A. Confidential","filmYear":1997,"candidates":[{"url":"https://i.pinimg.com/originals/69/3f/8b/693f8bed245007cc5b28b85d5d47d9c7.jpg","source":"https://www.pinterest.com/pin/131659989091755331/","position":"50% 25%","zoom":1}]},{"id":"1997:Julianne Moore","film":"Boogie Nights","filmYear":1997,"candidates":[{"url":"https://m.media-amazon.com/images/M/MV5BYTMwZDc2ZGUtOGZhOS00NjQ3LWI5NTgtMmVkZjEwMmRhNjUxXkEyXkFqcGc%40._V1_.jpg","source":"https://www.imdb.com/title/tt0118749/characters/nm0000194/","position":"50% 25%","zoom":1}]},{"id":"1997:John Travolta","film":"Face/Off","filmYear":1997,"candidates":[{"url":"https://images.ctfassets.net/m3qyzuwrf176/17KrfCfmbpL3bskI0dA9ci/753812d9952887435e4b1c0b7a98306a/Jul17_FACEOFF_OscarSundays1-thumbnail.jpg","source":"https://www.academymuseum.org/en/programs/detail/faceoff-017fb412-72da-7a64-5920-e844c7b58034","position":"50% 25%","zoom":1},{"url":"https://www.looper.com/img/gallery/the-most-pause-worthy-moments-in-faceoff/the-chin-joke-1656946879.jpg","source":"https://www.looper.com/916049/the-most-pause-worthy-moments-in-faceoff/","position":"50% 25%","zoom":1}]},{"id":"1997:Bruce Willis","film":"The Fifth Element","filmYear":1997,"candidates":[{"url":"https://img.1tv.com/img/2020-12-14/fmt_96_724_4.jpg","source":"https://www.1tv.com/announce/16893","position":"50% 25%","zoom":1}]},{"id":"1997:Gary Oldman","film":"The Fifth Element","filmYear":1997,"candidates":[{"url":"https://www.slashfilm.com/img/gallery/how-gary-oldman-really-feels-about-the-fifth-element/l-intro-1765502044.jpg","source":"https://www.slashfilm.com/2057670/gary-oldman-the-fifth-element-feelings/","position":"50% 25%","zoom":1}]},{"id":"1997:Kathy Bates","film":"Titanic","filmYear":1997,"candidates":[{"url":"https://m.media-amazon.com/images/M/MV5BYWQ4NGU2NzItYjhkOS00MGY1LTllZjAtNmEyNjA5ZjQ4MmYzXkEyXkFqcGc%40._V1_.jpg","source":"https://www.imdb.com/title/tt0120338/characters/nm0000870/","position":"50% 25%","zoom":1}]},{"id":"1997:Samuel L Jackson","film":"Jackie Brown","filmYear":1997,"candidates":[{"url":"https://i.pinimg.com/736x/1b/9b/ca/1b9bca8cb4f600e34d4a3a79247b5c18.jpg","source":"https://uk.pinterest.com/pin/jackie-brown--10836855344998545/","position":"50% 25%","zoom":1}]},{"id":"1997:Pam Grier","film":"Jackie Brown","filmYear":1997,"candidates":[{"url":"https://www.looper.com/img/gallery/55-best-movies-on-hbo-max-february-2022/jackie-brown-1643053457.jpg","source":"https://www.looper.com/745545/best-movies-hbo-max/","position":"50% 25%","zoom":1}]},{"id":"1997:Mark Wahlberg","film":"Boogie Nights","filmYear":1997,"candidates":[{"url":"https://s.yimg.com/os/en/indiewire_268/30e50eeb133244d044fd0350c5c5b162","source":"https://www.yahoo.com/entertainment/mark-wahlberg-worried-boogie-nights-160000932.html","position":"50% 25%","zoom":1}]},{"id":"1997:Philip Seymour Hoffman","film":"Boogie Nights","filmYear":1997,"candidates":[{"url":"https://media.timeout.com/images/101471275/750/562/image.jpg","source":"https://www.timeout.com/film/the-genius-of-philip-seymour-hoffman","position":"50% 25%","zoom":1}]},{"id":"1997:Tommy Lee Jones","film":"Men in Black","filmYear":1997,"candidates":[{"url":"https://www.slashfilm.com/img/gallery/casting-tommy-lee-jones-caused-some-behind-the-scenes-headaches-for-men-in-black/intro-1649437430.jpg","source":"https://www.slashfilm.com/826501/casting-tommy-lee-jones-caused-some-behind-the-scenes-headaches-for-men-in-black/","position":"50% 25%","zoom":1}]},{"id":"1997:Guy Pearce","film":"L.A. Confidential","filmYear":1997,"candidates":[{"url":"https://www.virtual-history.com/movie/photo/pr38/large/guy_pearce2.jpg","source":"https://www.virtual-history.com/movie/person/7487/guy-pearce/photographs","position":"50% 25%","zoom":1}]},{"id":"1997:Ben Affleck","film":"Good Will Hunting","filmYear":1997,"candidates":[{"url":"https://1.bp.blogspot.com/-2cm9fQTc3ao/VWIVhiIHecI/AAAAAAAAodM/tqi6rwiZrp4/s1600/good%2Bwill%2Bhunting%2Bben%2Baffleck.jpg","source":"https://www.oscarfavorite.com/2015/05/good-will-hunting-1997-can-dostum.html","position":"50% 25%","zoom":1}]},{"id":"1997:Billy Zane","film":"Titanic","filmYear":1997,"candidates":[{"url":"https://i0.wp.com/bamfstyle.com/wp-content/uploads/2014/04/titanical-ca-tie1.jpg","source":"https://bamfstyle.com/2014/04/11/titanic-zane-whitetie/","position":"50% 25%","zoom":1}]},{"id":"1997:Vincent D'Onofrio","film":"Men in Black","filmYear":1997,"candidates":[{"url":"https://www.retrozap.com/wp-content/uploads/2022/11/SFS186-MenInBlack-06.jpg","source":"https://www.retrozap.com/men-in-black-1997-sci-fi-saturdays/","position":"50% 25%","zoom":1}]},{"id":"1997:Kevin Spacey","film":"L.A. Confidential","filmYear":1997,"candidates":[{"url":"https://images.everyeye.it/img-screenshot/l-a-confidential-442297.jpg","source":"https://cinema.everyeye.it/articoli/recensione-l-a-confidential-26666.html","position":"78% 25%","zoom":1}]},{"id":"1997:Minnie Driver","film":"Good Will Hunting","filmYear":1997,"candidates":[{"url":"https://i.pinimg.com/originals/e9/2f/93/e92f93ba33d2781eab24013e50353510.jpg","source":"https://www.pinterest.com/pin/80853755785651348/","position":"50% 25%","zoom":1}]},{"id":"1997:Julia Roberts","film":"My Best Friend's Wedding","filmYear":1997,"candidates":[{"url":"https://static.independent.co.uk/2025/02/11/16/07/shutterstock_editorial_826939a.jpeg","source":"https://www.independent.co.uk/arts-entertainment/films/features/romcoms-valentines-day-pretty-woman-bridget-jones-b2920386.html","position":"50% 25%","zoom":1}]},{"id":"1997:Jodie Foster","film":"Contact","filmYear":1997,"candidates":[{"url":"https://images-prod.anothermag.com/1050/azure/another-prod/360/1/361763.jpg","source":"https://www.anothermag.com/design-living/9428/how-five-women-in-space-changed-gender-norms-forever","position":"50% 25%","zoom":1}]},{"id":"1997:Milla Jovovich","film":"The Fifth Element","filmYear":1997,"candidates":[{"url":"https://wexarts.org/sites/default/files/2018-07/fv_fifthelement_1_1200x675.jpg","source":"https://wexarts.org/film-video/fifth-element","position":"50% 25%","zoom":1}]}]''')
+          p=pathlib.Path('all-card-photos.json')
+          j=json.loads(p.read_text())
+          def cache(a):
+              for c in a['candidates']:
+                  try:
+                      url=c['url']
+                      if url.startswith('./'):
+                          dest=pathlib.Path(url)
+                          with Image.open(dest) as im: im.load(); size=im.size
+                      else:
+                          req=urllib.request.Request(url,headers={'User-Agent':'Mozilla/5.0','Accept':'image/*,*/*;q=0.8'})
+                          with urllib.request.urlopen(req,timeout=15) as response: data=response.read(12000000)
+                          im=Image.open(io.BytesIO(data)); im.load()
+                          if min(im.size)<200: raise ValueError('image too small')
+                          im.thumbnail((960,960))
+                          size=im.size
+                          dest=pathlib.Path('assets/photos/'+hashlib.sha256(url.encode()).hexdigest()[:24]+'.jpg')
+                          dest.parent.mkdir(parents=True,exist_ok=True)
+                          im.convert('RGB').save(dest,quality=90)
+                      if min(size)<200: raise ValueError('image too small')
+                      return a['id'],dict(c,url='./'+str(dest),originalUrl=c.get('originalUrl',url),film=a['film'],filmYear=a['filmYear'],kind='role',artist=c.get('artist',''),license=c.get('license','외부 작품 사진 · 재사용 권리 미확인'),verification='local_jpeg_decoded',reviewRevision='1997-1'),str(size)
+                  except Exception as e: print('SOURCE FAIL',a['id'],url,str(e),flush=True)
+              return a['id'],None,'FAILED'
+          with concurrent.futures.ThreadPoolExecutor(max_workers=10) as pool: results=list(pool.map(cache,candidates))
+          for id,result,size in results:
+              if result: j['roles'][id]=result
+              print(id,size,flush=True)
+          p.write_text(json.dumps(j,ensure_ascii=False,indent=2)+'\n')
+          html=pathlib.Path('index.html')
+          import re
+          html.write_text(re.sub(r'all-card-photos\.json\?v=[^\x27\x22]+','all-card-photos.json?v=1997-1',html.read_text()))
+          missing=[a['id'] for a in candidates if not j['roles'].get(a['id'],{}).get('url','').startswith('./assets/photos/')]
+          print('MISSING',missing,flush=True)
+          print('SUCCESS',sum(bool(x[1]) for x in results),'OF',len(candidates))
+          PY
+      - name: Commit validated local images
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/photos all-card-photos.json index.html
+          git diff --cached --quiet || git commit -m "Cache 1997 class role stills with unique asset paths"
+          git pull --rebase origin main
+          git push origin HEAD:main
+
+      - run: pip install playwright
+      - run: python -m playwright install --with-deps webkit
+      - name: Verify 30 cards locally in mobile WebKit
+        run: |
+          python -m http.server 8000 >/tmp/http96.log 2>&1 &
+          python - <<'PY'
+          from playwright.sync_api import sync_playwright
+          with sync_playwright() as p:
+              browser=p.webkit.launch()
+              page=browser.new_page(**p.devices['iPhone 13'])
+              page.route('**/*',lambda r:r.continue_() if r.request.url.startswith('http://127.0.0.1:8000/') else r.abort())
+              page.goto('http://127.0.0.1:8000/?preview=1997&v=1997-1')
+              page.wait_for_function('allCardPhotos.coverage!==null')
+              assert page.locator('#app .photoCard').count()==30
+              try:
+                  page.wait_for_function("""()=>[...document.querySelectorAll('#app .photoCard img')].length===30&&[...document.querySelectorAll('#app .photoCard img')].every(i=>i.naturalWidth>0&&!i.hidden&&i.currentSrc.includes('/assets/photos/'))""",timeout=30000)
+              finally:
+                  print('1997 AUDIT',page.locator('#app .photoCard img').evaluate_all("(imgs)=>imgs.map(i=>({id:i.closest('[data-photo-id]').dataset.photoId,loaded:!!i.naturalWidth&&!i.hidden,url:i.currentSrc}))"),flush=True)
+                  page.screenshot(path='/tmp/1997-webkit.png',full_page=True)
+              browser.close()
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: review-1997-webkit
+          path: /tmp/1997-webkit.png
