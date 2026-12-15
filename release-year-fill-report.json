@@ -416,152 +416,171 @@
       "film": "Sunshine",
       "role": "Robert Capa",
       "tier": "B",
-      "photoStatus": "pending",
-      "source": null
+      "photoStatus": "linked",
+      "source": "https://screenmusings.org/movie/blu-ray/Sunshine/pages/Sunshine-174.htm",
+      "url": "https://screenmusings.org/movie/blu-ray/Sunshine/images/Sunshine-174.jpg"
     },
     {
       "id": "2007:Natalie Portman",
       "film": "Mr. Magorium's Wonder Emporium",
       "role": "Molly Mahoney",
       "tier": "B",
-      "photoStatus": "pending",
-      "source": null
+      "photoStatus": "linked",
+      "source": "https://www.imdb.com/title/tt0457419/mediaviewer/rm931575808",
+      "url": "https://m.media-amazon.com/images/M/MV5BMjI4OTc0MzUyM15BMl5BanBnXkFtZTcwODU1ODE5NA%40%40._V1_FMjpg_UX1000_.jpg"
     },
     {
       "id": "2007:Ha Jung-woo",
       "film": "Never Forever",
       "role": "Jihah Kim",
       "tier": "C",
-      "photoStatus": "pending",
-      "source": null
+      "photoStatus": "linked",
+      "source": "https://watch.plex.tv/movie/never-forever",
+      "url": "https://images.plex.tv/photo?scale=1&size=large-1920&url=https%3A%2F%2Fimage.tmdb.org%2Ft%2Fp%2Foriginal%2F2HVTV1lnzh5oZDzugKM6cjGBYM6.jpg"
     },
     {
       "id": "2007:Amy Adams",
       "film": "Enchanted",
       "role": "Giselle",
       "tier": "B",
-      "photoStatus": "pending",
-      "source": null
+      "photoStatus": "linked",
+      "source": "https://www.cinemablend.com/movies/thoughts-i-had-while-rewatching-disneys-enchanted",
+      "url": "https://cdn.mos.cms.futurecdn.net/NzLtgmKExMEaSBh5GbjSGf-1280-80.jpeg"
     },
     {
       "id": "2008:Will Smith",
       "film": "Seven Pounds",
       "role": "Ben Thomas",
       "tier": "A",
-      "photoStatus": "pending",
-      "source": null
+      "photoStatus": "linked",
+      "source": "https://www.imdb.com/title/tt0814314/mediaviewer/rm3635254528/",
+      "url": "https://m.media-amazon.com/images/M/MV5BMTY0ODIwNzU2M15BMl5BanBnXkFtZTcwODk2NDcwMg%40%40._V1_FMjpg_UX1000_.jpg"
     },
     {
       "id": "2008:James McAvoy",
       "film": "Wanted",
       "role": "Wesley Gibson",
       "tier": "B",
-      "photoStatus": "pending",
-      "source": null
+      "photoStatus": "linked",
+      "source": "https://outnow.ch/en/Movies/2008/Wanted/Review/",
+      "url": "https://media.outnow.ch/Movies/Bilder/2008/Wanted/movie.fs/03.jpg"
     },
     {
       "id": "2008:Michelle Williams",
       "film": "Wendy and Lucy",
       "role": "Wendy Carroll",
       "tier": "B",
-      "photoStatus": "pending",
-      "source": null
+      "photoStatus": "linked",
+      "source": "https://www.moma.org/calendar/events/3468",
+      "url": "https://www.moma.org/d/assets/W1siZiIsIjIwMTcvMDgvMDkvOTZxNTNmZnJtN19XZW5keV9MdWN5XzIwMDhfNC5qcGciXSxbInAiLCJjb252ZXJ0IiwiLXF1YWxpdHkgOTAgLXJlc2l6ZSAyMDAweDIwMDBcdTAwM2UiXV0/Wendy_Lucy_2008_4.jpg?sha=24c1fffc3b9685fc"
     },
     {
       "id": "2009:Chris Pine",
       "film": "Star Trek",
       "role": "James T. Kirk",
       "tier": "B",
-      "photoStatus": "pending",
-      "source": null
+      "photoStatus": "linked",
+      "source": "https://www.pinterest.com/pin/114912227965582974/",
+      "url": "https://i.pinimg.com/originals/91/d7/4e/91d74ec107abc1430d5dd652891a4190.jpg"
     },
     {
       "id": "2009:Daniel Day-Lewis",
       "film": "Nine",
       "role": "Guido Contini",
       "tier": "A",
-      "photoStatus": "pending",
-      "source": null
+      "photoStatus": "linked",
+      "source": "https://www.npr.org/transcripts/121533507",
+      "url": "https://media.npr.org/assets/artslife/movies/2009/12/nine/lewis-85fb65447dc7ad0858388276f90e55ac52696a55.jpg"
     },
     {
       "id": "2009:Matt Damon",
       "film": "Invictus",
       "role": "François Pienaar",
       "tier": "A",
-      "photoStatus": "pending",
-      "source": null
+      "photoStatus": "linked",
+      "source": "https://www.imdb.com/title/tt1057500/mediaviewer/rm2372636160/",
+      "url": "https://m.media-amazon.com/images/M/MV5BMTM2NzA3MjM1N15BMl5BanBnXkFtZTcwOTMwMDMwMw%40%40._V1_.jpg"
     },
     {
       "id": "2010:Javier Bardem",
       "film": "Biutiful",
       "role": "Uxbal",
       "tier": "A",
-      "photoStatus": "pending",
-      "source": null
+      "photoStatus": "linked",
+      "source": "https://www.mprnews.org/story/2011/02/03/inarritu",
+      "url": "https://img.apmcdn.org/38f4cd1f3f8a280c2a1c6e7aa78715429861e722/normal/2cfeb4-20110203-uxbal.jpg"
     },
     {
       "id": "2010:James Franco",
       "film": "127 Hours",
       "role": "Aron Ralston",
       "tier": "A",
-      "photoStatus": "pending",
-      "source": null
+      "photoStatus": "linked",
+      "source": "https://www.film4productions.com/productions/2011/127-hours",
+      "url": "https://s3-eu-west-1.amazonaws.com/k8s-filmfour/styles/film_image_large_/s3filesystem/2017-06/127%20Hours_7.jpg?itok=hXkr-zCL"
     },
     {
       "id": "2010:Emma Stone",
       "film": "Easy A",
       "role": "Olive Penderghast",
       "tier": "B",
-      "photoStatus": "pending",
-      "source": null
+      "photoStatus": "linked",
+      "source": "https://www.looper.com/1456498/emma-stone-transformation-superbad-today/",
+      "url": "https://www.looper.com/img/gallery/emma-stones-transformation-from-superbad-to-today/her-breakthrough-leading-role-1701499351.jpg"
     },
     {
       "id": "2011:Viggo Mortensen",
       "film": "A Dangerous Method",
       "role": "Sigmund Freud",
       "tier": "B",
-      "photoStatus": "pending",
-      "source": null
+      "photoStatus": "linked",
+      "source": "https://www.imdb.com/title/tt1571222/mediaviewer/rm1434434816/",
+      "url": "https://m.media-amazon.com/images/M/MV5BMTY2NTYxODM4Ml5BMl5BanBnXkFtZTcwOTM2MTU4Ng%40%40._V1_.jpg"
     },
     {
       "id": "2011:Jake Gyllenhaal",
       "film": "Source Code",
       "role": "Colter Stevens",
       "tier": "B",
-      "photoStatus": "pending",
-      "source": null
+      "photoStatus": "linked",
+      "source": "https://www.movieinsider.com/photos/33346",
+      "url": "https://s.movieinsider.com/images/p/33346_m1290817662.jpg"
     },
     {
       "id": "2011:Tilda Swinton",
       "film": "We Need to Talk About Kevin",
       "role": "Eva Khatchadourian",
       "tier": "A",
-      "photoStatus": "pending",
-      "source": null
+      "photoStatus": "linked",
+      "source": "https://www.sensacine.com/actores/actor-7542/fotos/detalle/?cmediafile=19796509",
+      "url": "https://es.web.img2.acsta.net/r_1280_720/medias/nmedia/18/83/94/48/19796509.jpg"
     },
     {
       "id": "2012:Naomi Watts",
       "film": "The Impossible",
       "role": "Maria Bennett",
       "tier": "A",
-      "photoStatus": "pending",
-      "source": null
+      "photoStatus": "linked",
+      "source": "https://www.menshealth.com/entertainment/a34655326/the-impossible-ending-mom-maria-belon/",
+      "url": "https://hips.hearstapps.com/hmg-prod/images/naomi-watts-the-impossible-1605194173.png"
     },
     {
       "id": "2012:Tom Cruise",
       "film": "Jack Reacher",
       "role": "Jack Reacher",
       "tier": "A",
-      "photoStatus": "pending",
-      "source": null
+      "photoStatus": "linked",
+      "source": "https://www.hollywood.com/movies/jack-reacher-tom-cruise-is-just-a-face-in-a-crowd-who-kills-people-trailer-59093126",
+      "url": "https://media.hollywood.com/images/l/jackreachereveryman.jpg"
     },
     {
       "id": "2012:Ben Affleck",
       "film": "Argo",
       "role": "Tony Mendez",
       "tier": "B",
-      "photoStatus": "pending",
-      "source": null
+      "photoStatus": "linked",
+      "source": "https://www.bostonglobe.com/arts/2011/12/28/warner-bros-releases-still-ben-affleck-argo/YBrxolGuLmsY4mnhp6ZIYJ/story.html",
+      "url": "https://arc-anglerfish-arc2-prod-bostonglobe.s3.amazonaws.com/public/IVKVF2BQTEI6DP3VU42GPR66PE.jpg"
     },
     {
       "id": "2013:Tom Cruise",
@@ -957,6 +976,6 @@
     }
   ],
   "note": "New cards are editorial selections. Historical credits not individually externally audited; no unverified photos inserted.",
-  "photoLinked": 41,
-  "photoPending": 68
+  "photoLinked": 60,
+  "photoPending": 49
 }
