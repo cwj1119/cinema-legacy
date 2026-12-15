@@ -3261,7 +3261,7 @@
       "zoom": 1
     },
     "1992:Daniel Day-Lewis": {
-      "url": "https://www.devotudoaocinema.com.br/content/uploads/2024/04/5PJjktleOWUlIPJK3RdvjxFAMhh.jpg",
+      "url": "./assets/photos/d19920000000000000000001.jpg",
       "originalUrl": "https://www.devotudoaocinema.com.br/content/uploads/2024/04/5PJjktleOWUlIPJK3RdvjxFAMhh.jpg",
       "source": "https://www.devotudoaocinema.com.br/2024/04/moicanos-mann.html",
       "film": "The Last of the Mohicans",
@@ -3269,11 +3269,11 @@
       "kind": "role",
       "artist": "",
       "license": "외부 작품 사진 링크 · 재사용 권리 미확인",
-      "verification": "source_visual_review_browser_unverified",
+      "verification": "local_jpeg_decoded",
       "reviewRevision": "1992-1",
       "position": "50% 25%",
       "zoom": 1,
-      "evidence": "Film still visible in image search; actual game browser load not yet verified",
+      "evidence": "Downloaded and decoded film still using Pillow",
       "alternates": [
         {
           "url": "https://i.pinimg.com/originals/7d/4c/01/7d4c01a188765d61fa3efc49cfec660d.jpg",
