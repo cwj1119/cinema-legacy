@@ -1,0 +1,919 @@
+{
+  "revision": "release-year-fill-v1",
+  "added": 109,
+  "active": 1170,
+  "counts": {
+    "1990": 30,
+    "1991": 30,
+    "1992": 30,
+    "1993": 30,
+    "1994": 30,
+    "1995": 30,
+    "1996": 30,
+    "1997": 30,
+    "1998": 30,
+    "1999": 30,
+    "2000": 30,
+    "2001": 30,
+    "2002": 30,
+    "2003": 30,
+    "2004": 30,
+    "2005": 30,
+    "2006": 30,
+    "2007": 30,
+    "2008": 30,
+    "2009": 30,
+    "2010": 30,
+    "2011": 30,
+    "2012": 30,
+    "2013": 30,
+    "2014": 30,
+    "2015": 30,
+    "2016": 30,
+    "2017": 30,
+    "2018": 30,
+    "2019": 30,
+    "2020": 30,
+    "2021": 30,
+    "2022": 30,
+    "2023": 30,
+    "2024": 30,
+    "2025": 30,
+    "2026": 30
+  },
+  "newCards": [
+    {
+      "id": "1990:Steve Buscemi",
+      "film": "Miller's Crossing",
+      "role": "Mink",
+      "tier": "C",
+      "photoStatus": "pending",
+      "source": null
+    },
+    {
+      "id": "1990:Kevin Bacon",
+      "film": "Tremors",
+      "role": "Valentine McKee",
+      "tier": "B",
+      "photoStatus": "pending",
+      "source": null
+    },
+    {
+      "id": "1990:Anjelica Huston",
+      "film": "The Grifters",
+      "role": "Lilly Dillon",
+      "tier": "A",
+      "photoStatus": "pending",
+      "source": null
+    },
+    {
+      "id": "1991:Michelle Pfeiffer",
+      "film": "Frankie and Johnny",
+      "role": "Frankie",
+      "tier": "A",
+      "photoStatus": "pending",
+      "source": null
+    },
+    {
+      "id": "1991:Val Kilmer",
+      "film": "The Doors",
+      "role": "Jim Morrison",
+      "tier": "A",
+      "photoStatus": "pending",
+      "source": null
+    },
+    {
+      "id": "1992:Jackie Chan",
+      "film": "Police Story 3: Super Cop",
+      "role": "Chan Ka-kui",
+      "tier": "A",
+      "photoStatus": "pending",
+      "source": null
+    },
+    {
+      "id": "1992:Robin Williams",
+      "film": "Toys",
+      "role": "Leslie Zevo",
+      "tier": "B",
+      "photoStatus": "pending",
+      "source": null
+    },
+    {
+      "id": "1993:David Thewlis",
+      "film": "Naked",
+      "role": "Johnny",
+      "tier": "B",
+      "photoStatus": "pending",
+      "source": null
+    },
+    {
+      "id": "1993:Robin Williams",
+      "film": "Mrs. Doubtfire",
+      "role": "Daniel Hillard / Mrs. Doubtfire",
+      "tier": "A",
+      "photoStatus": "pending",
+      "source": null
+    },
+    {
+      "id": "1993:Tom Cruise",
+      "film": "The Firm",
+      "role": "Mitch McDeere",
+      "tier": "A",
+      "photoStatus": "pending",
+      "source": null
+    },
+    {
+      "id": "1993:Anthony Hopkins",
+      "film": "The Remains of the Day",
+      "role": "James Stevens",
+      "tier": "A",
+      "photoStatus": "pending",
+      "source": null
+    },
+    {
+      "id": "1994:Winona Ryder",
+      "film": "Little Women",
+      "role": "Jo March",
+      "tier": "B",
+      "photoStatus": "pending",
+      "source": null
+    },
+    {
+      "id": "1995:Salma Hayek",
+      "film": "Desperado",
+      "role": "Carolina",
+      "tier": "C",
+      "photoStatus": "pending",
+      "source": null
+    },
+    {
+      "id": "1995:Antonio Banderas",
+      "film": "Desperado",
+      "role": "El Mariachi",
+      "tier": "B",
+      "photoStatus": "pending",
+      "source": null
+    },
+    {
+      "id": "1996:Jim Carrey",
+      "film": "The Cable Guy",
+      "role": "Chip Douglas",
+      "tier": "A",
+      "photoStatus": "pending",
+      "source": null
+    },
+    {
+      "id": "1996:Brad Pitt",
+      "film": "Sleepers",
+      "role": "Michael Sullivan",
+      "tier": "A",
+      "photoStatus": "pending",
+      "source": null
+    },
+    {
+      "id": "1997:Julia Roberts",
+      "film": "My Best Friend's Wedding",
+      "role": "Julianne Potter",
+      "tier": "A",
+      "photoStatus": "pending",
+      "source": null
+    },
+    {
+      "id": "1997:Jodie Foster",
+      "film": "Contact",
+      "role": "Ellie Arroway",
+      "tier": "A",
+      "photoStatus": "pending",
+      "source": null
+    },
+    {
+      "id": "1997:Milla Jovovich",
+      "film": "The Fifth Element",
+      "role": "Leeloo",
+      "tier": "B",
+      "photoStatus": "pending",
+      "source": null
+    },
+    {
+      "id": "1998:Meg Ryan",
+      "film": "You've Got Mail",
+      "role": "Kathleen Kelly",
+      "tier": "A",
+      "photoStatus": "pending",
+      "source": null
+    },
+    {
+      "id": "1999:Brendan Fraser",
+      "film": "The Mummy",
+      "role": "Rick O'Connell",
+      "tier": "B",
+      "photoStatus": "pending",
+      "source": null
+    },
+    {
+      "id": "2000:Javier Bardem",
+      "film": "Before Night Falls",
+      "role": "Reinaldo Arenas",
+      "tier": "B",
+      "photoStatus": "pending",
+      "source": null
+    },
+    {
+      "id": "2000:Penelope Cruz",
+      "film": "All the Pretty Horses",
+      "role": "Alejandra Villarreal",
+      "tier": "C",
+      "photoStatus": "pending",
+      "source": null
+    },
+    {
+      "id": "2000:Patrick Fugit",
+      "film": "Almost Famous",
+      "role": "William Miller",
+      "tier": "C",
+      "photoStatus": "pending",
+      "source": null
+    },
+    {
+      "id": "2001:Orlando Bloom",
+      "film": "The Lord of the Rings: The Fellowship of the Ring",
+      "role": "Legolas",
+      "tier": "B",
+      "photoStatus": "pending",
+      "source": null
+    },
+    {
+      "id": "2001:Ben Stiller",
+      "film": "Zoolander",
+      "role": "Derek Zoolander",
+      "tier": "B",
+      "photoStatus": "pending",
+      "source": null
+    },
+    {
+      "id": "2002:Jodie Foster",
+      "film": "Panic Room",
+      "role": "Meg Altman",
+      "tier": "A",
+      "photoStatus": "pending",
+      "source": null
+    },
+    {
+      "id": "2002:Adam Sandler",
+      "film": "Punch-Drunk Love",
+      "role": "Barry Egan",
+      "tier": "B",
+      "photoStatus": "pending",
+      "source": null
+    },
+    {
+      "id": "2003:Keanu Reeves",
+      "film": "The Matrix Reloaded",
+      "role": "Neo",
+      "tier": "A",
+      "photoStatus": "pending",
+      "source": null
+    },
+    {
+      "id": "2003:Kate Winslet",
+      "film": "The Life of David Gale",
+      "role": "Bitsey Bloom",
+      "tier": "B",
+      "photoStatus": "pending",
+      "source": null
+    },
+    {
+      "id": "2003:Paul Bettany",
+      "film": "Master and Commander: The Far Side of the World",
+      "role": "Stephen Maturin",
+      "tier": "C",
+      "photoStatus": "pending",
+      "source": null
+    },
+    {
+      "id": "2004:Naomi Watts",
+      "film": "I Heart Huckabees",
+      "role": "Dawn Campbell",
+      "tier": "B",
+      "photoStatus": "pending",
+      "source": null
+    },
+    {
+      "id": "2004:Uma Thurman",
+      "film": "Kill Bill: Vol. 2",
+      "role": "Beatrix Kiddo",
+      "tier": "A",
+      "photoStatus": "pending",
+      "source": null
+    },
+    {
+      "id": "2004:Johnny Depp",
+      "film": "Finding Neverland",
+      "role": "J. M. Barrie",
+      "tier": "A",
+      "photoStatus": "pending",
+      "source": null
+    },
+    {
+      "id": "2004:Jeon Do-yeon",
+      "film": "My Mother, the Mermaid",
+      "role": "Na-young / young Yeon-soon",
+      "tier": "B",
+      "photoStatus": "pending",
+      "source": null
+    },
+    {
+      "id": "2005:Kirsten Dunst",
+      "film": "Elizabethtown",
+      "role": "Claire Colburn",
+      "tier": "B",
+      "photoStatus": "pending",
+      "source": null
+    },
+    {
+      "id": "2005:Owen Wilson",
+      "film": "Wedding Crashers",
+      "role": "John Beckwith",
+      "tier": "B",
+      "photoStatus": "pending",
+      "source": null
+    },
+    {
+      "id": "2005:Mark Ruffalo",
+      "film": "Just Like Heaven",
+      "role": "David Abbott",
+      "tier": "C",
+      "photoStatus": "pending",
+      "source": null
+    },
+    {
+      "id": "2005:Steve Carell",
+      "film": "The 40-Year-Old Virgin",
+      "role": "Andy Stitzer",
+      "tier": "B",
+      "photoStatus": "pending",
+      "source": null
+    },
+    {
+      "id": "2006:Naomi Watts",
+      "film": "The Painted Veil",
+      "role": "Kitty Fane",
+      "tier": "A",
+      "photoStatus": "pending",
+      "source": null
+    },
+    {
+      "id": "2006:Ken Watanabe",
+      "film": "Letters from Iwo Jima",
+      "role": "Tadamichi Kuribayashi",
+      "tier": "A",
+      "photoStatus": "pending",
+      "source": null
+    },
+    {
+      "id": "2007:Cillian Murphy",
+      "film": "Sunshine",
+      "role": "Robert Capa",
+      "tier": "B",
+      "photoStatus": "pending",
+      "source": null
+    },
+    {
+      "id": "2007:Natalie Portman",
+      "film": "Mr. Magorium's Wonder Emporium",
+      "role": "Molly Mahoney",
+      "tier": "B",
+      "photoStatus": "pending",
+      "source": null
+    },
+    {
+      "id": "2007:Ha Jung-woo",
+      "film": "Never Forever",
+      "role": "Jihah Kim",
+      "tier": "C",
+      "photoStatus": "pending",
+      "source": null
+    },
+    {
+      "id": "2007:Amy Adams",
+      "film": "Enchanted",
+      "role": "Giselle",
+      "tier": "B",
+      "photoStatus": "pending",
+      "source": null
+    },
+    {
+      "id": "2008:Will Smith",
+      "film": "Seven Pounds",
+      "role": "Ben Thomas",
+      "tier": "A",
+      "photoStatus": "pending",
+      "source": null
+    },
+    {
+      "id": "2008:James McAvoy",
+      "film": "Wanted",
+      "role": "Wesley Gibson",
+      "tier": "B",
+      "photoStatus": "pending",
+      "source": null
+    },
+    {
+      "id": "2008:Michelle Williams",
+      "film": "Wendy and Lucy",
+      "role": "Wendy Carroll",
+      "tier": "B",
+      "photoStatus": "pending",
+      "source": null
+    },
+    {
+      "id": "2009:Chris Pine",
+      "film": "Star Trek",
+      "role": "James T. Kirk",
+      "tier": "B",
+      "photoStatus": "pending",
+      "source": null
+    },
+    {
+      "id": "2009:Daniel Day-Lewis",
+      "film": "Nine",
+      "role": "Guido Contini",
+      "tier": "A",
+      "photoStatus": "pending",
+      "source": null
+    },
+    {
+      "id": "2009:Matt Damon",
+      "film": "Invictus",
+      "role": "François Pienaar",
+      "tier": "A",
+      "photoStatus": "pending",
+      "source": null
+    },
+    {
+      "id": "2010:Javier Bardem",
+      "film": "Biutiful",
+      "role": "Uxbal",
+      "tier": "A",
+      "photoStatus": "pending",
+      "source": null
+    },
+    {
+      "id": "2010:James Franco",
+      "film": "127 Hours",
+      "role": "Aron Ralston",
+      "tier": "A",
+      "photoStatus": "pending",
+      "source": null
+    },
+    {
+      "id": "2010:Emma Stone",
+      "film": "Easy A",
+      "role": "Olive Penderghast",
+      "tier": "B",
+      "photoStatus": "pending",
+      "source": null
+    },
+    {
+      "id": "2011:Viggo Mortensen",
+      "film": "A Dangerous Method",
+      "role": "Sigmund Freud",
+      "tier": "B",
+      "photoStatus": "pending",
+      "source": null
+    },
+    {
+      "id": "2011:Jake Gyllenhaal",
+      "film": "Source Code",
+      "role": "Colter Stevens",
+      "tier": "B",
+      "photoStatus": "pending",
+      "source": null
+    },
+    {
+      "id": "2011:Tilda Swinton",
+      "film": "We Need to Talk About Kevin",
+      "role": "Eva Khatchadourian",
+      "tier": "A",
+      "photoStatus": "pending",
+      "source": null
+    },
+    {
+      "id": "2012:Naomi Watts",
+      "film": "The Impossible",
+      "role": "Maria Bennett",
+      "tier": "A",
+      "photoStatus": "pending",
+      "source": null
+    },
+    {
+      "id": "2012:Tom Cruise",
+      "film": "Jack Reacher",
+      "role": "Jack Reacher",
+      "tier": "A",
+      "photoStatus": "pending",
+      "source": null
+    },
+    {
+      "id": "2012:Ben Affleck",
+      "film": "Argo",
+      "role": "Tony Mendez",
+      "tier": "B",
+      "photoStatus": "pending",
+      "source": null
+    },
+    {
+      "id": "2013:Tom Cruise",
+      "film": "Oblivion",
+      "role": "Jack Harper",
+      "tier": "A",
+      "photoStatus": "pending",
+      "source": null
+    },
+    {
+      "id": "2013:Kate Winslet",
+      "film": "Labor Day",
+      "role": "Adele Wheeler",
+      "tier": "B",
+      "photoStatus": "pending",
+      "source": null
+    },
+    {
+      "id": "2013:Daniel Brühl",
+      "film": "Rush",
+      "role": "Niki Lauda",
+      "tier": "B",
+      "photoStatus": "pending",
+      "source": null
+    },
+    {
+      "id": "2013:Benedict Cumberbatch",
+      "film": "Star Trek Into Darkness",
+      "role": "Khan",
+      "tier": "B",
+      "photoStatus": "pending",
+      "source": null
+    },
+    {
+      "id": "2014:Tilda Swinton",
+      "film": "The Grand Budapest Hotel",
+      "role": "Madame D.",
+      "tier": "C",
+      "photoStatus": "pending",
+      "source": null
+    },
+    {
+      "id": "2014:Tom Cruise",
+      "film": "Edge of Tomorrow",
+      "role": "William Cage",
+      "tier": "A",
+      "photoStatus": "pending",
+      "source": null
+    },
+    {
+      "id": "2014:Emily Blunt",
+      "film": "Edge of Tomorrow",
+      "role": "Rita Vrataski",
+      "tier": "B",
+      "photoStatus": "pending",
+      "source": null
+    },
+    {
+      "id": "2014:David Oyelowo",
+      "film": "Selma",
+      "role": "Martin Luther King Jr.",
+      "tier": "B",
+      "photoStatus": "pending",
+      "source": null
+    },
+    {
+      "id": "2015:Jennifer Lawrence",
+      "film": "Joy",
+      "role": "Joy Mangano",
+      "tier": "A",
+      "photoStatus": "pending",
+      "source": null
+    },
+    {
+      "id": "2015:Sylvester Stallone",
+      "film": "Creed",
+      "role": "Rocky Balboa",
+      "tier": "A",
+      "photoStatus": "pending",
+      "source": null
+    },
+    {
+      "id": "2015:Michael B Jordan",
+      "film": "Creed",
+      "role": "Adonis Creed",
+      "tier": "B",
+      "photoStatus": "pending",
+      "source": null
+    },
+    {
+      "id": "2016:Samuel L Jackson",
+      "film": "The Legend of Tarzan",
+      "role": "George Washington Williams",
+      "tier": "C",
+      "photoStatus": "pending",
+      "source": null
+    },
+    {
+      "id": "2016:Kirsten Dunst",
+      "film": "Hidden Figures",
+      "role": "Vivian Mitchell",
+      "tier": "C",
+      "photoStatus": "pending",
+      "source": null
+    },
+    {
+      "id": "2016:Hailee Steinfeld",
+      "film": "The Edge of Seventeen",
+      "role": "Nadine Franklin",
+      "tier": "B",
+      "photoStatus": "pending",
+      "source": null
+    },
+    {
+      "id": "2016:Ruth Negga",
+      "film": "Loving",
+      "role": "Mildred Loving",
+      "tier": "B",
+      "photoStatus": "pending",
+      "source": null
+    },
+    {
+      "id": "2017:James McAvoy",
+      "film": "Atomic Blonde",
+      "role": "David Percival",
+      "tier": "B",
+      "photoStatus": "pending",
+      "source": null
+    },
+    {
+      "id": "2017:Gal Gadot",
+      "film": "Wonder Woman",
+      "role": "Diana Prince",
+      "tier": "A",
+      "photoStatus": "pending",
+      "source": null
+    },
+    {
+      "id": "2017:Emma Watson",
+      "film": "Beauty and the Beast",
+      "role": "Belle",
+      "tier": "A",
+      "photoStatus": "pending",
+      "source": null
+    },
+    {
+      "id": "2018:John David Washington",
+      "film": "BlacKkKlansman",
+      "role": "Ron Stallworth",
+      "tier": "B",
+      "photoStatus": "pending",
+      "source": null
+    },
+    {
+      "id": "2018:Adam Driver",
+      "film": "BlacKkKlansman",
+      "role": "Flip Zimmerman",
+      "tier": "B",
+      "photoStatus": "pending",
+      "source": null
+    },
+    {
+      "id": "2018:Rachel Weisz",
+      "film": "The Favourite",
+      "role": "Sarah Churchill",
+      "tier": "A",
+      "photoStatus": "pending",
+      "source": null
+    },
+    {
+      "id": "2018:Melissa McCarthy",
+      "film": "Can You Ever Forgive Me?",
+      "role": "Lee Israel",
+      "tier": "B",
+      "photoStatus": "pending",
+      "source": null
+    },
+    {
+      "id": "2019:Ana de Armas",
+      "film": "Knives Out",
+      "role": "Marta Cabrera",
+      "tier": "B",
+      "photoStatus": "pending",
+      "source": null
+    },
+    {
+      "id": "2019:Taron Egerton",
+      "film": "Rocketman",
+      "role": "Elton John",
+      "tier": "B",
+      "photoStatus": "pending",
+      "source": null
+    },
+    {
+      "id": "2019:Lupita Nyong'o",
+      "film": "Us",
+      "role": "Adelaide Wilson / Red",
+      "tier": "A",
+      "photoStatus": "pending",
+      "source": null
+    },
+    {
+      "id": "2020:Anya Taylor-Joy",
+      "film": "Emma.",
+      "role": "Emma Woodhouse",
+      "tier": "B",
+      "photoStatus": "pending",
+      "source": null
+    },
+    {
+      "id": "2020:Tom Hanks",
+      "film": "News of the World",
+      "role": "Captain Jefferson Kyle Kidd",
+      "tier": "A",
+      "photoStatus": "pending",
+      "source": null
+    },
+    {
+      "id": "2020:Vanessa Kirby",
+      "film": "Pieces of a Woman",
+      "role": "Martha Weiss",
+      "tier": "B",
+      "photoStatus": "pending",
+      "source": null
+    },
+    {
+      "id": "2021:Zendaya",
+      "film": "Dune",
+      "role": "Chani",
+      "tier": "B",
+      "photoStatus": "pending",
+      "source": null
+    },
+    {
+      "id": "2021:Lady Gaga",
+      "film": "House of Gucci",
+      "role": "Patrizia Reggiani",
+      "tier": "A",
+      "photoStatus": "pending",
+      "source": null
+    },
+    {
+      "id": "2022:Elizabeth Olsen",
+      "film": "Doctor Strange in the Multiverse of Madness",
+      "role": "Wanda Maximoff",
+      "tier": "A",
+      "photoStatus": "pending",
+      "source": null
+    },
+    {
+      "id": "2022:Daniel Craig",
+      "film": "Glass Onion: A Knives Out Mystery",
+      "role": "Benoit Blanc",
+      "tier": "A",
+      "photoStatus": "pending",
+      "source": null
+    },
+    {
+      "id": "2022:Mia Goth",
+      "film": "Pearl",
+      "role": "Pearl",
+      "tier": "B",
+      "photoStatus": "pending",
+      "source": null
+    },
+    {
+      "id": "2022:Diego Calva",
+      "film": "Babylon",
+      "role": "Manny Torres",
+      "tier": "C",
+      "photoStatus": "pending",
+      "source": null
+    },
+    {
+      "id": "2023:Timothee Chalamet",
+      "film": "Wonka",
+      "role": "Willy Wonka",
+      "tier": "A",
+      "photoStatus": "pending",
+      "source": null
+    },
+    {
+      "id": "2023:Barry Keoghan",
+      "film": "Saltburn",
+      "role": "Oliver Quick",
+      "tier": "B",
+      "photoStatus": "pending",
+      "source": null
+    },
+    {
+      "id": "2023:Jacob Elordi",
+      "film": "Priscilla",
+      "role": "Elvis Presley",
+      "tier": "B",
+      "photoStatus": "pending",
+      "source": null
+    },
+    {
+      "id": "2023:Carey Mulligan",
+      "film": "Maestro",
+      "role": "Felicia Montealegre",
+      "tier": "A",
+      "photoStatus": "pending",
+      "source": null
+    },
+    {
+      "id": "2024:Anya Taylor-Joy",
+      "film": "Furiosa: A Mad Max Saga",
+      "role": "Furiosa",
+      "tier": "A",
+      "photoStatus": "pending",
+      "source": null
+    },
+    {
+      "id": "2024:Chris Hemsworth",
+      "film": "Furiosa: A Mad Max Saga",
+      "role": "Dementus",
+      "tier": "A",
+      "photoStatus": "pending",
+      "source": null
+    },
+    {
+      "id": "2024:Nicholas Hoult",
+      "film": "Nosferatu",
+      "role": "Thomas Hutter",
+      "tier": "B",
+      "photoStatus": "pending",
+      "source": null
+    },
+    {
+      "id": "2025:Nicholas Hoult",
+      "film": "Superman",
+      "role": "Lex Luthor",
+      "tier": "A",
+      "photoStatus": "pending",
+      "source": null
+    },
+    {
+      "id": "2025:Ethan Hawke",
+      "film": "Blue Moon",
+      "role": "Lorenz Hart",
+      "tier": "A",
+      "photoStatus": "pending",
+      "source": "https://www.berlinale.de/en/2025/programme/202505649.html"
+    },
+    {
+      "id": "2025:Jacob Elordi",
+      "film": "Frankenstein",
+      "role": "The Creature",
+      "tier": "A",
+      "photoStatus": "pending",
+      "source": null
+    },
+    {
+      "id": "2025:Oscar Isaac",
+      "film": "Frankenstein",
+      "role": "Victor Frankenstein",
+      "tier": "A",
+      "photoStatus": "pending",
+      "source": null
+    },
+    {
+      "id": "2026:Christian Bale",
+      "film": "The Bride!",
+      "role": "Frank",
+      "tier": "A",
+      "photoStatus": "pending",
+      "source": "https://www.rottentomatoes.com/m/the_bride_2026/cast-and-crew"
+    },
+    {
+      "id": "2026:Penelope Cruz",
+      "film": "The Bride!",
+      "role": "Myrna Malloy",
+      "tier": "B",
+      "photoStatus": "pending",
+      "source": "https://www.rottentomatoes.com/m/the_bride_2026/cast-and-crew"
+    },
+    {
+      "id": "2026:Robert Pattinson",
+      "film": "The Odyssey",
+      "role": "Antinous",
+      "tier": "A",
+      "photoStatus": "pending",
+      "source": "https://www.rottentomatoes.com/m/the_odyssey_2026/cast-and-crew"
+    },
+    {
+      "id": "2026:Lupita Nyong'o",
+      "film": "The Odyssey",
+      "role": "Helen / Clytemnestra",
+      "tier": "A",
+      "photoStatus": "pending",
+      "source": "https://www.rottentomatoes.com/m/the_odyssey_2026/cast-and-crew"
+    }
+  ],
+  "note": "New cards are editorial selections. Historical credits not individually externally audited; no unverified photos inserted."
+}

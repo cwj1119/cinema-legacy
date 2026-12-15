@@ -28832,11 +28832,11 @@
   },
   "coverage": {
     "actors": {
-      "cards": 1061,
+      "cards": 1170,
       "curated": 128,
       "tagged": 0,
-      "profileOnly": 933,
-      "missing": 0
+      "profileOnly": 1013,
+      "missing": 29
     },
     "directors": {
       "cards": 120,
@@ -28846,11 +28846,11 @@
       "missing": 1
     },
     "retired": {
-      "cards": 716,
-      "curated": 0,
+      "cards": 667,
+      "curated": 4,
       "tagged": 0,
-      "profileOnly": 524,
-      "missing": 192
+      "profileOnly": 478,
+      "missing": 185
     },
     "people": 766,
     "localProfiles": 675
