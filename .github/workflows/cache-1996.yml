@@ -1,0 +1,89 @@
+name: Cache 1996 class film stills
+on:
+  push:
+    paths:
+      - '.github/workflows/cache-1996.yml'
+permissions:
+  contents: write
+jobs:
+  cache:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python -m pip install pillow
+      - name: Download 1996 class role stills
+        run: |
+          python - <<'PY'
+          import json, urllib.request, io, pathlib, hashlib, concurrent.futures
+          from PIL import Image
+          candidates=json.loads(r'''[{"id":"1996:Frances McDormand","film":"Fargo","filmYear":1996,"candidates":[{"url":"https://rudighedini.wordpress.com/wp-content/uploads/2022/10/84-fargo-joel-coen-1996.jpg?w=760","source":"https://rudighedini.wordpress.com/2022/10/05/fargo-joel-coen-1996-filmtv84-9/","position":"50% 25%","zoom":1}]},{"id":"1996:Juliette Binoche","film":"The English Patient","filmYear":1996,"candidates":[{"url":"https://www.randolphhub.com/img/article/mr-movie-nurse-films.jpeg","source":"https://www.randolphhub.com/article/weird/mr-movie-nurse-films","position":"50% 25%","zoom":1},{"url":"https://img.hankyung.com/photo/202410/01.38265018.1.jpg","source":"https://www.hankyung.com/article/202410105582i","position":"50% 25%","zoom":1}]},{"id":"1996:Geoffrey Rush","film":"Shine","filmYear":1996,"candidates":[{"url":"https://i0.wp.com/plotandtheme.com/wp-content/uploads/2015/09/shine.jpg?fit=1280%2C718&ssl=1","source":"https://plotandtheme.com/2015/09/18/classic-review-friday-scott-hicks-shine-1996/","position":"50% 25%","zoom":1}]},{"id":"1996:Cuba Gooding Jr.","film":"Jerry Maguire","filmYear":1996,"candidates":[{"url":"https://wp.theringer.com/wp-content/uploads/2016/12/TriStar-Pictures-1.jpg","source":"https://www.theringer.com/2016/12/22/uncategorized/channel-33-sports-movie-hall-of-fame-jerry-maguire-782f13afe73c","position":"50% 25%","zoom":1},{"url":"https://cloudfront-us-east-1.images.arcpublishing.com/bostonglobe/7LH23JQRSEI6PESWQPBTLARGJA.jpg","source":"https://www.bostonglobe.com/2026/04/09/arts/jerry-maguire-30th-anniversary-love-story/","position":"50% 25%","zoom":1}]},{"id":"1996:Ralph Fiennes","film":"The English Patient","filmYear":1996,"candidates":[{"url":"https://welovebudapest.com/i/6e/mv5bzmuxyzbkmdutotnhys00mddllthjyzetztcwywq3zdc3zge2xkeyxkfqcgdeqxvymjk3ntuyotc-v1.exact1980w.jpg","source":"https://welovebudapest.com/en/toplist/2020/04/20/10-famous-hungarians-you-didn-t-know-were-hungarian-1/","position":"50% 25%","zoom":1},{"url":"https://media.senscritique.com/media/000011000562/0/le_patient_anglais.jpg","source":"https://www.senscritique.com/film/le_patient_anglais/481648","position":"50% 25%","zoom":1}]},{"id":"1996:Tom Cruise","film":"Mission: Impossible","filmYear":1996,"candidates":[{"url":"https://i0.wp.com/bamfstyle.com/wp-content/uploads/2025/06/MI96Leather-MAIN1.jpg?ssl=1","source":"https://bamfstyle.com/2025/06/09/mi-ethan-hunt-black-leather/","position":"50% 25%","zoom":1}]},{"id":"1996:Ewan McGregor","film":"Trainspotting","filmYear":1996,"candidates":[{"url":"https://media.gq-magazine.co.uk/photos/5d13aba0cb85aa0d4694578e/master/w_1600%2Cc_limit/trainspotting-01-gq-10jun19_shutterstock_b.jpg","source":"https://www.gq-magazine.co.uk/article/trainspotting-soundtrack","position":"50% 25%","zoom":1}]},{"id":"1996:Sean Connery","film":"The Rock","filmYear":1996,"candidates":[{"url":"https://www.denofgeek.com/wp-content/uploads/2020/11/sean-connery-the-rock-buerna-vista-pictures.jpg?fit=1200%2C680","source":"https://www.denofgeek.com/movies/sean-connery-cursed-out-disney-the-rock-michael-bay/","position":"50% 25%","zoom":1}]},{"id":"1996:Richard Gere","film":"Primal Fear","filmYear":1996,"candidates":[{"url":"https://tvgidsassets.nl/v374/upload/p/primal-fear-628814641.jpg","source":"https://www.tvgids.nl/nieuws/film/primal-fear-amerikaanse-thriller-edward-norton-richard-gere-frances-mcdormand-paramount-network-tv","position":"50% 25%","zoom":1}]},{"id":"1996:Will Smith","film":"Independence Day","filmYear":1996,"candidates":[{"url":"https://imgix.bustle.com/inverse/d9/e2/bb/40/991e/4999/be95/1a9a1e09db18/ledejpg.jpeg?crop=faces&dpr=2&fit=crop&h=300&w=400","source":"https://www.inverse.com/article/13903-all-of-will-smith-s-independence-day-one-liners-ranked","position":"50% 25%","zoom":1}]},{"id":"1996:Renee Zellweger","film":"Jerry Maguire","filmYear":1996,"candidates":[{"url":"https://m.media-amazon.com/images/M/MV5BM2RlMDMyZmItNDJkZC00MjdjLThhYTktODI2NGZiZmU4YjQxXkEyXkFqcGc%40._V1_FMjpg_UX1000_.jpg","source":"https://www.imdb.com/name/nm0000250/mediaviewer/rm1416378880/","position":"50% 25%","zoom":1}]},{"id":"1996:Neve Campbell","film":"Scream","filmYear":1996,"candidates":[{"url":"https://nofilmschool.com/media-library/scream-sidney.jpg?coordinates=0%2C0%2C104%2C0&height=1500&id=34065199&width=2000","source":"https://nofilmschool.com/scream-horror-movies","position":"50% 25%","zoom":1},{"url":"https://i.pinimg.com/originals/c6/9d/1d/c69d1dfce56c6b7fc217259efd81d58a.jpg","source":"https://www.pinterest.com/pin/567453621781955073/","position":"50% 25%","zoom":1}]},{"id":"1996:Brenda Blethyn","film":"Secrets & Lies","filmYear":1996,"candidates":[{"url":"https://www.arte.tv/sites/fr/olivierpere/files/Secrets-et-Mensonges4.jpg","source":"https://www.arte.tv/sites/olivierpere/2014/06/15/secrets-et-mensonges-de-mike-leigh/","position":"50% 25%","zoom":1},{"url":"https://m.media-amazon.com/images/M/MV5BZGY3M2Y0NGYtNzZjYS00NDAzLWExZjQtNTdhOGFkNmE5ODUwXkEyXkFqcGc%40._V1_.jpg","source":"https://www.imdb.com/title/tt0117589/mediaviewer/rm221266944","position":"50% 25%","zoom":1}]},{"id":"1996:Willem Dafoe","film":"The English Patient","filmYear":1996,"candidates":[{"url":"https://m.media-amazon.com/images/M/MV5BOWIyMmIwMTYtMjdjZS00YTM4LThiNDEtOWNiZmFlZmI0YzE1XkEyXkFqcGc%40._V1_.jpg","source":"https://www.imdb.com/title/tt0116209/characters/nm0000353/","position":"50% 25%","zoom":1}]},{"id":"1996:William H. Macy","film":"Fargo","filmYear":1996,"candidates":[{"url":"https://www.oscarchamps.com/wp-content/uploads/2017/01/1996-Fargo-01.jpg","source":"https://www.oscarchamps.com/2017/01/22/1996-fargo/","position":"50% 25%","zoom":1},{"url":"https://clip.cafe/img4x3/three-people-in-brainerd.jpg","source":"https://clip.cafe/fargo-1996/three-people-in-brainerd/","position":"50% 25%","zoom":1}]},{"id":"1996:Claire Danes","film":"Romeo + Juliet","filmYear":1996,"candidates":[{"url":"https://a.storyblok.com/f/255799/ddbb8e8cd5/romeo-juliet-02.jpg","source":"https://www.ourgoldenage.com.au/film/romeo--juliet","position":"50% 25%","zoom":1},{"url":"https://m.media-amazon.com/images/M/MV5BMzI2MTNiNzktMzQzOC00NGVmLTk4MGQtODc1NjY5MzhlOGU0XkEyXkFqcGc%40._V1_.jpg","source":"https://www.imdb.com/news/ni64973028/","position":"50% 25%","zoom":1}]},{"id":"1996:Jon Voight","film":"Mission: Impossible","filmYear":1996,"candidates":[{"url":"https://ia.media-imdb.com/images/M/MV5BMTY0Njc4NzE0MF5BMl5BanBnXkFtZTcwMDk5MDU4Ng%40%40._V1_SY1000_CR0%2C0%2C1488%2C1000_AL_.jpg","source":"https://flicknerd.com/2018/03/30/mission-impossible-1996-this-movie-review-will-self-destruct-in-five-seconds/","position":"50% 25%","zoom":1},{"url":"https://i.insider.com/55b782e1dd0895a0488b46a7?auto=webp&format=jpeg&width=800","source":"https://www.businessinsider.com/mission-impossible-then-and-now-2015-7","position":"50% 25%","zoom":1}]},{"id":"1996:Robert Carlyle","film":"Trainspotting","filmYear":1996,"candidates":[{"url":"https://static.independent.co.uk/s3fs-public/thumbnails/image/2016/02/26/10/Trainspotting-Begbie-Robert-Carlyle.jpg","source":"https://www.independent.co.uk/arts-entertainment/books/news/irvine-welsh-and-robert-carlyle-to-exclusively-discuss-trainspotting-at-edinburgh-book-festival-a6897216.html","position":"50% 25%","zoom":1}]},{"id":"1996:Jean Reno","film":"Mission: Impossible","filmYear":1996,"candidates":[{"url":"https://www.slashfilm.com/img/gallery/every-major-mission-impossible-villain-ranked/franz-krieger-mission-impossible-1748017479.jpg","source":"https://www.slashfilm.com/1867635/mission-impossible-villains-ranked/","position":"50% 25%","zoom":1},{"url":"https://media.filmz.ru/photos/big/filmz.ru_b_92945.jpg","source":"https://filmz.ru/photos/films/1010/","position":"50% 25%","zoom":1}]},{"id":"1996:Kristin Scott Thomas","film":"The English Patient","filmYear":1996,"candidates":[{"url":"https://media.filmz.ru/photos/full/filmz.ru_f_144245.jpg","source":"https://filmz.ru/photos/films/3993/","position":"50% 25%","zoom":1},{"url":"https://static.cinemagia.ro/img/db/movie/00/24/07/the-english-patient-269663l.jpg","source":"https://www.cinemagia.ro/filme/the-english-patient-pacientul-englez-2407/imagini/2542371/","position":"50% 25%","zoom":1}]},{"id":"1996:Steve Buscemi","film":"Fargo","filmYear":1996,"candidates":[{"url":"https://image.tmdb.org/t/p/original/oYHyuckBf4aDA12WVsT1h8kzjIS.jpg","source":"https://www.themoviedb.org/movie/275-fargo/images/backdrops","position":"50% 25%","zoom":1},{"url":"https://i.pinimg.com/originals/e1/7b/e4/e17be4fa5bbdecd84f0e7cc24c756c6c.jpg","source":"https://www.pinterest.com/pin/carl-showalter-fargo--173388654374825016/","position":"50% 25%","zoom":1}]},{"id":"1996:Emmanuelle Béart","film":"Mission: Impossible","filmYear":1996,"candidates":[{"url":"https://m.media-amazon.com/images/M/MV5BZDFiODYxODgtODBhMy00MjVjLWFmZTUtZjJkZTA3ZTdiODRkXkEyXkFqcGc%40._V1_FMjpg_UX1000_.jpg","source":"https://www.imdb.com/title/tt0117060/mediaviewer/rm373660930/","position":"50% 25%","zoom":1}]},{"id":"1996:John Leguizamo","film":"Romeo + Juliet","filmYear":1996,"candidates":[{"url":"https://cdn.mos.cms.futurecdn.net/dfaaURAJJgeYqfeUPnLGDo-1200-80.jpg","source":"https://www.cinemablend.com/movies/romeo-juliet-cast-what-the-actors-from-baz-luhrmanns-1996-movie-are-doing-now","position":"50% 25%","zoom":1}]},{"id":"1996:Jonny Lee Miller","film":"Trainspotting","filmYear":1996,"candidates":[{"url":"https://cdn10.bigcommerce.com/s-x8dfmo/products/4812/images/27869/Jonny-Lee-Miller-in-Trainspotting-Premium-Photograph-and-Poster-1015450__79485.1432422457.1280.1280.jpg?c=2","source":"https://iconicgreats.co.uk/jonny-lee-miller-in-trainspotting-premium-photograph-and-poster-1015450/","position":"50% 25%","zoom":1}]},{"id":"1996:Peter Stormare","film":"Fargo","filmYear":1996,"candidates":[{"url":"https://i.pinimg.com/736x/21/63/aa/2163aa7d0bcb0ca9ca29ecdbe5309b01.jpg","source":"https://www.pinterest.com/pin/peter-stormare-as-gaear-grimsrud-in-fargo-1996--763712049342183252/","position":"50% 25%","zoom":1}]},{"id":"1996:Ewen Bremner","film":"Trainspotting","filmYear":1996,"candidates":[{"url":"https://media.baselineresearch.com/images/274367/274367_full.jpg","source":"https://www.tvinsider.com/people/ewen-bremner/","position":"50% 25%","zoom":1}]},{"id":"1996:Jim Carrey","film":"The Cable Guy","filmYear":1996,"candidates":[{"url":"https://i.pinimg.com/736x/c2/d0/80/c2d080e5f013c2e5e87f1ce3e470273a.jpg","source":"https://www.pinterest.com/pin/the-cable-guy-movie-still-1996-jim-carrey-as-ernie-chip-douglas-in-2025--3659243441014285/","position":"50% 25%","zoom":1}]},{"id":"1996:Brad Pitt","film":"Sleepers","filmYear":1996,"candidates":[{"url":"https://br.web.img2.acsta.net/img/bb/13/bb1319ac830dca1855ca4224977d01f7.jpg","source":"https://www.adorocinema.com/noticias/filmes/noticia-1000155721/","position":"50% 25%","zoom":1}]}]''')
+          p=pathlib.Path('all-card-photos.json')
+          j=json.loads(p.read_text())
+          def cache(a):
+              for c in a['candidates']:
+                  try:
+                      url=c['url']
+                      if url.startswith('./'):
+                          dest=pathlib.Path(url)
+                          with Image.open(dest) as im: im.load(); size=im.size
+                      else:
+                          req=urllib.request.Request(url,headers={'User-Agent':'Mozilla/5.0','Accept':'image/*,*/*;q=0.8'})
+                          with urllib.request.urlopen(req,timeout=15) as response: data=response.read(12000000)
+                          im=Image.open(io.BytesIO(data)); im.load()
+                          if min(im.size)<200: raise ValueError('image too small')
+                          im.thumbnail((960,960))
+                          size=im.size
+                          dest=pathlib.Path('assets/photos/'+hashlib.sha256(url.encode()).hexdigest()[:24]+'.jpg')
+                          dest.parent.mkdir(parents=True,exist_ok=True)
+                          im.convert('RGB').save(dest,quality=90)
+                      if min(size)<200: raise ValueError('image too small')
+                      return a['id'],dict(c,url='./'+str(dest),originalUrl=c.get('originalUrl',url),film=a['film'],filmYear=a['filmYear'],kind='role',artist=c.get('artist',''),license=c.get('license','외부 작품 사진 · 재사용 권리 미확인'),verification='local_jpeg_decoded',reviewRevision='1996-1'),str(size)
+                  except Exception as e: print('SOURCE FAIL',a['id'],url,str(e),flush=True)
+              return a['id'],None,'FAILED'
+          with concurrent.futures.ThreadPoolExecutor(max_workers=10) as pool: results=list(pool.map(cache,candidates))
+          for id,result,size in results:
+              if result: j['roles'][id]=result
+              print(id,size,flush=True)
+          p.write_text(json.dumps(j,ensure_ascii=False,indent=2)+'\n')
+          html=pathlib.Path('index.html')
+          import re
+          html.write_text(re.sub(r'all-card-photos\.json\?v=[^\x27\x22]+','all-card-photos.json?v=1996-1',html.read_text()))
+          missing=[a['id'] for a in candidates if not j['roles'].get(a['id'],{}).get('url','').startswith('./assets/photos/')]
+          print('MISSING',missing,flush=True)
+          print('SUCCESS',sum(bool(x[1]) for x in results),'OF',len(candidates))
+          PY
+      - name: Commit validated local images
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/photos all-card-photos.json index.html
+          git diff --cached --quiet || git commit -m "Cache 1996 class role stills with unique asset paths"
+          git pull --rebase origin main
+          git push origin HEAD:main
+
+      - run: pip install playwright
+      - run: python -m playwright install --with-deps webkit
+      - name: Verify 30 cards locally in mobile WebKit
+        run: |
+          python -m http.server 8000 >/tmp/http96.log 2>&1 &
+          python - <<'PY'
+          from playwright.sync_api import sync_playwright
+          with sync_playwright() as p:
+              browser=p.webkit.launch()
+              page=browser.new_page(**p.devices['iPhone 13'])
+              page.route('**/*',lambda r:r.continue_() if r.request.url.startswith('http://127.0.0.1:8000/') else r.abort())
+              page.goto('http://127.0.0.1:8000/?preview=1996&v=1996-1')
+              page.wait_for_function('allCardPhotos.coverage!==null')
+              assert page.locator('#app .photoCard').count()==30
+              try:
+                  page.wait_for_function("""()=>[...document.querySelectorAll('#app .photoCard img')].length===30&&[...document.querySelectorAll('#app .photoCard img')].every(i=>i.naturalWidth>0&&!i.hidden&&i.currentSrc.includes('/assets/photos/'))""",timeout=30000)
+              finally:
+                  print('1996 AUDIT',page.locator('#app .photoCard img').evaluate_all("(imgs)=>imgs.map(i=>({id:i.closest('[data-photo-id]').dataset.photoId,loaded:!!i.naturalWidth&&!i.hidden,url:i.currentSrc}))"),flush=True)
+                  page.screenshot(path='/tmp/1996-webkit.png',full_page=True)
+              browser.close()
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: review-1996-webkit
+          path: /tmp/1996-webkit.png
