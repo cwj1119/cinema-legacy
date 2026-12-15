@@ -1649,18 +1649,17 @@
       "zoom": 1
     },
     "1993:Robin Williams": {
-      "url": "https://www.gamereactor.pt/media/86/robinwilliamsu2019mrs_4618623b.jpg",
-      "originalUrl": "https://www.gamereactor.pt/media/86/robinwilliamsu2019mrs_4618623b.jpg",
-      "source": "https://www.gamereactor.pt/a-co-estrela-de-robin-williams-sra-doubtfire-quer-ressuscitar-o-ator-de-comedia-como-a-voz-da-ia-1416223/",
+      "url": "./assets/photos/ef036a418982b5f624a6eb20.jpg",
+      "source": "https://www.independent.co.uk/arts-entertainment/films/features/mrs-doubtfire-robin-williams-25th-anniversary-sally-field-home-alone-a8648401.html",
+      "position": "50% 25%",
+      "originalUrl": "https://static.independent.co.uk/s3fs-public/thumbnails/image/2018/11/23/12/mrs-doubtfire-3.jpg?crop=1200%3A800&height=800&width=1200",
       "film": "Mrs. Doubtfire",
       "filmYear": 1993,
       "kind": "role",
       "artist": "",
-      "license": "외부 작품 사진 링크 · 재사용 권리 미확인",
-      "verification": "source_matched",
-      "reviewRevision": "new-card-stills-v1",
-      "position": "50% 25%",
-      "zoom": 1
+      "license": "외부 작품 사진 · 재사용 권리 미확인",
+      "verification": "local_jpeg_decoded",
+      "reviewRevision": "1993-1"
     },
     "1993:Tom Cruise": {
       "url": "./assets/photos/d338029a68e0a3d8e194bf3e.jpg",
@@ -1677,18 +1676,17 @@
       "zoom": 1
     },
     "1993:Anthony Hopkins": {
-      "url": "https://www.musicboxtheatre.com/sites/default/files/styles/page_images/public/reday-stl-18-h.jpg?itok=NcpbFNvo",
-      "originalUrl": "https://www.musicboxtheatre.com/sites/default/files/styles/page_images/public/reday-stl-18-h.jpg?itok=NcpbFNvo",
-      "source": "https://www.musicboxtheatre.com/films-and-events/the-remains-of-the-day",
+      "url": "./assets/photos/f05f0672c63c927bae089563.jpg",
+      "source": "https://www.independent.co.uk/arts-entertainment/films/features/movies-you-might-have-missed-kazuo-ishiguro-james-ivory-the-remains-of-the-day-anthony-hopkins-a8221511.html",
+      "position": "37% 25%",
+      "originalUrl": "https://static.independent.co.uk/s3fs-public/thumbnails/image/2018/02/21/15/remains-1.jpg",
       "film": "The Remains of the Day",
       "filmYear": 1993,
       "kind": "role",
       "artist": "",
-      "license": "외부 작품 사진 링크 · 재사용 권리 미확인",
-      "verification": "source_matched",
-      "reviewRevision": "new-card-stills-v1",
-      "position": "50% 40%",
-      "zoom": 1.4
+      "license": "외부 작품 사진 · 재사용 권리 미확인",
+      "verification": "local_jpeg_decoded",
+      "reviewRevision": "1993-1"
     },
     "1994:Winona Ryder": {
       "url": "https://assets.vogue.com/photos/58912d2823f9887c0e0df615/16%3A9/w_1280%2Cc_limit/little-women.jpg",
@@ -3872,6 +3870,19 @@
       "position": "50% 25%",
       "originalUrl": "https://imgix.bustle.com/rehost/2016/9/13/f7791131-59f6-4e0e-afde-6f9fb4f6c123.jpg?crop=faces&fit=crop&fm=jpg&h=900&w=1200",
       "film": "Jurassic Park",
+      "filmYear": 1993,
+      "kind": "role",
+      "artist": "",
+      "license": "외부 작품 사진 · 재사용 권리 미확인",
+      "verification": "local_jpeg_decoded",
+      "reviewRevision": "1993-1"
+    },
+    "1993:Liam Neeson": {
+      "url": "./assets/photos/0f69a0a6dc5bd7ef170f29f7.jpg",
+      "source": "https://www.film101.club/p/schindlers-list",
+      "position": "70% 25%",
+      "originalUrl": "https://substackcdn.com/image/fetch/%24s_%21zsQY%21%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2Fb6785206-87cd-4e1c-b6d6-0f39b7511ee7_1000x540.jpeg",
+      "film": "Schindler's List",
       "filmYear": 1993,
       "kind": "role",
       "artist": "",
