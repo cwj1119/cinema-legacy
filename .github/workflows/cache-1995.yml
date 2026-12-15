@@ -11,12 +11,12 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: python -m pip install pillow
-      - name: Download remaining Bruce Willis still
+      - name: Download Salma Hayek upper-body still
         run: |
           python - <<'PY'
           import json, urllib.request, io, pathlib, hashlib, concurrent.futures
           from PIL import Image
-          candidates=json.loads(r'''[{"id":"1995:Bruce Willis","film":"Twelve Monkeys","filmYear":1995,"candidates":[{"url":"https://www.looper.com/img/gallery/the-forgotten-bruce-willis-sci-fi-thriller-you-can-watch-on-hbo-max/intro-1611258823.jpg","source":"https://www.looper.com/317256/the-forgotten-bruce-willis-sci-fi-thriller-you-can-watch-on-hbo-max/","position":"60% 25%"},{"url":"https://cdn.mos.cms.futurecdn.net/4MmNcsV8kq8awN4yzh7NM7.jpg","source":"https://www.cinemablend.com/movies/amazing-bruce-willis-quotes-from-movies-tv-shows","position":"50% 25%"},{"url":"https://miro.medium.com/v2/resize%3Afit%3A1200/1%2AFIydgwFd2IIc7PGPBgLFUA.jpeg","source":"https://medium.com/@zach.vecker/12-monkeys-1995-movie-review-acae877d17ec","position":"65% 20%"}]}]''')
+          candidates=json.loads(r'''[{"id":"1995:Salma Hayek","film":"Desperado","filmYear":1995,"candidates":[{"url":"https://i.pinimg.com/564x/dd/be/a0/ddbea042729f4ba8588129dfbd74efbb.jpg","source":"https://www.pinterest.com/pin/aesthetic-style--312226186681939432/","position":"50% 20%","zoom":1},{"url":"https://hips.hearstapps.com/hmg-prod/images/mbddesp-ec001-1665598697.jpg?resize=980%3A%2A","source":"https://www.harpersbazaar.com/culture/art-books-music/a41295722/like-water-for-chocolate-mexican-girl-trend-essay/","position":"50% 20%","zoom":1}]}]''')
           p=pathlib.Path('all-card-photos.json')
           j=json.loads(p.read_text())
           def cache(a):
@@ -37,13 +37,14 @@ jobs:
                           dest.parent.mkdir(parents=True,exist_ok=True)
                           im.convert('RGB').save(dest,quality=90)
                       if min(size)<200: raise ValueError('image too small')
-                      return a['id'],dict(c,url='./'+str(dest),originalUrl=c.get('originalUrl',url),film=a['film'],filmYear=a['filmYear'],kind='role',artist=c.get('artist',''),license=c.get('license','외부 작품 사진 · 재사용 권리 미확인'),verification='local_jpeg_decoded',reviewRevision='1995-1'),str(size)
+                      return a['id'],dict(c,url='./'+str(dest),originalUrl=c.get('originalUrl',url),film=a['film'],filmYear=a['filmYear'],kind='role',artist=c.get('artist',''),license=c.get('license','외부 작품 사진 · 재사용 권리 미확인'),verification='local_jpeg_decoded',reviewRevision='1995-2'),str(size)
                   except Exception as e: print('SOURCE FAIL',a['id'],url,str(e),flush=True)
               return a['id'],None,'FAILED'
           with concurrent.futures.ThreadPoolExecutor(max_workers=10) as pool: results=list(pool.map(cache,candidates))
           for id,result,size in results:
               if result: j['roles'][id]=result
               print(id,size,flush=True)
+          assert all(x[1] for x in results), 'Could not download replacement image'
           p.write_text(json.dumps(j,ensure_ascii=False,indent=2)+'\n')
           print('SUCCESS',sum(bool(x[1]) for x in results),'OF',len(candidates))
           PY
@@ -52,5 +53,5 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add assets/photos all-card-photos.json
-          git diff --cached --quiet || git commit -m "Cache verified local JPEGs for 1995 class"
+          git diff --cached --quiet || git commit -m "Replace 1995 Salma Hayek with upper-body film still"
           git push origin HEAD:main
