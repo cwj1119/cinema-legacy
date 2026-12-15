@@ -1010,16 +1010,26 @@
       "originalUrl": "https://books.openbookpublishers.com/10.11647/obp.0283/image/fig-15.jpg"
     },
     "1990:Kathy Bates": {
-      "url": "./assets/photos/59441f131ff01e80933f987d.jpg",
-      "source": "https://wexarts.org/film-video/misery",
+      "url": "https://static.wixstatic.com/media/cc392c_1d1a067b524b4e37af422d3a9d19aa15~mv2.jpg/v1/fill/w_1000%2Ch_578%2Cal_c%2Cq_85%2Cusm_0.66_1.00_0.01/cc392c_1d1a067b524b4e37af422d3a9d19aa15~mv2.jpg",
+      "source": "https://www.thefrightclubni.com/post/king-s-corner-misery-1990",
       "film": "Misery",
       "filmYear": 1990,
       "kind": "role",
-      "artist": "Warner Bros. Entertainment / Wexner Center for the Arts",
+      "artist": "",
       "license": "외부 작품 사진 · 재사용 권리 미확인",
-      "verification": "source_caption",
-      "evidence": "Film still of Kathy Bates as Annie Wilkes with a hammer in hand",
-      "originalUrl": "https://wexarts.org/sites/default/files/2018-07/fv_misery_2_1100x600.jpg"
+      "verification": "source_still",
+      "evidence": "Annie Wilkes with wide eyes and intense expression, plaid shirt",
+      "originalUrl": "https://static.wixstatic.com/media/cc392c_1d1a067b524b4e37af422d3a9d19aa15~mv2.jpg/v1/fill/w_1000%2Ch_578%2Cal_c%2Cq_85%2Cusm_0.66_1.00_0.01/cc392c_1d1a067b524b4e37af422d3a9d19aa15~mv2.jpg",
+      "reviewRevision": "1990-5",
+      "position": "50% 25%",
+      "zoom": 1,
+      "origin": "50% 25%",
+      "fallback": {
+        "url": "./assets/photos/59441f131ff01e80933f987d.jpg",
+        "source": "https://wexarts.org/film-video/misery",
+        "artist": "Warner Bros. Entertainment / Wexner Center for the Arts",
+        "position": "50% 25%"
+      }
     },
     "1991:Kathy Bates": {
       "url": "./assets/photos/59441f131ff01e80933f987d.jpg",
@@ -1060,16 +1070,26 @@
       "position": "50% 45%"
     },
     "1990:Julia Roberts": {
-      "url": "./assets/photos/174663feceab97b6579ca52e.jpg",
-      "source": "https://www.foxnews.com/entertainment/pretty-woman-turns-30-look-back",
+      "url": "https://imagenes.elpais.com/resizer/v2/2L3WQWTT2RBYLDOUA3E5ZQGIVQ.jpeg?auth=4f32da8ecbcc67149da227c6909a09bc65b316bccf5b5ae11bf2f3f4fac804f3&focal=1710%2C150&height=1470&width=1960",
+      "source": "https://elpais.com/cultura/2023-03-23/la-risa-de-las-mujeres-menades-giocondas-y-mujeres-divertidas.html",
       "film": "Pretty Woman",
       "filmYear": 1990,
       "kind": "role",
       "artist": "",
       "license": "외부 작품 사진 · 재사용 권리 미확인",
-      "verification": "source_caption",
-      "evidence": "Julia Roberts — Vivian Ward — Pretty Woman",
-      "originalUrl": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2020/03/1280/720/Pretty-Woman-3.jpg?tl=1&ve=1"
+      "verification": "source_still",
+      "evidence": "Vivian laughing in iconic red opera gown during jewelry box scene",
+      "originalUrl": "https://imagenes.elpais.com/resizer/v2/2L3WQWTT2RBYLDOUA3E5ZQGIVQ.jpeg?auth=4f32da8ecbcc67149da227c6909a09bc65b316bccf5b5ae11bf2f3f4fac804f3&focal=1710%2C150&height=1470&width=1960",
+      "reviewRevision": "1990-5",
+      "position": "59% 15%",
+      "zoom": 1,
+      "origin": "50% 25%",
+      "fallback": {
+        "url": "./assets/photos/174663feceab97b6579ca52e.jpg",
+        "source": "https://www.foxnews.com/entertainment/pretty-woman-turns-30-look-back",
+        "artist": "",
+        "position": "50% 25%"
+      }
     },
     "1990:Robin Williams": {
       "url": "./assets/photos/e69916fc42161edbe17bb5be.jpg",
