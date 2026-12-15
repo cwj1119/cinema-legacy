@@ -1,0 +1,47 @@
+name: Cache reviewed 1990 film stills
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/cache-1990-review.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  cache:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install pillow requests
+      - name: Download verified source stills
+        run: |
+          python - <<'PY'
+          import json, io, pathlib, requests
+          from PIL import Image, ImageOps
+          roles=json.load(open('all-card-photos.json'))['roles']
+          for name in ['Johnny Depp','Maggie Cheung','Leslie Cheung','Joe Pesci']:
+              p=roles['1990:'+name]
+              if p.get('reviewRevision')!='1990-2': continue
+              path=pathlib.Path(p['url'])
+              try:
+                  r=requests.get(p['originalUrl'],headers={'User-Agent':'Mozilla/5.0','Accept':'image/*'},timeout=30)
+                  r.raise_for_status()
+                  im=ImageOps.exif_transpose(Image.open(io.BytesIO(r.content))).convert('RGB')
+                  if min(im.size)<160: raise ValueError('image too small')
+                  im.thumbnail((1200,1200),Image.Resampling.LANCZOS)
+                  path.parent.mkdir(parents=True,exist_ok=True)
+                  im.save(path,'JPEG',quality=90,optimize=True)
+                  print(name, im.size)
+              except Exception as e: print('FAILED',name,e)
+          PY
+      - name: Commit available images
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add assets/photos/
+          if ! git diff --cached --quiet; then
+            git commit -m 'Cache four reviewed 1990 film stills'
+            git push
+          fi
