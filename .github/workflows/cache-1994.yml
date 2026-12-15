@@ -11,12 +11,12 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: python -m pip install pillow
-      - name: Download remaining three film stills
+      - name: Download two replacement stills
         run: |
           python - <<'PY'
           import json, urllib.request, io, pathlib, hashlib, concurrent.futures
           from PIL import Image
-          candidates=json.loads(r'''[{"id":"1994:Ralph Fiennes","film":"Quiz Show","filmYear":1994,"candidates":[{"url":"https://lumiere-a.akamaihd.net/v1/images/wdsjp_quizshow_web_scene1_rgb_marquee_1024_768_280e41d8.jpeg?region=0%2C0%2C1024%2C768&width=960","source":"https://www.waltdisneystudios.jp/studio/others/0163","position":"65% 20%"},{"url":"https://thefilmexperience.net/storage/1990s/quizshow-ralphthinks.jpg?__SQUARESPACE_CACHEVERSION=1568631004320","source":"https://thefilmexperience.net/blog/2019/9/16/25th-anniversary-quiz-show-1994.html","position":"50% 25%"}]},{"id":"1994:John Travolta","film":"Pulp Fiction","filmYear":1994,"candidates":[{"url":"https://wegotthiscovered.com/wp-content/uploads/2023/10/Untitled-design-95.png?w=1200","source":"https://wegotthiscovered.com/movies/how-old-was-john-travolta-in-pulp-fiction/","position":"50% 25%"},{"url":"https://www.looper.com/img/gallery/quentin-tarantino-had-to-cut-one-gross-pulp-fiction-scene-nc-17-rating/intro-1709660251.jpg","source":"https://www.looper.com/1532695/quentin-tarantino-cut-pulp-fiction-scene-nc-17-rating/","position":"50% 25%"},{"url":"https://www.tarantinoitalia.altervista.org/Sito%20Immagini/PULP%20FICTION/Multimedia/Photo%20Gallery/HD/PF%20gallery%2004.jpg","source":"https://www.tarantinoitalia.altervista.org/Pulp%20Fiction%20Foto%20Gallery.htm","position":"50% 25%"}]},{"id":"1994:Dennis Hopper","film":"Speed","filmYear":1994,"candidates":[{"url":"https://m.media-amazon.com/images/M/MV5BNTNmMjdlOGQtMTg2Ny00YjJmLWE3ZTctNWE0NmM1MTA0YTYxXkEyXkFqcGc%40._V1_.jpg","source":"https://www.imdb.com/de/title/tt0111257/characters/nm0000454/","position":"50% 25%"},{"url":"https://www.looper.com/img/gallery/why-deacon-from-waterworld-looks-so-familiar/dennis-hopper-pop-quizzed-keanu-reeves-in-speed-1618281640.jpg","source":"https://www.looper.com/381947/why-deacon-from-waterworld-looks-so-familiar/","position":"50% 25%"},{"url":"https://www.framerated.co.uk/frwpcontent/uploads/2019/06/speed06.jpg","source":"https://www.framerated.co.uk/speed-1994/","position":"50% 25%"}]}]''')
+          candidates=json.loads(r'''[{"id":"1994:Tony Leung","film":"Chungking Express","filmYear":1994,"candidates":[{"url":"https://acmi-website-media-prod.s3.amazonaws.com/media/images/Chungking_Express_1080x1080.width-552.jpg","source":"https://www.acmi.net.au/whats-on/focus-on-tony-leung-chiu-wai/chungking-express/","position":"50% 25%"}]},{"id":"1994:Tom Cruise","film":"Interview with the Vampire","filmYear":1994,"candidates":[{"url":"https://m.media-amazon.com/images/M/MV5BMTY0MTI4NzQ4OF5BMl5BanBnXkFtZTcwNzkwNDU4Mw%40%40._V1_.jpg","source":"https://www.imdb.com/media/rm3711028224/tt0110148","position":"50% 25%"}]}]''')
           p=pathlib.Path('all-card-photos.json')
           j=json.loads(p.read_text())
           def cache(a):
@@ -33,11 +33,11 @@ jobs:
                           if min(im.size)<200: raise ValueError('image too small')
                           im.thumbnail((960,960))
                           size=im.size
-                          dest=pathlib.Path('assets/photos/'+hashlib.sha256(a['id'].encode()).hexdigest()[:24]+'.jpg')
+                          dest=pathlib.Path('assets/photos/'+hashlib.sha256((a['id']+'-revision2').encode()).hexdigest()[:24]+'.jpg')
                           dest.parent.mkdir(parents=True,exist_ok=True)
                           im.convert('RGB').save(dest,quality=90)
                       if min(size)<200: raise ValueError('image too small')
-                      return a['id'],dict(c,url='./'+str(dest),originalUrl=c.get('originalUrl',url),film=a['film'],filmYear=a['filmYear'],kind='role',artist='',license='외부 작품 사진 · 재사용 권리 미확인',verification='local_jpeg_decoded',reviewRevision='1994-1'),str(size)
+                      return a['id'],dict(c,url='./'+str(dest),originalUrl=c.get('originalUrl',url),film=a['film'],filmYear=a['filmYear'],kind='role',artist='',license='외부 작품 사진 · 재사용 권리 미확인',verification='local_jpeg_decoded',reviewRevision='1994-2'),str(size)
                   except Exception as e: print('SOURCE FAIL',a['id'],url,str(e),flush=True)
               return a['id'],None,'FAILED'
           with concurrent.futures.ThreadPoolExecutor(max_workers=10) as pool: results=list(pool.map(cache,candidates))
@@ -52,5 +52,5 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add assets/photos all-card-photos.json
-          git diff --cached --quiet || git commit -m "Cache verified local JPEGs for 1994 class"
+          git diff --cached --quiet || git commit -m "Replace only Tony Leung and Tom Cruise 1994 images"
           git push origin HEAD:main
