@@ -587,176 +587,198 @@
       "film": "Oblivion",
       "role": "Jack Harper",
       "tier": "A",
-      "photoStatus": "pending",
-      "source": null
+      "photoStatus": "linked",
+      "source": "https://www.yahoo.com/entertainment/articles/prime-video-just-added-underrated-124431878.html",
+      "url": "https://s.yimg.com/ny/api/res/1.2/ArEQuqmYfvnTMKd_VfRydw--/YXBwaWQ9aGlnaGxhbmRlcjt3PTI0MDA7aD0xMzUwO2NmPXdlYnA-/https%3A/media.zenfs.com/en/toms_guide_826/52abcf2a47b33de8a905b47854d0ef34"
     },
     {
       "id": "2013:Kate Winslet",
       "film": "Labor Day",
       "role": "Adele Wheeler",
       "tier": "B",
-      "photoStatus": "pending",
-      "source": null
+      "photoStatus": "linked",
+      "source": "https://www.hollywood.com/movies/is-kate-winslet-overrated-56775433-60226768",
+      "url": "https://media.hollywood.com/images/638x425/2128013.JPG"
     },
     {
       "id": "2013:Daniel Brühl",
       "film": "Rush",
       "role": "Niki Lauda",
       "tier": "B",
-      "photoStatus": "pending",
-      "source": null
+      "photoStatus": "linked",
+      "source": "https://www.infobae.com/america/deportes/2019/05/20/niki-lauda-de-pelicula-su-relacion-con-el-actor-que-lo-interpreto-en-rush/",
+      "url": "https://s3.amazonaws.com/arc-wordpress-client-uploads/infobae-wp/wp-content/uploads/2019/05/20225238/rush-niki-lauda-1.jpg"
     },
     {
       "id": "2013:Benedict Cumberbatch",
       "film": "Star Trek Into Darkness",
       "role": "Khan",
       "tier": "B",
-      "photoStatus": "pending",
-      "source": null
+      "photoStatus": "linked",
+      "source": "https://www.therpf.com/forums/threads/star-trek-into-darkness-khan-starting-on-spacejump.186558/",
+      "url": "https://i.imgur.com/tMieVTdl.png"
     },
     {
       "id": "2014:Tilda Swinton",
       "film": "The Grand Budapest Hotel",
       "role": "Madame D.",
       "tier": "C",
-      "photoStatus": "pending",
-      "source": null
+      "photoStatus": "linked",
+      "source": "https://www.vogue.es/articulos/tilda-swinton-filmografia-peliculas-cine",
+      "url": "https://media.vogue.es/photos/66aa93cec7eb84073a0f7918/3%3A2/w_4500%2Ch_3000%2Cc_limit/MCDGRBU_FS020.jpg"
     },
     {
       "id": "2014:Tom Cruise",
       "film": "Edge of Tomorrow",
       "role": "William Cage",
       "tier": "A",
-      "photoStatus": "pending",
-      "source": null
+      "photoStatus": "linked",
+      "source": "https://www.yahoo.com/entertainment/most-popular-sci-fi-movie-140017312.html",
+      "url": "https://s.yimg.com/ny/api/res/1.2/WYzs.824qi4e6G9.euq.8w--/YXBwaWQ9aGlnaGxhbmRlcjt3PTEyMDA7aD02Njk7Y2Y9d2VicA--/https%3A/media.zenfs.com/en/digital_trends_973/308fbaf8403d2ae2d03273f8e9e39d04"
     },
     {
       "id": "2014:Emily Blunt",
       "film": "Edge of Tomorrow",
       "role": "Rita Vrataski",
       "tier": "B",
-      "photoStatus": "pending",
-      "source": null
+      "photoStatus": "linked",
+      "source": "https://theweek.com/articles/446189/girls-film-hollywood-keeps-stranding-women-edge-tomorrow",
+      "url": "https://cdn.mos.cms.futurecdn.net/GufS8FvUjefzVMBEMgNUcZ.jpg"
     },
     {
       "id": "2014:David Oyelowo",
       "film": "Selma",
       "role": "Martin Luther King Jr.",
       "tier": "B",
-      "photoStatus": "pending",
-      "source": null
+      "photoStatus": "linked",
+      "source": "https://www.harpersbazaar.com/culture/film-tv/g64037998/best-movies-on-peacock/",
+      "url": "https://hips.hearstapps.com/hmg-prod/images/selma-everett-1651175094-67c74dfa4fc7b.jpg?crop=1xw%3A1xh%3Bcenter%2Ctop"
     },
     {
       "id": "2015:Jennifer Lawrence",
       "film": "Joy",
       "role": "Joy Mangano",
       "tier": "A",
-      "photoStatus": "pending",
-      "source": null
+      "photoStatus": "linked",
+      "source": "https://revistamonet.globo.com/Filmes/noticia/2015/12/assista-ao-trailer-joy-que-pode-colocar-jennifer-lawrence-no-oscar.html",
+      "url": "https://s2.glbimg.com/bhkf3dVSRszYVd-px_RK29VL858%3D/smart/e.glbimg.com/og/ed/f/original/2015/12/01/jennifer_lawrence_em_joy.jpg"
     },
     {
       "id": "2015:Sylvester Stallone",
       "film": "Creed",
       "role": "Rocky Balboa",
       "tier": "A",
-      "photoStatus": "pending",
-      "source": null
+      "photoStatus": "linked",
+      "source": "https://www.vogue.com/article/why-sylvester-stallone-should-win-an-oscar",
+      "url": "https://assets.vogue.com/photos/58918fa04fe152611302317c/16%3A9/w_1280%2Cc_limit/01-rocky-creed.jpg"
     },
     {
       "id": "2015:Michael B Jordan",
       "film": "Creed",
       "role": "Adonis Creed",
       "tier": "B",
-      "photoStatus": "pending",
-      "source": null
+      "photoStatus": "linked",
+      "source": "https://port.hu/adatlap/film/tv/creed-apollo-fia-creed/movie-166783",
+      "url": "https://media.port.hu/images/000/831/572.jpg"
     },
     {
       "id": "2016:Samuel L Jackson",
       "film": "The Legend of Tarzan",
       "role": "George Washington Williams",
       "tier": "C",
-      "photoStatus": "pending",
-      "source": null
+      "photoStatus": "linked",
+      "source": "https://www.cinemagia.ro/filme/the-legend-of-tarzan-487950/imagini/2188409/",
+      "url": "https://static.cinemagia.ro/img/db/movie/48/79/50/the-legend-of-tarzan-523769l.jpg"
     },
     {
       "id": "2016:Kirsten Dunst",
       "film": "Hidden Figures",
       "role": "Vivian Mitchell",
       "tier": "C",
-      "photoStatus": "pending",
-      "source": null
+      "photoStatus": "linked",
+      "source": "https://www.imdb.com/title/tt4846340/mediaviewer/rm916400384/",
+      "url": "https://m.media-amazon.com/images/M/MV5BNjg2ZDQwNWYtMTZjYS00ZGQ0LTljZTItNjIxYzc5NDE1ZmRkXkEyXkFqcGc%40._V1_.jpg"
     },
     {
       "id": "2016:Hailee Steinfeld",
       "film": "The Edge of Seventeen",
       "role": "Nadine Franklin",
       "tier": "B",
-      "photoStatus": "pending",
-      "source": null
+      "photoStatus": "linked",
+      "source": "https://www.rottentomatoes.com/m/the_edge_of_seventeen",
+      "url": "https://statcdn.fandango.com/MPX/image/NBCU_Fandango/561/719/theedgeofseventeen_trailer1.jpg"
     },
     {
       "id": "2016:Ruth Negga",
       "film": "Loving",
       "role": "Mildred Loving",
       "tier": "B",
-      "photoStatus": "pending",
-      "source": null
+      "photoStatus": "linked",
+      "source": "https://cine21.com/news/view/?mag_id=86519",
+      "url": "https://image.cine21.com/resize/cine21/still/2017/0224/14_37_18__58afc68eadbc0%5BH800-%5D.jpg"
     },
     {
       "id": "2017:James McAvoy",
       "film": "Atomic Blonde",
       "role": "David Percival",
       "tier": "B",
-      "photoStatus": "pending",
-      "source": null
+      "photoStatus": "linked",
+      "source": "https://www.allocine.fr/film/fichefilm-237763/photos/detail/?cmediafile=21429531",
+      "url": "https://fr.web.img3.acsta.net/r_1280_720/pictures/17/07/31/12/03/445073.jpg"
     },
     {
       "id": "2017:Gal Gadot",
       "film": "Wonder Woman",
       "role": "Diana Prince",
       "tier": "A",
-      "photoStatus": "pending",
-      "source": null
+      "photoStatus": "linked",
+      "source": "https://www.theringer.com/2017/06/02/pop-culture/wonder-woman-movie-review-aa8e10daddaa",
+      "url": "https://www.theringer.com/_next/image?dpl=d9dae13354b606b620b817be434cba7a056e5e25&q=75&url=https%3A%2F%2Fwp.theringer.com%2Fwp-content%2Fuploads%2F2017%2F06%2FWarner-Bros-1.png&w=3840"
     },
     {
       "id": "2017:Emma Watson",
       "film": "Beauty and the Beast",
       "role": "Belle",
       "tier": "A",
-      "photoStatus": "pending",
-      "source": null
+      "photoStatus": "linked",
+      "source": "https://www.vogue.co.uk/article/emma-watson-la-la-land-casting-emma-stone",
+      "url": "https://media.vogue.co.uk/photos/5d545728b89c2a00085c053d/1%3A1/w_1280%2Ch_1280%2Cc_limit/beauty-and-the-beast-15-vogue-3jan17-pr_b.jpg"
     },
     {
       "id": "2018:John David Washington",
       "film": "BlacKkKlansman",
       "role": "Ron Stallworth",
       "tier": "B",
-      "photoStatus": "pending",
-      "source": null
+      "photoStatus": "linked",
+      "source": "https://www.esquire.com/entertainment/movies/a26454708/blackkklansman-true-story-explained/",
+      "url": "https://hips.hearstapps.com/hmg-prod/images/blackkklansman-1550854544.jpg?crop=0.5629032258064516xw%3A1xh%3Bcenter%2Ctop&resize=1200%3A%2A"
     },
     {
       "id": "2018:Adam Driver",
       "film": "BlacKkKlansman",
       "role": "Flip Zimmerman",
       "tier": "B",
-      "photoStatus": "pending",
-      "source": null
+      "photoStatus": "linked",
+      "source": "https://in.pinterest.com/pin/adam-driver-updates-on-instagram-adam-driver-as-flip-zimmerman-in-blackkklansman-2018--2322237298169661/",
+      "url": "https://i.pinimg.com/736x/1e/70/6b/1e706b7fc5bd1b1e4eec9e20b01198d8.jpg"
     },
     {
       "id": "2018:Rachel Weisz",
       "film": "The Favourite",
       "role": "Sarah Churchill",
       "tier": "A",
-      "photoStatus": "pending",
-      "source": null
+      "photoStatus": "linked",
+      "source": "https://www.kinomania.ru/movies/favoritka-1/frames",
+      "url": "https://www.kinomania.ru/sites/default/files/styles/frame/public/film_frames/787351/cc48e27527c6913ab5b82f2a327bd687.jpeg?itok=vAqu_YBc"
     },
     {
       "id": "2018:Melissa McCarthy",
       "film": "Can You Ever Forgive Me?",
       "role": "Lee Israel",
       "tier": "B",
-      "photoStatus": "pending",
-      "source": null
+      "photoStatus": "linked",
+      "source": "https://www.cinemablend.com/news/2484954/the-10-best-melissa-mccarthy-movies-ranked",
+      "url": "https://cdn.mos.cms.futurecdn.net/gJ95TtjQUxyMjNupKLtjKW.jpg"
     },
     {
       "id": "2019:Ana de Armas",
@@ -976,6 +998,6 @@
     }
   ],
   "note": "New cards are editorial selections. Historical credits not individually externally audited; no unverified photos inserted.",
-  "photoLinked": 60,
-  "photoPending": 49
+  "photoLinked": 82,
+  "photoPending": 27
 }
