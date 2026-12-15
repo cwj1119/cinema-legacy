@@ -236,160 +236,180 @@
       "film": "Before Night Falls",
       "role": "Reinaldo Arenas",
       "tier": "B",
-      "photoStatus": "pending",
-      "source": null
+      "photoStatus": "linked",
+      "source": "https://parkcircus.com/film/120303-Before-Night-Falls",
+      "url": "https://dp9a3tyzxd5qs.cloudfront.net/before-night-falls-2000__800.jpg"
     },
     {
       "id": "2000:Penelope Cruz",
       "film": "All the Pretty Horses",
       "role": "Alejandra Villarreal",
       "tier": "C",
-      "photoStatus": "pending",
-      "source": null
+      "photoStatus": "linked",
+      "source": "https://m.imdb.com/title/tt0149624/mediaviewer/rm3031936257/",
+      "url": "https://m.media-amazon.com/images/M/MV5BMTk2MjU0Nzc4OV5BMl5BanBnXkFtZTYwOTc5ODQ3._V1_.jpg"
     },
     {
       "id": "2000:Patrick Fugit",
       "film": "Almost Famous",
       "role": "William Miller",
       "tier": "C",
-      "photoStatus": "pending",
-      "source": null
+      "photoStatus": "linked",
+      "source": "https://medium.com/psychocinematic/almost-famous-and-the-power-of-being-uncool-529df8e68bc6",
+      "url": "https://miro.medium.com/v2/resize%3Afit%3A1300/0%2A9C2hVrmkuRf-_is0.jpg"
     },
     {
       "id": "2001:Orlando Bloom",
       "film": "The Lord of the Rings: The Fellowship of the Ring",
       "role": "Legolas",
       "tier": "B",
-      "photoStatus": "pending",
-      "source": null
+      "photoStatus": "linked",
+      "source": "https://www.digitalspy.com/movies/a62203084/orlando-bloom-lord-of-the-rings-movie/",
+      "url": "https://hips.hearstapps.com/hmg-prod/images/orlando-bloom-lord-of-the-rings-the-fellowship-of-the-ring-66de9aec8c6a7.jpg?crop=0.8921212121212122xw%3A1xh%3Bcenter%2Ctop&resize=1200%3A%2A"
     },
     {
       "id": "2001:Ben Stiller",
       "film": "Zoolander",
       "role": "Derek Zoolander",
       "tier": "B",
-      "photoStatus": "pending",
-      "source": null
+      "photoStatus": "linked",
+      "source": "https://faroutmagazine.co.uk/zoolander-ben-stiller-20-years-later-gamechanger/",
+      "url": "https://cdn1.faroutmagazine.co.uk/uploads/1/2021/09/Zoolander-2001.jpeg"
     },
     {
       "id": "2002:Jodie Foster",
       "film": "Panic Room",
       "role": "Meg Altman",
       "tier": "A",
-      "photoStatus": "pending",
-      "source": null
+      "photoStatus": "linked",
+      "source": "https://www.senscritique.com/film/panic_room/496377",
+      "url": "https://media.senscritique.com/media/000022743773/0/panic_room.jpg"
     },
     {
       "id": "2002:Adam Sandler",
       "film": "Punch-Drunk Love",
       "role": "Barry Egan",
       "tier": "B",
-      "photoStatus": "pending",
-      "source": null
+      "photoStatus": "linked",
+      "source": "https://www.gq.com/story/best-adam-sandler-movie-is-now-on-netflix",
+      "url": "https://media.gq.com/photos/5968cdd0daa87a18cb2cadde/16%3A9/w_1280%2Cc_limit/punch-drunk-social.jpg?mbid=social_retweet"
     },
     {
       "id": "2003:Keanu Reeves",
       "film": "The Matrix Reloaded",
       "role": "Neo",
       "tier": "A",
-      "photoStatus": "pending",
-      "source": null
+      "photoStatus": "linked",
+      "source": "https://team.exblog.jp/26445424/",
+      "url": "https://pds.exblog.jp/pds/1/201911/22/30/c0047930_06282125.jpg"
     },
     {
       "id": "2003:Kate Winslet",
       "film": "The Life of David Gale",
       "role": "Bitsey Bloom",
       "tier": "B",
-      "photoStatus": "pending",
-      "source": null
+      "photoStatus": "linked",
+      "source": "https://www.ecartelera.com/peliculas/la-vida-de-david-gale/fotos/139365/",
+      "url": "https://www.ecartelera.com/images/img/139000/139030_la-vida-david-gale.jpg"
     },
     {
       "id": "2003:Paul Bettany",
       "film": "Master and Commander: The Far Side of the World",
       "role": "Stephen Maturin",
       "tier": "C",
-      "photoStatus": "pending",
-      "source": null
+      "photoStatus": "linked",
+      "source": "https://uk.pinterest.com/dontletitgetme/doctor-stephen/",
+      "url": "https://i.pinimg.com/736x/5f/1d/16/5f1d16426c5bfbb330c2c91a91daba3a.jpg"
     },
     {
       "id": "2004:Naomi Watts",
       "film": "I Heart Huckabees",
       "role": "Dawn Campbell",
       "tier": "B",
-      "photoStatus": "pending",
-      "source": null
+      "photoStatus": "linked",
+      "source": "https://www.filmstarts.de/personen/66323/bilder/detail/?cmediafile=18398507",
+      "url": "https://de.web.img3.acsta.net/medias/nmedia/18/35/49/27/18398507.jpg"
     },
     {
       "id": "2004:Uma Thurman",
       "film": "Kill Bill: Vol. 2",
       "role": "Beatrix Kiddo",
       "tier": "A",
-      "photoStatus": "pending",
-      "source": null
+      "photoStatus": "linked",
+      "source": "https://inreviewonline.com/2024/04/17/kill-bill-volume-2/",
+      "url": "https://inreviewonline.com/wp-content/uploads/2024/04/killbill2-1024x579.jpg"
     },
     {
       "id": "2004:Johnny Depp",
       "film": "Finding Neverland",
       "role": "J. M. Barrie",
       "tier": "A",
-      "photoStatus": "pending",
-      "source": null
+      "photoStatus": "linked",
+      "source": "https://nextluxury.com/entertainment/johnny-depp-characters/",
+      "url": "https://nextluxury.com/wp-content/uploads/J.M.-Barrie.jpg"
     },
     {
       "id": "2004:Jeon Do-yeon",
       "film": "My Mother, the Mermaid",
       "role": "Na-young / young Yeon-soon",
       "tier": "B",
-      "photoStatus": "pending",
-      "source": null
+      "photoStatus": "linked",
+      "source": "https://www.koreanfilm.or.kr/eng/films/index/filmsView.jsp?movieCd=20040515",
+      "url": "https://kobis.or.kr/upload/up_img/cleansing/15/mov_20040515_8.jpg"
     },
     {
       "id": "2005:Kirsten Dunst",
       "film": "Elizabethtown",
       "role": "Claire Colburn",
       "tier": "B",
-      "photoStatus": "pending",
-      "source": null
+      "photoStatus": "linked",
+      "source": "https://www.bustle.com/articles/116720-kirsten-dunsts-elizabethtown-character-is-the-manic-pixie-dream-girl-worst",
+      "url": "https://imgix.bustle.com/rehost/2016/9/13/56f34630-65fc-460d-8408-4682110e72d1.jpg"
     },
     {
       "id": "2005:Owen Wilson",
       "film": "Wedding Crashers",
       "role": "John Beckwith",
       "tier": "B",
-      "photoStatus": "pending",
-      "source": null
+      "photoStatus": "linked",
+      "source": "https://www.cinemablend.com/movies/wedding-crashers-quotes-that-still-make-me-laugh",
+      "url": "https://cdn.mos.cms.futurecdn.net/p5aPz8ECxjRzwBU72nte4f.jpg"
     },
     {
       "id": "2005:Mark Ruffalo",
       "film": "Just Like Heaven",
       "role": "David Abbott",
       "tier": "C",
-      "photoStatus": "pending",
-      "source": null
+      "photoStatus": "linked",
+      "source": "https://www.syfy.com/syfy-wire/the-cozy-appeal-of-romantic-comedy-just-like-heaven",
+      "url": "https://www.syfy.com/sites/syfy/files/styles/scale_1280/public/2020/04/img_5202.jpg"
     },
     {
       "id": "2005:Steve Carell",
       "film": "The 40-Year-Old Virgin",
       "role": "Andy Stitzer",
       "tier": "B",
-      "photoStatus": "pending",
-      "source": null
+      "photoStatus": "linked",
+      "source": "https://www.yardbarker.com/entertainment/articles/the_best_steve_carell_roles_of_all_time/s1__37693266",
+      "url": "https://res.cloudinary.com/ybmedia/image/upload/c_crop%2Ch_1330%2Cw_2000%2Cx_0%2Cy_0/c_scale%2Cf_auto%2Cq_auto%2Cw_700/v1/m/2/3/23c8935a8b649c1ba80558e8287cd1af9d17ebfb/andy-stitzer-40-year-old-virgin-2005.jpg"
     },
     {
       "id": "2006:Naomi Watts",
       "film": "The Painted Veil",
       "role": "Kitty Fane",
       "tier": "A",
-      "photoStatus": "pending",
-      "source": null
+      "photoStatus": "linked",
+      "source": "https://kinopushkin.ru/movies/2006/razrisovannaya-vual/",
+      "url": "https://kinopushkin.ru/media/photos/2005/12/25/34-3.jpg"
     },
     {
       "id": "2006:Ken Watanabe",
       "film": "Letters from Iwo Jima",
       "role": "Tadamichi Kuribayashi",
       "tier": "A",
-      "photoStatus": "pending",
-      "source": null
+      "photoStatus": "linked",
+      "source": "https://www.imdb.com/title/tt0498380/mediaviewer/rm3068953600/",
+      "url": "https://m.media-amazon.com/images/M/MV5BMjAxNDIxMDg5MF5BMl5BanBnXkFtZTcwMzc3OTIxNA%40%40._V1_FMjpg_UX2048_.jpg"
     },
     {
       "id": "2007:Cillian Murphy",
@@ -937,6 +957,6 @@
     }
   ],
   "note": "New cards are editorial selections. Historical credits not individually externally audited; no unverified photos inserted.",
-  "photoLinked": 21,
-  "photoPending": 88
+  "photoLinked": 41,
+  "photoPending": 68
 }
