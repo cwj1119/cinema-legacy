@@ -1136,16 +1136,20 @@
       "reviewRevision": "1991-1"
     },
     "1991:Gary Oldman": {
-      "url": "./assets/photos/f93fcfcf230d515738a32266.jpg",
-      "source": "https://www.imdb.com/title/tt0102138/mediaviewer/rm1159103233/",
+      "url": "./assets/photos/636b786ee70fa49a32cd07b4.jpg",
+      "originalUrl": "https://m.media-amazon.com/images/M/MV5BMjk1ZjQwZDUtZjZkMy00ZWU2LWI5ZjMtYjc0ZjdjZWRmNjAyXkEyXkFqcGc%40._V1_.jpg",
+      "source": "https://www.imdb.com/title/tt0102138/characters/nm0000198/",
       "film": "JFK",
       "filmYear": 1991,
       "kind": "role",
       "artist": "",
       "license": "외부 작품 사진 · 재사용 권리 미확인",
-      "verification": "source_caption",
-      "evidence": "Gary Oldman — Lee Harvey Oswald — JFK",
-      "originalUrl": "https://m.media-amazon.com/images/M/MV5BYjczMjA2OWMtODM5Yy00NzRjLTgyODAtNDhmNzFmMTE2YmFiXkEyXkFqcGc%40._V1_.jpg"
+      "verification": "exact_source_download_validated",
+      "evidence": "Close-up of face, IMDb role page",
+      "reviewRevision": "1991-2",
+      "position": "50% 45%",
+      "zoom": 1,
+      "origin": "center"
     },
     "1991:Kevin Costner": {
       "url": "./assets/photos/2b12cd06c98aba5367e1c38b.jpg",
@@ -1581,18 +1585,20 @@
       "origin": "center"
     },
     "1991:Val Kilmer": {
-      "url": "https://sta.articulo14.es/main-files/uploads/2025/04/val-kilmer-the-doors-1991-768x432.jpg",
-      "originalUrl": "https://sta.articulo14.es/main-files/uploads/2025/04/val-kilmer-the-doors-1991-768x432.jpg",
-      "source": "https://www.articulo14.es/cultura/las-10-mejores-peliculas-de-val-kilmer-y-donde-verlas-20250402.html",
+      "url": "./assets/photos/6f7cf7eee3919efe55213645.jpg",
+      "originalUrl": "https://www.koreafilm.or.kr/upload/programMovieManage/202504/db502c3e-6dc1-413e-bf94-cc8a1c5e5bc9.jpg",
+      "source": "https://www.koreafilm.or.kr/movie/PM_010099",
       "film": "The Doors",
       "filmYear": 1991,
       "kind": "role",
       "artist": "",
-      "license": "외부 작품 사진 링크 · 재사용 권리 미확인",
-      "verification": "source_matched",
+      "license": "외부 작품 사진 · 재사용 권리 미확인",
+      "verification": "exact_source_download_validated",
+      "evidence": "Stage performance, white shirt and microphone, KOFA film program",
       "reviewRevision": "new-card-stills-v1",
       "position": "50% 25%",
-      "zoom": 1
+      "zoom": 1,
+      "origin": "center"
     },
     "1992:Jackie Chan": {
       "url": "https://m.media-amazon.com/images/M/MV5BMmI3ZTI2NjQtZmE1ZS00NjY2LWIyYWYtYzZkN2VkYTkzN2JkXkEyXkFqcGc%40._V1_.jpg",
