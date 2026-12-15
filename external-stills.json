@@ -446,11 +446,431 @@
           "verification": "source_caption"
         }
       ]
+    },
+    "1990:Jessica Tandy": {
+      "url": "https://www.reelviews.net/resources/img/movies/driving-miss-daisy-2.jpeg",
+      "source": "https://www.reelviews.net/reelviews/driving-miss-daisy",
+      "film": "Driving Miss Daisy",
+      "filmYear": 1989,
+      "kind": "role",
+      "artist": "",
+      "license": "외부 작품 사진 · 재사용 권리 미확인",
+      "verification": "source_caption",
+      "evidence": "Jessica Tandy — Daisy Werthan — Driving Miss Daisy"
+    },
+    "1990:Johnny Depp": {
+      "url": "https://www.looper.com/img/gallery/the-untold-truth-of-edward-scissorhands/l-intro-1613671203.jpg",
+      "source": "https://www.looper.com/",
+      "film": "Edward Scissorhands",
+      "filmYear": 1990,
+      "kind": "role",
+      "artist": "",
+      "license": "외부 작품 사진 · 재사용 권리 미확인",
+      "verification": "source_caption",
+      "evidence": "Johnny Depp — Edward — Edward Scissorhands",
+      "alternates": [
+        {
+          "url": "https://m.media-amazon.com/images/M/MV5BMjFjZDFkNDMtNGY2ZS00YTg2LTkyYjUtZjZjOWEyYzRjYmFmXkEyXkFqcGc%40._V1_.jpg",
+          "source": "https://www.imdb.com/title/tt0099487/mediaviewer/rm3802934017/",
+          "film": "Edward Scissorhands",
+          "filmYear": 1990,
+          "kind": "role",
+          "artist": "",
+          "license": "외부 작품 사진 · 재사용 권리 미확인",
+          "verification": "source_caption",
+          "evidence": "Johnny Depp — Edward — Edward Scissorhands"
+        }
+      ]
+    },
+    "1990:Julia Roberts": {
+      "url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2020/03/1280/720/Pretty-Woman-3.jpg?tl=1&ve=1",
+      "source": "https://www.foxnews.com/entertainment/pretty-woman-turns-30-look-back",
+      "film": "Pretty Woman",
+      "filmYear": 1990,
+      "kind": "role",
+      "artist": "",
+      "license": "외부 작품 사진 · 재사용 권리 미확인",
+      "verification": "source_caption",
+      "evidence": "Julia Roberts — Vivian Ward — Pretty Woman",
+      "alternates": [
+        {
+          "url": "https://i0.wp.com/wpmedia.wonderwall.com/2017/10/10043933/1013594-richard-gere-and-julia-roberts-in-pretty-woman.jpg?crop=0px%2C0px%2C4779px%2C2508px&resize=1200%2C630&ssl=1",
+          "source": "https://www.wonderwall.com/entertainment/movies/best-pop-culture-romances-1990s-3022407.gallery",
+          "film": "Pretty Woman",
+          "filmYear": 1990,
+          "kind": "role",
+          "artist": "",
+          "license": "외부 작품 사진 · 재사용 권리 미확인",
+          "verification": "source_caption",
+          "evidence": "Julia Roberts — Vivian Ward — Pretty Woman"
+        }
+      ]
+    },
+    "1990:Robin Williams": {
+      "url": "https://media.newyorker.com/photos/59095c106552fa0be682da6b/master/pass/Sacks-Williams.jpg",
+      "source": "https://www.newyorker.com/culture/culture-desk/man-anyone",
+      "film": "Awakenings",
+      "filmYear": 1990,
+      "kind": "role",
+      "artist": "",
+      "license": "외부 작품 사진 · 재사용 권리 미확인",
+      "verification": "source_caption",
+      "evidence": "Robin Williams — Dr. Malcolm Sayer — Awakenings"
+    },
+    "1990:Arnold Schwarzenegger": {
+      "url": "https://dygtyjqp7pi0m.cloudfront.net/i/15095/15604135_5.jpg?v=8CFDDD090159980",
+      "source": "https://www.icollector.com/Total-Recall-Douglas-Quaid-s-Outfit-Arnold-Schwarzenegger_i15604135",
+      "film": "Total Recall",
+      "filmYear": 1990,
+      "kind": "role",
+      "artist": "",
+      "license": "외부 작품 사진 · 재사용 권리 미확인",
+      "verification": "source_caption",
+      "evidence": "Arnold Schwarzenegger — Douglas Quaid — Total Recall"
+    },
+    "1990:Macaulay Culkin": {
+      "url": "https://www.timeturk.com/resim/detay/168/1689551.jpg",
+      "source": "https://www.timeturk.com/dizi-film/evde-tek-basina-filmi-konusu-nedir-oyuncu-kadrosu/haber-1689551",
+      "film": "Home Alone",
+      "filmYear": 1990,
+      "kind": "role",
+      "artist": "",
+      "license": "외부 작품 사진 · 재사용 권리 미확인",
+      "verification": "source_caption",
+      "evidence": "Macaulay Culkin — Kevin McCallister — Home Alone"
+    },
+    "1990:Harrison Ford": {
+      "url": "https://media.timeout.com/images/103489820/image.jpg",
+      "source": "https://www.timeout.com/movies/presumed-innocent",
+      "film": "Presumed Innocent",
+      "filmYear": 1990,
+      "kind": "role",
+      "artist": "",
+      "license": "외부 작품 사진 · 재사용 권리 미확인",
+      "verification": "source_caption",
+      "evidence": "Harrison Ford — Rusty Sabich — Presumed Innocent",
+      "alternates": [
+        {
+          "url": "https://pics.filmaffinity.com/Se_presume_inocente-338401081-large.jpg",
+          "source": "https://www.filmaffinity.com/mx/film190216.html",
+          "film": "Presumed Innocent",
+          "filmYear": 1990,
+          "kind": "role",
+          "artist": "",
+          "license": "외부 작품 사진 · 재사용 권리 미확인",
+          "verification": "source_caption",
+          "evidence": "Harrison Ford — Rusty Sabich — Presumed Innocent"
+        }
+      ]
+    },
+    "1990:Sean Connery": {
+      "url": "https://picfiles.alphacoders.com/465/thumb-1920-465308.jpg",
+      "source": "https://pics.alphacoders.com/pictures/view/465308",
+      "film": "The Hunt for Red October",
+      "filmYear": 1990,
+      "kind": "role",
+      "artist": "",
+      "license": "외부 작품 사진 · 재사용 권리 미확인",
+      "verification": "source_caption",
+      "evidence": "Sean Connery — Marko Ramius — The Hunt for Red October"
+    },
+    "1990:Winona Ryder": {
+      "url": "https://cdn.mos.cms.futurecdn.net/d6VpZSyxms6sa5NB6dRNyK.png",
+      "source": "https://www.cinemablend.com/movies/actresses-in-truly-iconic-90s-movie-roles",
+      "film": "Edward Scissorhands",
+      "filmYear": 1990,
+      "kind": "role",
+      "artist": "",
+      "license": "외부 작품 사진 · 재사용 권리 미확인",
+      "verification": "source_caption",
+      "evidence": "Winona Ryder — Kim Boggs — Edward Scissorhands",
+      "alternates": [
+        {
+          "url": "https://i.pinimg.com/originals/b3/ea/a3/b3eaa366171e84279fc3cf048d0614ae.jpg",
+          "source": "https://au.pinterest.com/pin/7529524372789668/",
+          "film": "Edward Scissorhands",
+          "filmYear": 1990,
+          "kind": "role",
+          "artist": "",
+          "license": "외부 작품 사진 · 재사용 권리 미확인",
+          "verification": "source_caption",
+          "evidence": "Winona Ryder — Kim Boggs — Edward Scissorhands"
+        }
+      ]
+    },
+    "1990:Demi Moore": {
+      "url": "https://de.web.img3.acsta.net/pictures/18/03/26/12/10/0877838.jpg",
+      "source": "https://www.filmstarts.de/kritiken/6122/bilder/?cmediafile=19067753",
+      "film": "Ghost",
+      "filmYear": 1990,
+      "kind": "role",
+      "artist": "",
+      "license": "외부 작품 사진 · 재사용 권리 미확인",
+      "verification": "source_caption",
+      "evidence": "Demi Moore — Molly Jensen — Ghost",
+      "alternates": [
+        {
+          "url": "https://press.moviewalker.jp/api/resizeimage/news/article/1264856/14587986?w=615",
+          "source": "https://press.moviewalker.jp/news/article/1264856/image14587986/",
+          "film": "Ghost",
+          "filmYear": 1990,
+          "kind": "role",
+          "artist": "",
+          "license": "외부 작품 사진 · 재사용 권리 미확인",
+          "verification": "source_caption",
+          "evidence": "Demi Moore — Molly Jensen — Ghost"
+        }
+      ]
+    },
+    "1990:Richard Gere": {
+      "url": "https://cdn.playbuzz.com/cdn/76d3f2ad-33d6-48e7-8c35-ae5f8e9ce80a/c19c553d-cf00-416c-aa72-ad098b51febb.jpg",
+      "source": "https://www.playbuzz.com/nicolah12/pretty-woman-cast-now-and-then",
+      "film": "Pretty Woman",
+      "filmYear": 1990,
+      "kind": "role",
+      "artist": "",
+      "license": "외부 작품 사진 · 재사용 권리 미확인",
+      "verification": "source_caption",
+      "evidence": "Richard Gere — Edward Lewis — Pretty Woman",
+      "alternates": [
+        {
+          "url": "https://i0.wp.com/wpmedia.wonderwall.com/2017/10/10043933/1013594-richard-gere-and-julia-roberts-in-pretty-woman.jpg?crop=0px%2C0px%2C4779px%2C2508px&resize=1200%2C630&ssl=1",
+          "source": "https://www.wonderwall.com/entertainment/movies/best-pop-culture-romances-1990s-3022407.gallery",
+          "film": "Pretty Woman",
+          "filmYear": 1990,
+          "kind": "role",
+          "artist": "",
+          "license": "외부 작품 사진 · 재사용 권리 미확인",
+          "verification": "source_caption",
+          "evidence": "Richard Gere — Edward Lewis — Pretty Woman"
+        }
+      ]
+    },
+    "1990:Patrick Swayze": {
+      "url": "https://www.looper.com/img/gallery/things-you-forgot-happened-in-ghost/intro-1759493831.jpg",
+      "source": "https://www.looper.com/275502/things-you-forgot-happened-in-ghost/",
+      "film": "Ghost",
+      "filmYear": 1990,
+      "kind": "role",
+      "artist": "",
+      "license": "외부 작품 사진 · 재사용 권리 미확인",
+      "verification": "source_caption",
+      "evidence": "Patrick Swayze — Sam Wheat — Ghost"
+    },
+    "1990:Gabriel Byrne": {
+      "url": "https://images.squarespace-cdn.com/content/v1/563125a6e4b04dcca89f4f77/bddcabad-1f2a-44d4-a59b-44edf94ed699/millers%2Bcrossing.jpg",
+      "source": "https://destroyallculture.com/episodes/2025/12/8/dac-episode-399-millers-crossing-1990",
+      "film": "Miller's Crossing",
+      "filmYear": 1990,
+      "kind": "role",
+      "artist": "",
+      "license": "외부 작품 사진 · 재사용 권리 미확인",
+      "verification": "source_caption",
+      "evidence": "Gabriel Byrne — Tom Reagan — Miller's Crossing",
+      "alternates": [
+        {
+          "url": "https://www.virtual-history.com/movie/photo/pr48/large/gabriel_byrne1.jpg",
+          "source": "https://www.virtual-history.com/movie/film/1999/millers-crossing",
+          "film": "Miller's Crossing",
+          "filmYear": 1990,
+          "kind": "role",
+          "artist": "",
+          "license": "외부 작품 사진 · 재사용 권리 미확인",
+          "verification": "source_caption",
+          "evidence": "Gabriel Byrne — Tom Reagan — Miller's Crossing"
+        }
+      ]
+    },
+    "1990:John Cusack": {
+      "url": "https://www.virtual-history.com/movie/photo/pr51/large/john_cusack.jpg",
+      "source": "https://www.virtual-history.com/movie/film/3319/the-grifters/photographs",
+      "film": "The Grifters",
+      "filmYear": 1990,
+      "kind": "role",
+      "artist": "",
+      "license": "외부 작품 사진 · 재사용 권리 미확인",
+      "verification": "source_caption",
+      "evidence": "John Cusack — Roy Dillon — The Grifters"
+    },
+    "1990:Leslie Cheung": {
+      "url": "https://img.savoirtw.org/images/article/1668582865_daysofbeingwild04.jpg",
+      "source": "https://www.savoirtw.org/article/4457",
+      "film": "Days of Being Wild",
+      "filmYear": 1990,
+      "kind": "role",
+      "artist": "",
+      "license": "외부 작품 사진 · 재사용 권리 미확인",
+      "verification": "source_caption",
+      "evidence": "Leslie Cheung — Yuddy — Days of Being Wild"
+    },
+    "1990:Ray Liotta": {
+      "url": "https://faroutmagazine.co.uk/static/uploads/1/2022/05/ray-liotta-goodfellas.jpg",
+      "source": "https://faroutmagazine.co.uk/when-ray-liotta-met-henry-hill/",
+      "film": "Goodfellas",
+      "filmYear": 1990,
+      "kind": "role",
+      "artist": "",
+      "license": "외부 작품 사진 · 재사용 권리 미확인",
+      "verification": "source_caption",
+      "evidence": "Ray Liotta — Henry Hill — Goodfellas"
+    },
+    "1990:Sharon Stone": {
+      "url": "https://m.media-amazon.com/images/M/MV5BNjNhYTFkZDAtMTRjZi00NTczLThiNmYtNWEzOWVkMTgzYTQzXkEyXkFqcGc%40._V1_FMjpg_UX1000_.jpg",
+      "source": "https://www.imdb.com/title/tt0100802/mediaviewer/rm3989369089/",
+      "film": "Total Recall",
+      "filmYear": 1990,
+      "kind": "role",
+      "artist": "",
+      "license": "외부 작품 사진 · 재사용 권리 미확인",
+      "verification": "source_caption",
+      "evidence": "Sharon Stone — Lori — Total Recall"
+    },
+    "1990:Daniel Stern": {
+      "url": "https://img.zerkalo.io/04/f/vor_iz_odin_doma.png",
+      "source": "https://news.zerkalo.io/cellar/117728.html",
+      "film": "Home Alone",
+      "filmYear": 1990,
+      "kind": "role",
+      "artist": "",
+      "license": "외부 작품 사진 · 재사용 권리 미확인",
+      "verification": "source_caption",
+      "evidence": "Daniel Stern — Marv — Home Alone",
+      "alternates": [
+        {
+          "url": "https://img.asmedia.epimg.net/resizer/v2/BVUKPSQJXNBFLIQ5DKNU2P7XAY.png?auth=16b59ad94c1c76a15bfef8925fa7051c540bfb3a5531c021fd9cb890024219b9&height=828&smart=true&width=1472",
+          "source": "https://as.com/meristation/cine/el-villano-de-solo-en-casa-vuelve-de-repente-y-revela-que-hace-tras-dejar-su-vida-criminal-n/",
+          "film": "Home Alone",
+          "filmYear": 1990,
+          "kind": "role",
+          "artist": "",
+          "license": "외부 작품 사진 · 재사용 권리 미확인",
+          "verification": "source_caption",
+          "evidence": "Daniel Stern — Marv — Home Alone"
+        }
+      ]
+    },
+    "1990:Rachel Ticotin": {
+      "url": "https://m.media-amazon.com/images/M/MV5BODA1YzBkMDgtNmNlOC00YjYzLTkyZWItNmU2NTJjM2FjZmE0XkEyXkFqcGc%40._V1_.jpg",
+      "source": "https://www.imdb.com/title/tt0100802/mediaviewer/rm1526312961/",
+      "film": "Total Recall",
+      "filmYear": 1990,
+      "kind": "role",
+      "artist": "",
+      "license": "외부 작품 사진 · 재사용 권리 미확인",
+      "verification": "source_caption",
+      "evidence": "Rachel Ticotin — Melina — Total Recall"
+    },
+    "1990:Dianne Wiest": {
+      "url": "https://miro.medium.com/1%2AoCSdayHX4pldRz9u2oKRww.jpeg",
+      "source": "https://medium.com/counterarts/please-can-the-dianne-wiest-moms-come-back-and-save-humanity-25a1555db32f",
+      "film": "Edward Scissorhands",
+      "filmYear": 1990,
+      "kind": "role",
+      "artist": "",
+      "license": "외부 작품 사진 · 재사용 권리 미확인",
+      "verification": "source_caption",
+      "evidence": "Dianne Wiest — Peg Boggs — Edward Scissorhands",
+      "alternates": [
+        {
+          "url": "https://m.media-amazon.com/images/M/MV5BMjFjZDFkNDMtNGY2ZS00YTg2LTkyYjUtZjZjOWEyYzRjYmFmXkEyXkFqcGc%40._V1_.jpg",
+          "source": "https://www.imdb.com/title/tt0099487/mediaviewer/rm3802934017/",
+          "film": "Edward Scissorhands",
+          "filmYear": 1990,
+          "kind": "role",
+          "artist": "",
+          "license": "외부 작품 사진 · 재사용 권리 미확인",
+          "verification": "source_caption",
+          "evidence": "Dianne Wiest — Peg Boggs — Edward Scissorhands"
+        }
+      ]
+    },
+    "1990:Whoopi Goldberg": {
+      "url": "https://www.looper.com/img/gallery/things-you-only-notice-in-ghost-after-watching-it-more-than-once/why-does-oda-mae-want-nothing-to-do-with-sam-1635877925.jpg",
+      "source": "https://www.looper.com/650133/things-you-only-notice-in-ghost-after-watching-it-more-than-once/",
+      "film": "Ghost",
+      "filmYear": 1990,
+      "kind": "role",
+      "artist": "",
+      "license": "외부 작품 사진 · 재사용 권리 미확인",
+      "verification": "source_caption",
+      "evidence": "Whoopi Goldberg — Oda Mae Brown — Ghost",
+      "alternates": [
+        {
+          "url": "https://ilarge.lisimg.com/image/3253294/1024full-ghost-screenshot.jpg",
+          "source": "https://www.listal.com/viewimage/3253294",
+          "film": "Ghost",
+          "filmYear": 1990,
+          "kind": "role",
+          "artist": "",
+          "license": "외부 작품 사진 · 재사용 권리 미확인",
+          "verification": "source_caption",
+          "evidence": "Whoopi Goldberg — Oda Mae Brown — Ghost"
+        }
+      ]
+    },
+    "1991:Whoopi Goldberg": {
+      "url": "https://www.looper.com/img/gallery/things-you-only-notice-in-ghost-after-watching-it-more-than-once/why-does-oda-mae-want-nothing-to-do-with-sam-1635877925.jpg",
+      "source": "https://www.looper.com/650133/things-you-only-notice-in-ghost-after-watching-it-more-than-once/",
+      "film": "Ghost",
+      "filmYear": 1990,
+      "kind": "role",
+      "artist": "",
+      "license": "외부 작품 사진 · 재사용 권리 미확인",
+      "verification": "source_caption",
+      "evidence": "Whoopi Goldberg — Oda Mae Brown — Ghost",
+      "alternates": [
+        {
+          "url": "https://ilarge.lisimg.com/image/3253294/1024full-ghost-screenshot.jpg",
+          "source": "https://www.listal.com/viewimage/3253294",
+          "film": "Ghost",
+          "filmYear": 1990,
+          "kind": "role",
+          "artist": "",
+          "license": "외부 작품 사진 · 재사용 권리 미확인",
+          "verification": "source_caption",
+          "evidence": "Whoopi Goldberg — Oda Mae Brown — Ghost"
+        }
+      ]
+    },
+    "1990:Catherine O'Hara": {
+      "url": "https://fandomwire.com/wp-content/uploads/2023/12/home_alone.jpg",
+      "source": "https://fandomwire.com/that-killed-me-catherine-ohara-was-horrified-by-one-line-in-home-alone-that-was-too-hurtful-for-macaulay-culkin/",
+      "film": "Home Alone",
+      "filmYear": 1990,
+      "kind": "role",
+      "artist": "",
+      "license": "외부 작품 사진 · 재사용 권리 미확인",
+      "verification": "source_caption",
+      "evidence": "Catherine O'Hara — Kate McCallister — Home Alone"
+    },
+    "1990:Lorraine Bracco": {
+      "url": "https://m.media-amazon.com/images/M/MV5BYmIyYTI1MGQtMTVlNi00MDNhLWEwZjMtYmFlYjhlYmY1NWZhXkEyXkFqcGc%40._V1_.jpg",
+      "source": "https://www.imdb.com/title/tt0099685/characters/nm0000966/",
+      "film": "Goodfellas",
+      "filmYear": 1990,
+      "kind": "role",
+      "artist": "",
+      "license": "외부 작품 사진 · 재사용 권리 미확인",
+      "verification": "source_caption",
+      "evidence": "Lorraine Bracco — Karen Hill — Goodfellas",
+      "alternates": [
+        {
+          "url": "https://cdn.craft.cloud/26ed9c78-feb7-4ee6-8ddf-262fd7bafb2d/assets/tco/images/2017_01_Goodfellas.jpg?fit=crop&height=418&quality=82&s=C3-_mW7g_1ukvpiqdtoegcagv4I2dmzLksldCbMgANw&width=800",
+          "source": "https://lwlies.com/reviews/goodfellas",
+          "film": "Goodfellas",
+          "filmYear": 1990,
+          "kind": "role",
+          "artist": "",
+          "license": "외부 작품 사진 · 재사용 권리 미확인",
+          "verification": "source_caption",
+          "evidence": "Lorraine Bracco — Karen Hill — Goodfellas"
+        }
+      ]
     }
   },
   "coverage": {
     "cards": 1170,
-    "externalLinks": 25
+    "externalLinks": 49
   },
   "source": "Source-attributed external URLs"
 }
