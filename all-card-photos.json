@@ -47,14 +47,18 @@
       "position": "50% 35%"
     },
     "1991:Joe Pesci": {
-      "url": "./assets/photos/8b3d9dc3639e7848971efdcb.jpg",
-      "source": "https://www.atogt.com/gallery/display-supporting-actor-portrait.php?yr=63",
+      "url": "./assets/photos/d19900000000000000000004.jpg",
+      "source": "https://www.imdb.com/video/vi2062858265/",
       "film": "Goodfellas",
       "kind": "role",
       "artist": "",
-      "license": "외부 작품 사진 · 권리 미확인",
-      "originalUrl": "https://www.atogt.com/_img/sup_actors/sup_actor63.jpg",
-      "filmYear": 1990
+      "license": "외부 작품 사진 · 재사용 권리 미확인",
+      "originalUrl": "https://m.media-amazon.com/images/M/MV5BMGMwZDNkMWYtZjkxNi00OGViLWJkNGQtMjEyMGNlNDgyZThhXkEyXkFqcGdeQXZ3ZXNsZXk%40._V1_.jpg",
+      "filmYear": 1990,
+      "verification": "reviewed_source",
+      "evidence": "Tommy DeVito at nightclub raising a glass",
+      "reviewRevision": "1990-2",
+      "position": "50% 35%"
     },
     "1991:Robert De Niro": {
       "url": "./assets/photos/4226fd5dd424d8bd4c3c51c3.jpg",
@@ -64,7 +68,11 @@
       "artist": "",
       "license": "외부 작품 사진 · 권리 미확인",
       "originalUrl": "https://movieplayer.net-cdn.it/t/images/2018/08/06/cape-fear-robert-de-niro_jpg_960x0_crop_q85.jpg",
-      "filmYear": 1991
+      "filmYear": 1991,
+      "position": "100% 15%",
+      "zoom": 1,
+      "origin": "75% 25%",
+      "reviewRevision": "1991-1"
     },
     "1991:Anthony Hopkins": {
       "url": "./assets/photos/2942322138fbb38af8c0b35d.jpg",
@@ -74,7 +82,11 @@
       "artist": "",
       "license": "외부 작품 사진 · 권리 미확인",
       "originalUrl": "https://akns-images.eonline.com/eol_images/Entire_Site/2021111/rs_1024x759-210211152934-1024-3silence-of-the-lambs-anthony-hopkins.jpg?crop=776%3A576%3Bcenter%2Ctop&fit=around%7C776%3A576&output-quality=90",
-      "filmYear": 1991
+      "filmYear": 1991,
+      "position": "50% 5%",
+      "zoom": 1.15,
+      "origin": "50% 25%",
+      "reviewRevision": "1991-1"
     },
     "1991:Jodie Foster": {
       "url": "./assets/photos/a79b9c4cfad0c97f0265faea.jpg",
@@ -1032,16 +1044,26 @@
       }
     },
     "1991:Kathy Bates": {
-      "url": "./assets/photos/59441f131ff01e80933f987d.jpg",
-      "source": "https://wexarts.org/film-video/misery",
+      "url": "https://static.wixstatic.com/media/cc392c_1d1a067b524b4e37af422d3a9d19aa15~mv2.jpg/v1/fill/w_1000%2Ch_578%2Cal_c%2Cq_85%2Cusm_0.66_1.00_0.01/cc392c_1d1a067b524b4e37af422d3a9d19aa15~mv2.jpg",
+      "source": "https://www.thefrightclubni.com/post/king-s-corner-misery-1990",
       "film": "Misery",
       "filmYear": 1990,
       "kind": "role",
-      "artist": "Warner Bros. Entertainment / Wexner Center for the Arts",
+      "artist": "",
       "license": "외부 작품 사진 · 재사용 권리 미확인",
-      "verification": "source_caption",
-      "evidence": "Film still of Kathy Bates as Annie Wilkes with a hammer in hand",
-      "originalUrl": "https://wexarts.org/sites/default/files/2018-07/fv_misery_2_1100x600.jpg"
+      "verification": "source_still",
+      "evidence": "Annie Wilkes with wide eyes and intense expression, plaid shirt",
+      "originalUrl": "https://static.wixstatic.com/media/cc392c_1d1a067b524b4e37af422d3a9d19aa15~mv2.jpg/v1/fill/w_1000%2Ch_578%2Cal_c%2Cq_85%2Cusm_0.66_1.00_0.01/cc392c_1d1a067b524b4e37af422d3a9d19aa15~mv2.jpg",
+      "reviewRevision": "1990-5",
+      "position": "50% 25%",
+      "zoom": 1,
+      "origin": "50% 25%",
+      "fallback": {
+        "url": "./assets/photos/59441f131ff01e80933f987d.jpg",
+        "source": "https://wexarts.org/film-video/misery",
+        "artist": "Warner Bros. Entertainment / Wexner Center for the Arts",
+        "position": "50% 25%"
+      }
     },
     "1990:Jessica Tandy": {
       "url": "./assets/photos/a7b8ed8121cf1a8b3a376e6a.jpg",
@@ -1329,7 +1351,11 @@
       "license": "외부 작품 사진 · 재사용 권리 미확인",
       "verification": "source_caption",
       "evidence": "Jeremy Irons — Claus von Bülow — Reversal of Fortune",
-      "originalUrl": "https://movieplayer.net-cdn.it/t/images/2018/09/17/reversal-of-fortune_jpg_960x0_crop_q85.jpg"
+      "originalUrl": "https://movieplayer.net-cdn.it/t/images/2018/09/17/reversal-of-fortune_jpg_960x0_crop_q85.jpg",
+      "position": "0% 25%",
+      "zoom": 1.03,
+      "origin": "30% 30%",
+      "reviewRevision": "1991-1"
     },
     "1991:Robin Williams": {
       "url": "./assets/photos/268aaf0c7244f87fe0f2387f.jpg",
@@ -1365,7 +1391,11 @@
       "license": "외부 작품 사진 · 재사용 권리 미확인",
       "verification": "source_caption",
       "evidence": "Arnold Schwarzenegger — T-800 — Terminator 2: Judgment Day",
-      "originalUrl": "https://www.fashion-press.net/img/news/122153/3Lo.jpg"
+      "originalUrl": "https://www.fashion-press.net/img/news/122153/3Lo.jpg",
+      "position": "80% 15%",
+      "zoom": 1,
+      "origin": "70% 20%",
+      "reviewRevision": "1991-1"
     },
     "1991:Gary Oldman": {
       "url": "./assets/photos/f93fcfcf230d515738a32266.jpg",
@@ -1401,7 +1431,11 @@
       "license": "외부 작품 사진 · 재사용 권리 미확인",
       "verification": "source_caption",
       "evidence": "Susan Sarandon — Louise Sawyer — Thelma & Louise",
-      "originalUrl": "https://i.ebayimg.com/images/g/0DEAAOSwBQNm~xJQ/s-l1200.jpg"
+      "originalUrl": "https://i.ebayimg.com/images/g/0DEAAOSwBQNm~xJQ/s-l1200.jpg",
+      "position": "35% 45%",
+      "zoom": 1.15,
+      "origin": "45% 45%",
+      "reviewRevision": "1991-1"
     },
     "1991:Jeff Bridges": {
       "url": "./assets/photos/e7af42835bfc71cd2d0bb889.jpg",
