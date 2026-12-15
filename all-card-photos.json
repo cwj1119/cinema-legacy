@@ -3261,25 +3261,29 @@
       "zoom": 1
     },
     "1992:Daniel Day-Lewis": {
-      "url": "https://wallpapers.com/images/hd/daniel-day-lewis-wallpaper-g186cdmkajtz02cq.jpg",
-      "originalUrl": "https://wallpapers.com/images/hd/daniel-day-lewis-wallpaper-g186cdmkajtz02cq.jpg",
-      "source": "https://es.wallpapers.com/daniel-day-lewis",
+      "url": "https://www.devotudoaocinema.com.br/content/uploads/2024/04/5PJjktleOWUlIPJK3RdvjxFAMhh.jpg",
+      "originalUrl": "https://www.devotudoaocinema.com.br/content/uploads/2024/04/5PJjktleOWUlIPJK3RdvjxFAMhh.jpg",
+      "source": "https://www.devotudoaocinema.com.br/2024/04/moicanos-mann.html",
       "film": "The Last of the Mohicans",
       "filmYear": 1992,
       "kind": "role",
       "artist": "",
       "license": "외부 작품 사진 링크 · 재사용 권리 미확인",
-      "verification": "source_image_opened",
+      "verification": "source_visual_review_browser_unverified",
       "reviewRevision": "1992-1",
-      "position": "63% 28%",
+      "position": "50% 25%",
       "zoom": 1,
-      "evidence": "Primary and fallback image URLs opened successfully; browser rendering pending",
+      "evidence": "Film still visible in image search; actual game browser load not yet verified",
       "alternates": [
         {
-          "url": "https://s1.afisha.ru/mediastorage/6b/27/de2a60598ed04836a8ee0d9e276b.jpg",
-          "source": "https://www.afisha.ru/movie/posledniy-iz-mogikan-188922/",
-          "position": "85% 25%",
-          "zoom": 1
+          "url": "https://i.pinimg.com/originals/7d/4c/01/7d4c01a188765d61fa3efc49cfec660d.jpg",
+          "source": "https://www.pinterest.com/pin/786018941183987399/",
+          "position": "50% 25%"
+        },
+        {
+          "url": "https://d-tv.ppstatic.pl/images/tv-tv/75/54/prg1390303_830072565_large.jpg",
+          "source": "https://telemagazyn.pl/ostatni-mohikanin-1992/pr/15493",
+          "position": "50% 25%"
         }
       ]
     },
