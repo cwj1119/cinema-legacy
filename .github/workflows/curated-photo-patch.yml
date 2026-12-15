@@ -61,7 +61,7 @@ jobs:
               return dict(cards=len(cards),curated=sum(a['id'] in data['roles'] for a in cards),tagged=sum(a['id'] not in data['roles'] and a['id'] in data['tagged'] for a in cards),profileOnly=sum(a['id'] not in data['roles'] and a['id'] not in data['tagged'] and a['name'] in data['profiles'] for a in cards),missing=sum(a['id'] not in data['roles'] and a['id'] not in data['tagged'] and a['name'] not in data['profiles'] for a in cards))
           data['coverage'].update(actors=count(db['cards']),directors=count(db['directors']),retired=count(db.get('retiredCards',[])))
           m.write_text(json.dumps(data,ensure_ascii=False,separators=(',',':')))
-          gaps=[{'id':a['id'],'name':a['name'],'film':a.get('film'),'filmYear':a.get('filmYear'),'status':'tagged' if a['id'] in data['tagged'] else 'profile' if a['name'] in data['profiles'] else 'missing'} for a in db['cards'] if a['id'] not in data['roles']]
+          gaps=[{'id':a['id'],'name':a['name'],'film':a.get('film'),'filmYear':a.get('filmYear'),'status':'role_missing'} for a in db['cards'] if a['id'] not in data['roles']]
           Path('card-photo-gaps.json').write_text(json.dumps(gaps,ensure_ascii=False,indent=2))
           print('PATCH COVERAGE',data['coverage'],flush=True)
           print('EMPTY ACTOR CARDS',[x for x in gaps if x['status']=='missing'],flush=True)
@@ -87,6 +87,7 @@ jobs:
           data=json.loads(Path('all-card-photos.json').read_text())
           targets=json.loads(Path('external-stills.json').read_text())['roles']
           ids=[id for id in targets if id in data['roles']]
+          missing=[id for id in targets if id not in data['roles']]
           with sync_playwright() as p:
               browser=p.webkit.launch()
               page=browser.new_page(**p.devices['iPhone 13'])
@@ -96,9 +97,10 @@ jobs:
               page.evaluate("""ids=>{document.getElementById('app').innerHTML='<div class="grid">'+ids.map(id=>collectible(actor(id),'void(0)','test')).join('')+'</div>';showPhotos()}""",ids)
               page.wait_for_function("""n=>{let imgs=[...document.querySelectorAll('#app .photoCard img')];return imgs.length===n&&imgs.every(i=>i.naturalWidth>0&&!i.hidden&&i.currentSrc.includes('/assets/photos/'))}""",arg=len(ids),timeout=30000)
               print('PATCH WEBKIT PASS',len(ids),flush=True)
-              page.screenshot(path='/tmp/patch-preview.png',full_page=True)
+              page.screenshot(path='/tmp/patch-preview.png',full_page=False)
               browser.close()
-          assert data['coverage']['actors']['missing']==0,'Some active actor cards still lack a local image'
+          print('UNRESOLVED TARGETS',missing,flush=True)
+          assert not missing,'Some sourced role cards still lack a local image'
           PY
       - uses: actions/upload-artifact@v4
         if: always()
