@@ -1,99 +1,8 @@
 [
   {
-    "id": "1990:Jessica Tandy",
-    "name": "Jessica Tandy",
-    "film": "Driving Miss Daisy",
-    "filmYear": 1989,
-    "status": "profile"
-  },
-  {
-    "id": "1990:Johnny Depp",
-    "name": "Johnny Depp",
-    "film": "Edward Scissorhands",
-    "filmYear": 1990,
-    "status": "profile"
-  },
-  {
-    "id": "1990:Julia Roberts",
-    "name": "Julia Roberts",
-    "film": "Pretty Woman",
-    "filmYear": 1990,
-    "status": "profile"
-  },
-  {
-    "id": "1990:Robin Williams",
-    "name": "Robin Williams",
-    "film": "Awakenings",
-    "filmYear": 1990,
-    "status": "profile"
-  },
-  {
-    "id": "1990:Arnold Schwarzenegger",
-    "name": "Arnold Schwarzenegger",
-    "film": "Total Recall",
-    "filmYear": 1990,
-    "status": "profile"
-  },
-  {
     "id": "1990:Macaulay Culkin",
     "name": "Macaulay Culkin",
     "film": "Home Alone",
-    "filmYear": 1990,
-    "status": "profile"
-  },
-  {
-    "id": "1990:Harrison Ford",
-    "name": "Harrison Ford",
-    "film": "Presumed Innocent",
-    "filmYear": 1990,
-    "status": "profile"
-  },
-  {
-    "id": "1990:Sean Connery",
-    "name": "Sean Connery",
-    "film": "The Hunt for Red October",
-    "filmYear": 1990,
-    "status": "profile"
-  },
-  {
-    "id": "1990:Winona Ryder",
-    "name": "Winona Ryder",
-    "film": "Edward Scissorhands",
-    "filmYear": 1990,
-    "status": "profile"
-  },
-  {
-    "id": "1990:Demi Moore",
-    "name": "Demi Moore",
-    "film": "Ghost",
-    "filmYear": 1990,
-    "status": "profile"
-  },
-  {
-    "id": "1990:Richard Gere",
-    "name": "Richard Gere",
-    "film": "Pretty Woman",
-    "filmYear": 1990,
-    "status": "profile"
-  },
-  {
-    "id": "1990:Patrick Swayze",
-    "name": "Patrick Swayze",
-    "film": "Ghost",
-    "filmYear": 1990,
-    "status": "profile"
-  },
-  {
-    "id": "1990:Gabriel Byrne",
-    "name": "Gabriel Byrne",
-    "film": "Miller's Crossing",
-    "filmYear": 1990,
-    "status": "profile"
-  },
-  {
-    "id": "1990:John Cusack",
-    "name": "John Cusack",
-    "film": "The Grifters",
     "filmYear": 1990,
     "status": "profile"
   },
@@ -105,72 +14,9 @@
     "status": "profile"
   },
   {
-    "id": "1990:Ray Liotta",
-    "name": "Ray Liotta",
-    "film": "Goodfellas",
-    "filmYear": 1990,
-    "status": "profile"
-  },
-  {
-    "id": "1990:Sharon Stone",
-    "name": "Sharon Stone",
-    "film": "Total Recall",
-    "filmYear": 1990,
-    "status": "profile"
-  },
-  {
-    "id": "1990:Daniel Stern",
-    "name": "Daniel Stern",
-    "film": "Home Alone",
-    "filmYear": 1990,
-    "status": "profile"
-  },
-  {
-    "id": "1990:Rachel Ticotin",
-    "name": "Rachel Ticotin",
-    "film": "Total Recall",
-    "filmYear": 1990,
-    "status": "profile"
-  },
-  {
-    "id": "1990:Dianne Wiest",
-    "name": "Dianne Wiest",
-    "film": "Edward Scissorhands",
-    "filmYear": 1990,
-    "status": "profile"
-  },
-  {
-    "id": "1990:Whoopi Goldberg",
-    "name": "Whoopi Goldberg",
-    "film": "Ghost",
-    "filmYear": 1990,
-    "status": "profile"
-  },
-  {
-    "id": "1990:Catherine O'Hara",
-    "name": "Catherine O'Hara",
-    "film": "Home Alone",
-    "filmYear": 1990,
-    "status": "profile"
-  },
-  {
-    "id": "1990:Lorraine Bracco",
-    "name": "Lorraine Bracco",
-    "film": "Goodfellas",
-    "filmYear": 1990,
-    "status": "profile"
-  },
-  {
     "id": "1991:Jeremy Irons",
     "name": "Jeremy Irons",
     "film": "Reversal of Fortune",
-    "filmYear": 1990,
-    "status": "profile"
-  },
-  {
-    "id": "1991:Whoopi Goldberg",
-    "name": "Whoopi Goldberg",
-    "film": "Ghost",
     "filmYear": 1990,
     "status": "profile"
   },
