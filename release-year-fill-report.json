@@ -785,219 +785,246 @@
       "film": "Knives Out",
       "role": "Marta Cabrera",
       "tier": "B",
-      "photoStatus": "pending",
-      "source": null
+      "photoStatus": "linked",
+      "source": "https://english.elpais.com/culture/2023-04-30/ana-de-armas-the-films-that-have-made-her-one-of-cinemas-biggest-stars-at-35.html",
+      "url": "https://imagenes.elpais.com/resizer/v2/AYMHN2O2Y5HFXECWCNKNA42AIE.jpeg?auth=474aeca28015d04900eb0ec04662bb2021bc1ecb534b1eb778e51c6f0ad78bf5&width=1960"
     },
     {
       "id": "2019:Taron Egerton",
       "film": "Rocketman",
       "role": "Elton John",
       "tier": "B",
-      "photoStatus": "pending",
-      "source": null
+      "photoStatus": "linked",
+      "source": "https://www.intofilm.org/films/19409",
+      "url": "https://www.intofilm.org/intofilm-production/scaledcropped/970x546https%3A/s3-eu-west-1.amazonaws.com/images.cdn.filmclub.org/film__19409-rocketman--hi_res-347299f1.jpg/film__19409-rocketman--hi_res-347299f1.jpg"
     },
     {
       "id": "2019:Lupita Nyong'o",
       "film": "Us",
       "role": "Adelaide Wilson / Red",
       "tier": "A",
-      "photoStatus": "pending",
-      "source": null
+      "photoStatus": "linked",
+      "source": "https://www.elle.com/culture/movies-tv/a26988747/us-movie-review-horror-tropes/",
+      "url": "https://hips.hearstapps.com/hmg-prod/images/2511-d011-00179-rv3-crop-1553877924.jpg?crop=0.6888512878360593xw%3A1xh%3Bcenter%2Ctop&resize=1200%3A%2A"
     },
     {
       "id": "2020:Anya Taylor-Joy",
       "film": "Emma.",
       "role": "Emma Woodhouse",
       "tier": "B",
-      "photoStatus": "pending",
-      "source": null
+      "photoStatus": "linked",
+      "source": "https://www.rottentomatoes.com/m/emma_2020",
+      "url": "https://statcdn.fandango.com/MPX/image/NBCU_Fandango/193/451/thumb_01DF098A-2A01-4347-8F6A-99EE1AC387B1.jpg"
     },
     {
       "id": "2020:Tom Hanks",
       "film": "News of the World",
       "role": "Captain Jefferson Kyle Kidd",
       "tier": "A",
-      "photoStatus": "pending",
-      "source": null
+      "photoStatus": "linked",
+      "source": "https://www.cinemablend.com/news/2560506/the-two-specific-reasons-tom-hanks-was-excited-to-bring-the-news-of-the-world-to-the-big-screen",
+      "url": "https://cdn.mos.cms.futurecdn.net/sAmHunhFyfSk9udNDdbpqK-1200-80.jpg"
     },
     {
       "id": "2020:Vanessa Kirby",
       "film": "Pieces of a Woman",
       "role": "Martha Weiss",
       "tier": "B",
-      "photoStatus": "pending",
-      "source": null
+      "photoStatus": "linked",
+      "source": "https://www.latimes.com/espanol/entretenimiento/articulo/2021-01-09/kirby-conmueve-y-es-visceral-en-pieces-of-a-woman",
+      "url": "https://ca-times.brightspotcdn.com/dims4/default/8ed8e86/2147483647/strip/true/crop/1024x594%2B0%2B0/resize/1200x696%21/quality/75/?url=https%3A%2F%2Fcalifornia-times-brightspot.s3.amazonaws.com%2Fd3%2F68%2F4af742d6407e9d4e550151cfb021%2Fap21006767586025.jpg"
     },
     {
       "id": "2021:Zendaya",
       "film": "Dune",
       "role": "Chani",
       "tier": "B",
-      "photoStatus": "pending",
-      "source": null
+      "photoStatus": "linked",
+      "source": "https://www.empireonline.com/movies/features/zendaya-dune-interview-chani-is-a-fighter/",
+      "url": "https://images.bauerhosting.com/legacy/media/6123/929b/e39a/a111/4c7b/baca/dune-3.jpg?ar=16%3A9&auto=format&crop=top&fit=crop&q=80&w=1440"
     },
     {
       "id": "2021:Lady Gaga",
       "film": "House of Gucci",
       "role": "Patrizia Reggiani",
       "tier": "A",
-      "photoStatus": "pending",
-      "source": null
+      "photoStatus": "linked",
+      "source": "https://www.vogue.it/news/article/house-of-gucci-vera-storia-famiglia-serie-tv-documentario",
+      "url": "https://compass-media.vogue.it/photos/62036c72f627b93695e24a4a/1%3A1/w_1702%2Ch_1702%2Cc_limit/2HFKAY0.jpg"
     },
     {
       "id": "2022:Elizabeth Olsen",
       "film": "Doctor Strange in the Multiverse of Madness",
       "role": "Wanda Maximoff",
       "tier": "A",
-      "photoStatus": "pending",
-      "source": null
+      "photoStatus": "linked",
+      "source": "https://www.looper.com/1419836/elizabeth-olsen-scarlet-witch-mcu-villainous-turn-defense/",
+      "url": "https://www.looper.com/img/gallery/elizabeth-olsen-defends-scarlet-witchs-worst-decision-in-the-mcu/l-intro-1697212921.jpg"
     },
     {
       "id": "2022:Daniel Craig",
       "film": "Glass Onion: A Knives Out Mystery",
       "role": "Benoit Blanc",
       "tier": "A",
-      "photoStatus": "pending",
-      "source": null
+      "photoStatus": "linked",
+      "source": "https://www.fatherly.com/entertainment/glass-onion-song-beatles-knives-out-netflix",
+      "url": "https://imgix.bustle.com/uploads/image/2022/12/28/f6cf022c-0108-49d8-8c7e-54289c195f80-ko2_20210824_49951rcc_f.jpg"
     },
     {
       "id": "2022:Mia Goth",
       "film": "Pearl",
       "role": "Pearl",
       "tier": "B",
-      "photoStatus": "pending",
-      "source": null
+      "photoStatus": "linked",
+      "source": "https://www.independent.co.uk/arts-entertainment/films/news/pearl-movie-release-date-uk-b2235917.html",
+      "url": "https://static.independent.co.uk/2022/11/30/09/newFile-2.jpg?width=1200"
     },
     {
       "id": "2022:Diego Calva",
       "film": "Babylon",
       "role": "Manny Torres",
       "tier": "C",
-      "photoStatus": "pending",
-      "source": null
+      "photoStatus": "linked",
+      "source": "https://www.pinterest.com/pin/diego-calva-as-manny-torres-in-babylon-2022--31173422415387094/",
+      "url": "https://i.pinimg.com/736x/34/25/6b/34256b4e99fc594fa9d93494e369b7de.jpg"
     },
     {
       "id": "2023:Timothee Chalamet",
       "film": "Wonka",
       "role": "Willy Wonka",
       "tier": "A",
-      "photoStatus": "pending",
-      "source": null
+      "photoStatus": "linked",
+      "source": "https://www.tatler.com/article/timothee-chalamets-willy-wonka-trailer",
+      "url": "https://media.tatler.com/photos/64ae93db2d2f64fb4d90b48e/16%3A9/w_1920%2Ch_1080%2Cc_limit/Wonka_120723_rev-1-WON-CC-0005_High_Res_JPEG.jpeg"
     },
     {
       "id": "2023:Barry Keoghan",
       "film": "Saltburn",
       "role": "Oliver Quick",
       "tier": "B",
-      "photoStatus": "pending",
-      "source": null
+      "photoStatus": "linked",
+      "source": "https://vaguevisages.com/2023/12/28/saltburn-cast-amazon-characters/",
+      "url": "https://vaguevisages.com/wp-content/uploads/2023/12/Saltburn-Cast-Amazon-Barry-Keoghan-Oliver-Quick.jpg"
     },
     {
       "id": "2023:Jacob Elordi",
       "film": "Priscilla",
       "role": "Elvis Presley",
       "tier": "B",
-      "photoStatus": "pending",
-      "source": null
+      "photoStatus": "linked",
+      "source": "https://www.tomsguide.com/entertainment/netflix/netflix-just-added-an-overlooked-psychological-drama-with-jacob-elordi-and-its-better-than-elvis",
+      "url": "https://cdn.mos.cms.futurecdn.net/Qos2Py63PpLwdQ65pBqz6V.jpg"
     },
     {
       "id": "2023:Carey Mulligan",
       "film": "Maestro",
       "role": "Felicia Montealegre",
       "tier": "A",
-      "photoStatus": "pending",
-      "source": null
+      "photoStatus": "linked",
+      "source": "https://www.elespanol.com/mujer/protagonistas/20240123/retrato-intimo-actriz-activista-felicia-montealegre-preciado-descubrimiento-pelicula-maestro/824417716_0.html",
+      "url": "https://s1.elespanol.com/2024/01/12/mujer/protagonistas/824427789_239078370_1706x960.jpg"
     },
     {
       "id": "2024:Anya Taylor-Joy",
       "film": "Furiosa: A Mad Max Saga",
       "role": "Furiosa",
       "tier": "A",
-      "photoStatus": "pending",
-      "source": null
+      "photoStatus": "linked",
+      "source": "https://www.digitalspy.com/movies/a60907775/furiosa-box-office/",
+      "url": "https://hips.hearstapps.com/hmg-prod/images/anya-taylorjoy-furiosa-a-mad-max-saga-663b392ac7a1b.jpg?crop=0.492xw%3A0.766xh%3B0.432xw%2C0.0508xh&resize=1200%3A%2A"
     },
     {
       "id": "2024:Chris Hemsworth",
       "film": "Furiosa: A Mad Max Saga",
       "role": "Dementus",
       "tier": "A",
-      "photoStatus": "pending",
-      "source": null
+      "photoStatus": "linked",
+      "source": "https://www.gamesradar.com/furiosa-chris-hemsworth-villain-tease-dementus/",
+      "url": "https://cdn.mos.cms.futurecdn.net/v2/t%3A0%2Cl%3A240%2Ccw%3A1440%2Cch%3A1080%2Cq%3A80%2Cw%3A1440/tKaDiWvyNoofHe5h6C22Bh.jpg"
     },
     {
       "id": "2024:Nicholas Hoult",
       "film": "Nosferatu",
       "role": "Thomas Hutter",
       "tier": "B",
-      "photoStatus": "pending",
-      "source": null
+      "photoStatus": "linked",
+      "source": "https://www.slashfilm.com/1772707/robert-eggers-nicholas-hoult-nosferatu-acting-advice/",
+      "url": "https://www.slashfilm.com/img/gallery/nosferatus-robert-eggers-gave-nicholas-hoult-some-unusual-acting-advice/l-intro-1738014471.jpg"
     },
     {
       "id": "2025:Nicholas Hoult",
       "film": "Superman",
       "role": "Lex Luthor",
       "tier": "A",
-      "photoStatus": "pending",
-      "source": null
+      "photoStatus": "linked",
+      "source": "https://www.aftonbladet.se/nojesbladet/film/a/W0P4o2/superman-2025-har-ar-recensionen",
+      "url": "https://images.aftonbladet-cdn.se/v2/images/91642806-bca3-4ee7-9180-d91aaff25d77?fit=crop&format=auto&h=1336&q=50&s=a2f5307fc52b360d70c212ed61a1e4478e3b1e79&w=1900"
     },
     {
       "id": "2025:Ethan Hawke",
       "film": "Blue Moon",
       "role": "Lorenz Hart",
       "tier": "A",
-      "photoStatus": "pending",
-      "source": "https://www.berlinale.de/en/2025/programme/202505649.html"
+      "photoStatus": "linked",
+      "source": "https://www.fr.de/kultur/tv-kino/blue-moon-kommt-ins-kino-die-liebe-der-anderen-94235277.html",
+      "url": "https://www.fr.de/assets/images/41/993/41993241-ethan-hawke-als-lorenz-hart-in-dem-film-blue-moon-der-am-donnerstag-26-03-2026-in-die-kinos-kommt-ein-wenig-verschlagen-schmierig-sitzt-larry-an-der-NOBG.jpg"
     },
     {
       "id": "2025:Jacob Elordi",
       "film": "Frankenstein",
       "role": "The Creature",
       "tier": "A",
-      "photoStatus": "pending",
-      "source": null
+      "photoStatus": "linked",
+      "source": "https://www.inverse.com/entertainment/guillermo-del-toro-frankenstein-directors-cut",
+      "url": "https://imgix.bustle.com/uploads/image/2026/1/29/f3a05c76/184_pf_20240412_14256_r3.jpg?crop=focalpoint&fit=crop&fm=jpg&fp-x=0.3977&fp-y=0.3693&h=1200&w=1200"
     },
     {
       "id": "2025:Oscar Isaac",
       "film": "Frankenstein",
       "role": "Victor Frankenstein",
       "tier": "A",
-      "photoStatus": "pending",
-      "source": null
+      "photoStatus": "linked",
+      "source": "https://vaguevisages.com/2025/11/08/frankenstein-cast-netflix-characters/",
+      "url": "https://vaguevisages.com/wp-content/uploads/2025/11/Frankenstein-Cast-Netflix-Oscar-Isaac-Victor-Frankenstein.jpg"
     },
     {
       "id": "2026:Christian Bale",
       "film": "The Bride!",
       "role": "Frank",
       "tier": "A",
-      "photoStatus": "pending",
-      "source": "https://www.rottentomatoes.com/m/the_bride_2026/cast-and-crew"
+      "photoStatus": "linked",
+      "source": "https://www.gamesradar.com/entertainment/horror-movies/christian-bale-on-exploring-the-more-comedic-sides-of-frankensteins-monster-in-new-sci-fi-horror-the-bride-hes-rotting-he-stinks-to-high-heaven-and-he-cant-die/",
+      "url": "https://cdn.mos.cms.futurecdn.net/v2/t%3A0%2Cl%3A420%2Ccw%3A1080%2Cch%3A1080%2Cq%3A80%2Cw%3A1080/keTabYYzu2ph6QjPevUzuX.jpg"
     },
     {
       "id": "2026:Penelope Cruz",
       "film": "The Bride!",
       "role": "Myrna Malloy",
       "tier": "B",
-      "photoStatus": "pending",
-      "source": "https://www.rottentomatoes.com/m/the_bride_2026/cast-and-crew"
+      "photoStatus": "linked",
+      "source": "https://www.gamesradar.com/entertainment/horror-movies/penelope-cruz-says-it-was-a-pleasure-to-express-a-lot-of-rage-in-new-horror-romance-the-bride-through-a-character-like-that-you-can-release-so-many-things/",
+      "url": "https://cdn.mos.cms.futurecdn.net/v2/t%3A0%2Cl%3A420%2Ccw%3A1080%2Cch%3A1080%2Cq%3A80%2Cw%3A1080/diZFNcruRWrqBFmoGj5BTB.jpg"
     },
     {
       "id": "2026:Robert Pattinson",
       "film": "The Odyssey",
       "role": "Antinous",
       "tier": "A",
-      "photoStatus": "pending",
-      "source": "https://www.rottentomatoes.com/m/the_odyssey_2026/cast-and-crew"
+      "photoStatus": "linked",
+      "source": "https://www.townandcountrymag.com/leisure/arts-and-culture/a71887760/the-odyssey-movie-characters-guide/",
+      "url": "https://hips.hearstapps.com/hmg-prod/images/bba1911a-24ab-4020-8c95-08d1e127e774.jpg?crop=1xw%3A1xh%3Bcenter"
     },
     {
       "id": "2026:Lupita Nyong'o",
       "film": "The Odyssey",
       "role": "Helen / Clytemnestra",
       "tier": "A",
-      "photoStatus": "pending",
-      "source": "https://www.rottentomatoes.com/m/the_odyssey_2026/cast-and-crew"
+      "photoStatus": "linked",
+      "source": "https://www.elle.com/uk/life-and-culture/culture/a71406583/the-odyssey-zendaya-anne-hathaway-lupita-nyongo-charlize-theron-photos-exclusive-2026/",
+      "url": "https://hips.hearstapps.com/hmg-prod/images/c11ea6a8-1992-42c4-8f6c-abb2ffb5bc20.jpg?crop=1xw%3A1xh%3Bcenter%2Ctop&resize=980%3A%2A"
     }
   ],
   "note": "New cards are editorial selections. Historical credits not individually externally audited; no unverified photos inserted.",
-  "photoLinked": 82,
-  "photoPending": 27
+  "photoLinked": 109,
+  "photoPending": 0
 }
