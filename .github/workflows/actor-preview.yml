@@ -71,3 +71,40 @@ jobs:
         with:
           name: real-actor-preview
           path: /tmp/*.png
+
+  verify-salma-1995:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - run: pip install playwright
+      - run: python -m playwright install --with-deps webkit
+      - name: Verify deployed 1995 Salma card in mobile WebKit
+        run: |
+          python - <<'PY'
+          import time
+          from playwright.sync_api import sync_playwright
+          url='https://cwj1119.github.io/cinema-legacy/?preview=1995&v=1995-3'
+          expected='9047c37578522646ddbf72d1.jpg'
+          with sync_playwright() as p:
+              browser=p.webkit.launch()
+              for attempt in range(20):
+                  page=browser.new_page(**p.devices['iPhone 13'])
+                  try:
+                      page.goto(url+'&check='+str(time.time_ns()),wait_until='domcontentloaded',timeout=15000)
+                      page.wait_for_function("""expected=>{const i=document.querySelector('#app .photoCard [data-photo-id="1995:Salma Hayek"] img');return i&&i.complete&&i.naturalWidth>0&&!i.hidden&&i.currentSrc.endsWith(expected)}""",arg=expected,timeout=8000)
+                      card=page.locator('#app .photoCard').filter(has=page.locator('[data-photo-id="1995:Salma Hayek"]')).first
+                      print('LIVE 1995 SALMA PASS',card.locator('img').first.evaluate('(i)=>({src:i.currentSrc,w:i.naturalWidth,h:i.naturalHeight})'),flush=True)
+                      card.screenshot(path='/tmp/salma-1995-webkit.png')
+                      break
+                  except Exception as e:
+                      print('Retry',attempt,str(e),flush=True)
+                      page.close()
+                      time.sleep(3)
+              else: raise AssertionError('New Salma image not visible on deployed Pages')
+              browser.close()
+          PY
+      - uses: actions/upload-artifact@v4
+        if: success()
+        with:
+          name: salma-1995-live-webkit
+          path: /tmp/salma-1995-webkit.png
