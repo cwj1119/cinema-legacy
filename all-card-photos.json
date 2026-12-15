@@ -1565,18 +1565,20 @@
       "zoom": 1
     },
     "1991:Michelle Pfeiffer": {
-      "url": "https://m.media-amazon.com/images/M/MV5BMjc4YWU2NmYtNzA2NC00MDY4LWExYTMtM2RkN2IwZTdjYjkwXkEyXkFqcGc%40._V1_.jpg",
-      "originalUrl": "https://m.media-amazon.com/images/M/MV5BMjc4YWU2NmYtNzA2NC00MDY4LWExYTMtM2RkN2IwZTdjYjkwXkEyXkFqcGc%40._V1_.jpg",
-      "source": "https://m.imdb.com/title/tt0101912/mediaviewer/rm2389107457/",
+      "url": "./assets/photos/e173692a27e911d6b2c64c02.jpg",
+      "originalUrl": "https://static.wixstatic.com/media/e6c2d8_168062dc5b8c40dea35b2a2eb7f574d0~mv2.jpg/v1/fill/w_1330%2Ch_748%2Cal_c%2Cq_85%2Cenc_avif%2Cquality_auto/e6c2d8_168062dc5b8c40dea35b2a2eb7f574d0~mv2.jpg",
+      "source": "https://www.freejazzpictures.com/post/retrospective-review-frankie-and-johnny",
       "film": "Frankie and Johnny",
       "filmYear": 1991,
       "kind": "role",
       "artist": "",
-      "license": "외부 작품 사진 링크 · 재사용 권리 미확인",
-      "verification": "source_matched",
+      "license": "외부 작품 사진 · 재사용 권리 미확인",
+      "verification": "exact_source_download_validated",
+      "evidence": "Frankie in pink waitress uniform, arms crossed",
       "reviewRevision": "new-card-stills-v1",
       "position": "50% 25%",
-      "zoom": 1
+      "zoom": 1,
+      "origin": "center"
     },
     "1991:Val Kilmer": {
       "url": "https://sta.articulo14.es/main-files/uploads/2025/04/val-kilmer-the-doors-1991-768x432.jpg",
@@ -3135,6 +3137,38 @@
       "position": "50% 25%",
       "zoom": 1,
       "origin": "50% 25%"
+    },
+    "1991:Jack Palance": {
+      "url": "./assets/photos/a2f7b12d192807f1f166c692.jpg",
+      "originalUrl": "https://m.media-amazon.com/images/M/MV5BNzRiNDFkZjgtODgzOS00NWE1LThiMDYtNTJhNDQ0YjhlODlkXkEyXkFqcGc%40._V1_.jpg",
+      "source": "https://www.imdb.com/title/tt0101587/mediaviewer/rm689828609/",
+      "film": "City Slickers",
+      "filmYear": 1991,
+      "kind": "role",
+      "artist": "",
+      "license": "외부 작품 사진 · 재사용 권리 미확인",
+      "verification": "exact_source_download_validated",
+      "evidence": "Curly, black cowboy hat and red bandana",
+      "reviewRevision": "1991-2",
+      "position": "50% 30%",
+      "zoom": 1,
+      "origin": "center"
+    },
+    "1991:Mercedes Ruehl": {
+      "url": "./assets/photos/25e425d470d766340f3cec71.jpg",
+      "originalUrl": "https://ilarge.lisimg.com/image/6857991/740full-the-fisher-king-screenshot.jpg",
+      "source": "https://www.listal.com/viewimage/6857991",
+      "film": "The Fisher King",
+      "filmYear": 1991,
+      "kind": "role",
+      "artist": "",
+      "license": "외부 작품 사진 · 재사용 권리 미확인",
+      "verification": "exact_source_download_validated",
+      "evidence": "Anne, red cardigan at the video store",
+      "reviewRevision": "1991-2",
+      "position": "42% 25%",
+      "zoom": 1,
+      "origin": "center"
     }
   },
   "tagged": {},
@@ -30473,9 +30507,9 @@
   "coverage": {
     "actors": {
       "cards": 1170,
-      "curated": 237,
+      "curated": 239,
       "tagged": 0,
-      "profileOnly": 933,
+      "profileOnly": 931,
       "missing": 0
     },
     "directors": {
