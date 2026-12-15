@@ -529,15 +529,39 @@
       "evidence": "Arnold Schwarzenegger — Douglas Quaid — Total Recall"
     },
     "1990:Macaulay Culkin": {
-      "url": "https://www.timeturk.com/resim/detay/168/1689551.jpg",
-      "source": "https://www.timeturk.com/dizi-film/evde-tek-basina-filmi-konusu-nedir-oyuncu-kadrosu/haber-1689551",
+      "url": "https://cdn.mos.cms.futurecdn.net/mLk8AEEmVmpAmGbvP2yQDP.jpg",
+      "source": "https://www.cinemablend.com/news/2559240/what-macaulay-culkin-and-the-home-alone-cast-are-doing-now",
       "film": "Home Alone",
       "filmYear": 1990,
       "kind": "role",
       "artist": "",
       "license": "외부 작품 사진 · 재사용 권리 미확인",
       "verification": "source_caption",
-      "evidence": "Macaulay Culkin — Kevin McCallister — Home Alone"
+      "evidence": "Macaulay Culkin — Kevin McCallister — Home Alone",
+      "alternates": [
+        {
+          "url": "https://m.media-amazon.com/images/M/MV5BMjk5Y2E2YmUtMTQ0MS00YmU4LWJlM2UtMTdiMGZhMmExY2ZmXkEyXkFqcGc%40._V1_.jpg",
+          "source": "https://www.imdb.com/title/tt0099785/mediaviewer/rm1153473281",
+          "film": "Home Alone",
+          "filmYear": 1990,
+          "kind": "role",
+          "artist": "",
+          "license": "외부 작품 사진 · 재사용 권리 미확인",
+          "verification": "source_caption",
+          "evidence": "Macaulay Culkin — Kevin McCallister — Home Alone"
+        },
+        {
+          "url": "https://www.timeturk.com/resim/detay/168/1689551.jpg",
+          "source": "https://www.timeturk.com/dizi-film/evde-tek-basina-filmi-konusu-nedir-oyuncu-kadrosu/haber-1689551",
+          "film": "Home Alone",
+          "filmYear": 1990,
+          "kind": "role",
+          "artist": "",
+          "license": "외부 작품 사진 · 재사용 권리 미확인",
+          "verification": "source_caption",
+          "evidence": "Macaulay Culkin — Kevin McCallister — Home Alone"
+        }
+      ]
     },
     "1990:Harrison Ford": {
       "url": "https://media.timeout.com/images/103489820/image.jpg",
@@ -693,15 +717,39 @@
       "evidence": "John Cusack — Roy Dillon — The Grifters"
     },
     "1990:Leslie Cheung": {
-      "url": "https://img.savoirtw.org/images/article/1668582865_daysofbeingwild04.jpg",
-      "source": "https://www.savoirtw.org/article/4457",
+      "url": "https://acmi-website-media-prod.s3.amazonaws.com/media/images/leslie_cheung_in_Days_of_Being_Wild.width-2160.jpg",
+      "source": "https://www.acmi.net.au/stories-and-ideas/about-face-wong-kar-wais-leslie-trilogy/",
       "film": "Days of Being Wild",
       "filmYear": 1990,
       "kind": "role",
       "artist": "",
       "license": "외부 작품 사진 · 재사용 권리 미확인",
       "verification": "source_caption",
-      "evidence": "Leslie Cheung — Yuddy — Days of Being Wild"
+      "evidence": "Leslie Cheung — Yuddy — Days of Being Wild",
+      "alternates": [
+        {
+          "url": "https://v3-statics.mirrormedia.mg/images/20200330132325-b3ab0aa179b833f30c02c3770b30a985.jpg",
+          "source": "https://www.mirrormedia.mg/story/20200330ent019",
+          "film": "Days of Being Wild",
+          "filmYear": 1990,
+          "kind": "role",
+          "artist": "",
+          "license": "외부 작품 사진 · 재사용 권리 미확인",
+          "verification": "source_caption",
+          "evidence": "Leslie Cheung — Yuddy — Days of Being Wild"
+        },
+        {
+          "url": "https://img.savoirtw.org/images/article/1668582865_daysofbeingwild04.jpg",
+          "source": "https://www.savoirtw.org/article/4457",
+          "film": "Days of Being Wild",
+          "filmYear": 1990,
+          "kind": "role",
+          "artist": "",
+          "license": "외부 작품 사진 · 재사용 권리 미확인",
+          "verification": "source_caption",
+          "evidence": "Leslie Cheung — Yuddy — Days of Being Wild"
+        }
+      ]
     },
     "1990:Ray Liotta": {
       "url": "https://faroutmagazine.co.uk/static/uploads/1/2022/05/ray-liotta-goodfellas.jpg",
