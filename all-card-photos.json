@@ -1576,20 +1576,28 @@
       "originalUrl": "https://cdn.mos.cms.futurecdn.net/mLk8AEEmVmpAmGbvP2yQDP.jpg"
     },
     "1990:Leslie Cheung": {
-      "url": "https://notesonmovies.com/wp-content/uploads/2021/07/Days-of-Being-Wild-Filmgrab-1.jpg",
-      "source": "https://notesonmovies.com/a-fei-zheng-chuan-review/",
+      "url": "https://img.savoirtw.org/images/article/1668582865_daysofbeingwild04.jpg",
+      "source": "https://www.savoirtw.org/article/4457",
       "film": "Days of Being Wild",
       "filmYear": 1990,
       "kind": "role",
       "artist": "",
       "license": "외부 작품 사진 · 재사용 권리 미확인",
       "verification": "reviewed_source",
-      "evidence": "Days of Being Wild film still, front-facing close-up",
+      "evidence": "Yuddy in gray shirt and loosened tie, warm-lit single-character close-up",
       "originalUrl": "https://img.savoirtw.org/images/article/1668582865_daysofbeingwild04.jpg",
-      "reviewRevision": "1990-2",
-      "position": "50% 25%",
-      "zoom": 1.18,
-      "origin": "50% 30%"
+      "reviewRevision": "1990-4",
+      "position": "50% 0%",
+      "zoom": 1,
+      "origin": "50% 0%",
+      "fallback": {
+        "url": "./assets/photos/0891ceacec5c302f45a08b57.jpg",
+        "source": "https://www.acmi.net.au/stories-and-ideas/about-face-wong-kar-wais-leslie-trilogy/",
+        "position": "0% 25%",
+        "zoom": 1,
+        "origin": "0% 35%",
+        "detailZoom": 1.5
+      }
     },
     "1991:Keanu Reeves": {
       "url": "./assets/photos/309634116374c0aa10e5fcfb.jpg",
