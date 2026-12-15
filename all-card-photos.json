@@ -3261,18 +3261,27 @@
       "zoom": 1
     },
     "1992:Daniel Day-Lewis": {
-      "url": "https://static.cinemagia.ro/img/db/movie/00/22/51/the-last-of-the-mohicans-866614l.jpg",
-      "originalUrl": "https://static.cinemagia.ro/img/db/movie/00/22/51/the-last-of-the-mohicans-866614l.jpg",
-      "source": "https://www.cinemagia.ro/filme/the-last-of-the-mohicans-ultimul-mohican-2251/imagini/2112859/",
+      "url": "https://wallpapers.com/images/hd/daniel-day-lewis-wallpaper-g186cdmkajtz02cq.jpg",
+      "originalUrl": "https://wallpapers.com/images/hd/daniel-day-lewis-wallpaper-g186cdmkajtz02cq.jpg",
+      "source": "https://es.wallpapers.com/daniel-day-lewis",
       "film": "The Last of the Mohicans",
       "filmYear": 1992,
       "kind": "role",
       "artist": "",
       "license": "외부 작품 사진 링크 · 재사용 권리 미확인",
-      "verification": "source_candidate_browser_unverified",
+      "verification": "source_image_opened",
       "reviewRevision": "1992-1",
-      "position": "50% 25%",
-      "zoom": 1
+      "position": "63% 28%",
+      "zoom": 1,
+      "evidence": "Primary and fallback image URLs opened successfully; browser rendering pending",
+      "alternates": [
+        {
+          "url": "https://s1.afisha.ru/mediastorage/6b/27/de2a60598ed04836a8ee0d9e276b.jpg",
+          "source": "https://www.afisha.ru/movie/posledniy-iz-mogikan-188922/",
+          "position": "85% 25%",
+          "zoom": 1
+        }
+      ]
     },
     "1992:Jack Nicholson": {
       "url": "https://st1.uvnimg.com/bf/44/1445cc114e9e83d9c910f40503ab/jack-nicholson-a-few-good-men-1992-grosby.jpg",
