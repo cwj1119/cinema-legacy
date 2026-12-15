@@ -1,0 +1,116 @@
+name: Cache exact 1991 stills and verify all 30 cards
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/cache-1991-review.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: cache-1991-review
+  cancel-in-progress: false
+jobs:
+  cache:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install pillow requests playwright
+      - name: Acquire exactly the selected stills
+        run: |
+          python - <<'PY'
+          import json, re, io, pathlib, hashlib, html, requests
+          from PIL import Image, ImageOps
+          rows=json.loads(pathlib.Path('data/review-1991-selected.json').read_text())
+          mp=pathlib.Path('all-card-photos.json')
+          data=json.loads(mp.read_text())
+          rp=pathlib.Path('release-year-fill-report.json')
+          report=json.loads(rp.read_text())
+          hp=pathlib.Path('review-1991.html')
+          review=hp.read_text()
+          db=json.loads(re.search(r'<script[^>]*id="data"[^>]*>(.*?)</script>',pathlib.Path('index.html').read_text(),re.S).group(1))
+          cards={c['id']:c for c in db['cards'] if c['year']==1991}
+          failed=[]
+          for row in rows:
+              id=row['id']
+              assert row['film']==cards[id]['film']
+              try:
+                  response=requests.get(row['url'],headers={'User-Agent':'Mozilla/5.0','Accept':'image/*','Referer':row['source']},timeout=30)
+                  response.raise_for_status()
+                  im=ImageOps.exif_transpose(Image.open(io.BytesIO(response.content))).convert('RGB')
+                  if min(im.size)<160: raise ValueError('image too small')
+                  im.thumbnail((1200,1200),Image.Resampling.LANCZOS)
+                  path=pathlib.Path('assets/photos')/(hashlib.sha256(row['url'].encode()).hexdigest()[:24]+'.jpg')
+                  im.save(path,'JPEG',quality=92,optimize=True)
+                  with Image.open(path) as check: check.verify()
+                  url='./'+str(path)
+                  p={'url':url,'originalUrl':row['url'],'source':row['source'],'film':row['film'],'filmYear':1991,'kind':'role','artist':'','license':'외부 작품 사진 · 재사용 권리 미확인','verification':'exact_source_download_validated','evidence':row['evidence'],'reviewRevision':'new-card-stills-v1' if id in [c['id'] for c in report['newCards']] else '1991-2','position':row['position'],'zoom':1,'origin':'center'}
+                  data['roles'][id]=p
+                  for c in report['newCards']:
+                      if c['id']==id: c.update(url=url,source=row['source'],photoStatus='linked',cacheStatus='cached')
+                  start=review.index('data-card-id="'+id+'"')
+                  end=review.index('</details>',start)
+                  part=review[start:end]
+                  a=part.index('<span class="portrait">')
+                  b=part.index('<div class="miniOvr">',a)
+                  portrait='<span class="portrait"><span class="photoFallback"><span>작품 사진</span></span><img class="portraitImage" alt="'+html.escape(row['film'],quote=True)+'" src="'+url+'" style="object-position:'+row['position']+'" onerror="this.style.display=\'none\';this.previousElementSibling.lastElementChild.textContent=\'사진 로딩 실패\'"></span>'
+                  part=part[:a]+portrait+part[b:]
+                  part=part.replace('신규 카드 · 사진 검수 예정','작품 사진')
+                  review=review[:start]+part+review[end:]
+                  print('CACHED',id,url,im.size,flush=True)
+              except Exception as e:
+                  failed.append(id)
+                  print('FAILED',id,e,flush=True)
+          def count(cs):
+              return dict(cards=len(cs),curated=sum(c['id'] in data['roles'] for c in cs),tagged=sum(c['id'] not in data['roles'] and c['id'] in data['tagged'] for c in cs),profileOnly=sum(c['id'] not in data['roles'] and c['id'] not in data['tagged'] and c['name'] in data['profiles'] for c in cs),missing=sum(c['id'] not in data['roles'] and c['id'] not in data['tagged'] and c['name'] not in data['profiles'] for c in cs))
+          data['coverage']['actors']=count(db['cards'])
+          mp.write_text(json.dumps(data,ensure_ascii=False,indent=2)+'\n')
+          rp.write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n')
+          hp.write_text(review)
+          pathlib.Path('/tmp/failed-1991.json').write_text(json.dumps(failed))
+          PY
+      - run: python -m playwright install --with-deps webkit
+      - name: Verify 30 cards and identical source on both pages without external network
+        run: |
+          python -m http.server 8000 >/tmp/http.log 2>&1 &
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          from playwright.sync_api import sync_playwright
+          failed=json.loads(Path('/tmp/failed-1991.json').read_text())
+          assert not failed,failed
+          roles=json.loads(Path('all-card-photos.json').read_text())['roles']
+          ids=[k for k in roles if k.startswith('1991:')]
+          with sync_playwright() as p:
+              browser=p.webkit.launch()
+              page=browser.new_page(**p.devices['iPhone 13'])
+              page.route('**/*',lambda r:r.continue_() if r.request.url.startswith('http://127.0.0.1:8000/') else r.abort())
+              for url,attr in [('index.html?preview=1991','data-photo-id'),('review-1991.html','data-card-id')]:
+                  page.goto('http://127.0.0.1:8000/'+url,wait_until='domcontentloaded')
+                  if attr=='data-photo-id':
+                      page.wait_for_function('allCardPhotos.coverage!==null')
+                  for id in ids:
+                      selector='['+attr+'="'+id+'"] img'
+                      loc=page.locator(selector).first
+                      loc.wait_for(state='attached',timeout=15000)
+                      loc.scroll_into_view_if_needed()
+                      page.wait_for_function("(a)=>{let i=document.querySelector(a[0]);return i&&i.naturalWidth>0&&!i.hidden&&i.currentSrc.endsWith(a[1])}",arg=[selector,roles[id]['url'][1:]],timeout=15000)
+                  assert len(ids)==30,len(ids)
+                  print('WEBKIT PASS',url,len(ids),flush=True)
+              browser.close()
+          PY
+      - name: Commit verified assets and matching review
+        if: always()
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add assets/photos all-card-photos.json release-year-fill-report.json review-1991.html
+          if ! git diff --cached --quiet; then
+            git commit -m 'Cache exact 1991 film stills and synchronize review page'
+            git push origin HEAD:main
+          fi

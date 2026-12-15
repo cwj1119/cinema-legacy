@@ -1,0 +1,34 @@
+[
+  {
+    "id": "1991:Jack Palance",
+    "film": "City Slickers",
+    "url": "https://m.media-amazon.com/images/M/MV5BNzRiNDFkZjgtODgzOS00NWE1LThiMDYtNTJhNDQ0YjhlODlkXkEyXkFqcGc%40._V1_.jpg",
+    "source": "https://www.imdb.com/title/tt0101587/mediaviewer/rm689828609/",
+    "position": "50% 30%",
+    "evidence": "Curly, black cowboy hat and red bandana"
+  },
+  {
+    "id": "1991:Mercedes Ruehl",
+    "film": "The Fisher King",
+    "url": "https://ilarge.lisimg.com/image/6857991/740full-the-fisher-king-screenshot.jpg",
+    "source": "https://www.listal.com/viewimage/6857991",
+    "position": "42% 25%",
+    "evidence": "Anne, red cardigan at the video store"
+  },
+  {
+    "id": "1991:Michelle Pfeiffer",
+    "film": "Frankie and Johnny",
+    "url": "https://static.wixstatic.com/media/e6c2d8_168062dc5b8c40dea35b2a2eb7f574d0~mv2.jpg/v1/fill/w_1330%2Ch_748%2Cal_c%2Cq_85%2Cenc_avif%2Cquality_auto/e6c2d8_168062dc5b8c40dea35b2a2eb7f574d0~mv2.jpg",
+    "source": "https://www.freejazzpictures.com/post/retrospective-review-frankie-and-johnny",
+    "position": "50% 25%",
+    "evidence": "Frankie in pink waitress uniform, arms crossed"
+  },
+  {
+    "id": "1991:Val Kilmer",
+    "film": "The Doors",
+    "url": "https://www.diario-red.com/asset/zoomcrop%2C1280%2C720%2Ccenter%2Ccenter/media/diariored/images/2025/04/02/2025040219065499054.jpg",
+    "source": "https://www.diario-red.com/articulo/cultura/adios-val-kilmer-actor-tan-brillante-como-dificil/20250402190751045120.html",
+    "position": "50% 30%",
+    "evidence": "Jim Morrison holding microphone, hand raised"
+  }
+]
