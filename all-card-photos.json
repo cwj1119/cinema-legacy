@@ -2,26 +2,6 @@
   "schemaVersion": 1,
   "provider": "TMDB and attributed curated stills",
   "roles": {
-    "1990:Daniel Day-Lewis": {
-      "url": "./assets/photos/aca46b966d6873190b46d83d.jpg",
-      "source": "https://www.fotogramas.es/noticias-cine/a29782556/mi-pie-izquierdo-30-anos-daniel-day-lewis/",
-      "film": "My Left Foot",
-      "kind": "role",
-      "artist": "",
-      "license": "외부 작품 사진 · 권리 미확인",
-      "originalUrl": "https://hips.hearstapps.com/hmg-prod/images/daniel-day-lewis-mi-pie-izquierdo-1573812798.jpg?crop=0.751xw%3A1.00xh%3B0.249xw%2C0&resize=1200%3A%2A",
-      "filmYear": 1989
-    },
-    "1990:Denzel Washington": {
-      "url": "./assets/photos/729c18fbe7df9c6fb7841103.jpg",
-      "source": "https://www.denofgeek.com/movies/glory-moment-won-denzel-washington-oscar/",
-      "film": "Glory",
-      "kind": "role",
-      "artist": "",
-      "license": "외부 작품 사진 · 권리 미확인",
-      "originalUrl": "https://www.denofgeek.com/wp-content/uploads/2024/12/Denzel-Washington-and-whip-in-Glory.jpg?fit=1400%2C716",
-      "filmYear": 1989
-    },
     "1990:Robert De Niro": {
       "url": "./assets/photos/dd86ee5bd62fac1bb0168c1b.jpg",
       "source": "https://www.imdb.com/title/tt0099685/mediaviewer/rm109213184/",
@@ -33,20 +13,6 @@
       "filmYear": 1990
     },
     "1990:Joe Pesci": {
-      "url": "./assets/photos/d19900000000000000000004.jpg",
-      "source": "https://www.imdb.com/video/vi2062858265/",
-      "film": "Goodfellas",
-      "kind": "role",
-      "artist": "",
-      "license": "외부 작품 사진 · 재사용 권리 미확인",
-      "originalUrl": "https://m.media-amazon.com/images/M/MV5BMGMwZDNkMWYtZjkxNi00OGViLWJkNGQtMjEyMGNlNDgyZThhXkEyXkFqcGdeQXZ3ZXNsZXk%40._V1_.jpg",
-      "filmYear": 1990,
-      "verification": "reviewed_source",
-      "evidence": "Tommy DeVito at nightclub raising a glass",
-      "reviewRevision": "1990-2",
-      "position": "50% 35%"
-    },
-    "1991:Joe Pesci": {
       "url": "./assets/photos/d19900000000000000000004.jpg",
       "source": "https://www.imdb.com/video/vi2062858265/",
       "film": "Goodfellas",
@@ -108,26 +74,6 @@
       "originalUrl": "https://i5.walmartimages.com/asr/7177b4e2-86ae-417e-8583-b0e91d78ecef.613e3d37ee5ea17a4ba6cc84b6edbbb8.jpeg",
       "filmYear": 1991
     },
-    "1992:Anthony Hopkins": {
-      "url": "./assets/photos/2942322138fbb38af8c0b35d.jpg",
-      "source": "https://www.eonline.com/photos/32234/juicy-secrets-about-the-silence-of-the-lambs",
-      "film": "The Silence of the Lambs",
-      "kind": "role",
-      "artist": "",
-      "license": "외부 작품 사진 · 권리 미확인",
-      "originalUrl": "https://akns-images.eonline.com/eol_images/Entire_Site/2021111/rs_1024x759-210211152934-1024-3silence-of-the-lambs-anthony-hopkins.jpg?crop=776%3A576%3Bcenter%2Ctop&fit=around%7C776%3A576&output-quality=90",
-      "filmYear": 1991
-    },
-    "1992:Jodie Foster": {
-      "url": "./assets/photos/a79b9c4cfad0c97f0265faea.jpg",
-      "source": "https://www.pinterest.com/pin/296815431674847218/",
-      "film": "The Silence of the Lambs",
-      "kind": "role",
-      "artist": "",
-      "license": "외부 작품 사진 · 권리 미확인",
-      "originalUrl": "https://i.pinimg.com/originals/e5/5d/09/e55d09f8aea6b0cb12a8eb59a3c26622.jpg",
-      "filmYear": 1991
-    },
     "1993:Tom Hanks": {
       "url": "./assets/photos/e5313f2291888483643a4b01.jpg",
       "source": "https://parade.com/726346/lindsaylowe/philadelphia-turns-25-powerful-quotes-from-the-tom-hanks-denzel-washington-drama/",
@@ -158,26 +104,6 @@
       "originalUrl": "https://hominis.media/2023/06/images/gilbert-grape_03.jpg",
       "filmYear": 1993
     },
-    "1994:Holly Hunter": {
-      "url": "./assets/photos/5b5fdf2e738a67b447e59ee6.jpg",
-      "source": "https://www.rnz.co.nz/programmes/widescreen/story/2018873532/fifty-greatest-films-the-piano",
-      "film": "The Piano",
-      "kind": "role",
-      "artist": "",
-      "license": "외부 작품 사진 · 권리 미확인",
-      "originalUrl": "https://media.rnztools.nz/rnz/image/upload/s--74bIkg0z--/c_scale%2Cf_auto%2Cq_auto%2Cw_1050/v1673311626/4LFEDTJ_12_1159_jpg?_a=BACCd2AD",
-      "filmYear": 1993
-    },
-    "1994:Tom Hanks": {
-      "url": "./assets/photos/e5313f2291888483643a4b01.jpg",
-      "source": "https://parade.com/726346/lindsaylowe/philadelphia-turns-25-powerful-quotes-from-the-tom-hanks-denzel-washington-drama/",
-      "film": "Philadelphia",
-      "kind": "role",
-      "artist": "",
-      "license": "외부 작품 사진 · 권리 미확인",
-      "originalUrl": "https://parade.com/.image/w_1200%2Ch_675%2Cg_auto%2Cc_fill/MTkwNTc4MTE5ODc0NTg2NDky/tomhanks.jpg",
-      "filmYear": 1993
-    },
     "1994:Brad Pitt": {
       "url": "./assets/photos/ad28c9ca9247b8377d0a2b1e.jpg",
       "source": "https://www.championat.com/cybersport/news-5782968-rezhissyor-intervyu-s-vampirom-vspomnil-chto-bred-pitt-byl-neschasten-vo-vremya-syomok.html",
@@ -186,16 +112,6 @@
       "artist": "",
       "license": "외부 작품 사진 · 권리 미확인",
       "originalUrl": "https://img.championat.com/c/1350x759/news/big/f/g/rezhissyor-intervyu-s-vampirom-vspomnil-chto-bred-pitt-byl-neschasten-vo-vremya-syomok_17313436731806901174.jpg",
-      "filmYear": 1994
-    },
-    "1995:Tom Hanks": {
-      "url": "./assets/photos/9a1d5bcef9a74cc898712878.jpg",
-      "source": "https://www.yahoo.com/entertainment/tom-hanks-paid-pocket-forrest-141805200.html",
-      "film": "Forrest Gump",
-      "kind": "role",
-      "artist": "",
-      "license": "외부 작품 사진 · 권리 미확인",
-      "originalUrl": "https://s.yimg.com/os/en-US/indiewire_268/2f915e3eadc8843dbfa6a011a17d2690",
       "filmYear": 1994
     },
     "1995:Robert De Niro": {
@@ -348,16 +264,6 @@
       "license": "외부 작품 사진 · 권리 미확인",
       "originalUrl": "https://s.yimg.com/ny/api/res/1.2/EMg.gu8piAy.C8ZRHuU4Tg--/YXBwaWQ9aGlnaGxhbmRlcjt3PTY0MDtoPTQyNw--/https%3A/media.zenfs.com/en/aol_people_articles_471/ca76b99fdfcd98b83aacf966b98eda44"
     },
-    "1999:Gwyneth Paltrow": {
-      "url": "./assets/photos/4a1eebdea08cc62e27684971.jpg",
-      "source": "https://www.aol.com/articles/gwyneth-paltrow-addresses-shakespeare-love-212423903.html",
-      "film": "Shakespeare in Love",
-      "filmYear": 1998,
-      "kind": "role",
-      "artist": "",
-      "license": "외부 작품 사진 · 권리 미확인",
-      "originalUrl": "https://s.yimg.com/ny/api/res/1.2/EMg.gu8piAy.C8ZRHuU4Tg--/YXBwaWQ9aGlnaGxhbmRlcjt3PTY0MDtoPTQyNw--/https%3A/media.zenfs.com/en/aol_people_articles_471/ca76b99fdfcd98b83aacf966b98eda44"
-    },
     "1999:Edward Norton": {
       "url": "./assets/photos/38e5aa2af5083a04a92368ed.jpg",
       "source": "https://nofilmschool.com/how-voiceover-saved-fight-club",
@@ -367,16 +273,6 @@
       "artist": "",
       "license": "외부 작품 사진 · 권리 미확인",
       "originalUrl": "https://nofilmschool.com/media-library/fight-club-voiceover-by-david-fincher.jpg?coordinates=127%2C0%2C127%2C0&height=700&id=61687630&width=1245"
-    },
-    "2000:Hilary Swank": {
-      "url": "./assets/photos/6e0fc13ffe32888eeb6666cd.jpg",
-      "source": "https://www.atogt.com/gallery/display-actress-portrait.php?origin=actress&yr=720",
-      "film": "Boys Don't Cry",
-      "kind": "role",
-      "artist": "",
-      "license": "외부 작품 사진 · 권리 미확인",
-      "originalUrl": "https://www.atogt.com/_img/actresses/actress72.jpg",
-      "filmYear": 1999
     },
     "2000:Tony Leung": {
       "url": "./assets/photos/41fbf35d89fc20dcc7c1567a.jpg",
@@ -438,16 +334,6 @@
       "originalUrl": "https://movieplayer.net-cdn.it/t/images/2020/12/30/il-petroliere-personaggio_jpg_1280x720_crop_q85.jpg",
       "filmYear": 2007
     },
-    "2008:Daniel Day-Lewis": {
-      "url": "./assets/photos/9e38fb29213cfc7a7b06b23b.jpg",
-      "source": "https://movieplayer.it/news/il-petroliere-ecco-chi-e-ispirato-personaggio-daniel-day-lewis_91779/",
-      "film": "There Will Be Blood",
-      "kind": "role",
-      "artist": "",
-      "license": "외부 작품 사진 · 권리 미확인",
-      "originalUrl": "https://movieplayer.net-cdn.it/t/images/2020/12/30/il-petroliere-personaggio_jpg_1280x720_crop_q85.jpg",
-      "filmYear": 2007
-    },
     "2008:Sean Penn": {
       "url": "./assets/photos/bca2159488c4c9b48f3f46c2.jpg",
       "source": "https://commons.wikimedia.org/wiki/File:Sean_Penn_Filming_Milk_in_2008.jpg",
@@ -469,26 +355,6 @@
       "filmYear": 2008
     },
     "2008:Heath Ledger": {
-      "url": "./assets/photos/b97501191df1f879c253bb95.jpg",
-      "source": "https://suret.pics/uz/575-joker-chiroyli-rasmlar-100-fotosurat.html",
-      "film": "The Dark Knight",
-      "kind": "role",
-      "artist": "",
-      "license": "외부 작품 사진 · 권리 미확인",
-      "originalUrl": "https://suret.pics/uploads/posts/2023-09/1695384752_2-81.jpg",
-      "filmYear": 2008
-    },
-    "2009:Sean Penn": {
-      "url": "./assets/photos/bca2159488c4c9b48f3f46c2.jpg",
-      "source": "https://commons.wikimedia.org/wiki/File:Sean_Penn_Filming_Milk_in_2008.jpg",
-      "artist": "Rhughes2270 at English Wikipedia",
-      "license": "CC BY-SA 3.0",
-      "kind": "role",
-      "film": "Milk",
-      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Sean_Penn_Filming_Milk_in_2008.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-      "filmYear": 2008
-    },
-    "2009:Heath Ledger": {
       "url": "./assets/photos/b97501191df1f879c253bb95.jpg",
       "source": "https://suret.pics/uz/575-joker-chiroyli-rasmlar-100-fotosurat.html",
       "film": "The Dark Knight",
@@ -568,16 +434,6 @@
       "originalUrl": "https://hips.hearstapps.com/hmg-prod/images/leonardo-dicaprio-the-revenant-652d1ef276304.jpg?crop=0.407xw%3A0.847xh%3B0.220xw%2C0.153xh&resize=1200%3A%2A",
       "filmYear": 2015
     },
-    "2016:Leonardo DiCaprio": {
-      "url": "./assets/photos/1bdc0b30f61962d98fd15575.jpg",
-      "source": "https://www.digitalspy.com/movies/g45545982/best-leonardo-dicaprio-movies-ranked/",
-      "film": "The Revenant",
-      "kind": "role",
-      "artist": "",
-      "license": "외부 작품 사진 · 권리 미확인",
-      "originalUrl": "https://hips.hearstapps.com/hmg-prod/images/leonardo-dicaprio-the-revenant-652d1ef276304.jpg?crop=0.407xw%3A0.847xh%3B0.220xw%2C0.153xh&resize=1200%3A%2A",
-      "filmYear": 2015
-    },
     "2019:Leonardo DiCaprio": {
       "url": "./assets/photos/1eef0c38814d822387eaac5a.jpg",
       "source": "https://adme.media/articles/11-stilnyh-muzhskih-personazhej-vseh-vremen-glyadya-na-kotoryh-dumaesh-pochemu-parni-v-zhizni-tak-ne-odevayutsya-2518406/",
@@ -607,36 +463,6 @@
       "license": "외부 작품 사진 · 권리 미확인",
       "originalUrl": "https://www.crank-in.net/img/db/1388918_650.jpg",
       "filmYear": 2019
-    },
-    "2020:Brad Pitt": {
-      "url": "./assets/photos/0617496d47f138c5f2ffa745.jpg",
-      "source": "https://www.crank-in.net/news/75373/1",
-      "film": "Once Upon a Time in Hollywood",
-      "kind": "role",
-      "artist": "",
-      "license": "외부 작품 사진 · 권리 미확인",
-      "originalUrl": "https://www.crank-in.net/img/db/1388918_650.jpg",
-      "filmYear": 2019
-    },
-    "2021:Frances McDormand": {
-      "film": "Nomadland",
-      "filmYear": 2020,
-      "url": "./assets/photos/c82e5ce04fe3381e73520d71.jpg",
-      "source": "https://press.searchlightpictures.com/nomadland/",
-      "artist": "Joshua James Richards / Searchlight Pictures",
-      "kind": "role",
-      "license": "외부 공개 작품 사진 링크 · 재사용 권리 미확인",
-      "originalUrl": "https://cdn.craft.cloud/019dbb1d-e294-7306-bc26-5fd6f719e05c/assets/film/nomadland/026_NML_00360_R.jpg"
-    },
-    "2021:Daniel Kaluuya": {
-      "film": "Judas and the Black Messiah",
-      "filmYear": 2020,
-      "url": "./assets/photos/8cad1dfccdfab5a2c2ad767d.jpg",
-      "source": "https://www.thecrimson.com/image/2021/2/5/judas-and-the-black-messiah-review-image/",
-      "artist": "Warner Bros.",
-      "kind": "role",
-      "license": "외부 공개 작품 사진 링크 · 재사용 권리 미확인",
-      "originalUrl": "https://thumbnails.thecrimson.com/photos/2021/02/04/204206_1348103.jpg.1500x782_q95_crop-smart_upscale.jpg"
     },
     "2021:Will Smith": {
       "film": "King Richard",
@@ -676,16 +502,6 @@
       "artist": "",
       "license": "외부 작품 사진 · 권리 미확인",
       "originalUrl": "https://hips.hearstapps.com/hmg-prod/images/de-niro-flower-moon-3-65318cc9150f5.jpeg?crop=0.563xw%3A1.00xh%3B0.374xw%2C0&resize=1200%3A%2A",
-      "filmYear": 2023
-    },
-    "2024:Cillian Murphy": {
-      "url": "./assets/photos/ea989a0275fb0291160a3b11.jpg",
-      "source": "https://www.yahoo.com/entertainment/oppenheimer-star-cillian-murphy-says-184316651.html",
-      "film": "Oppenheimer",
-      "kind": "role",
-      "artist": "",
-      "license": "외부 작품 사진 · 권리 미확인",
-      "originalUrl": "https://s.yimg.com/os/en/syfy_655/a5c953a022050c00261e84a5ad4ee584",
       "filmYear": 2023
     },
     "2024:Edward Norton": {
@@ -818,17 +634,6 @@
       "license": "외부 공개 작품 사진 링크 · 재사용 권리 미확인",
       "originalUrl": "https://coyotepr.uk/wp-content/uploads/2021/08/TPOTD_R1_003_STILL_R709_G24_FULL_FRAME_RANGE_Rv2.jpg"
     },
-    "1990:Brenda Fricker": {
-      "url": "./assets/photos/a620e2a8916cddb907c15a02.jpg",
-      "source": "https://supposedlyfun.com/2015/04/05/who-is-the-best-supporting-actress-of-the-1980s/",
-      "film": "My Left Foot",
-      "filmYear": 1989,
-      "kind": "role",
-      "artist": "",
-      "license": "외부 작품 사진 · 재사용 권리 미확인",
-      "verification": "source_caption",
-      "originalUrl": "https://supposedlyfunblog.files.wordpress.com/2015/04/brenda-fricker-my-left-foot.jpg"
-    },
     "1990:Maggie Cheung": {
       "url": "./assets/photos/d19900000000000000000002.jpg",
       "source": "https://wenhui.whb.cn/zhuzhan/yingshi/20180626/201869.html",
@@ -844,17 +649,6 @@
       "position": "0% 25%",
       "zoom": 1.42,
       "origin": "15% 35%"
-    },
-    "1999:Roberto Benigni": {
-      "url": "./assets/photos/cb241ec13b829a79b9592fe4.jpg",
-      "source": "https://www.rts.ch/info/culture/cinema/11038164-la-vie-est-belle-une-fable-burlesque-sur-la-shoah.html",
-      "film": "Life Is Beautiful",
-      "filmYear": 1998,
-      "kind": "role",
-      "artist": "",
-      "license": "외부 작품 사진 · 재사용 권리 미확인",
-      "verification": "source_caption",
-      "originalUrl": "https://img.rts.ch/articles/2020/image/7jexjr-27738701.image?mw=1280"
     },
     "2000:Maggie Cheung": {
       "url": "./assets/photos/217c07106d368cc48e0907dc.jpg",
@@ -955,17 +749,6 @@
       "verification": "source_caption",
       "originalUrl": "https://www.hollywoodchicago.com/sites/default/files/Gabby2.jpg"
     },
-    "2010:Mo'Nique": {
-      "url": "./assets/photos/115d7e94921be952d07cc41e.jpg",
-      "source": "https://www.pinterest.com/pin/winner-monique-in-precious-2009--449656344032533556/",
-      "film": "Precious",
-      "filmYear": 2009,
-      "kind": "role",
-      "artist": "",
-      "license": "외부 작품 사진 · 재사용 권리 미확인",
-      "verification": "source_caption",
-      "originalUrl": "https://i.pinimg.com/736x/ad/b5/d7/adb5d728c14cfaf331c8fa0195da2c09--oscar-winners-.jpg"
-    },
     "2020:David Strathairn": {
       "url": "./assets/photos/ce112b65e5b2123141ab33a0.jpg",
       "source": "https://www.cntraveler.com/story/on-location-nomadland",
@@ -1042,40 +825,6 @@
         "artist": "Warner Bros. Entertainment / Wexner Center for the Arts",
         "position": "50% 25%"
       }
-    },
-    "1991:Kathy Bates": {
-      "url": "https://static.wixstatic.com/media/cc392c_1d1a067b524b4e37af422d3a9d19aa15~mv2.jpg/v1/fill/w_1000%2Ch_578%2Cal_c%2Cq_85%2Cusm_0.66_1.00_0.01/cc392c_1d1a067b524b4e37af422d3a9d19aa15~mv2.jpg",
-      "source": "https://www.thefrightclubni.com/post/king-s-corner-misery-1990",
-      "film": "Misery",
-      "filmYear": 1990,
-      "kind": "role",
-      "artist": "",
-      "license": "외부 작품 사진 · 재사용 권리 미확인",
-      "verification": "source_still",
-      "evidence": "Annie Wilkes with wide eyes and intense expression, plaid shirt",
-      "originalUrl": "https://static.wixstatic.com/media/cc392c_1d1a067b524b4e37af422d3a9d19aa15~mv2.jpg/v1/fill/w_1000%2Ch_578%2Cal_c%2Cq_85%2Cusm_0.66_1.00_0.01/cc392c_1d1a067b524b4e37af422d3a9d19aa15~mv2.jpg",
-      "reviewRevision": "1990-5",
-      "position": "50% 25%",
-      "zoom": 1,
-      "origin": "50% 25%",
-      "fallback": {
-        "url": "./assets/photos/59441f131ff01e80933f987d.jpg",
-        "source": "https://wexarts.org/film-video/misery",
-        "artist": "Warner Bros. Entertainment / Wexner Center for the Arts",
-        "position": "50% 25%"
-      }
-    },
-    "1990:Jessica Tandy": {
-      "url": "./assets/photos/a7b8ed8121cf1a8b3a376e6a.jpg",
-      "source": "https://www.reelviews.net/reelviews/driving-miss-daisy",
-      "film": "Driving Miss Daisy",
-      "filmYear": 1989,
-      "kind": "role",
-      "artist": "",
-      "license": "외부 작품 사진 · 재사용 권리 미확인",
-      "verification": "source_caption",
-      "evidence": "Jessica Tandy — Daisy Werthan — Driving Miss Daisy",
-      "originalUrl": "https://www.reelviews.net/resources/img/movies/driving-miss-daisy-2.jpeg"
     },
     "1990:Johnny Depp": {
       "url": "./assets/photos/d19900000000000000000001.jpg",
@@ -1305,18 +1054,6 @@
       "evidence": "Whoopi Goldberg — Oda Mae Brown — Ghost",
       "originalUrl": "https://www.looper.com/img/gallery/things-you-only-notice-in-ghost-after-watching-it-more-than-once/why-does-oda-mae-want-nothing-to-do-with-sam-1635877925.jpg"
     },
-    "1991:Whoopi Goldberg": {
-      "url": "./assets/photos/4ec37a334b3aed13db53101b.jpg",
-      "source": "https://www.looper.com/650133/things-you-only-notice-in-ghost-after-watching-it-more-than-once/",
-      "film": "Ghost",
-      "filmYear": 1990,
-      "kind": "role",
-      "artist": "",
-      "license": "외부 작품 사진 · 재사용 권리 미확인",
-      "verification": "source_caption",
-      "evidence": "Whoopi Goldberg — Oda Mae Brown — Ghost",
-      "originalUrl": "https://www.looper.com/img/gallery/things-you-only-notice-in-ghost-after-watching-it-more-than-once/why-does-oda-mae-want-nothing-to-do-with-sam-1635877925.jpg"
-    },
     "1990:Catherine O'Hara": {
       "url": "./assets/photos/70f583f3d618cf432d455901.jpg",
       "source": "https://fandomwire.com/that-killed-me-catherine-ohara-was-horrified-by-one-line-in-home-alone-that-was-too-hurtful-for-macaulay-culkin/",
@@ -1340,22 +1077,6 @@
       "verification": "source_caption",
       "evidence": "Lorraine Bracco — Karen Hill — Goodfellas",
       "originalUrl": "https://m.media-amazon.com/images/M/MV5BYmIyYTI1MGQtMTVlNi00MDNhLWEwZjMtYmFlYjhlYmY1NWZhXkEyXkFqcGc%40._V1_.jpg"
-    },
-    "1991:Jeremy Irons": {
-      "url": "./assets/photos/f0d18efecde73cad825a1e30.jpg",
-      "source": "https://movieplayer.it/articoli/jeremy-irons-migliori-ruoli-attore_19538/",
-      "film": "Reversal of Fortune",
-      "filmYear": 1990,
-      "kind": "role",
-      "artist": "",
-      "license": "외부 작품 사진 · 재사용 권리 미확인",
-      "verification": "source_caption",
-      "evidence": "Jeremy Irons — Claus von Bülow — Reversal of Fortune",
-      "originalUrl": "https://movieplayer.net-cdn.it/t/images/2018/09/17/reversal-of-fortune_jpg_960x0_crop_q85.jpg",
-      "position": "0% 25%",
-      "zoom": 1.03,
-      "origin": "30% 30%",
-      "reviewRevision": "1991-1"
     },
     "1991:Robin Williams": {
       "url": "./assets/photos/268aaf0c7244f87fe0f2387f.jpg",
@@ -1664,6 +1385,116 @@
       "verification": "source_caption",
       "evidence": "Keanu Reeves — Johnny Utah — Point Break",
       "originalUrl": "https://gonewiththetwins.com/wp-content/uploads/2024/04/pointbreak_tall.jpg"
+    },
+    "1989:Daniel Day-Lewis": {
+      "url": "./assets/photos/aca46b966d6873190b46d83d.jpg",
+      "source": "https://www.fotogramas.es/noticias-cine/a29782556/mi-pie-izquierdo-30-anos-daniel-day-lewis/",
+      "film": "My Left Foot",
+      "kind": "role",
+      "artist": "",
+      "license": "외부 작품 사진 · 권리 미확인",
+      "originalUrl": "https://hips.hearstapps.com/hmg-prod/images/daniel-day-lewis-mi-pie-izquierdo-1573812798.jpg?crop=0.751xw%3A1.00xh%3B0.249xw%2C0&resize=1200%3A%2A",
+      "filmYear": 1989
+    },
+    "1989:Jessica Tandy": {
+      "url": "./assets/photos/a7b8ed8121cf1a8b3a376e6a.jpg",
+      "source": "https://www.reelviews.net/reelviews/driving-miss-daisy",
+      "film": "Driving Miss Daisy",
+      "filmYear": 1989,
+      "kind": "role",
+      "artist": "",
+      "license": "외부 작품 사진 · 재사용 권리 미확인",
+      "verification": "source_caption",
+      "evidence": "Jessica Tandy — Daisy Werthan — Driving Miss Daisy",
+      "originalUrl": "https://www.reelviews.net/resources/img/movies/driving-miss-daisy-2.jpeg"
+    },
+    "1989:Denzel Washington": {
+      "url": "./assets/photos/729c18fbe7df9c6fb7841103.jpg",
+      "source": "https://www.denofgeek.com/movies/glory-moment-won-denzel-washington-oscar/",
+      "film": "Glory",
+      "kind": "role",
+      "artist": "",
+      "license": "외부 작품 사진 · 권리 미확인",
+      "originalUrl": "https://www.denofgeek.com/wp-content/uploads/2024/12/Denzel-Washington-and-whip-in-Glory.jpg?fit=1400%2C716",
+      "filmYear": 1989
+    },
+    "1989:Brenda Fricker": {
+      "url": "./assets/photos/a620e2a8916cddb907c15a02.jpg",
+      "source": "https://supposedlyfun.com/2015/04/05/who-is-the-best-supporting-actress-of-the-1980s/",
+      "film": "My Left Foot",
+      "filmYear": 1989,
+      "kind": "role",
+      "artist": "",
+      "license": "외부 작품 사진 · 재사용 권리 미확인",
+      "verification": "source_caption",
+      "originalUrl": "https://supposedlyfunblog.files.wordpress.com/2015/04/brenda-fricker-my-left-foot.jpg"
+    },
+    "1990:Jeremy Irons": {
+      "url": "./assets/photos/f0d18efecde73cad825a1e30.jpg",
+      "source": "https://movieplayer.it/articoli/jeremy-irons-migliori-ruoli-attore_19538/",
+      "film": "Reversal of Fortune",
+      "filmYear": 1990,
+      "kind": "role",
+      "artist": "",
+      "license": "외부 작품 사진 · 재사용 권리 미확인",
+      "verification": "source_caption",
+      "evidence": "Jeremy Irons — Claus von Bülow — Reversal of Fortune",
+      "originalUrl": "https://movieplayer.net-cdn.it/t/images/2018/09/17/reversal-of-fortune_jpg_960x0_crop_q85.jpg",
+      "position": "0% 25%",
+      "zoom": 1.03,
+      "origin": "30% 30%",
+      "reviewRevision": "1991-1"
+    },
+    "1994:Tom Hanks": {
+      "url": "./assets/photos/9a1d5bcef9a74cc898712878.jpg",
+      "source": "https://www.yahoo.com/entertainment/tom-hanks-paid-pocket-forrest-141805200.html",
+      "film": "Forrest Gump",
+      "kind": "role",
+      "artist": "",
+      "license": "외부 작품 사진 · 권리 미확인",
+      "originalUrl": "https://s.yimg.com/os/en-US/indiewire_268/2f915e3eadc8843dbfa6a011a17d2690",
+      "filmYear": 1994
+    },
+    "1998:Roberto Benigni": {
+      "url": "./assets/photos/cb241ec13b829a79b9592fe4.jpg",
+      "source": "https://www.rts.ch/info/culture/cinema/11038164-la-vie-est-belle-une-fable-burlesque-sur-la-shoah.html",
+      "film": "Life Is Beautiful",
+      "filmYear": 1998,
+      "kind": "role",
+      "artist": "",
+      "license": "외부 작품 사진 · 재사용 권리 미확인",
+      "verification": "source_caption",
+      "originalUrl": "https://img.rts.ch/articles/2020/image/7jexjr-27738701.image?mw=1280"
+    },
+    "1999:Hilary Swank": {
+      "url": "./assets/photos/6e0fc13ffe32888eeb6666cd.jpg",
+      "source": "https://www.atogt.com/gallery/display-actress-portrait.php?origin=actress&yr=720",
+      "film": "Boys Don't Cry",
+      "kind": "role",
+      "artist": "",
+      "license": "외부 작품 사진 · 권리 미확인",
+      "originalUrl": "https://www.atogt.com/_img/actresses/actress72.jpg",
+      "filmYear": 1999
+    },
+    "2020:Frances McDormand": {
+      "film": "Nomadland",
+      "filmYear": 2020,
+      "url": "./assets/photos/c82e5ce04fe3381e73520d71.jpg",
+      "source": "https://press.searchlightpictures.com/nomadland/",
+      "artist": "Joshua James Richards / Searchlight Pictures",
+      "kind": "role",
+      "license": "외부 공개 작품 사진 링크 · 재사용 권리 미확인",
+      "originalUrl": "https://cdn.craft.cloud/019dbb1d-e294-7306-bc26-5fd6f719e05c/assets/film/nomadland/026_NML_00360_R.jpg"
+    },
+    "2020:Daniel Kaluuya": {
+      "film": "Judas and the Black Messiah",
+      "filmYear": 2020,
+      "url": "./assets/photos/8cad1dfccdfab5a2c2ad767d.jpg",
+      "source": "https://www.thecrimson.com/image/2021/2/5/judas-and-the-black-messiah-review-image/",
+      "artist": "Warner Bros.",
+      "kind": "role",
+      "license": "외부 공개 작품 사진 링크 · 재사용 권리 미확인",
+      "originalUrl": "https://thumbnails.thecrimson.com/photos/2021/02/04/204206_1348103.jpg.1500x782_q95_crop-smart_upscale.jpg"
     }
   },
   "tagged": {},
@@ -10422,13 +10253,6 @@
         "character": "Mr. Vuoso"
       }
     ],
-    "2007:Alan Arkin": [
-      {
-        "title": "Rendition",
-        "movieId": 5125,
-        "character": "Senator Hawkins"
-      }
-    ],
     "2019:Adam Sandler": [
       {
         "title": "Murder Mystery",
@@ -10492,23 +10316,6 @@
         "character": "Steven Schoichet"
       }
     ],
-    "2003:Adrien Brody": [
-      {
-        "title": "The Singing Detective",
-        "movieId": 30141,
-        "character": "First Hood"
-      },
-      {
-        "title": "Love the Hard Way",
-        "movieId": 39125,
-        "character": "Jack Grace"
-      },
-      {
-        "title": "A Sorta Fairytale",
-        "movieId": 1241509,
-        "character": "Arm"
-      }
-    ],
     "2014:Adrien Brody": [
       {
         "title": "Third Person",
@@ -10519,13 +10326,6 @@
         "title": "American Heist",
         "movieId": 250066,
         "character": "Frankie"
-      }
-    ],
-    "2025:Adrien Brody": [
-      {
-        "title": "KISMET - A Journey With Adrien Brody",
-        "movieId": 1709389,
-        "character": "Self / Traveler"
       }
     ],
     "1991:Adrien Brody": [
@@ -10637,13 +10437,6 @@
         "title": "The Godfather Trilogy: 1901-1980",
         "movieId": 364150,
         "character": "Don Michael Corleone"
-      }
-    ],
-    "1993:Al Pacino": [
-      {
-        "title": "Carlito's Way",
-        "movieId": 6075,
-        "character": "Carlito Brigante"
       }
     ],
     "1995:Al Pacino": [
@@ -10870,13 +10663,6 @@
         "character": "Bessie Faro"
       }
     ],
-    "2018:Allison Janney": [
-      {
-        "title": "The Night Is Young",
-        "movieId": 367304,
-        "character": "Wanda"
-      }
-    ],
     "2010:Andrew Garfield": [
       {
         "title": "Air",
@@ -11047,28 +10833,6 @@
         "character": "Self"
       }
     ],
-    "2013:Anne Hathaway": [
-      {
-        "title": "Don Jon",
-        "movieId": 138697,
-        "character": "Emily Lombardo"
-      },
-      {
-        "title": "Girl Rising",
-        "movieId": 173205,
-        "character": "Narrator - Afghanistan (voice)"
-      },
-      {
-        "title": "Les Misérables: The History of the World's Greatest Story",
-        "movieId": 196241,
-        "character": "Self"
-      },
-      {
-        "title": "Letters to Jackie: Remembering President Kennedy",
-        "movieId": 224335,
-        "character": "Self - Letter Reader"
-      }
-    ],
     "2014:Anne Hathaway": [
       {
         "title": "Rio 2",
@@ -11140,55 +10904,11 @@
         "character": "Self"
       }
     ],
-    "1992:Anthony Hopkins": [
-      {
-        "title": "Chaplin",
-        "movieId": 10435,
-        "character": "George Hayden"
-      },
-      {
-        "title": "Howards End",
-        "movieId": 8293,
-        "character": "Henry J. Wilcox"
-      },
-      {
-        "title": "Freejack",
-        "movieId": 9278,
-        "character": "Ian McCandless"
-      },
-      {
-        "title": "Spotswood",
-        "movieId": 16982,
-        "character": "Errol Wallace"
-      },
-      {
-        "title": "Blood Lines: Dracula - The Man, The Myth, The Movies",
-        "movieId": 385822,
-        "character": "Self"
-      },
-      {
-        "title": "Earth and the American Dream",
-        "movieId": 681138,
-        "character": "Reader (voice)"
-      },
-      {
-        "title": "Bram Stoker's Dracula",
-        "movieId": 6114,
-        "character": "Professor Abraham Van Helsing"
-      }
-    ],
     "2020:Anthony Hopkins": [
       {
         "title": "Elyse",
         "movieId": 759688,
         "character": "Dr. Philip Lewis"
-      }
-    ],
-    "2021:Anthony Hopkins": [
-      {
-        "title": "The Virtuoso",
-        "movieId": 808023,
-        "character": "The Mentor"
       }
     ],
     "2015:Alicia Vikander": [
@@ -11221,18 +10941,6 @@
         "title": "Through the Looking Glass: Making 'Ex Machina'",
         "movieId": 588933,
         "character": "Self"
-      }
-    ],
-    "2016:Alicia Vikander": [
-      {
-        "title": "The Light Between Oceans",
-        "movieId": 283552,
-        "character": "Isabel Sherbourne"
-      },
-      {
-        "title": "Jason Bourne",
-        "movieId": 324668,
-        "character": "Heather Lee"
       }
     ],
     "2019:Antonio Banderas": [
@@ -11408,18 +11116,6 @@
         "character": "Self"
       }
     ],
-    "2022:Ariana DeBose": [
-      {
-        "title": "The Stories of West Side Story",
-        "movieId": 944012,
-        "character": "Self"
-      },
-      {
-        "title": "Step Into… The Movies with Derek and Julianne Hough",
-        "movieId": 950707,
-        "character": "Self"
-      }
-    ],
     "2021:Ariana DeBose": [
       {
         "title": "The Wonderful World of Disney: Magical Holiday Celebration",
@@ -11430,11 +11126,6 @@
         "title": "Something's Coming: West Side Story",
         "movieId": 932104,
         "character": "Self"
-      },
-      {
-        "title": "West Side Story",
-        "movieId": 511809,
-        "character": "Anita"
       },
       {
         "title": "Wicked in Concert: A Musical Celebration of the Iconic Broadway Score",
@@ -11580,13 +11271,6 @@
         "title": "The Bikeriders",
         "movieId": 1008409,
         "character": "Benny"
-      }
-    ],
-    "2000:Angelina Jolie": [
-      {
-        "title": "Gone in Sixty Seconds",
-        "movieId": 9679,
-        "character": "Sara 'Sway' Wayland"
       }
     ],
     "1993:Ben Kingsley": [
@@ -12143,18 +11827,6 @@
         "character": "Self"
       }
     ],
-    "2001:Benicio del Toro": [
-      {
-        "title": "The Pledge",
-        "movieId": 5955,
-        "character": "Toby Jay Wadenah"
-      },
-      {
-        "title": "Making 'Snatch'",
-        "movieId": 357659,
-        "character": "Self"
-      }
-    ],
     "2008:Benicio del Toro": [
       {
         "title": "Che: Part Two",
@@ -12437,13 +12109,6 @@
         "character": "Ray Sybert"
       }
     ],
-    "2017:Casey Affleck": [
-      {
-        "title": "A Ghost Story",
-        "movieId": 428449,
-        "character": "C"
-      }
-    ],
     "2005:Catherine Keener": [
       {
         "title": "The Interpreter",
@@ -12490,28 +12155,6 @@
         "character": "Self"
       }
     ],
-    "2005:Cate Blanchett": [
-      {
-        "title": "Little Fish",
-        "movieId": 9993,
-        "character": "Tracy"
-      },
-      {
-        "title": "Matthew Gray Gubler's Life Aquatic Intern Journal",
-        "movieId": 199353,
-        "character": "Self"
-      },
-      {
-        "title": "This Is an Adventure",
-        "movieId": 415950,
-        "character": "Self"
-      },
-      {
-        "title": "On the Set: 'The Life Aquatic with Steve Zissou'",
-        "movieId": 584781,
-        "character": "Self / Jane W."
-      }
-    ],
     "2008:Cate Blanchett": [
       {
         "title": "Indiana Jones and the Kingdom of the Crystal Skull",
@@ -12549,33 +12192,6 @@
         "title": "Making a Scene | 11 Performances",
         "movieId": 1564259,
         "character": ""
-      }
-    ],
-    "2014:Cate Blanchett": [
-      {
-        "title": "How to Train Your Dragon 2",
-        "movieId": 82702,
-        "character": "Valka (voice)"
-      },
-      {
-        "title": "The Hobbit: The Battle of the Five Armies",
-        "movieId": 122917,
-        "character": "Galadriel"
-      },
-      {
-        "title": "The Monuments Men",
-        "movieId": 152760,
-        "character": "Claire Simone"
-      },
-      {
-        "title": "The Galapagos Affair: Satan Came to Eden",
-        "movieId": 223632,
-        "character": "Dore Strauch (voice)"
-      },
-      {
-        "title": "A Smarter Country",
-        "movieId": 1633466,
-        "character": "Self"
       }
     ],
     "2015:Cate Blanchett": [
@@ -12649,35 +12265,6 @@
         "character": "Julie-Ann"
       }
     ],
-    "2003:Catherine Zeta-Jones": [
-      {
-        "title": "Intolerable Cruelty",
-        "movieId": 11775,
-        "character": "Marilyn"
-      },
-      {
-        "title": "Sinbad: Legend of the Seven Seas",
-        "movieId": 14411,
-        "character": "Marina (voice)"
-      },
-      {
-        "title": "Sinbad and the Cyclops Island",
-        "movieId": 381690,
-        "character": "Marina"
-      }
-    ],
-    "2023:Brendan Fraser": [
-      {
-        "title": "Killers of the Flower Moon",
-        "movieId": 466420,
-        "character": "W.S. Hamilton"
-      },
-      {
-        "title": "People Are Amazing: Making 'The Whale'",
-        "movieId": 1606243,
-        "character": "Self"
-      }
-    ],
     "2018:Chadwick Boseman": [
       {
         "title": "Avengers: Infinity War",
@@ -12702,18 +12289,6 @@
         "title": "The Italian Job",
         "movieId": 9654,
         "character": "Stella Bridger"
-      }
-    ],
-    "2004:Charlize Theron": [
-      {
-        "title": "The Life and Death of Peter Sellers",
-        "movieId": 10609,
-        "character": "Britt Ekland"
-      },
-      {
-        "title": "Head in the Clouds",
-        "movieId": 18804,
-        "character": "Gilda Bessé"
       }
     ],
     "2015:Charlize Theron": [
@@ -12829,13 +12404,6 @@
       {
         "title": "French Cinema Mon Amour",
         "movieId": 405112,
-        "character": "Self"
-      }
-    ],
-    "2016:Brie Larson": [
-      {
-        "title": "Making “Room”",
-        "movieId": 583982,
         "character": "Self"
       }
     ],
@@ -13140,14 +12708,14 @@
     ],
     "2011:Christopher Plummer": [
       {
+        "title": "The Girl with the Dragon Tattoo",
+        "character": "Henrik Vanger",
+        "filmYear": 2011
+      },
+      {
         "title": "Priest",
         "movieId": 38321,
         "character": "Monsignor Orelas"
-      },
-      {
-        "title": "Beginners",
-        "movieId": 55347,
-        "character": "Hal Fields"
       },
       {
         "title": "Discovering Hamlet",
@@ -13158,23 +12726,6 @@
         "title": "A Short Film About Making Beginners",
         "movieId": 1538452,
         "character": ""
-      }
-    ],
-    "2012:Christopher Plummer": [
-      {
-        "title": "Behind the Wall: The Making of Skyrim",
-        "movieId": 914659,
-        "character": "Self"
-      },
-      {
-        "title": "Barrymore",
-        "movieId": 137464,
-        "character": "John Barrymore"
-      },
-      {
-        "title": "Kali, the Little Vampire",
-        "movieId": 231819,
-        "character": "Narrator (english version)"
       }
     ],
     "1991:Christopher Plummer": [
@@ -13515,23 +13066,6 @@
         "character": ""
       }
     ],
-    "2024:Cillian Murphy": [
-      {
-        "title": "Small Things Like These",
-        "movieId": 1102493,
-        "character": "Bill Furlong"
-      },
-      {
-        "title": "Kensuke's Kingdom",
-        "movieId": 587563,
-        "character": "Dad (voice)"
-      },
-      {
-        "title": "Peaky Blinders: Rambert’s The Redemption of Thomas Shelby",
-        "movieId": 1225607,
-        "character": "Thomas Shelby (voice)"
-      }
-    ],
     "2007:Cillian Murphy": [
       {
         "title": "Sunshine",
@@ -13621,13 +13155,6 @@
         "character": "Self"
       }
     ],
-    "2011:Christian Bale": [
-      {
-        "title": "The Flowers of War",
-        "movieId": 76758,
-        "character": "John Miller"
-      }
-    ],
     "2012:Christian Bale": [
       {
         "title": "The Batmobile",
@@ -13664,28 +13191,6 @@
         "character": "Self"
       }
     ],
-    "2013:Christoph Waltz": [
-      {
-        "title": "Epic",
-        "movieId": 116711,
-        "character": "Mandrake (voice)"
-      },
-      {
-        "title": "The Zero Theorem",
-        "movieId": 157834,
-        "character": "Qohen Leth"
-      },
-      {
-        "title": "The Prime Ministers: The Pioneers",
-        "movieId": 227962,
-        "character": "Menachem Begin (voice)"
-      },
-      {
-        "title": "Ode to Joy",
-        "movieId": 809885,
-        "character": "The Man"
-      }
-    ],
     "2006:Clive Owen": [
       {
         "title": "Inside Man",
@@ -13695,28 +13200,6 @@
       {
         "title": "The Making of Derailed",
         "movieId": 485234,
-        "character": "Self"
-      }
-    ],
-    "2003:Chris Cooper": [
-      {
-        "title": "Seabiscuit",
-        "movieId": 4464,
-        "character": "Tom Smith"
-      },
-      {
-        "title": "My House in Umbria",
-        "movieId": 36730,
-        "character": "Thomas 'Tom' Riversmith"
-      },
-      {
-        "title": "'Seabiscuit': The Making of a Legend",
-        "movieId": 1535366,
-        "character": "Self"
-      },
-      {
-        "title": "Winners' Circle: The Heroes Behind the Legend",
-        "movieId": 1535372,
         "character": "Self"
       }
     ],
@@ -13776,18 +13259,6 @@
         "title": "Barbecue",
         "movieId": 788606,
         "character": "James T"
-      }
-    ],
-    "1997:Cuba Gooding Jr.": [
-      {
-        "title": "As Good as It Gets",
-        "movieId": 2898,
-        "character": "Frank Sachs"
-      },
-      {
-        "title": "Trading Favors",
-        "movieId": 61183,
-        "character": "Liquor Store Clerk"
       }
     ],
     "1999:Cuba Gooding Jr.": [
@@ -14166,13 +13637,6 @@
         "character": "Narrator (voice)"
       }
     ],
-    "2013:Daniel Day-Lewis": [
-      {
-        "title": "Lincoln: An American Journey",
-        "movieId": 709073,
-        "character": "Self"
-      }
-    ],
     "2009:Daniel Day-Lewis": [
       {
         "title": "Nine",
@@ -14195,18 +13659,6 @@
         "title": "Great Performers: Horror Show",
         "movieId": 1764345,
         "character": "The Psycho Killer"
-      }
-    ],
-    "2021:Daniel Kaluuya": [
-      {
-        "title": "An Audience with Adele",
-        "movieId": 901047,
-        "character": "Self"
-      },
-      {
-        "title": "Black Power: A British Story of Resistance",
-        "movieId": 810488,
-        "character": "Self - Narrator (voice)"
       }
     ],
     "2003:Daryl Hannah": [
@@ -14597,23 +14049,6 @@
         "character": "Julia"
       }
     ],
-    "1990:Denzel Washington": [
-      {
-        "title": "Heart Condition",
-        "movieId": 41817,
-        "character": "Napoleon Stone"
-      },
-      {
-        "title": "Mo' Better Blues",
-        "movieId": 41823,
-        "character": "Bleek Gilliam"
-      },
-      {
-        "title": "Rabbit Ears - John Henry",
-        "movieId": 357310,
-        "character": "Narrator (voice)"
-      }
-    ],
     "1992:Denzel Washington": [
       {
         "title": "Liberators: Fighting on Two Fronts in World War II",
@@ -14648,23 +14083,6 @@
         "title": "He Got Game",
         "movieId": 9469,
         "character": "Jake Shuttlesworth"
-      }
-    ],
-    "2002:Denzel Washington": [
-      {
-        "title": "John Q",
-        "movieId": 8470,
-        "character": "John Quincy Archibald"
-      },
-      {
-        "title": "Antwone Fisher",
-        "movieId": 13435,
-        "character": "Dr. Jerome Davenport"
-      },
-      {
-        "title": "Behind the Scenes of 'John Q'",
-        "movieId": 1713264,
-        "character": "Self"
       }
     ],
     "2016:Denzel Washington": [
@@ -14855,18 +14273,6 @@
       {
         "title": "Harold Pinter:  A Celebration",
         "movieId": 442063,
-        "character": "Self"
-      }
-    ],
-    "2011:Colin Firth": [
-      {
-        "title": "Tinker Tailor Soldier Spy",
-        "movieId": 49517,
-        "character": "Bill Haydon"
-      },
-      {
-        "title": "King George VI: The Man Behind the King's Speech",
-        "movieId": 134683,
         "character": "Self"
       }
     ],
@@ -15213,33 +14619,6 @@
         "character": "Ben Gunn"
       }
     ],
-    "2015:Eddie Redmayne": [
-      {
-        "title": "Jupiter Ascending",
-        "movieId": 76757,
-        "character": "Balem Abrasax"
-      },
-      {
-        "title": "Dara Ó Briain Meets Stephen Hawking",
-        "movieId": 503580,
-        "character": "Self"
-      },
-      {
-        "title": "The Danish Girl",
-        "movieId": 306819,
-        "character": "Lili"
-      },
-      {
-        "title": "Thomas & Friends: Sodor's Legend of the Lost Treasure: The Movie",
-        "movieId": 349112,
-        "character": "Ryan (voice)"
-      },
-      {
-        "title": "War Art with Eddie Redmayne",
-        "movieId": 383564,
-        "character": "Himself"
-      }
-    ],
     "2008:Eddie Redmayne": [
       {
         "title": "The Other Boleyn Girl",
@@ -15293,25 +14672,11 @@
         "character": "Self"
       }
     ],
-    "2017:Emma Stone": [
-      {
-        "title": "Battle of the Sexes",
-        "movieId": 369192,
-        "character": "Billie Jean King"
-      }
-    ],
     "2018:Emma Stone": [
       {
         "title": "Let's Dance",
         "movieId": 567104,
         "character": "Segment: \"Coffee to Go\""
-      }
-    ],
-    "2024:Emma Stone": [
-      {
-        "title": "Kinds of Kindness",
-        "movieId": 1029955,
-        "character": "Rita / Liz / Emily"
       }
     ],
     "2021:Emma Stone": [
@@ -15408,23 +14773,6 @@
         "title": "Detroit Rock City",
         "movieId": 9781,
         "character": "Hawk"
-      }
-    ],
-    "1993:Emma Thompson": [
-      {
-        "title": "The Remains of the Day",
-        "movieId": 1245,
-        "character": "Miss Kenton"
-      },
-      {
-        "title": "In the Name of the Father",
-        "movieId": 7984,
-        "character": "Gareth Peirce"
-      },
-      {
-        "title": "Much Ado About Nothing",
-        "movieId": 11971,
-        "character": "Beatrice"
       }
     ],
     "1995:Emma Thompson": [
@@ -16063,28 +15411,6 @@
         "character": "Self - Narrator (voice)"
       }
     ],
-    "2007:Forest Whitaker": [
-      {
-        "title": "The Air I Breathe",
-        "movieId": 13641,
-        "character": "Happiness"
-      },
-      {
-        "title": "The Great Debaters",
-        "movieId": 14047,
-        "character": "Dr. James Farmer Sr."
-      },
-      {
-        "title": "Even Money",
-        "movieId": 19126,
-        "character": "Clyde Snow"
-      },
-      {
-        "title": "Ripple Effect",
-        "movieId": 16294,
-        "character": "Philip"
-      }
-    ],
     "2016:Forest Whitaker": [
       {
         "title": "Rogue One: A Star Wars Story",
@@ -16197,13 +15523,6 @@
         "character": "Gus"
       }
     ],
-    "1997:Frances McDormand": [
-      {
-        "title": "Paradise Road",
-        "movieId": 77223,
-        "character": "Dr. Verstak"
-      }
-    ],
     "2017:Frances McDormand": [
       {
         "title": "The Untold Tales of Armistead Maupin",
@@ -16211,35 +15530,11 @@
         "character": "Self (voice)"
       }
     ],
-    "2018:Frances McDormand": [
-      {
-        "title": "Isle of Dogs",
-        "movieId": 399174,
-        "character": "Interpreter Nelson (voice)"
-      },
-      {
-        "title": "The Origins of Ebbing",
-        "movieId": 604847,
-        "character": "Self"
-      }
-    ],
     "2020:Frances McDormand": [
       {
         "title": "The Oedipus Project",
         "movieId": 733207,
         "character": "Jocosta"
-      }
-    ],
-    "2021:Frances McDormand": [
-      {
-        "title": "The French Dispatch of the Liberty, Kansas Evening Sun",
-        "movieId": 542178,
-        "character": "Lucinda Krementz"
-      },
-      {
-        "title": "The Tragedy of Macbeth",
-        "movieId": 591538,
-        "character": "Lady Macbeth"
       }
     ],
     "1991:Frances McDormand": [
@@ -16382,23 +15677,6 @@
         "character": "Self"
       }
     ],
-    "2018:Gary Oldman": [
-      {
-        "title": "Hunter Killer",
-        "movieId": 399402,
-        "character": "CJCS Charles Donnegan"
-      },
-      {
-        "title": "Tau",
-        "movieId": 411143,
-        "character": "Tau (voice)"
-      },
-      {
-        "title": "Obscura",
-        "movieId": 561885,
-        "character": "Special guest"
-      }
-    ],
     "2020:Gary Oldman": [
       {
         "title": "A Place Among the Dead",
@@ -16463,18 +15741,6 @@
         "character": "Gloria Conway"
       }
     ],
-    "1997:Geoffrey Rush": [
-      {
-        "title": "Twisted",
-        "movieId": 307719,
-        "character": "Harry Chisholm (segment 'Bonus Mileage')"
-      },
-      {
-        "title": "Oscar and Lucinda",
-        "movieId": 39780,
-        "character": "Narrator (voice)"
-      }
-    ],
     "2003:Geoffrey Rush": [
       {
         "title": "Finding Nemo",
@@ -16519,18 +15785,6 @@
         "title": "Eastwood & Co.: Making 'Unforgiven'",
         "movieId": 1394384,
         "character": "Self"
-      }
-    ],
-    "1993:Gene Hackman": [
-      {
-        "title": "Geronimo: An American Legend",
-        "movieId": 35588,
-        "character": "Brig. Gen. George Crook"
-      },
-      {
-        "title": "The Firm",
-        "movieId": 37233,
-        "character": "Avery Tolar"
       }
     ],
     "2001:Gene Hackman": [
@@ -16623,18 +15877,6 @@
       {
         "title": "Live 8",
         "movieId": 42348,
-        "character": "Self"
-      }
-    ],
-    "2006:George Clooney": [
-      {
-        "title": "The Good German",
-        "movieId": 182,
-        "character": "Jake Geismar"
-      },
-      {
-        "title": "Boffo! Tinseltown's Bombs and Blockbusters",
-        "movieId": 187586,
         "character": "Self"
       }
     ],
@@ -16980,13 +16222,6 @@
         "character": "Sarah Orne Jewett (voice)"
       }
     ],
-    "1999:Gwyneth Paltrow": [
-      {
-        "title": "The Talented Mr. Ripley",
-        "movieId": 1213,
-        "character": "Marge Sherwood"
-      }
-    ],
     "2008:Gwyneth Paltrow": [
       {
         "title": "Two Lovers",
@@ -17009,33 +16244,6 @@
         "title": "Curbside",
         "movieId": 596535,
         "character": "Tom Terrific (voice)"
-      }
-    ],
-    "2002:Halle Berry": [
-      {
-        "title": "Die Another Day",
-        "movieId": 36669,
-        "character": "Jinx"
-      },
-      {
-        "title": "Die Another Day: From Script to Screen",
-        "movieId": 811348,
-        "character": "Self"
-      },
-      {
-        "title": "Shaken and Stirred on Ice",
-        "movieId": 811345,
-        "character": "Self"
-      },
-      {
-        "title": "The Making of Chitty Chitty Bang Bang",
-        "movieId": 1695139,
-        "character": "Self - Actress / Self - Guest"
-      },
-      {
-        "title": "Bond Girls Are Forever",
-        "movieId": 34079,
-        "character": "Herself"
       }
     ],
     "2005:Heath Ledger": [
@@ -17065,13 +16273,6 @@
         "character": "Self"
       }
     ],
-    "2009:Heath Ledger": [
-      {
-        "title": "The Imaginarium of Doctor Parnassus",
-        "movieId": 8054,
-        "character": "Tony"
-      }
-    ],
     "2018:Gwilym Lee": [
       {
         "title": "The Last Witness",
@@ -17084,18 +16285,6 @@
         "title": "Tell Me Something",
         "movieId": 16371,
         "character": "Detective Cho"
-      }
-    ],
-    "1998:Helen Hunt": [
-      {
-        "title": "Chicken Little",
-        "movieId": 928883,
-        "character": "(voice)"
-      },
-      {
-        "title": "Twelfth Night",
-        "movieId": 585223,
-        "character": "Viola & Cesario"
       }
     ],
     "2000:Helen Hunt": [
@@ -17129,18 +16318,6 @@
       {
         "title": "Pas de Deux: Making 'White Nights'",
         "movieId": 769499,
-        "character": "Self"
-      }
-    ],
-    "2007:Helen Mirren": [
-      {
-        "title": "National Treasure: Book of Secrets",
-        "movieId": 6637,
-        "character": "Emily Appleton"
-      },
-      {
-        "title": "The Making of 'The Queen'",
-        "movieId": 1526827,
         "character": "Self"
       }
     ],
@@ -17337,18 +16514,6 @@
         "character": "Elsa"
       }
     ],
-    "2000:Hilary Swank": [
-      {
-        "title": "The Gift",
-        "movieId": 2046,
-        "character": "Valerie Barksdale"
-      },
-      {
-        "title": "The Audition",
-        "movieId": 1427817,
-        "character": ""
-      }
-    ],
     "2004:Hilary Swank": [
       {
         "title": "11:14",
@@ -17364,23 +16529,6 @@
         "title": "Iron Jawed Angels",
         "movieId": 49007,
         "character": "Alice Paul"
-      }
-    ],
-    "2005:Hilary Swank": [
-      {
-        "title": "Shelter from the Storm: A Concert for the Gulf Coast",
-        "movieId": 949439,
-        "character": "Self - Presenter"
-      },
-      {
-        "title": "James Lipton Takes on Three",
-        "movieId": 1517573,
-        "character": "Self"
-      },
-      {
-        "title": "Born to Fight",
-        "movieId": 1517576,
-        "character": "Self"
       }
     ],
     "2023:Hilary Swank": [
@@ -18285,18 +17433,6 @@
         "character": "General Tiger (voice)"
       }
     ],
-    "2015:J. K. Simmons": [
-      {
-        "title": "Terminator Genisys",
-        "movieId": 87101,
-        "character": "O'Brien"
-      },
-      {
-        "title": "Worlds Apart",
-        "movieId": 350845,
-        "character": "Sebastian"
-      }
-    ],
     "1992:Jack Nicholson": [
       {
         "title": "Hoffa",
@@ -18314,13 +17450,6 @@
         "title": "Completely Cuckoo",
         "movieId": 448011,
         "character": ""
-      }
-    ],
-    "1998:Jack Nicholson": [
-      {
-        "title": "Junket Whore",
-        "movieId": 833818,
-        "character": "Self"
       }
     ],
     "2006:Jack Nicholson": [
@@ -18345,50 +17474,6 @@
         "title": "The Rolling Stones: Totally Stripped",
         "movieId": 403526,
         "character": "Self"
-      }
-    ],
-    "1999:James Coburn": [
-      {
-        "title": "World's Scariest Ghosts - Caught on Tape",
-        "movieId": 1104318,
-        "character": "Narrator (voice)"
-      },
-      {
-        "title": "Arnold Schwarzenegger: Hollywood Hero",
-        "movieId": 79183,
-        "character": "Self"
-      },
-      {
-        "title": "Payback",
-        "movieId": 2112,
-        "character": "Justin Fairfax"
-      },
-      {
-        "title": "Bruce Lee: The Legend Lives On",
-        "movieId": 167684,
-        "character": "Self"
-      }
-    ],
-    "1992:Jack Palance": [
-      {
-        "title": "Solar Crisis",
-        "movieId": 2102,
-        "character": "Travis"
-      },
-      {
-        "title": "Legends of the West",
-        "movieId": 758008,
-        "character": "Host / Self - Judge Roy Bean"
-      },
-      {
-        "title": "Keep the Change",
-        "movieId": 279005,
-        "character": "Overstreet"
-      },
-      {
-        "title": "When It Was a Game 2",
-        "movieId": 112301,
-        "character": "Passage Narrator (voice)"
       }
     ],
     "2002:James Franco": [
@@ -18636,23 +17721,6 @@
         "character": "self"
       }
     ],
-    "2012:Jean Dujardin": [
-      {
-        "title": "The Players",
-        "movieId": 89899,
-        "character": "Fred / Olivier / François / Laurent / James"
-      },
-      {
-        "title": "The Artist: The Making of an American Romance",
-        "movieId": 688782,
-        "character": "Self"
-      },
-      {
-        "title": "La Classe américaine",
-        "movieId": 738017,
-        "character": "Self"
-      }
-    ],
     "1996:Jean Reno": [
       {
         "title": "Jaguar",
@@ -18714,23 +17782,6 @@
         "title": "Cómo conseguir un papel en Hollywood",
         "movieId": 1542801,
         "character": "Self"
-      }
-    ],
-    "2008:Javier Bardem": [
-      {
-        "title": "Vicky Cristina Barcelona",
-        "movieId": 5038,
-        "character": "Juan Antonio Gonzalo"
-      },
-      {
-        "title": "Behind the Scenes of 'No Country for Old Men': An Incredibly Unauthorized Documentary",
-        "movieId": 572410,
-        "character": "Self"
-      },
-      {
-        "title": "The Making of 'No Country for Old Men'",
-        "movieId": 1446268,
-        "character": "Self - Anton Chigurh"
       }
     ],
     "2012:Javier Bardem": [
@@ -18808,23 +17859,6 @@
         "character": "Stan 'Tookie' Williams"
       }
     ],
-    "2005:Jamie Foxx": [
-      {
-        "title": "Jarhead",
-        "movieId": 25,
-        "character": "Staff Sgt. Sykes"
-      },
-      {
-        "title": "Stealth",
-        "movieId": 10048,
-        "character": "Henry Purcell"
-      },
-      {
-        "title": "Kanye West: College Dropout [Video Anthology]",
-        "movieId": 273365,
-        "character": "Self (segment \"Slow Jamz\")"
-      }
-    ],
     "2012:Jamie Foxx": [
       {
         "title": "12-12-12 | The Concert for Sandy Relief",
@@ -18864,13 +17898,6 @@
         "title": "Halloween Ends",
         "movieId": 616820,
         "character": "Laurie"
-      }
-    ],
-    "2023:Jamie Lee Curtis": [
-      {
-        "title": "Haunted Mansion",
-        "movieId": 616747,
-        "character": "Madame Leota"
       }
     ],
     "2010:Jamie Lee Curtis": [
@@ -18923,13 +17950,6 @@
         "character": "Self"
       }
     ],
-    "2002:Jennifer Connelly": [
-      {
-        "title": "Inside a Beautiful Mind",
-        "movieId": 692305,
-        "character": "Self"
-      }
-    ],
     "2022:Jennifer Connelly": [
       {
         "title": "Sergio Leone: The Italian Who Invented America",
@@ -18970,13 +17990,6 @@
         "character": "Self"
       }
     ],
-    "2007:Jennifer Hudson": [
-      {
-        "title": "Elmo's Christmas Countdown",
-        "movieId": 310524,
-        "character": "Self"
-      }
-    ],
     "2010:Jennifer Lawrence": [
       {
         "title": "The Making of 'Winter's Bone'",
@@ -18985,6 +17998,11 @@
       }
     ],
     "2012:Jennifer Lawrence": [
+      {
+        "title": "The Hunger Games",
+        "character": "Katniss Everdeen",
+        "filmYear": 2012
+      },
       {
         "title": "The World Is Watching: Making the Hunger Games",
         "movieId": 513866,
@@ -18996,31 +18014,9 @@
         "character": "Elissa"
       },
       {
-        "title": "Silver Linings Playbook",
-        "movieId": 82693,
-        "character": "Tiffany Maxwell"
-      },
-      {
         "title": "Wide-Awake",
         "movieId": 524303,
         "character": "The Snake Charmer"
-      }
-    ],
-    "2013:Jennifer Lawrence": [
-      {
-        "title": "The Hunger Games: Catching Fire",
-        "movieId": 101299,
-        "character": "Katniss Everdeen"
-      },
-      {
-        "title": "American Hustle",
-        "movieId": 168672,
-        "character": "Rosalyn Rosenfeld"
-      },
-      {
-        "title": "The Devil You Know",
-        "movieId": 206349,
-        "character": "Young Zoe"
       }
     ],
     "2015:Jennifer Lawrence": [
@@ -19082,23 +18078,6 @@
         "title": "Inside 'Out of Sight'",
         "movieId": 1463430,
         "character": "Self"
-      }
-    ],
-    "1991:Jeremy Irons": [
-      {
-        "title": "Kafka",
-        "movieId": 2297,
-        "character": "Kafka"
-      },
-      {
-        "title": "The Beggar's Opera",
-        "movieId": 196896,
-        "character": "Prisoner"
-      },
-      {
-        "title": "'Still Life' at the Penguin Cafe",
-        "movieId": 501747,
-        "character": "Narrator"
       }
     ],
     "2026:Jenna Ortega": [
@@ -19206,18 +18185,6 @@
         "character": "Jon Katz"
       }
     ],
-    "2010:Jeff Bridges": [
-      {
-        "title": "TRON: Legacy",
-        "movieId": 20526,
-        "character": "Kevin Flynn / Clu"
-      },
-      {
-        "title": "True Grit",
-        "movieId": 44264,
-        "character": "Rooster Cogburn"
-      }
-    ],
     "2016:Jeff Bridges": [
       {
         "title": "HyperNormalisation",
@@ -19281,23 +18248,6 @@
         "character": "Young Male"
       }
     ],
-    "1995:Jessica Lange": [
-      {
-        "title": "Rob Roy",
-        "movieId": 11780,
-        "character": "Mary MacGregor"
-      },
-      {
-        "title": "Losing Isaiah",
-        "movieId": 28313,
-        "character": "Margaret Lewin"
-      },
-      {
-        "title": "A Streetcar Named Desire",
-        "movieId": 133021,
-        "character": "Blanche DuBois"
-      }
-    ],
     "1994:Jessica Lange": [
       {
         "title": "Blue Sky",
@@ -19339,40 +18289,6 @@
         "title": "Inside Look: Hamnet",
         "movieId": 1712179,
         "character": "Self"
-      }
-    ],
-    "2026:Jessie Buckley": [
-      {
-        "title": "The Bride!",
-        "movieId": 1159831,
-        "character": "Ida / The Bride / Mary Shelley"
-      },
-      {
-        "title": "The Scarecrows' Wedding",
-        "movieId": 1488459,
-        "character": "Betty O'Barley (voice)"
-      }
-    ],
-    "2002:Jim Broadbent": [
-      {
-        "title": "Gangs of New York",
-        "movieId": 3131,
-        "character": "Boss Tweed"
-      },
-      {
-        "title": "Nicholas Nickleby",
-        "movieId": 29339,
-        "character": "Mr. Wackford Squeers"
-      },
-      {
-        "title": "The Gathering Storm",
-        "movieId": 36464,
-        "character": "Desmond Morton"
-      },
-      {
-        "title": "The King's Beard",
-        "movieId": 220154,
-        "character": "The Wizard (voice)"
       }
     ],
     "2024:Jesse Plemons": [
@@ -19494,13 +18410,6 @@
         "character": "Self"
       }
     ],
-    "1992:Jodie Foster": [
-      {
-        "title": "It Was a Wonderful Life",
-        "movieId": 274320,
-        "character": "Narrator (voice)"
-      }
-    ],
     "1997:Jodie Foster": [
       {
         "title": "Contact",
@@ -19620,35 +18529,6 @@
         "title": "Ares III: Farewell",
         "movieId": 1862178,
         "character": "Melissa Lewis"
-      }
-    ],
-    "2022:Jessica Chastain": [
-      {
-        "title": "Armageddon Time",
-        "movieId": 615952,
-        "character": "Maryanne Trump"
-      },
-      {
-        "title": "The 355",
-        "movieId": 522016,
-        "character": "Mason 'Mace' Brown"
-      },
-      {
-        "title": "The Good Nurse",
-        "movieId": 541134,
-        "character": "Amy Loughren"
-      },
-      {
-        "title": "The Forgiven",
-        "movieId": 522927,
-        "character": "Jo Henninger"
-      }
-    ],
-    "1990:Jessica Tandy": [
-      {
-        "title": "Night of 100 Stars III",
-        "movieId": 537745,
-        "character": "Self"
       }
     ],
     "2000:Joe Pantoliano": [
@@ -19849,18 +18729,6 @@
         "title": "The Master: Unguided Message",
         "movieId": 1762772,
         "character": ""
-      }
-    ],
-    "2020:Joaquin Phoenix": [
-      {
-        "title": "Guardians of Life",
-        "movieId": 671892,
-        "character": ""
-      },
-      {
-        "title": "Joker: Put on a Happy Face",
-        "movieId": 734586,
-        "character": "Self"
       }
     ],
     "1990:Johnny Depp": [
@@ -20209,18 +19077,6 @@
         "character": "Self"
       }
     ],
-    "1991:Joe Pesci": [
-      {
-        "title": "JFK",
-        "movieId": 820,
-        "character": "David Ferrie"
-      },
-      {
-        "title": "The Super",
-        "movieId": 53287,
-        "character": "Louie Kritski"
-      }
-    ],
     "2019:Joe Pesci": [
       {
         "title": "The Irishman: In Conversation",
@@ -20257,23 +19113,6 @@
         "title": "Runaway Bride",
         "movieId": 4806,
         "character": "Maggie Carpenter"
-      }
-    ],
-    "2001:Julia Roberts": [
-      {
-        "title": "Ocean's Eleven",
-        "movieId": 161,
-        "character": "Tess Ocean"
-      },
-      {
-        "title": "The Mexican",
-        "movieId": 6073,
-        "character": "Samantha"
-      },
-      {
-        "title": "America's Sweethearts",
-        "movieId": 11467,
-        "character": "Kiki Harrison"
       }
     ],
     "1991:Julia Roberts": [
@@ -20475,18 +19314,6 @@
         "character": "Self - 'Silver Surfer'"
       }
     ],
-    "1999:Judi Dench": [
-      {
-        "title": "Tea with Mussolini",
-        "movieId": 10368,
-        "character": "Arabella"
-      },
-      {
-        "title": "The World Is Not Enough",
-        "movieId": 36643,
-        "character": "M"
-      }
-    ],
     "2012:Judi Dench": [
       {
         "title": "The Best Exotic Marigold Hotel",
@@ -20590,23 +19417,6 @@
       {
         "title": "Almost Everything You Ever Wanted to Know About Everything Everywhere All at Once",
         "movieId": 1258497,
-        "character": "Self"
-      }
-    ],
-    "2023:Ke Huy Quan": [
-      {
-        "title": "The New Face of Hollywood – A Soul of a Nation Presentation",
-        "movieId": 1140858,
-        "character": "Self"
-      },
-      {
-        "title": "Marvel Studios Assembled: The Making of Loki Season 2",
-        "movieId": 1192825,
-        "character": "Self - 'O.B.'"
-      },
-      {
-        "title": "Timeless Heroes: Indiana Jones and Harrison Ford",
-        "movieId": 1199447,
         "character": "Self"
       }
     ],
@@ -21067,28 +19877,6 @@
         "character": "Woman in Club"
       }
     ],
-    "2015:Julianne Moore": [
-      {
-        "title": "The Hunger Games: Mockingjay - Part 2",
-        "movieId": 131634,
-        "character": "President Alma Coin"
-      },
-      {
-        "title": "Freeheld",
-        "movieId": 306745,
-        "character": "Laurel Hester"
-      },
-      {
-        "title": "Straight from the Heart: A Tribute to Philip Seymour Hoffman",
-        "movieId": 1052604,
-        "character": "Self"
-      },
-      {
-        "title": "The Mockingjay Lives: The Making of the Hunger Games: Mockingjay Part 1",
-        "movieId": 514231,
-        "character": "Self - President Alma Coin"
-      }
-    ],
     "2023:Julianne Moore": [
       {
         "title": "Image Book",
@@ -21213,28 +20001,6 @@
         "character": "Mrs. Green"
       }
     ],
-    "1991:Kathy Bates": [
-      {
-        "title": "Fried Green Tomatoes",
-        "movieId": 1633,
-        "character": "Evelyn Couch"
-      },
-      {
-        "title": "At Play in the Fields of the Lord",
-        "movieId": 51515,
-        "character": "Hazel Quarrier"
-      },
-      {
-        "title": "Shadows and Fog",
-        "movieId": 19200,
-        "character": "Prostitute"
-      },
-      {
-        "title": "The Road to Mecca",
-        "movieId": 387066,
-        "character": "Elsa Barlow"
-      }
-    ],
     "1997:Kathy Bates": [
       {
         "title": "Happy Birthday Elizabeth: A Celebration of Life",
@@ -21302,31 +20068,14 @@
     ],
     "1995:Kevin Spacey": [
       {
-        "title": "The Usual Suspects",
-        "movieId": 629,
-        "character": "Verbal"
+        "title": "Se7en",
+        "character": "John Doe",
+        "filmYear": 1995
       },
       {
         "title": "Outbreak",
         "movieId": 6950,
         "character": "Casey Schuler"
-      }
-    ],
-    "1996:Kevin Spacey": [
-      {
-        "title": "A Time to Kill",
-        "movieId": 1645,
-        "character": "Rufus Buckley"
-      },
-      {
-        "title": "Looking for Richard",
-        "movieId": 42314,
-        "character": "Self / Earl of Buckingham"
-      },
-      {
-        "title": "Jack Lemmon: America's Everyman",
-        "movieId": 631802,
-        "character": "Self"
       }
     ],
     "1997:Kevin Spacey": [
@@ -21355,28 +20104,6 @@
       {
         "title": "Saturday Night Live: 25th Anniversary Special",
         "movieId": 269535,
-        "character": "Self"
-      }
-    ],
-    "2000:Kevin Spacey": [
-      {
-        "title": "Pay It Forward",
-        "movieId": 10647,
-        "character": "Eugene Simonet"
-      },
-      {
-        "title": "Ordinary Decent Criminal",
-        "movieId": 12490,
-        "character": "Michael Lynch"
-      },
-      {
-        "title": "The Final Days",
-        "movieId": 343838,
-        "character": ""
-      },
-      {
-        "title": "American Beauty: Look Closer...",
-        "movieId": 317927,
         "character": "Self"
       }
     ],
@@ -21698,13 +20425,6 @@
         "character": "Lieutenant Elliott"
       }
     ],
-    "1998:Kim Basinger": [
-      {
-        "title": "Intimate Portrait: Sean Connery",
-        "movieId": 900118,
-        "character": "Self"
-      }
-    ],
     "2004:Kim Basinger": [
       {
         "title": "The Door in the Floor",
@@ -22021,18 +20741,6 @@
       {
         "title": "Scorsese's GoodFellas",
         "movieId": 696842,
-        "character": "Self"
-      }
-    ],
-    "2016:Leonardo DiCaprio": [
-      {
-        "title": "Before the Flood",
-        "movieId": 410718,
-        "character": "Self"
-      },
-      {
-        "title": "A World Unseen: 'The Revenant'",
-        "movieId": 379053,
         "character": "Self"
       }
     ],
@@ -22369,25 +21077,11 @@
         "character": "Ochoro"
       }
     ],
-    "2017:Mahershala Ali": [
-      {
-        "title": "Roxanne Roxanne",
-        "movieId": 426257,
-        "character": "Cross"
-      }
-    ],
     "2018:Mahershala Ali": [
       {
         "title": "Spider-Man: Into the Spider-Verse",
         "movieId": 324857,
         "character": "Uncle Aaron (voice)"
-      }
-    ],
-    "2019:Mahershala Ali": [
-      {
-        "title": "Alita: Battle Angel",
-        "movieId": 399579,
-        "character": "Vector"
       }
     ],
     "1993:Laura Dern": [
@@ -22429,23 +21123,6 @@
         "character": "Self"
       }
     ],
-    "2020:Laura Dern": [
-      {
-        "title": "Grizzly II: Revenge",
-        "movieId": 38258,
-        "character": "Tina"
-      },
-      {
-        "title": "Crazy, Not Insane",
-        "movieId": 682589,
-        "character": "Literary Voice of Dorothy Lewis (voice)"
-      },
-      {
-        "title": "The Making of \"Marriage Story\"",
-        "movieId": 1384862,
-        "character": "Self"
-      }
-    ],
     "2021:Léa Seydoux": [
       {
         "title": "Designing Bond",
@@ -22471,25 +21148,6 @@
         "title": "Deception",
         "movieId": 774343,
         "character": "The English Lover"
-      }
-    ],
-    "2001:Marcia Gay Harden": [
-      {
-        "title": "Walking Shadow",
-        "movieId": 215175,
-        "character": "Susan Silverman"
-      },
-      {
-        "title": "Gaudi Afternoon",
-        "movieId": 170400,
-        "character": "Frankie"
-      }
-    ],
-    "2014:Lupita Nyong'o": [
-      {
-        "title": "Non-Stop",
-        "movieId": 225574,
-        "character": "Gwen"
       }
     ],
     "2018:Lupita Nyong'o": [
@@ -22538,18 +21196,6 @@
         "title": "The Making of 'Kill Bill Vol. 1'",
         "movieId": 1145586,
         "character": "Self"
-      }
-    ],
-    "1993:Marisa Tomei": [
-      {
-        "title": "Untamed Heart",
-        "movieId": 26333,
-        "character": "Caroline"
-      },
-      {
-        "title": "Sesame Street's 25th Birthday: A Musical Celebration",
-        "movieId": 668698,
-        "character": "Self (segment \"New Way to Walk\")"
       }
     ],
     "2008:Marisa Tomei": [
@@ -22764,23 +21410,6 @@
         "character": "Self - Actor, \"Avengers: Endgame\""
       }
     ],
-    "2016:Mark Rylance": [
-      {
-        "title": "The BFG",
-        "movieId": 267935,
-        "character": "The BFG"
-      },
-      {
-        "title": "A Case of the Cold War: Bridge of Spies",
-        "movieId": 1374644,
-        "character": "Self"
-      },
-      {
-        "title": "The Colorado",
-        "movieId": 451265,
-        "character": "Self - Narrator (voice)"
-      }
-    ],
     "2006:Mads Mikkelsen": [
       {
         "title": "After the Wedding",
@@ -22938,13 +21567,6 @@
         "title": "Time is Money",
         "movieId": 570986,
         "character": "Mac"
-      }
-    ],
-    "1995:Martin Landau": [
-      {
-        "title": "Joseph",
-        "movieId": 2405,
-        "character": "Jacob"
       }
     ],
     "1997:Matt Damon": [
@@ -23197,13 +21819,6 @@
         "character": "Stu Macher"
       }
     ],
-    "2008:Marion Cotillard": [
-      {
-        "title": "Mon Clown",
-        "movieId": 1038901,
-        "character": "Self"
-      }
-    ],
     "2010:Marion Cotillard": [
       {
         "title": "Little White Lies",
@@ -23292,28 +21907,6 @@
         "character": "Self"
       }
     ],
-    "2012:Meryl Streep": [
-      {
-        "title": "Hope Springs",
-        "movieId": 82696,
-        "character": "Kay"
-      },
-      {
-        "title": "To the Arctic 3D",
-        "movieId": 92837,
-        "character": "Narrator"
-      },
-      {
-        "title": "Joe Papp in Five Acts",
-        "movieId": 186181,
-        "character": "Self"
-      },
-      {
-        "title": "Radioman",
-        "movieId": 103733,
-        "character": "Self"
-      }
-    ],
     "2026:Meryl Streep": [
       {
         "title": "Hoppers",
@@ -23377,13 +21970,6 @@
         "character": "Self"
       }
     ],
-    "2026:Michael B Jordan": [
-      {
-        "title": "Swapped",
-        "movieId": 1007757,
-        "character": "Ollie (voice)"
-      }
-    ],
     "2001:Mathieu Kassovitz": [
       {
         "title": "Birthday Girl",
@@ -23409,50 +21995,6 @@
         "title": "Inside the Making of - Amélie",
         "movieId": 1602539,
         "character": "Nino Quincampoix"
-      }
-    ],
-    "2011:Melissa Leo": [
-      {
-        "title": "Red State",
-        "movieId": 48572,
-        "character": "Sara"
-      },
-      {
-        "title": "The Space Between",
-        "movieId": 70071,
-        "character": "Montine McCleod"
-      },
-      {
-        "title": "Seven Days in Utopia",
-        "movieId": 70876,
-        "character": "Lily"
-      },
-      {
-        "title": "The Sea Is All I Know",
-        "movieId": 86533,
-        "character": "Sara"
-      }
-    ],
-    "2000:Michael Caine": [
-      {
-        "title": "Miss Congeniality",
-        "movieId": 1493,
-        "character": "Victor Melling"
-      },
-      {
-        "title": "Get Carter",
-        "movieId": 10461,
-        "character": "Cliff Brumby"
-      },
-      {
-        "title": "Quills",
-        "movieId": 10876,
-        "character": "Dr. Royer-Collard"
-      },
-      {
-        "title": "Shiner",
-        "movieId": 28943,
-        "character": "Billy 'Shiner' Simpson"
       }
     ],
     "2005:Michael Caine": [
@@ -23870,38 +22412,6 @@
         "character": "Woodson"
       }
     ],
-    "2014:Matthew McConaughey": [
-      {
-        "title": "Interstellar",
-        "movieId": 157336,
-        "character": "Cooper"
-      },
-      {
-        "title": "Interstellar: Nolan's Odyssey",
-        "movieId": 301959,
-        "character": "Self"
-      },
-      {
-        "title": "I Am Evel Knievel",
-        "movieId": 343289,
-        "character": "Self"
-      },
-      {
-        "title": "The Science of Interstellar",
-        "movieId": 336592,
-        "character": "Narrator (voice)"
-      },
-      {
-        "title": "21 Years: Richard Linklater",
-        "movieId": 290304,
-        "character": "Self - Actor"
-      },
-      {
-        "title": "Austin City Limits Celebrates 40 Years",
-        "movieId": 305200,
-        "character": "Self - Host"
-      }
-    ],
     "1993:Matthew McConaughey": [
       {
         "title": "Dazed and Confused",
@@ -24020,13 +22530,6 @@
         "title": "Afterschool",
         "movieId": 8926,
         "character": "Mr. Burke"
-      }
-    ],
-    "2025:Mikey Madison": [
-      {
-        "title": "Anora: Stripped Down",
-        "movieId": 1813964,
-        "character": "Self"
       }
     ],
     "2005:Michelle Williams": [
@@ -24182,28 +22685,6 @@
         "character": "Professor Anemone"
       }
     ],
-    "2023:Michelle Yeoh": [
-      {
-        "title": "The New Face of Hollywood – A Soul of a Nation Presentation",
-        "movieId": 1140858,
-        "character": "Self"
-      },
-      {
-        "title": "A Haunting in Venice",
-        "movieId": 945729,
-        "character": "Joyce Reynolds"
-      },
-      {
-        "title": "Transformers: Rise of the Beasts",
-        "movieId": 667538,
-        "character": "Airazor (voice)"
-      },
-      {
-        "title": "Guy, à la poursuite de la 4e étoile",
-        "movieId": 1137676,
-        "character": "Self"
-      }
-    ],
     "2008:Michelle Yeoh": [
       {
         "title": "The Mummy: Tomb of the Dragon Emperor",
@@ -24282,28 +22763,6 @@
         "title": "GoldenEye: The Secret Files - The Cast",
         "movieId": 777826,
         "character": "Self"
-      }
-    ],
-    "1996:Mira Sorvino": [
-      {
-        "title": "Beautiful Girls",
-        "movieId": 9283,
-        "character": "Sharon Cassidy"
-      },
-      {
-        "title": "Norma Jean & Marilyn",
-        "movieId": 41127,
-        "character": "Marilyn Monroe"
-      },
-      {
-        "title": "Jake's Women",
-        "movieId": 300653,
-        "character": "Julie"
-      },
-      {
-        "title": "Tales of Erotica",
-        "movieId": 220326,
-        "character": "Teresa (segment 'The Dutch Master')"
       }
     ],
     "2008:Mickey Rourke": [
@@ -24455,28 +22914,6 @@
         "title": "The Other Woman",
         "movieId": 52505,
         "character": "Emilia Greenleaf"
-      }
-    ],
-    "2011:Natalie Portman": [
-      {
-        "title": "Thor",
-        "movieId": 10195,
-        "character": "Jane Foster"
-      },
-      {
-        "title": "No Strings Attached",
-        "movieId": 41630,
-        "character": "Emma Kurtzman"
-      },
-      {
-        "title": "Your Highness",
-        "movieId": 38319,
-        "character": "Isabel"
-      },
-      {
-        "title": "Black Swan: Metamorphosis",
-        "movieId": 513138,
-        "character": "Self"
       }
     ],
     "2023:Natalie Portman": [
@@ -24732,63 +23169,6 @@
         "character": "Self"
       }
     ],
-    "2005:Morgan Freeman": [
-      {
-        "title": "War of the Worlds",
-        "movieId": 74,
-        "character": "Narrator (voice)"
-      },
-      {
-        "title": "Batman Begins",
-        "movieId": 272,
-        "character": "Lucius Fox"
-      },
-      {
-        "title": "Unleashed",
-        "movieId": 10027,
-        "character": "Sam"
-      },
-      {
-        "title": "Edison",
-        "movieId": 10064,
-        "character": "Ashford"
-      },
-      {
-        "title": "An Unfinished Life",
-        "movieId": 1947,
-        "character": "Mitch Bradley"
-      },
-      {
-        "title": "Magnificent Desolation: Walking on the Moon",
-        "movieId": 30172,
-        "character": "Neil Armstrong (voice)"
-      },
-      {
-        "title": "Shelter from the Storm: A Concert for the Gulf Coast",
-        "movieId": 949439,
-        "character": "Self"
-      },
-      {
-        "title": "Blues Divas",
-        "movieId": 290809,
-        "character": "Self"
-      },
-      {
-        "title": "James Lipton Takes on Three",
-        "movieId": 1517573,
-        "character": "Self"
-      },
-      {
-        "title": "Born to Fight",
-        "movieId": 1517576,
-        "character": "Self"
-      },
-      {
-        "title": "March of the Penguins",
-        "movieId": 1667,
-        "character": "Narrator"
-      }
-    ],
     "2006:Morgan Freeman": [
       {
         "title": "Lucky Number Slevin",
@@ -24965,33 +23345,6 @@
         "character": "Self"
       }
     ],
-    "2003:Nicole Kidman": [
-      {
-        "title": "Dogville",
-        "movieId": 553,
-        "character": "Grace Margaret Mulligan"
-      },
-      {
-        "title": "Cold Mountain",
-        "movieId": 2289,
-        "character": "Ada Monroe"
-      },
-      {
-        "title": "The Human Stain",
-        "movieId": 10922,
-        "character": "Faunia Farley"
-      },
-      {
-        "title": "Rita",
-        "movieId": 398788,
-        "character": "Self"
-      },
-      {
-        "title": "Trier, Kidman og Cannes",
-        "movieId": 1446043,
-        "character": "Self"
-      }
-    ],
     "2016:Nicole Kidman": [
       {
         "title": "Genius",
@@ -25102,18 +23455,6 @@
         "character": "Detention Teacher"
       }
     ],
-    "2012:Octavia Spencer": [
-      {
-        "title": "Smashed",
-        "movieId": 84341,
-        "character": "Jenny"
-      },
-      {
-        "title": "Blues for Willadean",
-        "movieId": 275860,
-        "character": "LeSonia Robinson"
-      }
-    ],
     "2019:Park So-dam": [
       {
         "title": "A Dog's Courage",
@@ -25126,18 +23467,6 @@
         "title": "Kiss of Death",
         "movieId": 6071,
         "character": "Little Junior Brown"
-      }
-    ],
-    "1996:Nicolas Cage": [
-      {
-        "title": "The Rock",
-        "movieId": 9802,
-        "character": "Dr. Stanley Goodspeed"
-      },
-      {
-        "title": "Shirley Maclaine: Kicking Up Her Heels",
-        "movieId": 685538,
-        "character": "Self"
       }
     ],
     "1990:Nicolas Cage": [
@@ -25255,23 +23584,6 @@
         "title": "Thomas & Friends: Here Comes the Steam Team!",
         "movieId": 1756544,
         "character": "Marion (voice)"
-      }
-    ],
-    "2019:Olivia Colman": [
-      {
-        "title": "Children In Need 2019: Got It Covered",
-        "movieId": 645870,
-        "character": "Self"
-      },
-      {
-        "title": "Kilimanjaro: The Bigger Red Nose Climb",
-        "movieId": 985628,
-        "character": "Self / Narrator"
-      },
-      {
-        "title": "Them That Follow",
-        "movieId": 486832,
-        "character": "Hope Slaughter"
       }
     ],
     "2020:Olivia Colman": [
@@ -25542,28 +23854,6 @@
         "character": "Self"
       }
     ],
-    "2009:Penelope Cruz": [
-      {
-        "title": "Nine",
-        "movieId": 10197,
-        "character": "Carla"
-      },
-      {
-        "title": "Broken Embraces",
-        "movieId": 8088,
-        "character": "Lena"
-      },
-      {
-        "title": "G-Force",
-        "movieId": 19585,
-        "character": "Juarez the Guinea Pig (voice)"
-      },
-      {
-        "title": "The Cannibalistic Councillor",
-        "movieId": 96580,
-        "character": "Pina"
-      }
-    ],
     "1992:Penelope Cruz": [
       {
         "title": "Belle Époque",
@@ -25673,18 +23963,6 @@
         "character": "Woman in Park"
       }
     ],
-    "2015:Patricia Arquette": [
-      {
-        "title": "The Wannabe",
-        "movieId": 333387,
-        "character": "Rose"
-      },
-      {
-        "title": "Twelve Years",
-        "movieId": 763987,
-        "character": "Self"
-      }
-    ],
     "1996:Patricia Arquette": [
       {
         "title": "Infinity",
@@ -25721,23 +23999,6 @@
         "title": "Constantine",
         "movieId": 561,
         "character": "Angela Dodson / Isabel Dodson"
-      }
-    ],
-    "2006:Rachel Weisz": [
-      {
-        "title": "The Fountain",
-        "movieId": 1381,
-        "character": "Isabel / Izzi Creo"
-      },
-      {
-        "title": "Eragon",
-        "movieId": 2486,
-        "character": "Saphira (voice)"
-      },
-      {
-        "title": "Anatomy of a Global Thriller: Behind the Scenes of The Constant Gardener",
-        "movieId": 1094665,
-        "character": "Self"
       }
     ],
     "2007:Rachel Weisz": [
@@ -25863,33 +24124,6 @@
       {
         "title": "Something's Coming: West Side Story",
         "movieId": 932104,
-        "character": "Self"
-      }
-    ],
-    "2019:Rami Malek": [
-      {
-        "title": "Rami Malek: Becoming Freddie",
-        "movieId": 578837,
-        "character": "Self / Freddie Mercury"
-      },
-      {
-        "title": "The Show Must Go On: The Queen + Adam Lambert Story",
-        "movieId": 597965,
-        "character": "Self"
-      },
-      {
-        "title": "The Ben Cobb Show",
-        "movieId": 619773,
-        "character": "Harry Bardo"
-      },
-      {
-        "title": "Bohemian Rhapsody: Recreating Live Aid",
-        "movieId": 769442,
-        "character": "Self"
-      },
-      {
-        "title": "The Look and Sound of Queen",
-        "movieId": 1501736,
         "character": "Self"
       }
     ],
@@ -26046,28 +24280,6 @@
         "character": "Rusty"
       }
     ],
-    "2006:Philip Seymour Hoffman": [
-      {
-        "title": "Mission: Impossible III",
-        "movieId": 956,
-        "character": "Owen Davian"
-      },
-      {
-        "title": "Strangers with Candy",
-        "movieId": 13141,
-        "character": "Henry"
-      },
-      {
-        "title": "Making Capote: Concept to Script",
-        "movieId": 972120,
-        "character": "Self"
-      },
-      {
-        "title": "Truman Capote: Answered Prayers",
-        "movieId": 973055,
-        "character": "Self"
-      }
-    ],
     "2008:Philip Seymour Hoffman": [
       {
         "title": "Synecdoche, New York",
@@ -26201,20 +24413,6 @@
         "character": "Dr. Elizabeth Masterson"
       }
     ],
-    "2006:Reese Witherspoon": [
-      {
-        "title": "Penelope",
-        "movieId": 7985,
-        "character": "Annie"
-      }
-    ],
-    "2019:Regina King": [
-      {
-        "title": "A Lifetime of Sundays",
-        "movieId": 624895,
-        "character": "Narrator"
-      }
-    ],
     "1996:Peter Stormare": [
       {
         "title": "Le Polygraphe",
@@ -26248,30 +24446,6 @@
       {
         "title": "Making of Chicago",
         "movieId": 689824,
-        "character": "Self"
-      }
-    ],
-    "2004:Renee Zellweger": [
-      {
-        "title": "Shark Tale",
-        "movieId": 10555,
-        "character": "Angie (voice)"
-      },
-      {
-        "title": "Bridget Jones: The Edge of Reason",
-        "movieId": 9801,
-        "character": "Bridget"
-      }
-    ],
-    "2020:Renee Zellweger": [
-      {
-        "title": "Being Bridget Jones",
-        "movieId": 779302,
-        "character": "Self"
-      },
-      {
-        "title": "Bombshell in Concert",
-        "movieId": 706731,
         "character": "Self"
       }
     ],
@@ -26662,28 +24836,6 @@
         "character": "Dale Putley"
       }
     ],
-    "1998:Robin Williams": [
-      {
-        "title": "Patch Adams",
-        "movieId": 10312,
-        "character": "Patch Adams"
-      },
-      {
-        "title": "What Dreams May Come",
-        "movieId": 12159,
-        "character": "Chris Nielsen"
-      },
-      {
-        "title": "George Martin: In My Life",
-        "movieId": 416385,
-        "character": "Self"
-      },
-      {
-        "title": "Junket Whore",
-        "movieId": 833818,
-        "character": "Self"
-      }
-    ],
     "1992:Robin Williams": [
       {
         "title": "Aladdin",
@@ -26861,13 +25013,6 @@
         "character": "Self"
       }
     ],
-    "2001:Russell Crowe": [
-      {
-        "title": "A Beautiful Mind",
-        "movieId": 453,
-        "character": "John Nash"
-      }
-    ],
     "2007:Russell Crowe": [
       {
         "title": "Bra Boys",
@@ -26962,13 +25107,6 @@
         "character": ""
       }
     ],
-    "2024:Robert Downey Jr.": [
-      {
-        "title": "Robert Downey Jr.: High Altitude",
-        "movieId": 1357747,
-        "character": "Self"
-      }
-    ],
     "1991:Robert Downey Jr.": [
       {
         "title": "Soapdish",
@@ -27005,38 +25143,6 @@
         "title": "Axis",
         "movieId": 392524,
         "character": "Sam (voice)"
-      }
-    ],
-    "2018:Sam Rockwell": [
-      {
-        "title": "Woman Walks Ahead",
-        "movieId": 396373,
-        "character": "Silas Groves"
-      },
-      {
-        "title": "Mute",
-        "movieId": 401371,
-        "character": "Sam Bell"
-      },
-      {
-        "title": "Blue Iguana",
-        "movieId": 471429,
-        "character": "Eddie"
-      },
-      {
-        "title": "Vice",
-        "movieId": 429197,
-        "character": "George W. Bush"
-      },
-      {
-        "title": "Blaze",
-        "movieId": 489928,
-        "character": "Oilman 3"
-      },
-      {
-        "title": "The Origins of Ebbing",
-        "movieId": 604847,
-        "character": "Self"
       }
     ],
     "1997:Sam Rockwell": [
@@ -27949,33 +26055,6 @@
         "character": "Self"
       }
     ],
-    "2004:Sean Penn": [
-      {
-        "title": "The Assassination of Richard Nixon",
-        "movieId": 842,
-        "character": "Samuel Bicke"
-      },
-      {
-        "title": "21 Grams: In Fragments",
-        "movieId": 1099478,
-        "character": "Self"
-      },
-      {
-        "title": "The Cutting Edge: The Magic of Movie Editing",
-        "movieId": 44345,
-        "character": "Self"
-      },
-      {
-        "title": "Dennis Hopper: The Decisive Moments",
-        "movieId": 347242,
-        "character": "Self"
-      },
-      {
-        "title": "Mystic River: Beneath the Surface",
-        "movieId": 1517035,
-        "character": "Self"
-      }
-    ],
     "2008:Sean Penn": [
       {
         "title": "What Just Happened",
@@ -27991,18 +26070,6 @@
         "title": "VH1 Rock Honors: The Who",
         "movieId": 784886,
         "character": "Self"
-      }
-    ],
-    "2009:Sean Penn": [
-      {
-        "title": "The People Speak",
-        "movieId": 34158,
-        "character": "Self"
-      },
-      {
-        "title": "Deflating the Elephant",
-        "movieId": 209332,
-        "character": "Narrator"
       }
     ],
     "2011:Sean Penn": [
@@ -28032,23 +26099,6 @@
         "title": "In Thanks We Trust",
         "movieId": 1544127,
         "character": "Self"
-      }
-    ],
-    "2026:Sean Penn": [
-      {
-        "title": "Learning, Studying… Always Perfecting: The Making of One Battle After Another",
-        "movieId": 1705276,
-        "character": "Self"
-      },
-      {
-        "title": "Samuel Bayer Beyond the Frame",
-        "movieId": 1719622,
-        "character": "Self"
-      },
-      {
-        "title": "Red Rue Express",
-        "movieId": 1479369,
-        "character": "himself"
       }
     ],
     "1992:Sean Penn": [
@@ -28509,23 +26559,6 @@
         "character": "Narrator (voice)"
       }
     ],
-    "1996:Susan Sarandon": [
-      {
-        "title": "James and the Giant Peach",
-        "movieId": 10539,
-        "character": "Miss Spider (voice)"
-      },
-      {
-        "title": "The Celluloid Closet",
-        "movieId": 32562,
-        "character": "Self"
-      },
-      {
-        "title": "Father Roy: Inside the School of Assassins",
-        "movieId": 584933,
-        "character": "Narrator (voice)"
-      }
-    ],
     "2000:Susan Sarandon": [
       {
         "title": "Rugrats in Paris: The Movie",
@@ -28884,48 +26917,6 @@
         "character": "Narrator (voice)"
       }
     ],
-    "2008:Tilda Swinton": [
-      {
-        "title": "The Chronicles of Narnia: Prince Caspian",
-        "movieId": 2454,
-        "character": "White Witch"
-      },
-      {
-        "title": "The Curious Case of Benjamin Button",
-        "movieId": 4922,
-        "character": "Elizabeth Abbott"
-      },
-      {
-        "title": "Burn After Reading",
-        "movieId": 4944,
-        "character": "Katie Cox"
-      },
-      {
-        "title": "Julia",
-        "movieId": 7351,
-        "character": "Julia"
-      },
-      {
-        "title": "The Man from London",
-        "movieId": 31262,
-        "character": "Camélia"
-      },
-      {
-        "title": "Derek",
-        "movieId": 99453,
-        "character": "Narrator (voice)"
-      },
-      {
-        "title": "The New Ten Commandments",
-        "movieId": 668240,
-        "character": "Self"
-      },
-      {
-        "title": "DC Insiders Run Amuck",
-        "movieId": 1556433,
-        "character": "Self"
-      }
-    ],
     "2013:Tilda Swinton": [
       {
         "title": "Diaghilev and the Ballets Russes",
@@ -29216,23 +27207,6 @@
         "character": "Self"
       }
     ],
-    "2004:Tim Robbins": [
-      {
-        "title": "WMD: Weapons of Mass Deception",
-        "movieId": 26607,
-        "character": "Self"
-      },
-      {
-        "title": "Mystic River: Beneath the Surface",
-        "movieId": 1517035,
-        "character": "Self"
-      },
-      {
-        "title": "Hope Springs Eternal: A Look Back at The Shawshank Redemption",
-        "movieId": 897459,
-        "character": "Self"
-      }
-    ],
     "2017:Tim Robbins": [
       {
         "title": "Marjorie Prime",
@@ -29291,33 +27265,6 @@
         "title": "Beyond JFK: The Question of Conspiracy",
         "movieId": 334934,
         "character": "Self"
-      }
-    ],
-    "1994:Tommy Lee Jones": [
-      {
-        "title": "Blown Away",
-        "movieId": 178,
-        "character": "Ryan Gaerity"
-      },
-      {
-        "title": "Natural Born Killers",
-        "movieId": 241,
-        "character": "Warden Dwight McClusky"
-      },
-      {
-        "title": "The Client",
-        "movieId": 10731,
-        "character": "Roy Foltrigg"
-      },
-      {
-        "title": "Cobb",
-        "movieId": 29973,
-        "character": "Ty Cobb"
-      },
-      {
-        "title": "Blue Sky",
-        "movieId": 57834,
-        "character": "Hank Marshall"
       }
     ],
     "1997:Tommy Lee Jones": [
@@ -29742,35 +27689,8 @@
     ],
     "1994:Tom Hanks": [
       {
-        "title": "Forrest Gump",
-        "movieId": 13,
-        "character": "Forrest Gump"
-      },
-      {
         "title": "Through the Eyes of Forrest Gump",
         "movieId": 237353,
-        "character": "Self"
-      }
-    ],
-    "1995:Tom Hanks": [
-      {
-        "title": "Toy Story",
-        "movieId": 862,
-        "character": "Woody (voice)"
-      },
-      {
-        "title": "Apollo 13",
-        "movieId": 568,
-        "character": "Jim Lovell"
-      },
-      {
-        "title": "The Making of Toy Story",
-        "movieId": 711704,
-        "character": "Self"
-      },
-      {
-        "title": "Sci-Fi Channel: The Making of Apollo 13",
-        "movieId": 1760777,
         "character": "Self"
       }
     ],
@@ -30304,13 +28224,6 @@
         "character": "Self"
       }
     ],
-    "2022:Will Smith": [
-      {
-        "title": "Emancipation",
-        "movieId": 715931,
-        "character": "Peter"
-      }
-    ],
     "2008:Will Smith": [
       {
         "title": "Seven Pounds",
@@ -30348,28 +28261,6 @@
         "title": "Help Save Planet Earth",
         "movieId": 1636295,
         "character": "Self"
-      }
-    ],
-    "1991:Whoopi Goldberg": [
-      {
-        "title": "Soapdish",
-        "movieId": 25562,
-        "character": "Rose Schwartz"
-      },
-      {
-        "title": "Chez Whoopi",
-        "movieId": 921363,
-        "character": "Self - Host"
-      },
-      {
-        "title": "Star Trek: 25th Anniversary Special",
-        "movieId": 269768,
-        "character": "Self"
-      },
-      {
-        "title": "Rabbit Ears - Koi and the Kola Nuts",
-        "movieId": 357303,
-        "character": "Narrator (voice)"
       }
     ],
     "1994:Whoopi Goldberg": [
@@ -30657,18 +28548,6 @@
         "character": "Grandmother"
       }
     ],
-    "2021:Youn Yuh-jung": [
-      {
-        "title": "Be a Wicked Woman",
-        "movieId": 349315,
-        "character": "Ms. Choi"
-      },
-      {
-        "title": "Heaven: To the Land of Happiness",
-        "movieId": 593050,
-        "character": "Ms. Yoon"
-      }
-    ],
     "1996:William H. Macy": [
       {
         "title": "Andersonville",
@@ -30867,33 +28746,6 @@
         "character": "Lieutenant Nyota Uhura"
       }
     ],
-    "2025:Zoe Saldana": [
-      {
-        "title": "Avatar: Fire and Ash",
-        "movieId": 83533,
-        "character": "Neytiri"
-      },
-      {
-        "title": "Elio",
-        "movieId": 1022787,
-        "character": "Olga Solís (voice)"
-      },
-      {
-        "title": "Making Emilia Pérez",
-        "movieId": 1426777,
-        "character": "Self"
-      },
-      {
-        "title": "Avatar: A New Era - Special Edition of 20/20",
-        "movieId": 1597646,
-        "character": "Self"
-      },
-      {
-        "title": "ASCO: Without Permission",
-        "movieId": 1337631,
-        "character": ""
-      }
-    ],
     "2024:Zendaya": [
       {
         "title": "Challengers",
@@ -30980,10 +28832,10 @@
   },
   "coverage": {
     "actors": {
-      "cards": 1170,
-      "curated": 147,
+      "cards": 1061,
+      "curated": 128,
       "tagged": 0,
-      "profileOnly": 1023,
+      "profileOnly": 933,
       "missing": 0
     },
     "directors": {

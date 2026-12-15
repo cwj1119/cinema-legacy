@@ -1,0 +1,1338 @@
+{
+  "report": [
+    {
+      "old": "1990:Daniel Day-Lewis",
+      "new": "1989:Daniel Day-Lewis",
+      "film": "My Left Foot",
+      "award": "남우주연상",
+      "merged": false,
+      "archived": true,
+      "additional": null
+    },
+    {
+      "old": "1990:Jessica Tandy",
+      "new": "1989:Jessica Tandy",
+      "film": "Driving Miss Daisy",
+      "award": "여우주연상",
+      "merged": false,
+      "archived": true,
+      "additional": null
+    },
+    {
+      "old": "1990:Denzel Washington",
+      "new": "1989:Denzel Washington",
+      "film": "Glory",
+      "award": "남우조연상",
+      "merged": false,
+      "archived": true,
+      "additional": null
+    },
+    {
+      "old": "1990:Brenda Fricker",
+      "new": "1989:Brenda Fricker",
+      "film": "My Left Foot",
+      "award": "여우조연상",
+      "merged": false,
+      "archived": true,
+      "additional": null
+    },
+    {
+      "old": "1991:Jeremy Irons",
+      "new": "1990:Jeremy Irons",
+      "film": "Reversal of Fortune",
+      "award": "남우주연상",
+      "merged": false,
+      "archived": false,
+      "additional": null
+    },
+    {
+      "old": "1991:Kathy Bates",
+      "new": "1990:Kathy Bates",
+      "film": "Misery",
+      "award": "여우주연상",
+      "merged": true,
+      "archived": false,
+      "additional": null
+    },
+    {
+      "old": "1991:Joe Pesci",
+      "new": "1990:Joe Pesci",
+      "film": "Goodfellas",
+      "award": "남우조연상",
+      "merged": true,
+      "archived": false,
+      "additional": null
+    },
+    {
+      "old": "1991:Whoopi Goldberg",
+      "new": "1990:Whoopi Goldberg",
+      "film": "Ghost",
+      "award": "여우조연상",
+      "merged": true,
+      "archived": false,
+      "additional": null
+    },
+    {
+      "old": "1992:Anthony Hopkins",
+      "new": "1991:Anthony Hopkins",
+      "film": "The Silence of the Lambs",
+      "award": "남우주연상",
+      "merged": true,
+      "archived": false,
+      "additional": null
+    },
+    {
+      "old": "1992:Jodie Foster",
+      "new": "1991:Jodie Foster",
+      "film": "The Silence of the Lambs",
+      "award": "여우주연상",
+      "merged": true,
+      "archived": false,
+      "additional": null
+    },
+    {
+      "old": "1992:Jack Palance",
+      "new": "1991:Jack Palance",
+      "film": "City Slickers",
+      "award": "남우조연상",
+      "merged": false,
+      "archived": false,
+      "additional": null
+    },
+    {
+      "old": "1992:Mercedes Ruehl",
+      "new": "1991:Mercedes Ruehl",
+      "film": "The Fisher King",
+      "award": "여우조연상",
+      "merged": false,
+      "archived": false,
+      "additional": null
+    },
+    {
+      "old": "1993:Al Pacino",
+      "new": "1992:Al Pacino",
+      "film": "Scent of a Woman",
+      "award": "남우주연상",
+      "merged": true,
+      "archived": false,
+      "additional": null
+    },
+    {
+      "old": "1993:Emma Thompson",
+      "new": "1992:Emma Thompson",
+      "film": "Howards End",
+      "award": "여우주연상",
+      "merged": false,
+      "archived": false,
+      "additional": null
+    },
+    {
+      "old": "1993:Gene Hackman",
+      "new": "1992:Gene Hackman",
+      "film": "Unforgiven",
+      "award": "남우조연상",
+      "merged": true,
+      "archived": false,
+      "additional": null
+    },
+    {
+      "old": "1993:Marisa Tomei",
+      "new": "1992:Marisa Tomei",
+      "film": "My Cousin Vinny",
+      "award": "여우조연상",
+      "merged": false,
+      "archived": false,
+      "additional": null
+    },
+    {
+      "old": "1994:Holly Hunter",
+      "new": "1993:Holly Hunter",
+      "film": "The Piano",
+      "award": "여우주연상",
+      "merged": true,
+      "archived": false,
+      "additional": null
+    },
+    {
+      "old": "1994:Tom Hanks",
+      "new": "1993:Tom Hanks",
+      "film": "Philadelphia",
+      "award": "남우주연상",
+      "merged": true,
+      "archived": false,
+      "additional": null
+    },
+    {
+      "old": "1994:Anna Paquin",
+      "new": "1993:Anna Paquin",
+      "film": "The Piano",
+      "award": "여우조연상",
+      "merged": true,
+      "archived": false,
+      "additional": null
+    },
+    {
+      "old": "1994:Tommy Lee Jones",
+      "new": "1993:Tommy Lee Jones",
+      "film": "The Fugitive",
+      "award": "남우조연상",
+      "merged": true,
+      "archived": false,
+      "additional": null
+    },
+    {
+      "old": "1995:Tom Hanks",
+      "new": "1994:Tom Hanks",
+      "film": "Forrest Gump",
+      "award": "남우주연상",
+      "merged": false,
+      "archived": false,
+      "additional": null
+    },
+    {
+      "old": "1995:Jessica Lange",
+      "new": "1994:Jessica Lange",
+      "film": "Blue Sky",
+      "award": "여우주연상",
+      "merged": false,
+      "archived": false,
+      "additional": null
+    },
+    {
+      "old": "1995:Dianne Wiest",
+      "new": "1994:Dianne Wiest",
+      "film": "Bullets Over Broadway",
+      "award": "여우조연상",
+      "merged": false,
+      "archived": false,
+      "additional": null
+    },
+    {
+      "old": "1995:Martin Landau",
+      "new": "1994:Martin Landau",
+      "film": "Ed Wood",
+      "award": "남우조연상",
+      "merged": true,
+      "archived": false,
+      "additional": null
+    },
+    {
+      "old": "1996:Nicolas Cage",
+      "new": "1995:Nicolas Cage",
+      "film": "Leaving Las Vegas",
+      "award": "남우주연상",
+      "merged": true,
+      "archived": false,
+      "additional": null
+    },
+    {
+      "old": "1996:Susan Sarandon",
+      "new": "1995:Susan Sarandon",
+      "film": "Dead Man Walking",
+      "award": "여우주연상",
+      "merged": false,
+      "archived": false,
+      "additional": null
+    },
+    {
+      "old": "1996:Mira Sorvino",
+      "new": "1995:Mira Sorvino",
+      "film": "Mighty Aphrodite",
+      "award": "여우조연상",
+      "merged": false,
+      "archived": false,
+      "additional": null
+    },
+    {
+      "old": "1996:Kevin Spacey",
+      "new": "1995:Kevin Spacey",
+      "film": "The Usual Suspects",
+      "award": "남우조연상",
+      "merged": true,
+      "archived": false,
+      "additional": "Se7en"
+    },
+    {
+      "old": "1997:Frances McDormand",
+      "new": "1996:Frances McDormand",
+      "film": "Fargo",
+      "award": "여우주연상",
+      "merged": true,
+      "archived": false,
+      "additional": null
+    },
+    {
+      "old": "1997:Geoffrey Rush",
+      "new": "1996:Geoffrey Rush",
+      "film": "Shine",
+      "award": "남우주연상",
+      "merged": false,
+      "archived": false,
+      "additional": null
+    },
+    {
+      "old": "1997:Juliette Binoche",
+      "new": "1996:Juliette Binoche",
+      "film": "The English Patient",
+      "award": "여우조연상",
+      "merged": true,
+      "archived": false,
+      "additional": null
+    },
+    {
+      "old": "1997:Cuba Gooding Jr.",
+      "new": "1996:Cuba Gooding Jr.",
+      "film": "Jerry Maguire",
+      "award": "남우조연상",
+      "merged": false,
+      "archived": false,
+      "additional": null
+    },
+    {
+      "old": "1998:Helen Hunt",
+      "new": "1997:Helen Hunt",
+      "film": "As Good as It Gets",
+      "award": "여우주연상",
+      "merged": false,
+      "archived": false,
+      "additional": null
+    },
+    {
+      "old": "1998:Jack Nicholson",
+      "new": "1997:Jack Nicholson",
+      "film": "As Good as It Gets",
+      "award": "남우주연상",
+      "merged": true,
+      "archived": false,
+      "additional": null
+    },
+    {
+      "old": "1998:Robin Williams",
+      "new": "1997:Robin Williams",
+      "film": "Good Will Hunting",
+      "award": "남우조연상",
+      "merged": true,
+      "archived": false,
+      "additional": null
+    },
+    {
+      "old": "1998:Kim Basinger",
+      "new": "1997:Kim Basinger",
+      "film": "L.A. Confidential",
+      "award": "여우조연상",
+      "merged": true,
+      "archived": false,
+      "additional": null
+    },
+    {
+      "old": "1999:Roberto Benigni",
+      "new": "1998:Roberto Benigni",
+      "film": "Life Is Beautiful",
+      "award": "남우주연상",
+      "merged": false,
+      "archived": false,
+      "additional": null
+    },
+    {
+      "old": "1999:Gwyneth Paltrow",
+      "new": "1998:Gwyneth Paltrow",
+      "film": "Shakespeare in Love",
+      "award": "여우주연상",
+      "merged": true,
+      "archived": false,
+      "additional": null
+    },
+    {
+      "old": "1999:Judi Dench",
+      "new": "1998:Judi Dench",
+      "film": "Shakespeare in Love",
+      "award": "여우조연상",
+      "merged": false,
+      "archived": false,
+      "additional": null
+    },
+    {
+      "old": "1999:James Coburn",
+      "new": "1998:James Coburn",
+      "film": "Affliction",
+      "award": "남우조연상",
+      "merged": false,
+      "archived": false,
+      "additional": null
+    },
+    {
+      "old": "2000:Hilary Swank",
+      "new": "1999:Hilary Swank",
+      "film": "Boys Don't Cry",
+      "award": "여우주연상",
+      "merged": false,
+      "archived": false,
+      "additional": null
+    },
+    {
+      "old": "2000:Kevin Spacey",
+      "new": "1999:Kevin Spacey",
+      "film": "American Beauty",
+      "award": "남우주연상",
+      "merged": true,
+      "archived": false,
+      "additional": null
+    },
+    {
+      "old": "2000:Angelina Jolie",
+      "new": "1999:Angelina Jolie",
+      "film": "Girl, Interrupted",
+      "award": "여우조연상",
+      "merged": false,
+      "archived": false,
+      "additional": null
+    },
+    {
+      "old": "2000:Michael Caine",
+      "new": "1999:Michael Caine",
+      "film": "The Cider House Rules",
+      "award": "남우조연상",
+      "merged": false,
+      "archived": false,
+      "additional": null
+    },
+    {
+      "old": "2001:Russell Crowe",
+      "new": "2000:Russell Crowe",
+      "film": "Gladiator",
+      "award": "남우주연상",
+      "merged": true,
+      "archived": false,
+      "additional": null
+    },
+    {
+      "old": "2001:Julia Roberts",
+      "new": "2000:Julia Roberts",
+      "film": "Erin Brockovich",
+      "award": "여우주연상",
+      "merged": true,
+      "archived": false,
+      "additional": null
+    },
+    {
+      "old": "2001:Benicio del Toro",
+      "new": "2000:Benicio del Toro",
+      "film": "Traffic",
+      "award": "남우조연상",
+      "merged": true,
+      "archived": false,
+      "additional": null
+    },
+    {
+      "old": "2001:Marcia Gay Harden",
+      "new": "2000:Marcia Gay Harden",
+      "film": "Pollock",
+      "award": "여우조연상",
+      "merged": false,
+      "archived": false,
+      "additional": null
+    },
+    {
+      "old": "2002:Denzel Washington",
+      "new": "2001:Denzel Washington",
+      "film": "Training Day",
+      "award": "남우주연상",
+      "merged": true,
+      "archived": false,
+      "additional": null
+    },
+    {
+      "old": "2002:Halle Berry",
+      "new": "2001:Halle Berry",
+      "film": "Monster's Ball",
+      "award": "여우주연상",
+      "merged": false,
+      "archived": false,
+      "additional": null
+    },
+    {
+      "old": "2002:Jim Broadbent",
+      "new": "2001:Jim Broadbent",
+      "film": "Iris",
+      "award": "남우조연상",
+      "merged": false,
+      "archived": false,
+      "additional": null
+    },
+    {
+      "old": "2002:Jennifer Connelly",
+      "new": "2001:Jennifer Connelly",
+      "film": "A Beautiful Mind",
+      "award": "여우조연상",
+      "merged": true,
+      "archived": false,
+      "additional": null
+    },
+    {
+      "old": "2003:Adrien Brody",
+      "new": "2002:Adrien Brody",
+      "film": "The Pianist",
+      "award": "남우주연상",
+      "merged": true,
+      "archived": false,
+      "additional": null
+    },
+    {
+      "old": "2003:Nicole Kidman",
+      "new": "2002:Nicole Kidman",
+      "film": "The Hours",
+      "award": "여우주연상",
+      "merged": true,
+      "archived": false,
+      "additional": null
+    },
+    {
+      "old": "2003:Catherine Zeta-Jones",
+      "new": "2002:Catherine Zeta-Jones",
+      "film": "Chicago",
+      "award": "여우조연상",
+      "merged": false,
+      "archived": false,
+      "additional": null
+    },
+    {
+      "old": "2003:Chris Cooper",
+      "new": "2002:Chris Cooper",
+      "film": "Adaptation",
+      "award": "남우조연상",
+      "merged": false,
+      "archived": false,
+      "additional": null
+    },
+    {
+      "old": "2004:Charlize Theron",
+      "new": "2003:Charlize Theron",
+      "film": "Monster",
+      "award": "여우주연상",
+      "merged": true,
+      "archived": false,
+      "additional": null
+    },
+    {
+      "old": "2004:Sean Penn",
+      "new": "2003:Sean Penn",
+      "film": "Mystic River",
+      "award": "남우주연상",
+      "merged": true,
+      "archived": false,
+      "additional": null
+    },
+    {
+      "old": "2004:Renee Zellweger",
+      "new": "2003:Renee Zellweger",
+      "film": "Cold Mountain",
+      "award": "여우조연상",
+      "merged": false,
+      "archived": false,
+      "additional": null
+    },
+    {
+      "old": "2004:Tim Robbins",
+      "new": "2003:Tim Robbins",
+      "film": "Mystic River",
+      "award": "남우조연상",
+      "merged": true,
+      "archived": false,
+      "additional": null
+    },
+    {
+      "old": "2005:Jamie Foxx",
+      "new": "2004:Jamie Foxx",
+      "film": "Ray",
+      "award": "남우주연상",
+      "merged": true,
+      "archived": false,
+      "additional": null
+    },
+    {
+      "old": "2005:Hilary Swank",
+      "new": "2004:Hilary Swank",
+      "film": "Million Dollar Baby",
+      "award": "여우주연상",
+      "merged": true,
+      "archived": false,
+      "additional": null
+    },
+    {
+      "old": "2005:Cate Blanchett",
+      "new": "2004:Cate Blanchett",
+      "film": "The Aviator",
+      "award": "여우조연상",
+      "merged": true,
+      "archived": false,
+      "additional": null
+    },
+    {
+      "old": "2005:Morgan Freeman",
+      "new": "2004:Morgan Freeman",
+      "film": "Million Dollar Baby",
+      "award": "남우조연상",
+      "merged": true,
+      "archived": false,
+      "additional": null
+    },
+    {
+      "old": "2006:Philip Seymour Hoffman",
+      "new": "2005:Philip Seymour Hoffman",
+      "film": "Capote",
+      "award": "남우주연상",
+      "merged": true,
+      "archived": false,
+      "additional": null
+    },
+    {
+      "old": "2006:Reese Witherspoon",
+      "new": "2005:Reese Witherspoon",
+      "film": "Walk the Line",
+      "award": "여우주연상",
+      "merged": true,
+      "archived": false,
+      "additional": null
+    },
+    {
+      "old": "2006:George Clooney",
+      "new": "2005:George Clooney",
+      "film": "Syriana",
+      "award": "남우조연상",
+      "merged": true,
+      "archived": false,
+      "additional": null
+    },
+    {
+      "old": "2006:Rachel Weisz",
+      "new": "2005:Rachel Weisz",
+      "film": "The Constant Gardener",
+      "award": "여우조연상",
+      "merged": true,
+      "archived": false,
+      "additional": null
+    },
+    {
+      "old": "2007:Forest Whitaker",
+      "new": "2006:Forest Whitaker",
+      "film": "The Last King of Scotland",
+      "award": "남우주연상",
+      "merged": true,
+      "archived": false,
+      "additional": null
+    },
+    {
+      "old": "2007:Helen Mirren",
+      "new": "2006:Helen Mirren",
+      "film": "The Queen",
+      "award": "여우주연상",
+      "merged": true,
+      "archived": false,
+      "additional": null
+    },
+    {
+      "old": "2007:Jennifer Hudson",
+      "new": "2006:Jennifer Hudson",
+      "film": "Dreamgirls",
+      "award": "여우조연상",
+      "merged": false,
+      "archived": false,
+      "additional": null
+    },
+    {
+      "old": "2007:Alan Arkin",
+      "new": "2006:Alan Arkin",
+      "film": "Little Miss Sunshine",
+      "award": "남우조연상",
+      "merged": false,
+      "archived": false,
+      "additional": null
+    },
+    {
+      "old": "2008:Daniel Day-Lewis",
+      "new": "2007:Daniel Day-Lewis",
+      "film": "There Will Be Blood",
+      "award": "남우주연상",
+      "merged": true,
+      "archived": false,
+      "additional": null
+    },
+    {
+      "old": "2008:Marion Cotillard",
+      "new": "2007:Marion Cotillard",
+      "film": "La Vie en Rose",
+      "award": "여우주연상",
+      "merged": true,
+      "archived": false,
+      "additional": null
+    },
+    {
+      "old": "2008:Javier Bardem",
+      "new": "2007:Javier Bardem",
+      "film": "No Country for Old Men",
+      "award": "남우조연상",
+      "merged": true,
+      "archived": false,
+      "additional": null
+    },
+    {
+      "old": "2008:Tilda Swinton",
+      "new": "2007:Tilda Swinton",
+      "film": "Michael Clayton",
+      "award": "여우조연상",
+      "merged": true,
+      "archived": false,
+      "additional": null
+    },
+    {
+      "old": "2009:Sean Penn",
+      "new": "2008:Sean Penn",
+      "film": "Milk",
+      "award": "남우주연상",
+      "merged": true,
+      "archived": false,
+      "additional": null
+    },
+    {
+      "old": "2009:Kate Winslet",
+      "new": "2008:Kate Winslet",
+      "film": "The Reader",
+      "award": "여우주연상",
+      "merged": true,
+      "archived": false,
+      "additional": null
+    },
+    {
+      "old": "2009:Penelope Cruz",
+      "new": "2008:Penelope Cruz",
+      "film": "Vicky Cristina Barcelona",
+      "award": "여우조연상",
+      "merged": false,
+      "archived": false,
+      "additional": null
+    },
+    {
+      "old": "2009:Heath Ledger",
+      "new": "2008:Heath Ledger",
+      "film": "The Dark Knight",
+      "award": "남우조연상",
+      "merged": true,
+      "archived": false,
+      "additional": null
+    },
+    {
+      "old": "2010:Sandra Bullock",
+      "new": "2009:Sandra Bullock",
+      "film": "The Blind Side",
+      "award": "여우주연상",
+      "merged": false,
+      "archived": false,
+      "additional": null
+    },
+    {
+      "old": "2010:Jeff Bridges",
+      "new": "2009:Jeff Bridges",
+      "film": "Crazy Heart",
+      "award": "남우주연상",
+      "merged": true,
+      "archived": false,
+      "additional": null
+    },
+    {
+      "old": "2010:Mo'Nique",
+      "new": "2009:Mo'Nique",
+      "film": "Precious",
+      "award": "여우조연상",
+      "merged": true,
+      "archived": false,
+      "additional": null
+    },
+    {
+      "old": "2010:Christoph Waltz",
+      "new": "2009:Christoph Waltz",
+      "film": "Inglourious Basterds",
+      "award": "남우조연상",
+      "merged": true,
+      "archived": false,
+      "additional": null
+    },
+    {
+      "old": "2011:Natalie Portman",
+      "new": "2010:Natalie Portman",
+      "film": "Black Swan",
+      "award": "여우주연상",
+      "merged": true,
+      "archived": false,
+      "additional": null
+    },
+    {
+      "old": "2011:Colin Firth",
+      "new": "2010:Colin Firth",
+      "film": "The King's Speech",
+      "award": "남우주연상",
+      "merged": true,
+      "archived": false,
+      "additional": null
+    },
+    {
+      "old": "2011:Christian Bale",
+      "new": "2010:Christian Bale",
+      "film": "The Fighter",
+      "award": "남우조연상",
+      "merged": true,
+      "archived": false,
+      "additional": null
+    },
+    {
+      "old": "2011:Melissa Leo",
+      "new": "2010:Melissa Leo",
+      "film": "The Fighter",
+      "award": "여우조연상",
+      "merged": false,
+      "archived": false,
+      "additional": null
+    },
+    {
+      "old": "2012:Jean Dujardin",
+      "new": "2011:Jean Dujardin",
+      "film": "The Artist",
+      "award": "남우주연상",
+      "merged": true,
+      "archived": false,
+      "additional": null
+    },
+    {
+      "old": "2012:Meryl Streep",
+      "new": "2011:Meryl Streep",
+      "film": "The Iron Lady",
+      "award": "여우주연상",
+      "merged": false,
+      "archived": false,
+      "additional": null
+    },
+    {
+      "old": "2012:Christopher Plummer",
+      "new": "2011:Christopher Plummer",
+      "film": "Beginners",
+      "award": "남우조연상",
+      "merged": true,
+      "archived": false,
+      "additional": "The Girl with the Dragon Tattoo"
+    },
+    {
+      "old": "2012:Octavia Spencer",
+      "new": "2011:Octavia Spencer",
+      "film": "The Help",
+      "award": "여우조연상",
+      "merged": true,
+      "archived": false,
+      "additional": null
+    },
+    {
+      "old": "2013:Jennifer Lawrence",
+      "new": "2012:Jennifer Lawrence",
+      "film": "Silver Linings Playbook",
+      "award": "여우주연상",
+      "merged": true,
+      "archived": false,
+      "additional": "The Hunger Games"
+    },
+    {
+      "old": "2013:Daniel Day-Lewis",
+      "new": "2012:Daniel Day-Lewis",
+      "film": "Lincoln",
+      "award": "남우주연상",
+      "merged": true,
+      "archived": false,
+      "additional": null
+    },
+    {
+      "old": "2013:Christoph Waltz",
+      "new": "2012:Christoph Waltz",
+      "film": "Django Unchained",
+      "award": "남우조연상",
+      "merged": true,
+      "archived": false,
+      "additional": null
+    },
+    {
+      "old": "2013:Anne Hathaway",
+      "new": "2012:Anne Hathaway",
+      "film": "Les Misérables",
+      "award": "여우조연상",
+      "merged": false,
+      "archived": false,
+      "additional": null
+    },
+    {
+      "old": "2014:Cate Blanchett",
+      "new": "2013:Cate Blanchett",
+      "film": "Blue Jasmine",
+      "award": "여우주연상",
+      "merged": true,
+      "archived": false,
+      "additional": null
+    },
+    {
+      "old": "2014:Matthew McConaughey",
+      "new": "2013:Matthew McConaughey",
+      "film": "Dallas Buyers Club",
+      "award": "남우주연상",
+      "merged": true,
+      "archived": false,
+      "additional": null
+    },
+    {
+      "old": "2014:Jared Leto",
+      "new": "2013:Jared Leto",
+      "film": "Dallas Buyers Club",
+      "award": "남우조연상",
+      "merged": true,
+      "archived": false,
+      "additional": null
+    },
+    {
+      "old": "2014:Lupita Nyong'o",
+      "new": "2013:Lupita Nyong'o",
+      "film": "12 Years a Slave",
+      "award": "여우조연상",
+      "merged": true,
+      "archived": false,
+      "additional": null
+    },
+    {
+      "old": "2015:Julianne Moore",
+      "new": "2014:Julianne Moore",
+      "film": "Still Alice",
+      "award": "여우주연상",
+      "merged": true,
+      "archived": false,
+      "additional": null
+    },
+    {
+      "old": "2015:Eddie Redmayne",
+      "new": "2014:Eddie Redmayne",
+      "film": "The Theory of Everything",
+      "award": "남우주연상",
+      "merged": true,
+      "archived": false,
+      "additional": null
+    },
+    {
+      "old": "2015:J. K. Simmons",
+      "new": "2014:J. K. Simmons",
+      "film": "Whiplash",
+      "award": "남우조연상",
+      "merged": true,
+      "archived": false,
+      "additional": null
+    },
+    {
+      "old": "2015:Patricia Arquette",
+      "new": "2014:Patricia Arquette",
+      "film": "Boyhood",
+      "award": "여우조연상",
+      "merged": true,
+      "archived": false,
+      "additional": null
+    },
+    {
+      "old": "2016:Brie Larson",
+      "new": "2015:Brie Larson",
+      "film": "Room",
+      "award": "여우주연상",
+      "merged": true,
+      "archived": false,
+      "additional": null
+    },
+    {
+      "old": "2016:Leonardo DiCaprio",
+      "new": "2015:Leonardo DiCaprio",
+      "film": "The Revenant",
+      "award": "남우주연상",
+      "merged": true,
+      "archived": false,
+      "additional": null
+    },
+    {
+      "old": "2016:Alicia Vikander",
+      "new": "2015:Alicia Vikander",
+      "film": "The Danish Girl",
+      "award": "여우조연상",
+      "merged": true,
+      "archived": false,
+      "additional": null
+    },
+    {
+      "old": "2016:Mark Rylance",
+      "new": "2015:Mark Rylance",
+      "film": "Bridge of Spies",
+      "award": "남우조연상",
+      "merged": false,
+      "archived": false,
+      "additional": null
+    },
+    {
+      "old": "2017:Casey Affleck",
+      "new": "2016:Casey Affleck",
+      "film": "Manchester by the Sea",
+      "award": "남우주연상",
+      "merged": true,
+      "archived": false,
+      "additional": null
+    },
+    {
+      "old": "2017:Emma Stone",
+      "new": "2016:Emma Stone",
+      "film": "La La Land",
+      "award": "여우주연상",
+      "merged": true,
+      "archived": false,
+      "additional": null
+    },
+    {
+      "old": "2017:Viola Davis",
+      "new": "2016:Viola Davis",
+      "film": "Fences",
+      "award": "여우조연상",
+      "merged": true,
+      "archived": false,
+      "additional": null
+    },
+    {
+      "old": "2017:Mahershala Ali",
+      "new": "2016:Mahershala Ali",
+      "film": "Moonlight",
+      "award": "남우조연상",
+      "merged": true,
+      "archived": false,
+      "additional": null
+    },
+    {
+      "old": "2018:Frances McDormand",
+      "new": "2017:Frances McDormand",
+      "film": "Three Billboards Outside Ebbing, Missouri",
+      "award": "여우주연상",
+      "merged": true,
+      "archived": false,
+      "additional": null
+    },
+    {
+      "old": "2018:Gary Oldman",
+      "new": "2017:Gary Oldman",
+      "film": "Darkest Hour",
+      "award": "남우주연상",
+      "merged": true,
+      "archived": false,
+      "additional": null
+    },
+    {
+      "old": "2018:Sam Rockwell",
+      "new": "2017:Sam Rockwell",
+      "film": "Three Billboards Outside Ebbing, Missouri",
+      "award": "남우조연상",
+      "merged": true,
+      "archived": false,
+      "additional": null
+    },
+    {
+      "old": "2018:Allison Janney",
+      "new": "2017:Allison Janney",
+      "film": "I, Tonya",
+      "award": "여우조연상",
+      "merged": false,
+      "archived": false,
+      "additional": null
+    },
+    {
+      "old": "2019:Olivia Colman",
+      "new": "2018:Olivia Colman",
+      "film": "The Favourite",
+      "award": "여우주연상",
+      "merged": true,
+      "archived": false,
+      "additional": null
+    },
+    {
+      "old": "2019:Rami Malek",
+      "new": "2018:Rami Malek",
+      "film": "Bohemian Rhapsody",
+      "award": "남우주연상",
+      "merged": true,
+      "archived": false,
+      "additional": null
+    },
+    {
+      "old": "2019:Regina King",
+      "new": "2018:Regina King",
+      "film": "If Beale Street Could Talk",
+      "award": "여우조연상",
+      "merged": true,
+      "archived": false,
+      "additional": null
+    },
+    {
+      "old": "2019:Mahershala Ali",
+      "new": "2018:Mahershala Ali",
+      "film": "Green Book",
+      "award": "남우조연상",
+      "merged": true,
+      "archived": false,
+      "additional": null
+    },
+    {
+      "old": "2020:Renee Zellweger",
+      "new": "2019:Renee Zellweger",
+      "film": "Judy",
+      "award": "여우주연상",
+      "merged": false,
+      "archived": false,
+      "additional": null
+    },
+    {
+      "old": "2020:Joaquin Phoenix",
+      "new": "2019:Joaquin Phoenix",
+      "film": "Joker",
+      "award": "남우주연상",
+      "merged": true,
+      "archived": false,
+      "additional": null
+    },
+    {
+      "old": "2020:Brad Pitt",
+      "new": "2019:Brad Pitt",
+      "film": "Once Upon a Time in Hollywood",
+      "award": "남우조연상",
+      "merged": true,
+      "archived": false,
+      "additional": null
+    },
+    {
+      "old": "2020:Laura Dern",
+      "new": "2019:Laura Dern",
+      "film": "Marriage Story",
+      "award": "여우조연상",
+      "merged": true,
+      "archived": false,
+      "additional": null
+    },
+    {
+      "old": "2021:Frances McDormand",
+      "new": "2020:Frances McDormand",
+      "film": "Nomadland",
+      "award": "여우주연상",
+      "merged": true,
+      "archived": false,
+      "additional": null
+    },
+    {
+      "old": "2021:Anthony Hopkins",
+      "new": "2020:Anthony Hopkins",
+      "film": "The Father",
+      "award": "남우주연상",
+      "merged": true,
+      "archived": false,
+      "additional": null
+    },
+    {
+      "old": "2021:Daniel Kaluuya",
+      "new": "2020:Daniel Kaluuya",
+      "film": "Judas and the Black Messiah",
+      "award": "남우조연상",
+      "merged": false,
+      "archived": false,
+      "additional": null
+    },
+    {
+      "old": "2021:Youn Yuh-jung",
+      "new": "2020:Youn Yuh-jung",
+      "film": "Minari",
+      "award": "여우조연상",
+      "merged": true,
+      "archived": false,
+      "additional": null
+    },
+    {
+      "old": "2022:Will Smith",
+      "new": "2021:Will Smith",
+      "film": "King Richard",
+      "award": "남우주연상",
+      "merged": true,
+      "archived": false,
+      "additional": null
+    },
+    {
+      "old": "2022:Jessica Chastain",
+      "new": "2021:Jessica Chastain",
+      "film": "The Eyes of Tammy Faye",
+      "award": "여우주연상",
+      "merged": false,
+      "archived": false,
+      "additional": null
+    },
+    {
+      "old": "2022:Ariana DeBose",
+      "new": "2021:Ariana DeBose",
+      "film": "West Side Story",
+      "award": "여우조연상",
+      "merged": false,
+      "archived": false,
+      "additional": null
+    },
+    {
+      "old": "2022:Troy Kotsur",
+      "new": "2021:Troy Kotsur",
+      "film": "CODA",
+      "award": "남우조연상",
+      "merged": true,
+      "archived": false,
+      "additional": null
+    },
+    {
+      "old": "2023:Brendan Fraser",
+      "new": "2022:Brendan Fraser",
+      "film": "The Whale",
+      "award": "남우주연상",
+      "merged": true,
+      "archived": false,
+      "additional": null
+    },
+    {
+      "old": "2023:Michelle Yeoh",
+      "new": "2022:Michelle Yeoh",
+      "film": "Everything Everywhere All at Once",
+      "award": "여우주연상",
+      "merged": true,
+      "archived": false,
+      "additional": null
+    },
+    {
+      "old": "2023:Jamie Lee Curtis",
+      "new": "2022:Jamie Lee Curtis",
+      "film": "Everything Everywhere All at Once",
+      "award": "여우조연상",
+      "merged": true,
+      "archived": false,
+      "additional": null
+    },
+    {
+      "old": "2023:Ke Huy Quan",
+      "new": "2022:Ke Huy Quan",
+      "film": "Everything Everywhere All at Once",
+      "award": "남우조연상",
+      "merged": true,
+      "archived": false,
+      "additional": null
+    },
+    {
+      "old": "2024:Cillian Murphy",
+      "new": "2023:Cillian Murphy",
+      "film": "Oppenheimer",
+      "award": "남우주연상",
+      "merged": true,
+      "archived": false,
+      "additional": null
+    },
+    {
+      "old": "2024:Emma Stone",
+      "new": "2023:Emma Stone",
+      "film": "Poor Things",
+      "award": "여우주연상",
+      "merged": true,
+      "archived": false,
+      "additional": null
+    },
+    {
+      "old": "2024:Robert Downey Jr.",
+      "new": "2023:Robert Downey Jr.",
+      "film": "Oppenheimer",
+      "award": "남우조연상",
+      "merged": true,
+      "archived": false,
+      "additional": null
+    },
+    {
+      "old": "2024:Da'Vine Joy Randolph",
+      "new": "2023:Da'Vine Joy Randolph",
+      "film": "The Holdovers",
+      "award": "여우조연상",
+      "merged": true,
+      "archived": false,
+      "additional": null
+    },
+    {
+      "old": "2025:Mikey Madison",
+      "new": "2024:Mikey Madison",
+      "film": "Anora",
+      "award": "여우주연상",
+      "merged": true,
+      "archived": false,
+      "additional": null
+    },
+    {
+      "old": "2025:Adrien Brody",
+      "new": "2024:Adrien Brody",
+      "film": "The Brutalist",
+      "award": "남우주연상",
+      "merged": true,
+      "archived": false,
+      "additional": null
+    },
+    {
+      "old": "2025:Kieran Culkin",
+      "new": "2024:Kieran Culkin",
+      "film": "A Real Pain",
+      "award": "남우조연상",
+      "merged": true,
+      "archived": false,
+      "additional": null
+    },
+    {
+      "old": "2025:Zoe Saldana",
+      "new": "2024:Zoe Saldana",
+      "film": "Emilia Pérez",
+      "award": "여우조연상",
+      "merged": false,
+      "archived": false,
+      "additional": null
+    },
+    {
+      "old": "2026:Jessie Buckley",
+      "new": "2025:Jessie Buckley",
+      "film": "Hamnet",
+      "award": "여우주연상",
+      "merged": true,
+      "archived": false,
+      "additional": null
+    },
+    {
+      "old": "2026:Michael B Jordan",
+      "new": "2025:Michael B Jordan",
+      "film": "Sinners",
+      "award": "남우주연상",
+      "merged": true,
+      "archived": false,
+      "additional": null
+    },
+    {
+      "old": "2026:Sean Penn",
+      "new": "2025:Sean Penn",
+      "film": "One Battle After Another",
+      "award": "남우조연상",
+      "merged": true,
+      "archived": false,
+      "additional": null
+    },
+    {
+      "old": "2026:Amy Madigan",
+      "new": "2025:Amy Madigan",
+      "film": "Weapons",
+      "award": "여우조연상",
+      "merged": true,
+      "archived": false,
+      "additional": null
+    }
+  ],
+  "active": 1061,
+  "archived": 4
+}
