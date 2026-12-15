@@ -4551,6 +4551,19 @@
       "license": "외부 작품 사진 · 재사용 권리 미확인",
       "verification": "local_jpeg_decoded",
       "reviewRevision": "1995-1"
+    },
+    "1995:Bruce Willis": {
+      "url": "./assets/photos/90f7bb389cae568dbce4128f.jpg",
+      "source": "https://www.looper.com/317256/the-forgotten-bruce-willis-sci-fi-thriller-you-can-watch-on-hbo-max/",
+      "position": "60% 25%",
+      "originalUrl": "https://www.looper.com/img/gallery/the-forgotten-bruce-willis-sci-fi-thriller-you-can-watch-on-hbo-max/intro-1611258823.jpg",
+      "film": "Twelve Monkeys",
+      "filmYear": 1995,
+      "kind": "role",
+      "artist": "",
+      "license": "외부 작품 사진 · 재사용 권리 미확인",
+      "verification": "local_jpeg_decoded",
+      "reviewRevision": "1995-1"
     }
   },
   "tagged": {},
