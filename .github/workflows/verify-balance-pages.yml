@@ -2,11 +2,13 @@ name: Verify published balance revision
 on:
   push:
     paths:
+      - index.html
       - .github/workflows/verify-balance-pages.yml
   workflow_dispatch:
 jobs:
   verify:
     runs-on: ubuntu-latest
+    timeout-minutes: 8
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -14,34 +16,43 @@ jobs:
           python-version: '3.12'
       - run: pip install playwright
       - run: python -m playwright install --with-deps webkit
-      - name: Check canonical stats on local and live Pages
+      - name: Check all 1992 card ratings and tiers in local and live Safari WebKit
         run: |
           python -m http.server 8000 >/tmp/balance-http.log 2>&1 &
           python - <<'PY'
           import time, json, re
           from pathlib import Path
+          from collections import Counter
           from playwright.sync_api import sync_playwright
           db=json.loads(re.search(r'<script[^>]*id="data"[^>]*>(.*?)</script>',Path('index.html').read_text(),re.S).group(1))
-          expected={a['id']:round(sum(a['stats'])/6) for a in db['cards'] if a['year']==1992}
-          # JS Math.round uses half-up rather than bankers rounding.
-          expected={a['id']:int(sum(a['stats'])/6+0.5) for a in db['cards'] if a['year']==1992}
+          expected={a['id']:{'ovr':int(sum(a['stats'])/6+0.5),'stats':a['stats'],'tier':a['tier']} for a in db['cards'] if a['year']==1992}
+          assert len(expected)==50
+          assert expected['1992:Al Pacino']=={'ovr':95,'stats':[99,92,99,99,90,91],'tier':'S'}
+          assert expected['1992:Tom Cruise']=={'ovr':90,'stats':[90,99,96,84,85,86],'tier':'A'}
+          assert Counter(a['tier'] for a in expected.values())=={'S':5,'A':14,'B':20,'C':8,'D':3}
           with sync_playwright() as p:
               b=p.webkit.launch()
               for base in ['http://127.0.0.1:8000/','https://cwj1119.github.io/cinema-legacy/']:
                   page=b.new_page(**p.devices['iPhone 13'])
-                  for attempt in range(20):
+                  for attempt in range(24):
                       try:
-                          page.goto(base+'?preview=1992&roster=all&v=balance-'+str(time.time()),wait_until='domcontentloaded',timeout=20000)
-                          page.get_by_text('1992 능력치 재조정판 · BALANCE 2026-12-17',exact=False).wait_for(timeout=5000)
+                          page.goto(base+'index.html?preview=1992&roster=all&v=1992balance6-'+str(time.time_ns()),wait_until='domcontentloaded',timeout=15000)
+                          page.wait_for_function("""expected=>Object.entries(expected).every(([id,e])=>{const a=DB.cards.find(x=>x.id===id);const el=document.querySelector('.rosterGrid [data-photo-id='+JSON.stringify(id)+']');const card=el?.closest('.photoCard');return a&&JSON.stringify(a.stats)===JSON.stringify(e.stats)&&a.tier===e.tier&&card&&parseInt(card.querySelector('.miniOvr').textContent)===e.ovr&&card.querySelector('.miniTop b').textContent===e.tier})""",arg=expected,timeout=5000)
+                          assert page.locator('.rosterGrid .photoCard').count()==50
                           break
                       except Exception:
-                          if attempt==19:raise
+                          if attempt==23:raise
                           time.sleep(3)
-                  page.evaluate("""()=>{S.edits['1992:Gary Oldman']={stats:[99,99,99,99,99,99],tier:'S'};render()}""")
-                  page.wait_for_function("""expected=>Object.entries(expected).every(([id,n])=>{const el=document.querySelector('[data-photo-id='+JSON.stringify(id)+']');const card=el?.closest('.photoCard');return card&&parseInt(card.querySelector('.miniOvr').textContent)===n})""",arg=expected,timeout=20000)
-                  assert page.locator('.rosterGrid .photoCard').count()==50
-                  print('BALANCE WEBKIT PASS',base,'50 cards, overrides ignored, Gary Oldman OVR',expected['1992:Gary Oldman'],flush=True)
-                  page.screenshot(path='/tmp/balance-'+('live' if base.startswith('https') else 'local')+'.png')
+                  page.evaluate("""()=>{S.edits['1992:Al Pacino']={stats:[1,1,1,1,1,1],tier:'D'};render()}""")
+                  pacino=page.locator('.rosterGrid .photoCard').filter(has=page.locator('[data-photo-id="1992:Al Pacino"]'))
+                  assert pacino.locator('.miniOvr').inner_text().startswith('95')
+                  assert pacino.locator('.miniTop b').inner_text()=='S'
+                  pacino.locator('button').click()
+                  detail=page.locator('#sampleDetail')
+                  assert detail.locator('.cinemaDetail').count()==1
+                  assert '95' in detail.inner_text()
+                  print('BALANCE WEBKIT PASS',base,'50 cards; all six stats and tiers match; all rendered OVRs match; Pacino 95 S; Cruise 90 A; saved edits ignored',flush=True)
+                  page.screenshot(path='/tmp/balance-'+('live' if base.startswith('https') else 'local')+'.png',full_page=True)
                   page.close()
               b.close()
           PY
