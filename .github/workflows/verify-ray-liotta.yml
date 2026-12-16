@@ -1,0 +1,57 @@
+name: Verify Ray Liotta card and JPEG fallback
+on:
+  push:
+    paths:
+      - index.html
+      - .github/workflows/verify-ray-liotta.yml
+  workflow_dispatch:
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install playwright pillow
+      - run: python -m playwright install --with-deps webkit
+      - name: Test normal loading, missing manifest, and failed JPEG
+        run: |
+          python -m http.server 8000 >/tmp/ray-http.log 2>&1 &
+          python - <<'PY'
+          from PIL import Image
+          from playwright.sync_api import sync_playwright
+          import base64, re
+          from pathlib import Path
+          path='assets/photos/6915c48ed50f02e7e7711e71.jpg'
+          with Image.open(path) as im:
+              assert im.format=='JPEG'
+              im.verify()
+          with sync_playwright() as p:
+              browser=p.webkit.launch()
+              for mode in ['normal','manifest unavailable','manifest and JPEG unavailable']:
+                  page=browser.new_page(**p.devices['iPhone 13'])
+                  def route(r):
+                      u=r.request.url
+                      if not u.startswith('http://127.0.0.1:8000/'): return r.abort()
+                      if mode!='normal' and 'all-card-photos.json' in u: return r.abort()
+                      if mode=='manifest and JPEG unavailable' and path in u: return r.abort()
+                      return r.continue_()
+                  page.route('**/*',route)
+                  page.goto('http://127.0.0.1:8000/index.html?preview=1990&roster=all',wait_until='domcontentloaded')
+                  sel='[data-photo-id="1990:Ray Liotta"] img'
+                  loc=page.locator(sel).first
+                  loc.scroll_into_view_if_needed()
+                  page.wait_for_function("""s=>{const i=document.querySelector(s);return i&&i.complete&&i.naturalWidth>0&&!i.hidden}""",arg=sel,timeout=20000)
+                  src=loc.evaluate('(i)=>i.currentSrc')
+                  assert (src.startswith('data:image/jpeg;base64,') if mode=='manifest and JPEG unavailable' else path in src), (mode,src[:100])
+                  print('PASS',mode,loc.evaluate('(i)=>[i.naturalWidth,i.naturalHeight]'),flush=True)
+                  loc.screenshot(path='/tmp/ray-'+str(['normal','manifest unavailable','manifest and JPEG unavailable'].index(mode))+'.png')
+                  page.close()
+              browser.close()
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: ray-liotta-render
+          path: /tmp/ray-*.png
