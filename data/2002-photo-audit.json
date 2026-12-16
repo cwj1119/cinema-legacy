@@ -1,11 +1,6 @@
 {
   "year": 2002,
   "total": 30,
-  "saved": 26,
-  "missing": [
-    "2002:Nicole Kidman",
-    "2002:Meryl Streep",
-    "2002:Julianne Moore",
-    "2002:Viggo Mortensen"
-  ]
+  "saved": 30,
+  "missing": []
 }
