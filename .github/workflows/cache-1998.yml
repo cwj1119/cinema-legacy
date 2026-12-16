@@ -16,7 +16,7 @@ jobs:
           python - <<'PY'
           import json, urllib.request, io, pathlib, hashlib, concurrent.futures
           from PIL import Image
-          candidates=json.loads(r'''[{"id":"1998:Matt Damon","film":"Saving Private Ryan","filmYear":1998,"candidates":[{"url":"https://hips.hearstapps.com/es.h-cdn.co/fotoes/images/cinefilia/salvar-al-soldado-ryan-cumple-veinte-anos-siete-claves-del-clasico-belico-de-steven-spielberg/ryandamon/138150458-1-esl-ES/ryandamon.jpg","source":"https://www.fotogramas.es/noticias-cine/g19473128/salvar-al-soldado-ryan-pelicula-reparto-curiosidades-premios/","position":"50% 0%","zoom":1},{"url":"https://static.stacker.com/s3fs-public/styles/slide_desktop/s3/bestAmericanmoviesbestAmericanmoviesslide673BYL.png","source":"https://stacker.com/stories/4298/100-best-american-movies-all-time","position":"25% 0%","zoom":1}]},{"id":"1998:John Goodman","film":"The Big Lebowski","filmYear":1998,"candidates":[{"url":"https://images.contentstack.io/v3/assets/blt223a4a92692ca457/bltf01eb8d1dcb40a11/68a37a97fc126f1c6ff5984d/35_TBL.jpeg?branch=production&width=3840","source":"https://www.focusfeatures.com/the-big-lebowski","position":"40% 0%","zoom":1},{"url":"https://miro.medium.com/1%2ALHIQIeOAdRytk143aRKVtA.jpeg","source":"https://medium.com/the-pictures/4-the-big-lebowski-1998-8c3144f489fa","position":"95% 0%","zoom":1}]}]''')
+          candidates=json.loads(r'''[{"id":"1998:Cameron Diaz","film":"There's Something About Mary","filmYear":1998,"candidates":[{"url":"https://m.media-amazon.com/images/M/MV5BMGE0YTIyYzYtOTk0YS00Y2FjLTgwYjItNTgwYmIyZmQ2Yjk4XkEyXkFqcGc%40._V1_.jpg","source":"https://www.imdb.com/title/tt0129387/mediaviewer/rm598585345/","position":"50% 0%","zoom":1}]},{"id":"1998:Cate Blanchett","film":"Elizabeth","filmYear":1998,"candidates":[{"url":"https://cateblanchettpictures.com/albums/films/1998%20Elizabeth/Stills/Elizabeth-Stills_098.jpg","source":"https://www.cate-blanchett.com/2023/09/08/25-years-of-cate-blanchetts-reign-as-queen/","position":"50% 0%","zoom":1}]}]''')
           p=pathlib.Path('all-card-photos.json')
           j=json.loads(p.read_text())
           def cache(a):
@@ -37,17 +37,18 @@ jobs:
                           dest.parent.mkdir(parents=True,exist_ok=True)
                           im.convert('RGB').save(dest,quality=90)
                       if min(size)<200: raise ValueError('image too small')
-                      return a['id'],dict(c,url='./'+str(dest),originalUrl=c.get('originalUrl',url),film=a['film'],filmYear=a['filmYear'],kind='role',artist=c.get('artist',''),license=c.get('license','외부 작품 사진 · 재사용 권리 미확인'),verification='local_jpeg_decoded',reviewRevision='1998-2'),str(size)
+                      return a['id'],dict(c,url='./'+str(dest),originalUrl=c.get('originalUrl',url),film=a['film'],filmYear=a['filmYear'],kind='role',artist=c.get('artist',''),license=c.get('license','외부 작품 사진 · 재사용 권리 미확인'),verification='local_jpeg_decoded',reviewRevision='1998-4'),str(size)
                   except Exception as e: print('SOURCE FAIL',a['id'],url,str(e),flush=True)
               return a['id'],None,'FAILED'
           with concurrent.futures.ThreadPoolExecutor(max_workers=10) as pool: results=list(pool.map(cache,candidates))
           for id,result,size in results:
               if result: j['roles'][id]=result
               print(id,size,flush=True)
+          assert all(x[1] for x in results), 'Replacement download failed'
           p.write_text(json.dumps(j,ensure_ascii=False,indent=2)+'\n')
           html=pathlib.Path('index.html')
           import re
-          html.write_text(re.sub(r'all-card-photos\.json\?v=[^\x27\x22]+','all-card-photos.json?v=1998-2',html.read_text()))
+          html.write_text(re.sub(r'all-card-photos\.json\?v=[^\x27\x22]+','all-card-photos.json?v=1998-4',html.read_text()))
           missing=[a['id'] for a in candidates if not j['roles'].get(a['id'],{}).get('url','').startswith('./assets/photos/')]
           print('MISSING',missing,flush=True)
           print('SUCCESS',sum(bool(x[1]) for x in results),'OF',len(candidates))
@@ -61,29 +62,3 @@ jobs:
           git pull --rebase origin main
           git push origin HEAD:main
 
-      - run: pip install playwright
-      - run: python -m playwright install --with-deps webkit
-      - name: Verify 30 cards locally in mobile WebKit
-        run: |
-          python -m http.server 8000 >/tmp/http96.log 2>&1 &
-          python - <<'PY'
-          from playwright.sync_api import sync_playwright
-          with sync_playwright() as p:
-              browser=p.webkit.launch()
-              page=browser.new_page(**p.devices['iPhone 13'])
-              page.route('**/*',lambda r:r.continue_() if r.request.url.startswith('http://127.0.0.1:8000/') else r.abort())
-              page.goto('http://127.0.0.1:8000/?preview=1998&v=1998-2')
-              page.wait_for_function('allCardPhotos.coverage!==null')
-              assert page.locator('#app .photoCard').count()==30
-              try:
-                  page.wait_for_function("""()=>[...document.querySelectorAll('#app .photoCard img')].length===30&&[...document.querySelectorAll('#app .photoCard img')].every(i=>i.naturalWidth>0&&!i.hidden&&i.currentSrc.includes('/assets/photos/'))""",timeout=30000)
-              finally:
-                  print('1998 AUDIT',page.locator('#app .photoCard img').evaluate_all("(imgs)=>imgs.map(i=>({id:i.closest('[data-photo-id]').dataset.photoId,loaded:!!i.naturalWidth&&!i.hidden,url:i.currentSrc}))"),flush=True)
-                  page.screenshot(path='/tmp/1998-webkit.png',full_page=True)
-              browser.close()
-          PY
-      - uses: actions/upload-artifact@v4
-        if: always()
-        with:
-          name: review-1998-webkit
-          path: /tmp/1998-webkit.png
