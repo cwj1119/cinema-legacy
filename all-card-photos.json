@@ -201,14 +201,18 @@
       "filmYear": 1997
     },
     "1997:Robert De Niro": {
-      "url": "./assets/photos/afa1f8ff30af54ea47fec7ab.jpg",
-      "source": "https://www.yardbarker.com/entertainment/articles/the_25_most_memorable_robert_de_niro_performances/s1__33627644",
+      "url": "./assets/photos/e62eaf7f092e16eef58db6ae.jpg",
+      "source": "https://faroutmagazine.co.uk/one-smile-took-robert-de-niro-three-days-to-shoot/",
+      "position": "50% 0%",
+      "zoom": 1,
+      "originalUrl": "https://cdn1.faroutmagazine.co.uk/uploads/1/2023/03/Louis-Gara-Robert-De-Niro-Jackie-Brown-1997-Quentin-Tarantino-Far-Out-Magazine-1140x855.jpg",
       "film": "Jackie Brown",
+      "filmYear": 1997,
       "kind": "role",
       "artist": "",
-      "license": "외부 작품 사진 · 권리 미확인",
-      "originalUrl": "https://res.cloudinary.com/ybmedia/image/upload/c_crop%2Ch_1345%2Cw_2000%2Cx_0%2Cy_0/c_scale%2Cf_auto%2Cq_auto%2Cw_700/v1/m/2/f/2f54e7ed54fa03a251891998d1a3b2cad6d3775e/jackie-brown-1997.jpg",
-      "filmYear": 1997
+      "license": "외부 작품 사진 · 재사용 권리 미확인",
+      "verification": "local_jpeg_decoded",
+      "reviewRevision": "1997-3"
     },
     "1998:Edward Norton": {
       "url": "./assets/photos/d97946345bca2d4527f3fba0.jpg",
@@ -5238,18 +5242,18 @@
       "reviewRevision": "1997-1"
     },
     "1997:Kevin Spacey": {
-      "url": "./assets/photos/62b8cbfd5518761a4d39c310.jpg",
-      "source": "https://cinema.everyeye.it/articoli/recensione-l-a-confidential-26666.html",
-      "position": "78% 25%",
+      "url": "./assets/photos/acd1c17958e8fb0e3cd5feef.jpg",
+      "source": "https://www.imdb.com/title/tt0119488/mediaviewer/rm3322774529/",
+      "position": "50% 0%",
       "zoom": 1,
-      "originalUrl": "https://images.everyeye.it/img-screenshot/l-a-confidential-442297.jpg",
+      "originalUrl": "https://m.media-amazon.com/images/M/MV5BOWFmY2IwNGItMzNmYy00MmIwLThiNmEtNDFmYTBhNzIzZDFhXkEyXkFqcGc%40._V1_.jpg",
       "film": "L.A. Confidential",
       "filmYear": 1997,
       "kind": "role",
       "artist": "",
       "license": "외부 작품 사진 · 재사용 권리 미확인",
       "verification": "local_jpeg_decoded",
-      "reviewRevision": "1997-1"
+      "reviewRevision": "1997-3"
     },
     "1997:Minnie Driver": {
       "url": "./assets/photos/416e6ba4ecb168d85005a3d2.jpg",
