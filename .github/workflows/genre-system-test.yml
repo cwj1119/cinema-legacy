@@ -1,0 +1,69 @@
+name: Genre system regression
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/genre-system-test.yml', 'index.html']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  genre-test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install playwright
+      - run: python -m playwright install --with-deps webkit
+      - name: Check all 17 genres, casting, shooting, editing, release and old save
+        run: |
+          python -m http.server 8000 >/tmp/http.log 2>&1 &
+          python - <<'PY'
+          from playwright.sync_api import sync_playwright
+          with sync_playwright() as p:
+              browser=p.webkit.launch()
+              page=browser.new_page(**p.devices['iPhone 13'])
+              page.route('**/*',lambda r:r.continue_() if r.request.url.startswith('http://127.0.0.1:8000/') else r.abort())
+              errors=[]
+              page.on('pageerror',lambda e:errors.append(str(e)))
+              page.goto('http://127.0.0.1:8000/index.html',wait_until='domcontentloaded')
+              assert page.locator('#genre option').count()==17
+              assert page.locator('#subGenre option').count()==17
+              page.select_option('#genre','액션')
+              page.select_option('#subGenre','SF')
+              assert page.locator('#genreSummary').inner_text()=='액션 70% + SF 30%'
+              page.select_option('#genre','SF')
+              assert page.locator('#subGenre').input_value()==''
+              page.select_option('#genre','액션')
+              page.select_option('#subGenre','SF')
+              page.locator('button[onclick="start()"]').click()
+              assert page.evaluate("F().genre==='액션' && F().subGenre==='SF'")
+              results=page.evaluate("""() => {
+                const a=actor('1990:Arnold Schwarzenegger'),b=actor('1990:Robert De Niro');
+                const profileOK=[...DB.cards,...DB.directors].every(c=>genreProfile(c).length===17&&genreProfile(c).every(x=>Number.isInteger(x)&&x>=0&&x<=100));
+                const manual=DB.cards.filter(c=>c.year===1990&&c.genreAffinity?.length===17).length;
+                const setupOK=genreNames.every(g=>roles[g].length===10&&scenes[g].length===5);
+                const tests=[];
+                for(const g of genreNames){
+                  S.film={title:'QA',genre:g,subGenre:'',budget:180,spent:0,phase:'shoot',cast:DB.cards.filter(c=>c.year===1990).slice(0,10).map((c,i)=>({...c,slot:i})),director:DB.directors[0],scenes:[],take:null,retakes:0,skill:false,active:[],months:[],contracts:[],contractRevenue:0,awards:[],script:85};
+                  for(let i=0;i<5;i++){shoot(genreModePrefs[g][0]);if(!Number.isFinite(F().take?.score))throw Error('invalid take '+g);accept()}
+                  editFilm(1);market(1);
+                  tests.push({genre:g,phase:F().phase,quality:F().stats.every(Number.isFinite),fit:F().genreCastFit,star:F().genreStarPower});
+                }
+                return {profileOK,manual,setupOK,tests,action:castingFit(a,{genre:'액션'})>castingFit(b,{genre:'액션'}),drama:castingFit(a,{genre:'드라마'})<castingFit(b,{genre:'드라마'}),hybrid:genreFit(a,{genre:'액션',subGenre:'SF'}),old:genreFit(a,{genre:'액션'}),bonus:genreDelta(a,{genre:'액션'}),penalty:genreDelta(a,{genre:'로맨스'}),ticket:genreTicket(a,{genre:'액션'})>genreTicket(a,{genre:'로맨스'})};
+              }""")
+              print(results,flush=True)
+              assert results['profileOK'] and results['manual']==50 and results['setupOK']
+              assert results['action'] and results['drama'] and results['hybrid']==98 and results['old']==99 and results['bonus']==11 and results['penalty']==-18 and results['ticket']
+              assert len(results['tests'])==17 and all(x['phase']=='release' and x['quality'] for x in results['tests'])
+              assert not errors,errors
+              page.goto('http://127.0.0.1:8000/index.html?preview=1990&roster=all',wait_until='domcontentloaded')
+              assert page.locator('#app .rosterItem').count()==50
+              page.locator('#app .rosterItem').filter(has_text='아놀드 슈워제네거').locator('button.photoChoice').click()
+              page.locator('#sampleDetail .genreDetail summary').click()
+              assert page.locator('#sampleDetail .genreMatrix>div').count()==17
+              print('WEBKIT GENRE SYSTEM PASS',flush=True)
+              browser.close()
+          PY
