@@ -319,7 +319,7 @@
       "filmYear": 2001
     },
     "2002:Leonardo DiCaprio": {
-      "url": "./assets/photos/6138693167f65ce1ec079e42.jpg",
+      "url": "./assets/photos/33703f6c1e46f6c213882b17.jpg",
       "originalUrl": "https://cdn.mos.cms.futurecdn.net/n36pmnMEYU9h6s3XeECfEn-1280-80.jpg",
       "source": "https://www.goodto.com/real-life/real-story-catch-me-if-you-can-533350",
       "film": "Catch Me If You Can",
@@ -327,11 +327,11 @@
       "kind": "role",
       "artist": "",
       "license": "외부 작품 사진 · 재사용 권리 미확인",
-      "position": "50% 50%",
+      "position": "50% 25%",
       "zoom": 1,
-      "fit": "contain",
-      "verification": "local_jpeg_decoded",
-      "reviewRevision": "2002-1"
+      "fit": "cover",
+      "verification": "local_jpeg_decoded_no_added_padding",
+      "reviewRevision": "2002-3"
     },
     "2004:Leonardo DiCaprio": {
       "url": "./assets/photos/09c2b688376a8ab1a468931c.jpg",
@@ -713,7 +713,7 @@
       "originalUrl": "https://i.pinimg.com/originals/29/6e/b5/296eb5475e9560b76901a25e73932186.jpg"
     },
     "2002:Eric Tsang": {
-      "url": "./assets/photos/2bff004ed55c69dfa7a8d0b1.jpg",
+      "url": "./assets/photos/58dbf24a31c926232554e484.jpg",
       "originalUrl": "https://m.media-amazon.com/images/M/MV5BYzc2N2ZkYTctZTkwNy00NzRhLWI1NTItYTNhN2Y2Mjk4YWZhXkEyXkFqcGc%40._V1_.jpg",
       "source": "https://www.imdb.com/title/tt0338564/mediaviewer/rm1768358656/",
       "film": "Infernal Affairs",
@@ -721,11 +721,11 @@
       "kind": "role",
       "artist": "",
       "license": "외부 작품 사진 · 재사용 권리 미확인",
-      "position": "50% 50%",
+      "position": "50% 25%",
       "zoom": 1,
-      "fit": "contain",
-      "verification": "local_jpeg_decoded",
-      "reviewRevision": "2002-1"
+      "fit": "cover",
+      "verification": "local_jpeg_decoded_no_added_padding",
+      "reviewRevision": "2002-3"
     },
     "2004:Maggie Cheung": {
       "url": "./assets/photos/0ae5334ceb68b7d4b8e20629.jpg",
@@ -1933,7 +1933,7 @@
       "origin": "50% 25%"
     },
     "2002:Jodie Foster": {
-      "url": "./assets/photos/2d59275636ae14ed1738073d.jpg",
+      "url": "./assets/photos/296c583bb9c8d25580fbc421.jpg",
       "originalUrl": "https://media.senscritique.com/media/000022743773/0/panic_room.jpg",
       "source": "https://www.senscritique.com/film/panic_room/496377",
       "film": "Panic Room",
@@ -1941,14 +1941,14 @@
       "kind": "role",
       "artist": "",
       "license": "외부 작품 사진 · 재사용 권리 미확인",
-      "position": "50% 50%",
+      "position": "50% 25%",
       "zoom": 1,
-      "fit": "contain",
-      "verification": "local_jpeg_decoded",
-      "reviewRevision": "2002-1"
+      "fit": "cover",
+      "verification": "local_jpeg_decoded_no_added_padding",
+      "reviewRevision": "2002-3"
     },
     "2002:Adam Sandler": {
-      "url": "./assets/photos/bd18af0e08d8b5ad8a09d778.jpg",
+      "url": "./assets/photos/3bfcd1e9b7aeeb03b0a517a7.jpg",
       "originalUrl": "https://media.gq.com/photos/5968cdd0daa87a18cb2cadde/16%3A9/w_1280%2Cc_limit/punch-drunk-social.jpg?mbid=social_retweet",
       "source": "https://www.gq.com/story/best-adam-sandler-movie-is-now-on-netflix",
       "film": "Punch-Drunk Love",
@@ -1956,11 +1956,11 @@
       "kind": "role",
       "artist": "",
       "license": "외부 작품 사진 · 재사용 권리 미확인",
-      "position": "50% 50%",
+      "position": "50% 25%",
       "zoom": 1,
-      "fit": "contain",
-      "verification": "local_jpeg_decoded",
-      "reviewRevision": "2002-1"
+      "fit": "cover",
+      "verification": "local_jpeg_decoded_no_added_padding",
+      "reviewRevision": "2002-3"
     },
     "2003:Keanu Reeves": {
       "url": "https://pds.exblog.jp/pds/1/201911/22/30/c0047930_06282125.jpg",
@@ -5969,7 +5969,7 @@
       "reviewRevision": "1999-2"
     },
     "2002:Adrien Brody": {
-      "url": "./assets/photos/f9f78ecb652fba4adc5086b9.jpg",
+      "url": "./assets/photos/ffa8c9bc3ac0dd8a2177a20f.jpg",
       "originalUrl": "https://www.granice.pl/sys6/pliki/text/23/05/2022/980810b9fd8cb5a6ae6deac86b662543.jpg",
       "source": "https://www.granice.pl/news/pianista-film-opis-opinie-czy-warto-zobaczyc/16921",
       "film": "The Pianist",
@@ -5977,14 +5977,14 @@
       "kind": "role",
       "artist": "",
       "license": "외부 작품 사진 · 재사용 권리 미확인",
-      "position": "50% 50%",
+      "position": "50% 25%",
       "zoom": 1,
-      "fit": "contain",
-      "verification": "local_jpeg_decoded",
-      "reviewRevision": "2002-1"
+      "fit": "cover",
+      "verification": "local_jpeg_decoded_no_added_padding",
+      "reviewRevision": "2002-3"
     },
     "2002:Catherine Zeta-Jones": {
-      "url": "./assets/photos/5702e691c6a8b9c911cabce9.jpg",
+      "url": "./assets/photos/24d1f66a8720206b3a1b4796.jpg",
       "originalUrl": "https://m.media-amazon.com/images/M/MV5BMTczNjMyMjA5OF5BMl5BanBnXkFtZTcwMDU4ODAyNw%40%40._V1_.jpg",
       "source": "https://www.imdb.com/media/rm3719409664/tt0299658",
       "film": "Chicago",
@@ -5992,14 +5992,14 @@
       "kind": "role",
       "artist": "",
       "license": "외부 작품 사진 · 재사용 권리 미확인",
-      "position": "50% 50%",
+      "position": "50% 25%",
       "zoom": 1,
-      "fit": "contain",
-      "verification": "local_jpeg_decoded",
-      "reviewRevision": "2002-1"
+      "fit": "cover",
+      "verification": "local_jpeg_decoded_no_added_padding",
+      "reviewRevision": "2002-3"
     },
     "2002:Chris Cooper": {
-      "url": "./assets/photos/74146884b9652e23388980cf.jpg",
+      "url": "./assets/photos/db87d5a8c05b9a1c0a7854f2.jpg",
       "originalUrl": "https://images.squarespace-cdn.com/content/v1/56e03527555986dd8cca4916/1522940483664-BAIC31G6QQ5WG7V8Z67H/Movie%2Bstill",
       "source": "https://plantpop.com/blog/2018/3/6/plantspotting-adaptation",
       "film": "Adaptation",
@@ -6007,14 +6007,14 @@
       "kind": "role",
       "artist": "",
       "license": "외부 작품 사진 · 재사용 권리 미확인",
-      "position": "50% 50%",
+      "position": "50% 25%",
       "zoom": 1,
-      "fit": "contain",
-      "verification": "local_jpeg_decoded",
-      "reviewRevision": "2002-1"
+      "fit": "cover",
+      "verification": "local_jpeg_decoded_no_added_padding",
+      "reviewRevision": "2002-3"
     },
     "2002:Daniel Day-Lewis": {
-      "url": "./assets/photos/c7be1c8d6381b4f910cffb0a.jpg",
+      "url": "./assets/photos/ab5f6d07c711e3dcec619bb2.jpg",
       "originalUrl": "https://www.watchmojo.com/uploads/thumbs720/Fi-M-Top10-Daniel-Day-Lewis-Performances-480p30.jpg",
       "source": "https://www.watchmojo.com/articles/top-10-daniel-day-lewis-performances",
       "film": "Gangs of New York",
@@ -6022,14 +6022,14 @@
       "kind": "role",
       "artist": "",
       "license": "외부 작품 사진 · 재사용 권리 미확인",
-      "position": "50% 50%",
+      "position": "50% 25%",
       "zoom": 1,
-      "fit": "contain",
-      "verification": "local_jpeg_decoded",
-      "reviewRevision": "2002-1"
+      "fit": "cover",
+      "verification": "local_jpeg_decoded_no_added_padding",
+      "reviewRevision": "2002-3"
     },
     "2002:Tony Leung": {
-      "url": "./assets/photos/3d2a895f8f53a9a2e455e73f.jpg",
+      "url": "./assets/photos/9f0382bf3e9946c173ec56b3.jpg",
       "originalUrl": "https://i2.hdslb.com/bfs/archive/e0cd8405e05a5cebe37ef6c3d6fbf2ce7928c61d.jpg",
       "source": "https://www.bilibili.com/",
       "film": "Infernal Affairs",
@@ -6037,14 +6037,14 @@
       "kind": "role",
       "artist": "",
       "license": "외부 작품 사진 · 재사용 권리 미확인",
-      "position": "50% 50%",
+      "position": "50% 25%",
       "zoom": 1,
-      "fit": "contain",
-      "verification": "local_jpeg_decoded",
-      "reviewRevision": "2002-1"
+      "fit": "cover",
+      "verification": "local_jpeg_decoded_no_added_padding",
+      "reviewRevision": "2002-3"
     },
     "2002:Tom Hanks": {
-      "url": "./assets/photos/47599022c285ec9b62871ffc.jpg",
+      "url": "./assets/photos/4a35cfd0c9c51f4d30972080.jpg",
       "originalUrl": "https://m.media-amazon.com/images/M/MV5BMTcxMTY5NjAwNl5BMl5BanBnXkFtZTcwNDM4OTcxNA%40%40._V1_.jpg",
       "source": "https://www.imdb.com/de/title/tt0264464/mediaviewer/rm2862121984/",
       "film": "Catch Me If You Can",
@@ -6052,14 +6052,14 @@
       "kind": "role",
       "artist": "",
       "license": "외부 작품 사진 · 재사용 권리 미확인",
-      "position": "50% 50%",
+      "position": "50% 25%",
       "zoom": 1,
-      "fit": "contain",
-      "verification": "local_jpeg_decoded",
-      "reviewRevision": "2002-1"
+      "fit": "cover",
+      "verification": "local_jpeg_decoded_no_added_padding",
+      "reviewRevision": "2002-3"
     },
     "2002:Moon So-ri": {
-      "url": "./assets/photos/cc0ebf3ee33a5537b2f9aecb.jpg",
+      "url": "./assets/photos/3dc809acf685887360ae94ab.jpg",
       "originalUrl": "https://ojsfile.ohmynews.com/CRI_T_IMG/2018/0120/A0002396978_T.jpg",
       "source": "https://star.ohmynews.com/NWS_Web/OhmyStar/at_pg.aspx?CNTN_CD=A0002396978",
       "film": "Oasis",
@@ -6067,14 +6067,14 @@
       "kind": "role",
       "artist": "",
       "license": "외부 작품 사진 · 재사용 권리 미확인",
-      "position": "50% 50%",
+      "position": "50% 25%",
       "zoom": 1,
-      "fit": "contain",
-      "verification": "local_jpeg_decoded",
-      "reviewRevision": "2002-1"
+      "fit": "cover",
+      "verification": "local_jpeg_decoded_no_added_padding",
+      "reviewRevision": "2002-3"
     },
     "2002:Matt Damon": {
-      "url": "./assets/photos/591680ea2a685f281d5305c0.jpg",
+      "url": "./assets/photos/c177a30d0031bde9b8eb8985.jpg",
       "originalUrl": "https://www.factinate.com/storage/app/media/theshot/2025/10/13/bourne%20msn.png",
       "source": "https://www.theshot.com/movies/15-films-were-behind-the-scenes-nightmares",
       "film": "The Bourne Identity",
@@ -6082,14 +6082,14 @@
       "kind": "role",
       "artist": "",
       "license": "외부 작품 사진 · 재사용 권리 미확인",
-      "position": "50% 50%",
+      "position": "50% 25%",
       "zoom": 1,
-      "fit": "contain",
-      "verification": "local_jpeg_decoded",
-      "reviewRevision": "2002-1"
+      "fit": "cover",
+      "verification": "local_jpeg_decoded_no_added_padding",
+      "reviewRevision": "2002-3"
     },
     "2002:Tom Cruise": {
-      "url": "./assets/photos/79998e139fbfb06e885e922b.jpg",
+      "url": "./assets/photos/d88526a2b2f44e5ffc1ba7cd.jpg",
       "originalUrl": "https://media.zenfs.com/en/syfy_655/6459121dfc94c9409345799db546748f",
       "source": "https://www.yahoo.com/entertainment/minority-report-costume-designer-breaks-193242797.html",
       "film": "Minority Report",
@@ -6097,14 +6097,14 @@
       "kind": "role",
       "artist": "",
       "license": "외부 작품 사진 · 재사용 권리 미확인",
-      "position": "50% 50%",
+      "position": "50% 25%",
       "zoom": 1,
-      "fit": "contain",
-      "verification": "local_jpeg_decoded",
-      "reviewRevision": "2002-1"
+      "fit": "cover",
+      "verification": "local_jpeg_decoded_no_added_padding",
+      "reviewRevision": "2002-3"
     },
     "2002:Willem Dafoe": {
-      "url": "./assets/photos/e0b4e5197131d4a3b64fcede.jpg",
+      "url": "./assets/photos/ac22c3b1b6efb982647efea3.jpg",
       "originalUrl": "https://i.insider.com/61b3d0eb67dd940018c12515?auto=webp&format=jpeg&width=800",
       "source": "https://www.businessinsider.com/spider-man-little-known-facts-2002-movie-2021-12",
       "film": "Spider-Man",
@@ -6112,14 +6112,14 @@
       "kind": "role",
       "artist": "",
       "license": "외부 작품 사진 · 재사용 권리 미확인",
-      "position": "50% 50%",
+      "position": "50% 25%",
       "zoom": 1,
-      "fit": "contain",
-      "verification": "local_jpeg_decoded",
-      "reviewRevision": "2002-1"
+      "fit": "cover",
+      "verification": "local_jpeg_decoded_no_added_padding",
+      "reviewRevision": "2002-3"
     },
     "2002:Kirsten Dunst": {
-      "url": "./assets/photos/dbbfe2851870baf1e47214e2.jpg",
+      "url": "./assets/photos/b85784930d888f57bbc01cc8.jpg",
       "originalUrl": "https://portal-kultura.ru/upload/iblock/be7/%D1%87%D0%B5%D0%BA%D0%BF%D1%83%D0%BA%201.jpg",
       "source": "https://portal-kultura.ru/articles/news/339179-kirsten-danst-rasskazala-kak-mozhet-vernutsya-v-kinovselennuyu-cheloveka-pauka/",
       "film": "Spider-Man",
@@ -6127,14 +6127,14 @@
       "kind": "role",
       "artist": "",
       "license": "외부 작품 사진 · 재사용 권리 미확인",
-      "position": "50% 50%",
+      "position": "50% 25%",
       "zoom": 1,
-      "fit": "contain",
-      "verification": "local_jpeg_decoded",
-      "reviewRevision": "2002-1"
+      "fit": "cover",
+      "verification": "local_jpeg_decoded_no_added_padding",
+      "reviewRevision": "2002-3"
     },
     "2002:Tobey Maguire": {
-      "url": "./assets/photos/bf8caf0f783cede8011c88af.jpg",
+      "url": "./assets/photos/7eb872ef30c62086924b6984.jpg",
       "originalUrl": "https://miro.medium.com/v2/resize%3Afit%3A1400/0%2AEx6mDSNsiskgLz1k.jpg",
       "source": "https://medium.com/alittlescripted/unmasking-spider-man-are-powers-and-responsibility-the-true-measures-of-heroism-a809dd5d59a2",
       "film": "Spider-Man",
@@ -6142,14 +6142,14 @@
       "kind": "role",
       "artist": "",
       "license": "외부 작품 사진 · 재사용 권리 미확인",
-      "position": "50% 50%",
+      "position": "50% 25%",
       "zoom": 1,
-      "fit": "contain",
-      "verification": "local_jpeg_decoded",
-      "reviewRevision": "2002-1"
+      "fit": "cover",
+      "verification": "local_jpeg_decoded_no_added_padding",
+      "reviewRevision": "2002-3"
     },
     "2002:Colin Farrell": {
-      "url": "./assets/photos/f9999250e6d6d441d47160a1.jpg",
+      "url": "./assets/photos/73ccd897ded70d92f43ef2d5.jpg",
       "originalUrl": "https://4.bp.blogspot.com/-hYS0JeGu0Ng/V96pkjiLoXI/AAAAAAAAK08/G0tjbIePLCQpVTjQzPWW8xAtjnT37B6pQCLcB/s1600/minority-report-farrell.jpg",
       "source": "https://malvadito.blogspot.com/2016/09/lamar-burgess.html",
       "film": "Minority Report",
@@ -6157,14 +6157,14 @@
       "kind": "role",
       "artist": "",
       "license": "외부 작품 사진 · 재사용 권리 미확인",
-      "position": "50% 50%",
+      "position": "50% 25%",
       "zoom": 1,
-      "fit": "contain",
-      "verification": "local_jpeg_decoded",
-      "reviewRevision": "2002-1"
+      "fit": "cover",
+      "verification": "local_jpeg_decoded_no_added_padding",
+      "reviewRevision": "2002-3"
     },
     "2002:Cameron Diaz": {
-      "url": "./assets/photos/9de865b14eb7232016813e20.jpg",
+      "url": "./assets/photos/7cdeabb893eff3e1aa2d48fb.jpg",
       "originalUrl": "https://www.virtual-history.com/movie/photo/14/large/cameron_diaz.jpg",
       "source": "https://www.virtual-history.com/movie/film/3457/gangs-of-new-york",
       "film": "Gangs of New York",
@@ -6172,14 +6172,14 @@
       "kind": "role",
       "artist": "",
       "license": "외부 작품 사진 · 재사용 권리 미확인",
-      "position": "50% 50%",
+      "position": "50% 25%",
       "zoom": 1,
-      "fit": "contain",
-      "verification": "local_jpeg_decoded",
-      "reviewRevision": "2002-1"
+      "fit": "cover",
+      "verification": "local_jpeg_decoded_no_added_padding",
+      "reviewRevision": "2002-3"
     },
     "2002:Renee Zellweger": {
-      "url": "./assets/photos/1e8ba481011e4edb17162c3a.jpg",
+      "url": "./assets/photos/65d2cc47049ab708e886df69.jpg",
       "originalUrl": "https://cdn.mos.cms.futurecdn.net/owWVRWLNvSsKNq9HQGEfrT.jpg",
       "source": "https://www.cinemablend.com/news/2492495/the-10-best-rene-zellweger-movies-ranked",
       "film": "Chicago",
@@ -6187,14 +6187,14 @@
       "kind": "role",
       "artist": "",
       "license": "외부 작품 사진 · 재사용 권리 미확인",
-      "position": "50% 50%",
+      "position": "50% 25%",
       "zoom": 1,
-      "fit": "contain",
-      "verification": "local_jpeg_decoded",
-      "reviewRevision": "2002-1"
+      "fit": "cover",
+      "verification": "local_jpeg_decoded_no_added_padding",
+      "reviewRevision": "2002-3"
     },
     "2002:Sol Kyung-gu": {
-      "url": "./assets/photos/336810fac7fc028ed51d0ae5.jpg",
+      "url": "./assets/photos/78899ba928d90263f96970a7.jpg",
       "originalUrl": "https://statcdn.fandango.com/MPX/image/NBCU_Fandango/366/614/thumb_F98B76F9-5357-4BF0-ACF8-FF75EA284BEE.jpg",
       "source": "https://www.rottentomatoes.com/m/oasis_2003",
       "film": "Oasis",
@@ -6202,14 +6202,14 @@
       "kind": "role",
       "artist": "",
       "license": "외부 작품 사진 · 재사용 권리 미확인",
-      "position": "50% 50%",
+      "position": "50% 25%",
       "zoom": 1,
-      "fit": "contain",
-      "verification": "local_jpeg_decoded",
-      "reviewRevision": "2002-1"
+      "fit": "cover",
+      "verification": "local_jpeg_decoded_no_added_padding",
+      "reviewRevision": "2002-3"
     },
     "2002:Andy Lau": {
-      "url": "./assets/photos/1acf3cc1a2fa246eafe26ef1.jpg",
+      "url": "./assets/photos/26b8c2246df1f73d3d268545.jpg",
       "originalUrl": "https://m.media-amazon.com/images/M/MV5BOWNjYzY1ZDItZWVjNS00NWNkLWFkNjQtNzNhNWMwZjIwODIzXkEyXkFqcGc%40._V1_.jpg",
       "source": "https://www.imdb.com/title/tt0338564/mediaviewer/rm3846178560/",
       "film": "Infernal Affairs",
@@ -6217,14 +6217,14 @@
       "kind": "role",
       "artist": "",
       "license": "외부 작품 사진 · 재사용 권리 미확인",
-      "position": "50% 50%",
+      "position": "50% 25%",
       "zoom": 1,
-      "fit": "contain",
-      "verification": "local_jpeg_decoded",
-      "reviewRevision": "2002-1"
+      "fit": "cover",
+      "verification": "local_jpeg_decoded_no_added_padding",
+      "reviewRevision": "2002-3"
     },
     "2002:Thomas Kretschmann": {
-      "url": "./assets/photos/5ee10b5eb0fa05074a470463.jpg",
+      "url": "./assets/photos/ccf05506dd000887a6f38e08.jpg",
       "originalUrl": "https://m.media-amazon.com/images/M/MV5BNzYyYzMxMjgtZGUyZC00NGU1LThlNTItYjFiNjY2MjhjOTVhXkEyXkFqcGc%40._V1_.jpg",
       "source": "https://www.imdb.com/title/tt0253474/mediaviewer/rm685348097/",
       "film": "The Pianist",
@@ -6232,14 +6232,14 @@
       "kind": "role",
       "artist": "",
       "license": "외부 작품 사진 · 재사용 권리 미확인",
-      "position": "50% 50%",
+      "position": "50% 25%",
       "zoom": 1,
-      "fit": "contain",
-      "verification": "local_jpeg_decoded",
-      "reviewRevision": "2002-1"
+      "fit": "cover",
+      "verification": "local_jpeg_decoded_no_added_padding",
+      "reviewRevision": "2002-3"
     },
     "2002:Richard Gere": {
-      "url": "./assets/photos/2c6d7a1126a5bdfcd9612049.jpg",
+      "url": "./assets/photos/fe5c8494e6c44ca347c0cd4d.jpg",
       "originalUrl": "https://i.insider.com/63ab465846a5550018b80a27?auto=webp&format=jpeg&width=600",
       "source": "https://www.businessinsider.com/chicago-movie-stars-actors-where-are-they-now-2022-12",
       "film": "Chicago",
@@ -6247,14 +6247,14 @@
       "kind": "role",
       "artist": "",
       "license": "외부 작품 사진 · 재사용 권리 미확인",
-      "position": "50% 50%",
+      "position": "50% 25%",
       "zoom": 1,
-      "fit": "contain",
-      "verification": "local_jpeg_decoded",
-      "reviewRevision": "2002-1"
+      "fit": "cover",
+      "verification": "local_jpeg_decoded_no_added_padding",
+      "reviewRevision": "2002-3"
     },
     "2002:Christopher Walken": {
-      "url": "./assets/photos/2506c023b707e8164c69e621.jpg",
+      "url": "./assets/photos/d646b0cf61d305b61f6e86a5.jpg",
       "originalUrl": "https://m.media-amazon.com/images/M/MV5BOTg4MTk2MjA1OV5BMl5BanBnXkFtZTcwNTc4OTcxNA%40%40._V1_.jpg",
       "source": "https://www.imdb.com/title/tt0264464/mediaviewer/rm3013116928",
       "film": "Catch Me If You Can",
@@ -6262,14 +6262,14 @@
       "kind": "role",
       "artist": "",
       "license": "외부 작품 사진 · 재사용 권리 미확인",
-      "position": "50% 50%",
+      "position": "50% 25%",
       "zoom": 1,
-      "fit": "contain",
-      "verification": "local_jpeg_decoded",
-      "reviewRevision": "2002-1"
+      "fit": "cover",
+      "verification": "local_jpeg_decoded_no_added_padding",
+      "reviewRevision": "2002-3"
     },
     "2002:Anthony Wong": {
-      "url": "./assets/photos/0991b31279ea491283606deb.jpg",
+      "url": "./assets/photos/fe27756668e7dd0ac4fab0d9.jpg",
       "originalUrl": "https://static-cdn.nextapple.tw/prod/2022-12/C845B82DE39126A2E3CC9EE5176C8B89/ab6c337c44b8c496b936470ab85ae280_750.webp",
       "source": "https://news.nextapple.com/international/20221228/C845B82DE39126A2E3CC9EE5176C8B89",
       "film": "Infernal Affairs",
@@ -6277,14 +6277,14 @@
       "kind": "role",
       "artist": "",
       "license": "외부 작품 사진 · 재사용 권리 미확인",
-      "position": "50% 50%",
+      "position": "50% 25%",
       "zoom": 1,
-      "fit": "contain",
-      "verification": "local_jpeg_decoded",
-      "reviewRevision": "2002-1"
+      "fit": "cover",
+      "verification": "local_jpeg_decoded_no_added_padding",
+      "reviewRevision": "2002-3"
     },
     "2002:James Franco": {
-      "url": "./assets/photos/1d307a8898a6839ea294cdb2.jpg",
+      "url": "./assets/photos/46d1c91242b9c3cb125d49b4.jpg",
       "originalUrl": "https://i.pinimg.com/originals/ef/fa/58/effa58a3aecd3c39f6e118044bcdf0f5.jpg",
       "source": "https://www.pinterest.com/pin/james-franco-spiderman-icon--72057662780160009/",
       "film": "Spider-Man",
@@ -6292,14 +6292,14 @@
       "kind": "role",
       "artist": "",
       "license": "외부 작품 사진 · 재사용 권리 미확인",
-      "position": "50% 50%",
+      "position": "50% 25%",
       "zoom": 1,
-      "fit": "contain",
-      "verification": "local_jpeg_decoded",
-      "reviewRevision": "2002-1"
+      "fit": "cover",
+      "verification": "local_jpeg_decoded_no_added_padding",
+      "reviewRevision": "2002-3"
     },
     "2002:Nicole Kidman": {
-      "url": "./assets/photos/defb1314eb332402baf44dcc.jpg",
+      "url": "./assets/photos/e48cb046c43e7e197b56a71c.jpg",
       "originalUrl": "https://m.media-amazon.com/images/M/MV5BMGM2YjQ2OTctYzkwYi00MjBhLTg0OTgtYzQ5YWNjMjVmMGQ3XkEyXkFqcGc%40._V1_.jpg",
       "source": "https://www.imdb.com/title/tt0274558/mediaviewer/rm118440449",
       "film": "The Hours",
@@ -6307,14 +6307,14 @@
       "kind": "role",
       "artist": "",
       "license": "외부 작품 사진 · 재사용 권리 미확인",
-      "position": "50% 50%",
+      "position": "50% 25%",
       "zoom": 1,
-      "fit": "contain",
-      "verification": "local_jpeg_decoded",
-      "reviewRevision": "2002-1"
+      "fit": "cover",
+      "verification": "local_jpeg_decoded_no_added_padding",
+      "reviewRevision": "2002-3"
     },
     "2002:Meryl Streep": {
-      "url": "./assets/photos/d464bc0fc6b5492ae97b3b66.jpg",
+      "url": "./assets/photos/a29a0f5d0e11cb65c2795f22.jpg",
       "originalUrl": "https://i-viaplay-com.akamaized.net/viaplay-prod/957/788/1600349904-cdda8a309ec2db02be80122cd7ee7f46a6804fb6.jpg?height=472&width=840",
       "source": "https://viaplay.dk/store/the-hours-2002",
       "film": "The Hours",
@@ -6322,14 +6322,14 @@
       "kind": "role",
       "artist": "",
       "license": "외부 작품 사진 · 재사용 권리 미확인",
-      "position": "50% 50%",
+      "position": "50% 25%",
       "zoom": 1,
-      "fit": "contain",
-      "verification": "local_jpeg_decoded",
-      "reviewRevision": "2002-1"
+      "fit": "cover",
+      "verification": "local_jpeg_decoded_no_added_padding",
+      "reviewRevision": "2002-3"
     },
     "2002:Julianne Moore": {
-      "url": "./assets/photos/b2330d65eab52db56f237b64.jpg",
+      "url": "./assets/photos/19bde90c0240c4888538efd9.jpg",
       "originalUrl": "https://i.pinimg.com/736x/18/38/c5/1838c509be817a44b5a09293531dc730.jpg",
       "source": "https://www.pinterest.com/pin/318137161176877019/",
       "film": "The Hours",
@@ -6337,14 +6337,14 @@
       "kind": "role",
       "artist": "",
       "license": "외부 작품 사진 · 재사용 권리 미확인",
-      "position": "50% 50%",
+      "position": "50% 25%",
       "zoom": 1,
-      "fit": "contain",
-      "verification": "local_jpeg_decoded",
-      "reviewRevision": "2002-1"
+      "fit": "cover",
+      "verification": "local_jpeg_decoded_no_added_padding",
+      "reviewRevision": "2002-3"
     },
     "2002:Viggo Mortensen": {
-      "url": "./assets/photos/66ac4971ea7ff52ffd8e2996.jpg",
+      "url": "./assets/photos/bf3033007104df0b7c9382f7.jpg",
       "originalUrl": "https://img.buzzfeed.com/buzzfeed-static/static/2023-09/6/21/asset/4c71785a2e16/sub-buzz-969-1694036065-1.jpg",
       "source": "https://www.buzzfeed.com/briangalindo/the-best-any-actor-has-looked-in-a-movie",
       "film": "The Lord of the Rings: The Two Towers",
@@ -6352,11 +6352,11 @@
       "kind": "role",
       "artist": "",
       "license": "외부 작품 사진 · 재사용 권리 미확인",
-      "position": "50% 50%",
+      "position": "50% 25%",
       "zoom": 1,
-      "fit": "contain",
-      "verification": "local_jpeg_decoded",
-      "reviewRevision": "2002-1"
+      "fit": "cover",
+      "verification": "local_jpeg_decoded_no_added_padding",
+      "reviewRevision": "2002-3"
     }
   },
   "tagged": {},

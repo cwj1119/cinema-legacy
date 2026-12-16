@@ -2,5 +2,368 @@
   "year": 2002,
   "total": 30,
   "saved": 30,
-  "missing": []
+  "missing": [],
+  "fit": "cover",
+  "rows": [
+    {
+      "id": "2002:Leonardo DiCaprio",
+      "url": "./assets/photos/33703f6c1e46f6c213882b17.jpg",
+      "size": [
+        600,
+        398
+      ],
+      "trim": [
+        0,
+        201
+      ]
+    },
+    {
+      "id": "2002:Eric Tsang",
+      "url": "./assets/photos/58dbf24a31c926232554e484.jpg",
+      "size": [
+        600,
+        402
+      ],
+      "trim": [
+        0,
+        199
+      ]
+    },
+    {
+      "id": "2002:Jodie Foster",
+      "url": "./assets/photos/296c583bb9c8d25580fbc421.jpg",
+      "size": [
+        600,
+        334
+      ],
+      "trim": [
+        0,
+        233
+      ]
+    },
+    {
+      "id": "2002:Adam Sandler",
+      "url": "./assets/photos/3bfcd1e9b7aeeb03b0a517a7.jpg",
+      "size": [
+        600,
+        336
+      ],
+      "trim": [
+        0,
+        232
+      ]
+    },
+    {
+      "id": "2002:Adrien Brody",
+      "url": "./assets/photos/ffa8c9bc3ac0dd8a2177a20f.jpg",
+      "size": [
+        600,
+        474
+      ],
+      "trim": [
+        0,
+        163
+      ]
+    },
+    {
+      "id": "2002:Catherine Zeta-Jones",
+      "url": "./assets/photos/24d1f66a8720206b3a1b4796.jpg",
+      "size": [
+        600,
+        398
+      ],
+      "trim": [
+        0,
+        201
+      ]
+    },
+    {
+      "id": "2002:Chris Cooper",
+      "url": "./assets/photos/db87d5a8c05b9a1c0a7854f2.jpg",
+      "size": [
+        600,
+        392
+      ],
+      "trim": [
+        0,
+        204
+      ]
+    },
+    {
+      "id": "2002:Daniel Day-Lewis",
+      "url": "./assets/photos/ab5f6d07c711e3dcec619bb2.jpg",
+      "size": [
+        600,
+        336
+      ],
+      "trim": [
+        0,
+        232
+      ]
+    },
+    {
+      "id": "2002:Tony Leung",
+      "url": "./assets/photos/9f0382bf3e9946c173ec56b3.jpg",
+      "size": [
+        600,
+        372
+      ],
+      "trim": [
+        0,
+        214
+      ]
+    },
+    {
+      "id": "2002:Tom Hanks",
+      "url": "./assets/photos/4a35cfd0c9c51f4d30972080.jpg",
+      "size": [
+        600,
+        394
+      ],
+      "trim": [
+        0,
+        203
+      ]
+    },
+    {
+      "id": "2002:Moon So-ri",
+      "url": "./assets/photos/3dc809acf685887360ae94ab.jpg",
+      "size": [
+        600,
+        306
+      ],
+      "trim": [
+        0,
+        247
+      ]
+    },
+    {
+      "id": "2002:Matt Damon",
+      "url": "./assets/photos/c177a30d0031bde9b8eb8985.jpg",
+      "size": [
+        600,
+        310
+      ],
+      "trim": [
+        0,
+        245
+      ]
+    },
+    {
+      "id": "2002:Tom Cruise",
+      "url": "./assets/photos/d88526a2b2f44e5ffc1ba7cd.jpg",
+      "size": [
+        600,
+        396
+      ],
+      "trim": [
+        0,
+        202
+      ]
+    },
+    {
+      "id": "2002:Willem Dafoe",
+      "url": "./assets/photos/ac22c3b1b6efb982647efea3.jpg",
+      "size": [
+        600,
+        446
+      ],
+      "trim": [
+        0,
+        177
+      ]
+    },
+    {
+      "id": "2002:Kirsten Dunst",
+      "url": "./assets/photos/b85784930d888f57bbc01cc8.jpg",
+      "size": [
+        600,
+        402
+      ],
+      "trim": [
+        0,
+        199
+      ]
+    },
+    {
+      "id": "2002:Tobey Maguire",
+      "url": "./assets/photos/7eb872ef30c62086924b6984.jpg",
+      "size": [
+        600,
+        298
+      ],
+      "trim": [
+        0,
+        251
+      ]
+    },
+    {
+      "id": "2002:Colin Farrell",
+      "url": "./assets/photos/73ccd897ded70d92f43ef2d5.jpg",
+      "size": [
+        600,
+        448
+      ],
+      "trim": [
+        0,
+        176
+      ]
+    },
+    {
+      "id": "2002:Cameron Diaz",
+      "url": "./assets/photos/7cdeabb893eff3e1aa2d48fb.jpg",
+      "size": [
+        600,
+        374
+      ],
+      "trim": [
+        0,
+        213
+      ]
+    },
+    {
+      "id": "2002:Renee Zellweger",
+      "url": "./assets/photos/65d2cc47049ab708e886df69.jpg",
+      "size": [
+        600,
+        298
+      ],
+      "trim": [
+        0,
+        251
+      ]
+    },
+    {
+      "id": "2002:Sol Kyung-gu",
+      "url": "./assets/photos/78899ba928d90263f96970a7.jpg",
+      "size": [
+        600,
+        334
+      ],
+      "trim": [
+        0,
+        233
+      ]
+    },
+    {
+      "id": "2002:Andy Lau",
+      "url": "./assets/photos/26b8c2246df1f73d3d268545.jpg",
+      "size": [
+        600,
+        404
+      ],
+      "trim": [
+        0,
+        198
+      ]
+    },
+    {
+      "id": "2002:Thomas Kretschmann",
+      "url": "./assets/photos/ccf05506dd000887a6f38e08.jpg",
+      "size": [
+        600,
+        336
+      ],
+      "trim": [
+        0,
+        232
+      ]
+    },
+    {
+      "id": "2002:Richard Gere",
+      "url": "./assets/photos/fe5c8494e6c44ca347c0cd4d.jpg",
+      "size": [
+        600,
+        448
+      ],
+      "trim": [
+        0,
+        176
+      ]
+    },
+    {
+      "id": "2002:Christopher Walken",
+      "url": "./assets/photos/d646b0cf61d305b61f6e86a5.jpg",
+      "size": [
+        600,
+        394
+      ],
+      "trim": [
+        0,
+        203
+      ]
+    },
+    {
+      "id": "2002:Anthony Wong",
+      "url": "./assets/photos/fe27756668e7dd0ac4fab0d9.jpg",
+      "size": [
+        600,
+        396
+      ],
+      "trim": [
+        0,
+        202
+      ]
+    },
+    {
+      "id": "2002:James Franco",
+      "url": "./assets/photos/46d1c91242b9c3cb125d49b4.jpg",
+      "size": [
+        600,
+        596
+      ],
+      "trim": [
+        0,
+        102
+      ]
+    },
+    {
+      "id": "2002:Nicole Kidman",
+      "url": "./assets/photos/e48cb046c43e7e197b56a71c.jpg",
+      "size": [
+        600,
+        334
+      ],
+      "trim": [
+        0,
+        233
+      ]
+    },
+    {
+      "id": "2002:Meryl Streep",
+      "url": "./assets/photos/a29a0f5d0e11cb65c2795f22.jpg",
+      "size": [
+        600,
+        336
+      ],
+      "trim": [
+        0,
+        232
+      ]
+    },
+    {
+      "id": "2002:Julianne Moore",
+      "url": "./assets/photos/19bde90c0240c4888538efd9.jpg",
+      "size": [
+        600,
+        404
+      ],
+      "trim": [
+        0,
+        198
+      ]
+    },
+    {
+      "id": "2002:Viggo Mortensen",
+      "url": "./assets/photos/bf3033007104df0b7c9382f7.jpg",
+      "size": [
+        600,
+        396
+      ],
+      "trim": [
+        0,
+        202
+      ]
+    }
+  ]
 }
