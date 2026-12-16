@@ -1,0 +1,71 @@
+name: 1990 and 1991 gameplay regression
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'index.html'
+      - 'review-1990.html'
+      - 'review-1991.html'
+      - 'all-card-photos.json'
+      - 'assets/photos/**'
+      - '.github/workflows/qa-1990-1991.yml'
+permissions:
+  contents: read
+jobs:
+  gameplay:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install playwright
+      - run: python -m playwright install --with-deps chromium webkit
+      - name: Test game and report image coverage
+        run: |
+          python -m http.server 8000 >/tmp/qa-http.log 2>&1 &
+          python - <<'PY'
+          from playwright.sync_api import sync_playwright
+          from pathlib import Path
+          import json
+          with sync_playwright() as p:
+              for engine in ('chromium','webkit'):
+                  browser=getattr(p,engine).launch()
+                  page=browser.new_page(**p.devices['iPhone 13']) if engine=='webkit' else browser.new_page(viewport={'width':390,'height':844})
+                  errors=[]
+                  page.on('pageerror',lambda e:errors.append(str(e)))
+                  base='http://127.0.0.1:8000/'
+                  for year in (1990,1991):
+                      page.goto(base+f'review-{year}.html',wait_until='domcontentloaded')
+                      page.wait_for_function("document.querySelectorAll('#app .photoCard').length===50")
+                      page.wait_for_function("allCardPhotos.coverage!==null")
+                      page.wait_for_timeout(1500)
+                      assert page.evaluate("document.documentElement.scrollWidth <= innerWidth")
+                      report=page.evaluate("""() => [...document.querySelectorAll('#app .photoCard')].map(c=>{let e=c.querySelector('[data-photo-id]'),i=c.querySelector('img');return {id:e.dataset.photoId,loaded:!!i.naturalWidth&&!i.hidden,src:i.getAttribute('src'),kind:c.querySelector('.miniPhotoStatus').textContent}})""")
+                      print(engine,year,'loaded',sum(r['loaded'] for r in report),'/ 50',flush=True)
+                      print('PHOTO GAPS',json.dumps([r for r in report if not r['loaded']],ensure_ascii=False),flush=True)
+                      page.screenshot(path=f'/tmp/qa-{engine}-{year}.png',full_page=True)
+                  page.goto(base+'index.html',wait_until='domcontentloaded')
+                  page.locator('#genre').select_option('액션')
+                  page.locator('#budget').select_option('70')
+                  page.get_by_role('button',name='캐스팅 시작').click()
+                  result=page.evaluate("""() => {
+                    let assert=(v,m)=>{if(!v)throw Error(m)};
+                    for(let year of [1990,1991])for(let i=0;i<1000;i++){let ids=drawYear(year);assert(ids.length===20&&new Set(ids).size===20&&ids.every(id=>actor(id).year===year),'draw '+year)}
+                    let target=['1991:Arnold Schwarzenegger','1991:Anthony Hopkins','1990:Kathy Bates'];
+                    for(let i=0;i<10;i++){let f=F(),id=target[i],y=id?actor(id).year:i%2?1990:1991;f.draw=y;f.offer=drawYear(y);if(id&&!f.offer.includes(id))f.offer[0]=id;let j=id?f.offer.indexOf(id):f.offer.findIndex(k=>affordable(actor(k)));assert(j>=0,'affordable');let a=actor(f.offer[j]),prev=f.spent;choose(j);assign(i);assert(Math.abs(f.spent-prev-a.fee)<1e-6,'fee');assert(!affordable(a),'duplicate')}
+                    assert(F().phase==='title','cast complete');assert(F().spent<=70,'budget');assert(actor(target[0]).tier==='S'&&actor(target[0]).stats[0]===85,'Arnold');
+                    document.getElementById('filmTitle').value='QA 1990 1991';setTitle();F().dirOffer=DB.directors.slice(0,10).map(a=>a.id);selectDirector(0);hireDir(0);scriptChoice(1);
+                    for(let i=0;i<5;i++){shoot(i);if(i===0){retry();shoot(i);skill()}accept()}editFilm(2);market(1);for(let i=0;i<20&&F().phase==='release';i++){if(F().contract)contract(0);else month()}
+                    assert(F().phase==='done'&&F().months.length===12&&F().scenes.length===5,'finish');return {cast:F().cast.length,spent:F().spent,result:F().result,history:S.history.length};
+                  }""")
+                  page.reload(wait_until='domcontentloaded')
+                  assert page.evaluate("F().phase==='done'&&S.history.length===1")
+                  assert not errors,errors
+                  print('GAMEPLAY PASS',engine,json.dumps(result,ensure_ascii=False),flush=True)
+                  page.screenshot(path=f'/tmp/qa-{engine}-result.png',full_page=True)
+                  browser.close()
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: qa-1990-1991
+          path: /tmp/qa-*.png
