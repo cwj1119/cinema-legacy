@@ -1,0 +1,90 @@
+name: Cache 2002 class film stills
+on:
+  push:
+    paths:
+      - '.github/workflows/cache-2002.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: cache-2002
+  cancel-in-progress: false
+jobs:
+  cache:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - run: python -m pip install pillow
+      - name: Download and decode 2002 film stills as JPEG
+        run: |
+          python - <<'PY'
+          import json, urllib.request, io, pathlib, hashlib, concurrent.futures, re
+          from PIL import Image, ImageOps
+          rows=json.loads(r'''[["Nicole Kidman","The Hours","https://pics.filmaffinity.com/The_Hours-911342000-large.jpg","https://www.filmaffinity.com/us/movieimage.php?imageId=911342000"],["Adrien Brody","The Pianist","https://www.granice.pl/sys6/pliki/text/23/05/2022/980810b9fd8cb5a6ae6deac86b662543.jpg","https://www.granice.pl/news/pianista-film-opis-opinie-czy-warto-zobaczyc/16921"],["Catherine Zeta-Jones","Chicago","https://m.media-amazon.com/images/M/MV5BMTczNjMyMjA5OF5BMl5BanBnXkFtZTcwMDU4ODAyNw%40%40._V1_.jpg","https://www.imdb.com/media/rm3719409664/tt0299658"],["Chris Cooper","Adaptation","https://images.squarespace-cdn.com/content/v1/56e03527555986dd8cca4916/1522940483664-BAIC31G6QQ5WG7V8Z67H/Movie%2Bstill","https://plantpop.com/blog/2018/3/6/plantspotting-adaptation"],["Daniel Day-Lewis","Gangs of New York","https://www.watchmojo.com/uploads/thumbs720/Fi-M-Top10-Daniel-Day-Lewis-Performances-480p30.jpg","https://www.watchmojo.com/articles/top-10-daniel-day-lewis-performances"],["Tony Leung","Infernal Affairs","https://i2.hdslb.com/bfs/archive/e0cd8405e05a5cebe37ef6c3d6fbf2ce7928c61d.jpg","https://www.bilibili.com/"],["Tom Hanks","Catch Me If You Can","https://m.media-amazon.com/images/M/MV5BMTcxMTY5NjAwNl5BMl5BanBnXkFtZTcwNDM4OTcxNA%40%40._V1_.jpg","https://www.imdb.com/de/title/tt0264464/mediaviewer/rm2862121984/"],["Meryl Streep","The Hours","https://thefilmexperience.net/storage/2000s/hours-kitchengloves.jpg?__SQUARESPACE_CACHEVERSION=1358525008218","https://thefilmexperience.net/blog/2013/1/18/the-hours-discussion-pt-1-nervous-hands-ravenous-kisses.html"],["Moon So-ri","Oasis","https://ojsfile.ohmynews.com/CRI_T_IMG/2018/0120/A0002396978_T.jpg","https://star.ohmynews.com/NWS_Web/OhmyStar/at_pg.aspx?CNTN_CD=A0002396978"],["Matt Damon","The Bourne Identity","https://www.factinate.com/storage/app/media/theshot/2025/10/13/bourne%20msn.png","https://www.theshot.com/movies/15-films-were-behind-the-scenes-nightmares","https://image.pmgstatic.com/cache/resized/w663/files/images/film/photos/160/345/160345420_73c683.jpg"],["Tom Cruise","Minority Report","https://media.zenfs.com/en/syfy_655/6459121dfc94c9409345799db546748f","https://www.yahoo.com/entertainment/minority-report-costume-designer-breaks-193242797.html"],["Willem Dafoe","Spider-Man","https://i.insider.com/61b3d0eb67dd940018c12515?auto=webp&format=jpeg&width=800","https://www.businessinsider.com/spider-man-little-known-facts-2002-movie-2021-12","https://i.pinimg.com/736x/84/80/fa/8480fa88454f58db8d8c2ebe6e05e583.jpg"],["Julianne Moore","The Hours","https://thefilmexperience.net/storage/2012/hours-laura-coffee.jpg?__SQUARESPACE_CACHEVERSION=1358519300725","https://thefilmexperience.net/blog/2013/1/18/breakfast-with-clarissa-virginia-and-laura.html"],["Kirsten Dunst","Spider-Man","https://portal-kultura.ru/upload/iblock/be7/%D1%87%D0%B5%D0%BA%D0%BF%D1%83%D0%BA%201.jpg","https://portal-kultura.ru/articles/news/339179-kirsten-danst-rasskazala-kak-mozhet-vernutsya-v-kinovselennuyu-cheloveka-pauka/"],["Tobey Maguire","Spider-Man","https://miro.medium.com/v2/resize%3Afit%3A1400/0%2AEx6mDSNsiskgLz1k.jpg","https://medium.com/alittlescripted/unmasking-spider-man-are-powers-and-responsibility-the-true-measures-of-heroism-a809dd5d59a2"],["Colin Farrell","Minority Report","https://4.bp.blogspot.com/-hYS0JeGu0Ng/V96pkjiLoXI/AAAAAAAAK08/G0tjbIePLCQpVTjQzPWW8xAtjnT37B6pQCLcB/s1600/minority-report-farrell.jpg","https://malvadito.blogspot.com/2016/09/lamar-burgess.html","https://www.slashfilm.com/img/gallery/colin-farrells-partying-made-his-minority-report-co-star-tom-cruise-angry/intro-1763397391.jpg"],["Cameron Diaz","Gangs of New York","https://www.virtual-history.com/movie/photo/14/large/cameron_diaz.jpg","https://www.virtual-history.com/movie/film/3457/gangs-of-new-york","https://d-tv.ppstatic.pl/images/tv-tv/0d/72/prg1377219_830071515_large.jpg"],["Viggo Mortensen","The Lord of the Rings: The Two Towers","https://media.quever.news/p/af286eee9d65f0dc5b5ab6f390995e03/adjuntos/374/imagenes/000/020/0000020465/1200x675/smart/el-actor-se-quebro-dos-dedos-del-pie-una-las-escenas-mas-dramaticas-el-senor-los-anillos-las-dos-torres.jpg","https://www.quever.news/cine/2024/6/25/el-doloroso-accidente-que-sufrio-viggo-mortensen-durante-el-rodaje-de-el-senor-de-los-anillos-36540.html","https://i.guim.co.uk/img/media/dde962c0af6e8694bdba9d11877d572a7db01bf8/0_0_3504_2103/master/3504.jpg?auto=format&fit=crop&height=1200&quality=85&s=4eaffab096be1d32bfeddf027b1dc296&width=1200"],["Renee Zellweger","Chicago","https://cdn.mos.cms.futurecdn.net/owWVRWLNvSsKNq9HQGEfrT.jpg","https://www.cinemablend.com/news/2492495/the-10-best-rene-zellweger-movies-ranked"],["Sol Kyung-gu","Oasis","https://statcdn.fandango.com/MPX/image/NBCU_Fandango/366/614/thumb_F98B76F9-5357-4BF0-ACF8-FF75EA284BEE.jpg","https://www.rottentomatoes.com/m/oasis_2003","https://ojsfile.ohmynews.com/PHT_IMG_FILE/2018/0120/IE002273720_PHT.jpg"],["Andy Lau","Infernal Affairs","https://m.media-amazon.com/images/M/MV5BOWNjYzY1ZDItZWVjNS00NWNkLWFkNjQtNzNhNWMwZjIwODIzXkEyXkFqcGc%40._V1_.jpg","https://www.imdb.com/title/tt0338564/mediaviewer/rm3846178560/"],["Thomas Kretschmann","The Pianist","https://m.media-amazon.com/images/M/MV5BNzYyYzMxMjgtZGUyZC00NGU1LThlNTItYjFiNjY2MjhjOTVhXkEyXkFqcGc%40._V1_.jpg","https://www.imdb.com/title/tt0253474/mediaviewer/rm685348097/","https://kaizen.az/uploads/posts/images/1286020475.jpg"],["Richard Gere","Chicago","https://i.insider.com/63ab465846a5550018b80a27?auto=webp&format=jpeg&width=600","https://www.businessinsider.com/chicago-movie-stars-actors-where-are-they-now-2022-12"],["Christopher Walken","Catch Me If You Can","https://m.media-amazon.com/images/M/MV5BOTg4MTk2MjA1OV5BMl5BanBnXkFtZTcwNTc4OTcxNA%40%40._V1_.jpg","https://www.imdb.com/title/tt0264464/mediaviewer/rm3013116928"],["Anthony Wong","Infernal Affairs","https://static-cdn.nextapple.tw/prod/2022-12/C845B82DE39126A2E3CC9EE5176C8B89/ab6c337c44b8c496b936470ab85ae280_750.webp","https://news.nextapple.com/international/20221228/C845B82DE39126A2E3CC9EE5176C8B89"],["James Franco","Spider-Man","https://i.pinimg.com/originals/ef/fa/58/effa58a3aecd3c39f6e118044bcdf0f5.jpg","https://www.pinterest.com/pin/james-franco-spiderman-icon--72057662780160009/"]]''')
+          p=pathlib.Path('all-card-photos.json')
+          j=json.loads(p.read_text())
+          html=pathlib.Path('index.html')
+          db=json.loads(re.search(r'<script[^>]*id="data"[^>]*>(.*?)</script>',html.read_text(),re.S).group(1))
+          cards={a['id']:a for a in db['cards'] if a['year']==2002}
+          assert len(cards)==30
+          curated={'2002:'+r[0]:r for r in rows}
+          def cache(item):
+              id,a=item
+              old=j['roles'].get(id,{})
+              r=curated.get(id)
+              if r:
+                  assert a['film']==r[1],id
+                  candidates=[(u,r[3]) for u in [r[2],*r[4:]]]
+              else:
+                  candidates=[(old.get('url'),old.get('source'))]
+              for url,source in candidates:
+                  if not url: continue
+                  try:
+                      if url.startswith('./assets/photos/'):
+                          data=pathlib.Path(url).read_bytes()
+                      else:
+                          req=urllib.request.Request(url,headers={'User-Agent':'Mozilla/5.0','Accept':'image/*,*/*;q=0.8'})
+                          with urllib.request.urlopen(req,timeout=18) as resp: data=resp.read(16_000_001)
+                          assert len(data)<=16_000_000
+                      with Image.open(io.BytesIO(data)) as im:
+                          im.load()
+                          assert min(im.size)>=160
+                          im=ImageOps.exif_transpose(im).convert('RGB')
+                          # Preserve the complete original frame, no face-cutting crop.
+                          im.thumbnail((600,800),Image.Resampling.LANCZOS)
+                          bg=Image.new('RGB',(600,800),(12,15,20))
+                          bg.paste(im,((600-im.width)//2,(800-im.height)//2))
+                          path=pathlib.Path('assets/photos')/(hashlib.sha256((id+'|2002-1|'+url).encode()).hexdigest()[:24]+'.jpg')
+                          path.parent.mkdir(parents=True,exist_ok=True)
+                          bg.save(path,'JPEG',quality=85,optimize=True)
+                      with Image.open(path) as im:
+                          assert im.format=='JPEG' and im.size==(600,800)
+                          im.verify()
+                      return id,dict(url='./'+path.as_posix(),originalUrl=old.get('originalUrl',url) if url.startswith('./') else url,source=source,film=a['film'],filmYear=2002,kind='role',artist='',license='외부 작품 사진 · 재사용 권리 미확인',position='50% 50%',zoom=1,fit='contain',verification='local_jpeg_decoded',reviewRevision='2002-1')
+                  except Exception as e: print('SOURCE FAIL',id,str(e),flush=True)
+              return id,None
+          with concurrent.futures.ThreadPoolExecutor(max_workers=12) as pool:
+              results=list(pool.map(cache,cards.items()))
+          for id,result in results:
+              if result:j['roles'][id]=result
+              print(id,'OK' if result else 'FAILED',flush=True)
+          p.write_text(json.dumps(j,ensure_ascii=False,indent=2)+'\n')
+          html.write_text(re.sub(r'all-card-photos\.json\?v=[^\x27\x22]+','all-card-photos.json?v=2002-1',html.read_text()))
+          report={'year':2002,'total':len(cards),'saved':sum(bool(x[1]) for x in results),'missing':[x[0] for x in results if not x[1]]}
+          pathlib.Path('data/2002-photo-audit.json').write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n')
+          print(report,flush=True)
+          PY
+      - name: Commit verified JPEGs
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/photos all-card-photos.json index.html data/2002-photo-audit.json
+          git diff --cached --quiet || git commit -m "Cache 2002 class as verified 600x800 JPEGs"
+          git pull --rebase origin main
+          git push origin HEAD:main
+      - name: Check missing files
+        run: |
+          python -c "import json; j=json.load(open('data/2002-photo-audit.json')); assert j['saved']==30,j"
