@@ -3,6 +3,7 @@ on:
   push:
     paths:
       - index.html
+      - review-1992-pitt.html
       - .github/workflows/verify-balance-pages.yml
   workflow_dispatch:
 jobs:
@@ -52,7 +53,7 @@ jobs:
                   assert detail.locator('.cinemaDetail').count()==1
                   assert '95' in detail.inner_text()
                   print('BALANCE WEBKIT PASS',base,'50 cards; all six stats and tiers match; all rendered OVRs match; Pacino 95 S; Cruise 90 A; saved edits ignored',flush=True)
-                  page.screenshot(path='/tmp/balance-'+('live' if base.startswith('https') else 'local')+'.png',full_page=True)
+                  page.screenshot(path='/tmp/balance-'+('live' if base.startswith('https') else 'local')+'.png',full_page=False)
                   page.close()
               b.close()
           PY
