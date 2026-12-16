@@ -17,7 +17,13 @@ jobs:
       - uses: actions/checkout@v4
         with:
           ref: main
-      - run: pip install requests pillow opencv-python-headless playwright
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          python -m pip install --upgrade pip
+          python -m pip install requests pillow 'numpy<2' 'opencv-python-headless==4.10.0.84' playwright
+          python -c "import cv2; print(cv2.__version__, cv2.__file__); assert hasattr(cv2, 'CascadeClassifier')"
       - name: Download new exact-film images and crop to 4 by 5 with face margins
         run: |
           python - <<'PY'
