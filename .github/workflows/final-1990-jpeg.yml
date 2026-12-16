@@ -1,0 +1,113 @@
+name: Localize and verify final 1990 class stills
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/final-1990-jpeg.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: final-1990-jpeg
+  cancel-in-progress: false
+jobs:
+  cache:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - run: pip install pillow requests playwright
+      - name: Cache 1990 role images as real JPEGs
+        run: |
+          python - <<'PY'
+          import json, pathlib, re, hashlib, io, requests
+          from concurrent.futures import ThreadPoolExecutor
+          from PIL import Image, ImageOps
+          root=pathlib.Path('.')
+          manifest=root/'all-card-photos.json'
+          data=json.loads(manifest.read_text())
+          cards=json.loads(re.search(r'<script id="data" type="application/json">([\s\S]*?)</script>',(root/'index.html').read_text()).group(1))['cards']
+          cards=[c for c in cards if c['year']==1990]
+          assert len(cards)==50 and len({c['id'] for c in cards})==50
+          def cache(c):
+              id=c['id']; p=data['roles'][id]
+              assert p['film']==c['film'] and p['filmYear']==1990
+              current=pathlib.Path(p['url'])
+              if p['url'].startswith('./assets/photos/') and current.exists():
+                  try:
+                      with Image.open(current) as im:
+                          assert im.format=='JPEG'
+                          im.verify()
+                      return id,p,'existing'
+                  except Exception: pass
+              candidates=[p]+[x for x in [p.get('fallback'),*p.get('alternates',[])] if isinstance(x,dict)]
+              urls=[]
+              for candidate in candidates:
+                  for key in ['url','originalUrl']:
+                      url=candidate.get(key,'')
+                      if url.startswith('https://') and url not in urls: urls.append(url)
+              for url in urls:
+                  try:
+                      response=requests.get(url,headers={'User-Agent':'Mozilla/5.0','Accept':'image/*','Referer':p.get('source','')},timeout=18)
+                      response.raise_for_status()
+                      with Image.open(io.BytesIO(response.content)) as src:
+                          im=ImageOps.exif_transpose(src).convert('RGB')
+                      if min(im.size)<150: raise ValueError('small image')
+                      im.thumbnail((1200,1200),Image.Resampling.LANCZOS)
+                      name=hashlib.sha256((id+'|'+url).encode()).hexdigest()[:24]+'.jpg'
+                      path=root/'assets/photos'/name
+                      im.save(path,'JPEG',quality=91,optimize=True)
+                      with Image.open(path) as check: check.verify()
+                      p=dict(p,url='./'+str(path),originalUrl=url,verification='source_download_validated')
+                      return id,p,'cached'
+                  except Exception as e: print('CANDIDATE FAILED',id,str(e),flush=True)
+              return id,p,'failed'
+          with ThreadPoolExecutor(max_workers=12) as ex: results=list(ex.map(cache,cards))
+          for id,p,status in results:
+              data['roles'][id]=p
+              print(status,id,p['url'],flush=True)
+          manifest.write_text(json.dumps(data,ensure_ascii=False,indent=2)+'\n')
+          failures=[id for id,p,status in results if status=='failed']
+          pathlib.Path('/tmp/final-1990-failures.json').write_text(json.dumps(failures))
+          print('JPEG SUMMARY',50-len(failures),'of 50',failures,flush=True)
+          PY
+      - name: Commit downloaded JPEGs
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add assets/photos all-card-photos.json
+          if ! git diff --cached --quiet; then
+            git commit -m 'Store final 1990 class stills as validated JPEGs'
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi
+      - run: python -m playwright install --with-deps webkit
+      - name: Check 50 cards and images in mobile WebKit
+        run: |
+          python -m http.server 8000 >/tmp/http.log 2>&1 &
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          from playwright.sync_api import sync_playwright
+          failures=json.loads(Path('/tmp/final-1990-failures.json').read_text())
+          with sync_playwright() as p:
+              browser=p.webkit.launch()
+              page=browser.new_page(**p.devices['iPhone 13'])
+              page.goto('http://127.0.0.1:8000/index.html?preview=1990&roster=all',wait_until='domcontentloaded')
+              page.wait_for_function("typeof allCardPhotos !== 'undefined' && Object.keys(allCardPhotos.roles).length>0",timeout=30000)
+              cards=page.locator('#app [data-photo-id]')
+              ids=cards.evaluate_all("(els)=>[...new Set(els.map(e=>e.dataset.photoId))].filter(x=>x.startsWith('1990:'))")
+              assert len(ids)==50,ids
+              for id in ids:
+                  node=page.locator('[data-photo-id="'+id+'"]').first
+                  node.scroll_into_view_if_needed()
+              page.wait_for_timeout(2500)
+              status=page.locator('#app [data-photo-id] img').evaluate_all("(imgs)=>imgs.map(i=>({id:i.closest('[data-photo-id]').dataset.photoId,ok:!!i.naturalWidth&&!i.hidden,src:i.currentSrc}))")
+              print('BROWSER RESULTS',json.dumps(status,ensure_ascii=False),flush=True)
+              loaded={x['id'] for x in status if x['ok']}
+              page.screenshot(path='/tmp/final-1990.png',full_page=True)
+              browser.close()
+              assert not failures,failures
+              assert set(ids)<=loaded,[x for x in ids if x not in loaded]
+          PY
