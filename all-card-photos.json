@@ -8022,7 +8022,7 @@
       "zoom": 1
     },
     "1990:Christopher Walken": {
-      "url": "https://m.media-amazon.com/images/M/MV5BOTVkODczMmEtZGY1OC00NDI3LTk2MTEtYWI2MjYwMDc2MTIwXkEyXkFqcGc%40._V1_.jpg",
+      "url": "./assets/photos/199012170000000000000001.jpg",
       "source": "https://www.imdb.com/title/tt0099939/mediaviewer/rm3166021121/",
       "originalUrl": "https://m.media-amazon.com/images/M/MV5BOTVkODczMmEtZGY1OC00NDI3LTk2MTEtYWI2MjYwMDc2MTIwXkEyXkFqcGc%40._V1_.jpg",
       "film": "King of New York",
@@ -8030,7 +8030,7 @@
       "kind": "role",
       "artist": "",
       "license": "외부 작품 사진 · 재사용 권리 미확인",
-      "verification": "source_caption",
+      "verification": "source_download_validated",
       "reviewRevision": "1990-6",
       "position": "50% 0%",
       "zoom": 1,
