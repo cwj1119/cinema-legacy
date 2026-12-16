@@ -1310,6 +1310,47 @@
       "license": "외부 작품 사진 · 재사용 권리 미확인",
       "verification": "source_caption",
       "evidence": "Harvey Keitel — Hal Slocumb — Thelma & Louise"
+    },
+    "1992:Stephen Chow": {
+      "film": "Justice, My Foot!",
+      "filmYear": 1992,
+      "kind": "role",
+      "artist": "",
+      "license": "외부 작품 사진 · 재사용 권리 미확인",
+      "reviewRevision": "1992-reselect-v2",
+      "url": "https://m.media-amazon.com/images/M/MV5BNWUyYTAxMzktZDAwMS00NzVkLTg1NzQtNTdlMmJhMTM1OTMzXkEyXkFqcGc%40._V1_FMjpg_UX1000_.jpg",
+      "source": "https://www.imdb.com/title/tt0105385/mediaviewer/rm3229185792/",
+      "position": "83% 20%",
+      "fit": "cover",
+      "zoom": 1,
+      "alternates": [
+        {
+          "film": "Justice, My Foot!",
+          "filmYear": 1992,
+          "kind": "role",
+          "artist": "",
+          "license": "외부 작품 사진 · 재사용 권리 미확인",
+          "reviewRevision": "1992-reselect-v2",
+          "url": "https://www.moma.org/d/assets/W1siZiIsIjIwMjQvMDgvMjIvNndxaGg5dDU2OF9KdXN0aWNlX015X0Zvb3RfQWxhbXkuanBnIl0sWyJwIiwiY29udmVydCIsIi1xdWFsaXR5IDkwIC1yZXNpemUgNzc1eDUyNV4gLWdyYXZpdHkgQ2VudGVyIC1jcm9wIDc3NXg1MjUrMCswIl1d/Justice%20My%20Foot_Alamy.jpg?sha=aceb293e207bb4ee",
+          "source": "https://www.moma.org/calendar/events/9872",
+          "position": "100% 15%",
+          "fit": "cover",
+          "zoom": 1
+        },
+        {
+          "film": "Justice, My Foot!",
+          "filmYear": 1992,
+          "kind": "role",
+          "artist": "",
+          "license": "외부 작품 사진 · 재사용 권리 미확인",
+          "reviewRevision": "1992-reselect-v2",
+          "url": "https://i0.wp.com/theasiancinemacritic.com/wp-content/uploads/2021/05/71eb84d80c144cd6b681cfc830432700.jpg?fit=1200%2C651&ssl=1",
+          "source": "https://theasiancinemacritic.com/2021/06/01/justice-my-foot/",
+          "position": "100% 15%",
+          "fit": "cover",
+          "zoom": 1
+        }
+      ]
     }
   },
   "coverage": {
