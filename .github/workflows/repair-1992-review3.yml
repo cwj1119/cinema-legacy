@@ -1,0 +1,104 @@
+name: Fix five 1992 review photos
+on:
+  push:
+    paths:
+      - .github/workflows/repair-1992-review3.yml
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  repair:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install pillow requests 'numpy<2' opencv-python-headless==4.10.0.84 playwright
+      - name: Download five new stills and validate face-safe JPEG framing
+        run: |
+          python - <<'PY'
+          import json,io,hashlib,requests,cv2,numpy as np
+          from pathlib import Path
+          from PIL import Image,ImageOps
+          from concurrent.futures import ThreadPoolExecutor
+          rows=json.loads("[[\"Kevin Costner\",\"The Bodyguard\",\"https://i.pinimg.com/originals/ed/e2/25/ede22598617383110a942ec1e3fbf52e.jpg\",\"https://www.pinterest.com/pin/kevin-costner-as-frank-farmer-the-bodyguard--338121884496702580/\",0.6,0.42],[\"Steve Buscemi\",\"Reservoir Dogs\",\"https://content.internetvideoarchive.com/content/hdphotos/12993/012993/012993_1104x828_637339794957896290.jpg\",\"https://www.metacritic.com/movie/reservoir-dogs\",0.5,0.45],[\"Tony Leung Ka-fai\",\"The Lover\",\"https://focus.telerama.fr/664x442/60/2025/02/19/fe0776a3bfaa4f6fab67ff02831b9cf5.jpg\",\"https://www.telerama.fr/cinema/films/l-amant%2C7734.php\",0.44,0.25],[\"Kevin Bacon\",\"A Few Good Men\",\"https://clip.cafe/img16x9/the-facts-of-the-case-are-these.jpg\",\"https://clip.cafe/a-few-good-men-1992/the-facts-of-the-case-are-these/\",0.5,0.27],[\"Mel Gibson\",\"Lethal Weapon 3\",\"https://eiga-pop.com/files/image/4807/image_4807_i5ea06b7b78b0a.jpg\",\"https://eiga-pop.com/movie/4807\",0.5,0.5]]")
+          p=Path('all-card-photos.json')
+          d=json.loads(p.read_text())
+          def process(row):
+              name,film,url,src,cx,cy=row
+              id='1992:'+name
+              try:
+                  r=requests.get(url,headers={'User-Agent':'Mozilla/5.0','Referer':src},timeout=25);r.raise_for_status()
+                  im=ImageOps.exif_transpose(Image.open(io.BytesIO(r.content))).convert('RGB')
+                  w,h=im.size
+                  if min(w,h)<180:raise ValueError('source too small')
+                  g=cv2.cvtColor(np.array(im),cv2.COLOR_RGB2GRAY)
+                  cas=cv2.CascadeClassifier(cv2.data.haarcascades+'haarcascade_frontalface_default.xml')
+                  faces=cas.detectMultiScale(cv2.equalizeHist(g),scaleFactor=1.05,minNeighbors=4,minSize=(max(35,int(min(w,h)*.10)),)*2)
+                  if len(faces)==0:raise ValueError('no detectable frontal face')
+                  x,y,fw,fh=map(int,min(faces,key=lambda f:abs((f[0]+f[2]/2)/w-cx)+abs((f[1]+f[3]/2)/h-cy)-.35*f[2]/w))
+                  if abs((x+fw/2)/w-cx)>.25 or abs((y+fh/2)/h-cy)>.30:raise ValueError('face outside intended subject area')
+                  # Prefer a head-and-shoulders crop; never cut the detected face.
+                  ch=min(h,int(w/.8),max(round(fh*2.25),round(fw/.65/.8)))
+                  cw=round(ch*.8)
+                  left=max(0,min(w-cw,round(x+fw/2-cw/2)))
+                  top=max(0,min(h-ch,round(y+fh*.45-ch*.38)))
+                  bounds=[(x-left)/cw,(y-top)/ch,fw/cw,fh/ch]
+                  if min(bounds[0],bounds[1],1-bounds[0]-bounds[2],1-bounds[1]-bounds[3])<.018:raise ValueError('unsafe crop '+str(bounds))
+                  out=Path('assets/photos')/(hashlib.sha256((id+url+'review3').encode()).hexdigest()[:24]+'.jpg')
+                  im.crop((left,top,left+cw,top+ch)).resize((640,800),Image.Resampling.LANCZOS).save(out,'JPEG',quality=95,optimize=True)
+                  with Image.open(out) as chk: assert chk.size==(640,800);chk.verify()
+                  meta={'url':'./'+str(out),'originalUrl':url,'source':src,'film':film,'filmYear':1992,'kind':'role','artist':'','license':'외부 작품 사진 · 재사용 권리 미확인','position':'50% 0%','zoom':1,'fit':'cover','origin':'center','reviewRevision':'1992-1','verification':'download_and_face_bounds_checked','faceBounds':bounds}
+                  print('PASS JPEG',id,str(out),bounds,flush=True)
+                  return id,meta,None
+              except Exception as e:
+                  print('FAILED',id,str(e),flush=True)
+                  return id,None,str(e)
+          with ThreadPoolExecutor(max_workers=5) as ex: results=list(ex.map(process,rows))
+          for id,meta,err in results:
+              if meta:d['roles'][id]=meta
+          p.write_text(json.dumps(d,ensure_ascii=False,separators=(',',':')))
+          Path('/tmp/1992-review3.json').write_text(json.dumps(results))
+          print('SUCCESS COUNT',sum(bool(x[1]) for x in results),flush=True)
+          PY
+      - name: Commit photos and mappings
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add all-card-photos.json assets/photos
+          git diff --cached --quiet || (git commit -m "Replace five 1992 reviewed film stills with face-safe JPEGs" && git pull --rebase origin main && git push origin HEAD:main)
+      - run: python -m playwright install --with-deps webkit
+      - name: Check Korean names and the five corrected cards
+        run: |
+          python -m http.server 8000 >/tmp/review3-http.log 2>&1 &
+          python - <<'PY'
+          import json
+          from playwright.sync_api import sync_playwright
+          from pathlib import Path
+          rows=json.loads(Path('/tmp/1992-review3.json').read_text())
+          with sync_playwright() as p:
+              b=p.webkit.launch()
+              page=b.new_page(**p.devices['iPhone 13'])
+              page.route('**/*',lambda r:r.continue_() if r.request.url.startswith('http://127.0.0.1:8000/') else r.abort())
+              page.goto('http://127.0.0.1:8000/?preview=1992&roster=all',wait_until='domcontentloaded')
+              page.wait_for_function('Object.keys(allCardPhotos.roles).length>0')
+              page.wait_for_function("()=>document.querySelectorAll('.rosterGrid .photoCard').length===50")
+              assert page.evaluate("()=>rosterAnnualCards().every(a=>nameKR(a.name)!==a.name)")
+              for id,meta,err in rows:
+                  if not meta:continue
+                  selector='[data-photo-id="'+id+'"] img'
+                  page.wait_for_function("""a=>{let i=document.querySelector(a[0]);return i&&i.complete&&!i.hidden&&i.naturalWidth===640&&i.naturalHeight===800&&i.currentSrc.endsWith(a[1])}""",arg=[selector,meta['url'][1:]],timeout=15000)
+                  loc=page.locator(selector).first
+                  loc.screenshot(path='/tmp/1992-review3-'+id.replace(':','-').replace(' ','-')+'.png',timeout=15000)
+                  print('WEBKIT PASS',id,flush=True)
+              b.close()
+          assert all(r[1] for r in rows),rows
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: review3-cards
+          path: |
+            /tmp/1992-review3*.png
+            /tmp/1992-review3.json
