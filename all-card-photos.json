@@ -8022,9 +8022,9 @@
       "zoom": 1
     },
     "1990:Christopher Walken": {
-      "url": "https://www.framerated.co.uk/frwpcontent/uploads/2020/11/kingnewyork01.jpg",
-      "originalUrl": "https://www.framerated.co.uk/frwpcontent/uploads/2020/11/kingnewyork01.jpg",
-      "source": "https://www.framerated.co.uk/king-new-york-1990/",
+      "url": "https://m.media-amazon.com/images/M/MV5BOTVkODczMmEtZGY1OC00NDI3LTk2MTEtYWI2MjYwMDc2MTIwXkEyXkFqcGc%40._V1_.jpg",
+      "source": "https://www.imdb.com/title/tt0099939/mediaviewer/rm3166021121/",
+      "originalUrl": "https://m.media-amazon.com/images/M/MV5BOTVkODczMmEtZGY1OC00NDI3LTk2MTEtYWI2MjYwMDc2MTIwXkEyXkFqcGc%40._V1_.jpg",
       "film": "King of New York",
       "filmYear": 1990,
       "kind": "role",
@@ -8033,7 +8033,25 @@
       "verification": "source_caption",
       "reviewRevision": "1990-6",
       "position": "50% 0%",
-      "zoom": 1
+      "zoom": 1,
+      "fit": "contain",
+      "fallback": {
+        "url": "https://m.media-amazon.com/images/M/MV5BYWZlNjY5YTgtMGZlZi00MjZlLThhOTgtMjg1ZGUxMjg2OTIyXkEyXkFqcGc%40._V1_FMjpg_UX1000_.jpg",
+        "source": "https://www.imdb.com/title/tt0099939/mediaviewer/rm1494683136/",
+        "position": "50% 10%"
+      },
+      "alternates": [
+        {
+          "url": "https://ogre.natalie.mu/media/news/eiga/2025/0618/kingofnewyork_202506_04.jpg?imdensity=1&impolicy=m&imwidth=750",
+          "source": "https://natalie.mu/eiga/news/632757",
+          "position": "50% 0%"
+        },
+        {
+          "url": "https://statcdn.fandango.com/MPX/image/NBCU_Fandango/603/611/thumb_1A0D55A7-E98C-43D9-8F15-8B34E0E14698.jpg",
+          "source": "https://www.rottentomatoes.com/m/king_of_new_york",
+          "position": "50% 0%"
+        }
+      ]
     },
     "1990:Anne Parillaud": {
       "url": "./assets/photos/c4cf2f17f286f4d6cec48033.jpg",

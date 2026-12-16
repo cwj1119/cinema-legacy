@@ -1,0 +1,53 @@
+name: Repair Walken 1990 JPEG
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/repair-walken-1990.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  repair:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - run: pip install pillow requests
+      - name: Download verified candidate to repository
+        run: |
+          python - <<'PY'
+          import json, pathlib, io, requests
+          from PIL import Image, ImageOps
+          path=pathlib.Path('all-card-photos.json')
+          d=json.loads(path.read_text())
+          id='1990:Christopher Walken'
+          p=d['roles'][id]
+          for c in [p,p['fallback'],*p['alternates']]:
+              try:
+                  r=requests.get(c['url'],headers={'User-Agent':'Mozilla/5.0','Accept':'image/*'},timeout=12)
+                  r.raise_for_status()
+                  im=ImageOps.exif_transpose(Image.open(io.BytesIO(r.content))).convert('RGB')
+                  assert min(im.size)>=160
+                  im.thumbnail((1000,1000),Image.Resampling.LANCZOS)
+                  out=pathlib.Path('assets/photos/199012170000000000000001.jpg')
+                  im.save(out,'JPEG',quality=91,optimize=True)
+                  with Image.open(out) as v:
+                      assert v.format=='JPEG'
+                      v.verify()
+                  p.update(url='./'+str(out),originalUrl=c['url'],source=c['source'],position=c.get('position','50% 0%'),verification='source_download_validated')
+                  path.write_text(json.dumps(d,ensure_ascii=False,indent=2)+'\n')
+                  print('JPEG VERIFIED',out,im.size,flush=True)
+                  break
+              except Exception as e: print(c['url'],str(e),flush=True)
+          else: raise SystemExit('No valid JPEG candidate')
+          PY
+      - name: Commit JPEG and manifest
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add assets/photos/199012170000000000000001.jpg all-card-photos.json
+          git commit -m 'Fix 1990 Christopher Walken with local JPEG'
+          git pull --rebase origin main
+          git push origin HEAD:main
