@@ -1,0 +1,68 @@
+name: Replace Stephen Chow 1992 with face close-up
+on:
+  push:
+    paths:
+      - '.github/workflows/fix-1992-stephen-chow-closeup.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  replace:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - run: pip install pillow requests
+      - name: Download reviewed close-up and save local portrait
+        run: |
+          python - <<'PY'
+          import requests, io, json, hashlib, re
+          from PIL import Image, ImageOps
+          from pathlib import Path
+          id='1992:Stephen Chow'
+          candidates=[
+            ('https://s2.dmcdn.net/v/P93rz1ep8hHiZ0WO2/x480','https://www.dailymotion.com/video/x6z4r5p',0.50,0.48),
+            ('https://p1.qhimgs4.com/t013697b3be97f45162.jpg','https://m.yule.360.com/content/3340661',0.54,0.43),
+            ('https://s2.dmcdn.net/v/OYhZt1enTqNHnS-7t/x480','https://www.dailymotion.com/video/x6t543b',0.38,0.46)
+          ]
+          p=Path('all-card-photos.json')
+          data=json.loads(p.read_text())
+          for url,source,cx,cy in candidates:
+              try:
+                  r=requests.get(url,headers={'User-Agent':'Mozilla/5.0','Referer':source,'Accept':'image/*'},timeout=12)
+                  r.raise_for_status()
+                  im=ImageOps.exif_transpose(Image.open(io.BytesIO(r.content))).convert('RGB')
+                  w,h=im.size
+                  assert min(w,h)>=200
+                  # Preserve the complete head and center the visible face in a portrait.
+                  cw=min(w,round(h*0.92)); ch=h
+                  left=max(0,min(w-cw,round(cx*w-cw/2)))
+                  im=im.crop((left,0,left+cw,ch))
+                  im.thumbnail((800,1000))
+                  filename=hashlib.sha256((url+'-chow-closeup-v1').encode()).hexdigest()[:24]+'.jpg'
+                  target=Path('assets/photos')/filename
+                  im.save(target,'JPEG',quality=92)
+                  with Image.open(target) as test:
+                      test.load()
+                      assert test.format=='JPEG'
+                  data['roles'][id]={'film':'Justice, My Foot!','filmYear':1992,'kind':'role','artist':'','license':'External film still; reuse rights unverified','reviewRevision':'1992-reselect-v2','url':'./'+target.as_posix(),'source':source,'originalUrl':url,'position':'50% 50%','fit':'contain','zoom':1}
+                  p.write_text(json.dumps(data,ensure_ascii=False,separators=(',',':')))
+                  print('SAVED',target,im.size,flush=True)
+                  break
+              except Exception as e:
+                  print('source failed',url,str(e),flush=True)
+          else:
+              raise RuntimeError('No reviewed close-up could be downloaded')
+          PY
+      - name: Commit verified local photo
+        run: |
+          git config user.name "cinema-legacy catalogue"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add all-card-photos.json assets/photos
+          if ! git diff --cached --quiet; then
+            git commit -m "Use centered Stephen Chow Justice My Foot close-up JPEG"
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi
