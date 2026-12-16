@@ -91,15 +91,36 @@
     "status": "role_missing"
   },
   {
-    "id": "1993:Angela Bassett",
-    "name": "Angela Bassett",
-    "film": "What's Love Got to Do with It",
+    "id": "1993:Val Kilmer",
+    "name": "Val Kilmer",
+    "film": "Tombstone",
     "filmYear": 1993,
     "status": "role_missing"
   },
   {
-    "id": "1993:Laurence Fishburne",
-    "name": "Laurence Fishburne",
+    "id": "1993:Maggie Cheung",
+    "name": "Maggie Cheung",
+    "film": "Green Snake",
+    "filmYear": 1993,
+    "status": "role_missing"
+  },
+  {
+    "id": "1993:Stephen Chow",
+    "name": "Stephen Chow",
+    "film": "Flirting Scholar",
+    "filmYear": 1993,
+    "status": "role_missing"
+  },
+  {
+    "id": "1993:Clint Eastwood",
+    "name": "Clint Eastwood",
+    "film": "In the Line of Fire",
+    "filmYear": 1993,
+    "status": "role_missing"
+  },
+  {
+    "id": "1993:Angela Bassett",
+    "name": "Angela Bassett",
     "film": "What's Love Got to Do with It",
     "filmYear": 1993,
     "status": "role_missing"
@@ -112,9 +133,9 @@
     "status": "role_missing"
   },
   {
-    "id": "1993:Jason Robards",
-    "name": "Jason Robards",
-    "film": "Philadelphia",
+    "id": "1993:Jackie Chan",
+    "name": "Jackie Chan",
+    "film": "Crime Story",
     "filmYear": 1993,
     "status": "role_missing"
   },
@@ -133,16 +154,9 @@
     "status": "role_missing"
   },
   {
-    "id": "1993:Julianne Moore",
-    "name": "Julianne Moore",
-    "film": "Short Cuts",
-    "filmYear": 1993,
-    "status": "role_missing"
-  },
-  {
-    "id": "1993:Robert Downey Jr.",
-    "name": "Robert Downey Jr.",
-    "film": "Short Cuts",
+    "id": "1993:John Malkovich",
+    "name": "John Malkovich",
+    "film": "In the Line of Fire",
     "filmYear": 1993,
     "status": "role_missing"
   },
@@ -154,23 +168,16 @@
     "status": "role_missing"
   },
   {
-    "id": "1993:Sally Field",
-    "name": "Sally Field",
-    "film": "Mrs. Doubtfire",
+    "id": "1993:Julia Roberts",
+    "name": "Julia Roberts",
+    "film": "The Pelican Brief",
     "filmYear": 1993,
     "status": "role_missing"
   },
   {
-    "id": "1993:Sela Ward",
-    "name": "Sela Ward",
-    "film": "The Fugitive",
-    "filmYear": 1993,
-    "status": "role_missing"
-  },
-  {
-    "id": "1993:Juliette Binoche",
-    "name": "Juliette Binoche",
-    "film": "Three Colors: Blue",
+    "id": "1993:Michael Douglas",
+    "name": "Michael Douglas",
+    "film": "Falling Down",
     "filmYear": 1993,
     "status": "role_missing"
   },
@@ -182,9 +189,9 @@
     "status": "role_missing"
   },
   {
-    "id": "1993:Winston Chao",
-    "name": "Winston Chao",
-    "film": "The Wedding Banquet",
+    "id": "1993:Takeshi Kitano",
+    "name": "Takeshi Kitano",
+    "film": "Sonatine",
     "filmYear": 1993,
     "status": "role_missing"
   },
@@ -203,9 +210,9 @@
     "status": "role_missing"
   },
   {
-    "id": "1993:Wesley Snipes",
-    "name": "Wesley Snipes",
-    "film": "Demolition Man",
+    "id": "1993:Brigitte Lin",
+    "name": "Brigitte Lin",
+    "film": "The Bride with White Hair",
     "filmYear": 1993,
     "status": "role_missing"
   },
@@ -224,9 +231,9 @@
     "status": "role_missing"
   },
   {
-    "id": "1993:Matthew McConaughey",
-    "name": "Matthew McConaughey",
-    "film": "Dazed and Confused",
+    "id": "1993:Jet Li",
+    "name": "Jet Li",
+    "film": "Fong Sai Yuk",
     "filmYear": 1993,
     "status": "role_missing"
   },
