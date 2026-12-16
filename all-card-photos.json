@@ -5930,6 +5930,34 @@
       "license": "외부 작품 사진 · 재사용 권리 미확인",
       "verification": "local_jpeg_decoded",
       "reviewRevision": "1999-1"
+    },
+    "1999:Brad Pitt": {
+      "url": "./assets/photos/d4a69ed1d6358730af26128c.jpg",
+      "source": "https://note.com/furip/n/n975fd7418864",
+      "position": "50% 0%",
+      "zoom": 1,
+      "originalUrl": "https://assets.st-note.com/production/uploads/images/55133708/picture_pc_43fc7189ba43c78e5614a53b9ce9b682.jpg?width=1200",
+      "film": "Fight Club",
+      "filmYear": 1999,
+      "kind": "role",
+      "artist": "",
+      "license": "외부 작품 사진 · 재사용 권리 미확인",
+      "verification": "local_jpeg_decoded",
+      "reviewRevision": "1999-2"
+    },
+    "1999:Matt Damon": {
+      "url": "./assets/photos/19757da0ac54f2eb6f036a53.jpg",
+      "source": "https://www.imdb.com/title/tt0134119/mediaviewer/rm4121917440/",
+      "position": "50% 0%",
+      "zoom": 1,
+      "originalUrl": "https://m.media-amazon.com/images/M/MV5BZGI2YTRkMzYtMTUwZC00Nzc1LWE2ZjEtMjYxMTZkOGUxNGUyXkEyXkFqcGc%40._V1_.jpg",
+      "film": "The Talented Mr. Ripley",
+      "filmYear": 1999,
+      "kind": "role",
+      "artist": "",
+      "license": "외부 작품 사진 · 재사용 권리 미확인",
+      "verification": "local_jpeg_decoded",
+      "reviewRevision": "1999-2"
     }
   },
   "tagged": {},
