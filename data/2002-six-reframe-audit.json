@@ -1,0 +1,89 @@
+{
+  "updated": 6,
+  "rows": [
+    {
+      "id": "2002:Adrien Brody",
+      "url": "./assets/photos/6aa6d27d0b6f83584e23c880.jpg",
+      "sourceSize": [
+        600,
+        474
+      ],
+      "crop": [
+        0,
+        0,
+        379,
+        474
+      ]
+    },
+    {
+      "id": "2002:Chris Cooper",
+      "url": "./assets/photos/b51e24841e3ef0c60712f2da.jpg",
+      "sourceSize": [
+        600,
+        392
+      ],
+      "crop": [
+        17,
+        0,
+        314,
+        392
+      ]
+    },
+    {
+      "id": "2002:Daniel Day-Lewis",
+      "url": "./assets/photos/92a2be5d57611d3c817be7e7.jpg",
+      "sourceSize": [
+        600,
+        336
+      ],
+      "crop": [
+        250,
+        0,
+        269,
+        336
+      ]
+    },
+    {
+      "id": "2002:Moon So-ri",
+      "url": "./assets/photos/558a6e307566c8481f1b3053.jpg",
+      "sourceSize": [
+        600,
+        306
+      ],
+      "crop": [
+        64,
+        0,
+        245,
+        306
+      ]
+    },
+    {
+      "id": "2002:Meryl Streep",
+      "url": "./assets/photos/3f52060ef59161b8da08a805.jpg",
+      "sourceSize": [
+        600,
+        336
+      ],
+      "crop": [
+        4,
+        0,
+        269,
+        336
+      ]
+    },
+    {
+      "id": "2002:Tony Leung",
+      "url": "./assets/photos/d109604c8fb46a818f516a2c.jpg",
+      "sourceSize": [
+        1600,
+        900
+      ],
+      "crop": [
+        440,
+        0,
+        720,
+        900
+      ]
+    }
+  ]
+}
