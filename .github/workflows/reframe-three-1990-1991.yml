@@ -1,0 +1,123 @@
+name: Replace and frame three 1990 and 1991 role photos
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/reframe-three-1990-1991.yml']
+permissions:
+  contents: write
+concurrency:
+  group: reframe-three-1990-1991
+  cancel-in-progress: false
+jobs:
+  repair:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - run: pip install requests pillow opencv-python-headless playwright
+      - name: Download new exact-film images and crop to 4 by 5 with face margins
+        run: |
+          python - <<'PY'
+          import cv2, numpy as np, requests, io, json, hashlib, re
+          from PIL import Image, ImageOps
+          from pathlib import Path
+          from concurrent.futures import ThreadPoolExecutor
+          rows=[
+            ('1990:Meryl Streep','Postcards from the Edge',[
+              ('https://images.squarespace-cdn.com/content/v1/5aa69ee35ffd2038888cd0de/1544248736863-TN85F3K8DLCH0FKXO6KZ/unnamed-26.jpg','https://www.mattheweng.net/postcards-from-the-edge','Suzanne Vale, black dress and necklace, smiling, upper body'),
+              ('https://m.media-amazon.com/images/M/MV5BZjFmZDc1M2UtYjEwOS00MTkzLTk2MDEtYTY3ZTA0YmU1MTI1XkEyXkFqcGc%40._V1_.jpg','https://www.imdb.com/title/tt0100395/mediaviewer/rm3747977217/','Suzanne Vale in police costume, upper body')]),
+            ('1990:Tom Cruise','Days of Thunder',[
+              ('https://cdn.mos.cms.futurecdn.net/v2/t%3A0%2Cl%3A160%2Ccw%3A960%2Cch%3A720%2Cq%3A80%2Cw%3A960/ybnjfBqDdX8g4iByUnWzwH.jpg','https://www.cinemablend.com/movies/tom-cruise-reportedly-plans-days-of-thunder-sequel-nascar-jeff-gordon-weighs-in','Cole Trickle in white racing suit'),
+              ('https://images.squarespace-cdn.com/content/v1/53f119fde4b0cc6081eeaacb/1420744812609-M9FMXYSSUE6SUNVVMXLG/image-asset.jpeg?format=750w','https://cinemasins.com/videos/everything-wrong-with-days-of-thunder-in-8-minutes-or-less','Cole Trickle in named racing helmet')]),
+            ('1991:Al Pacino','Frankie and Johnny',[
+              ('https://clip.cafe/clipimg/i-dont-believe-that.jpg','https://clip.cafe/frankie-johnny-1991/i-dont-believe-that/','Johnny in plaid shirt, diner conversation'),
+              ('https://m.media-amazon.com/images/S/pv-target-images/12f4e7bd6eb319cfe2453cb7786707c7e47bd93a7875e7e4330a04ddba9ddcbb.jpg','https://www.primevideo.com/detail/Frankie-Johnny/0OVFPA73AHMPGHDV4OX62M633E','Johnny in dark jacket at diner')])
+          ]
+          mp=Path('all-card-photos.json');data=json.loads(mp.read_text())
+          db=json.loads(re.search(r'<script[^>]*id="data"[^>]*>(.*?)</script>',Path('index.html').read_text(),re.S).group(1))
+          cards={a['id']:a for a in db['cards']}
+          def one(row):
+              id,film,candidates=row
+              assert cards[id]['film']==film
+              for url,src,evidence in candidates:
+                  try:
+                      r=requests.get(url,headers={'User-Agent':'Mozilla/5.0','Referer':src,'Accept':'image/*'},timeout=20);r.raise_for_status()
+                      im=ImageOps.exif_transpose(Image.open(io.BytesIO(r.content))).convert('RGB')
+                      w,h=im.size
+                      if min(w,h)<200:raise ValueError('small source')
+                      gray=cv2.cvtColor(np.array(im),cv2.COLOR_RGB2GRAY)
+                      cas=cv2.CascadeClassifier(cv2.data.haarcascades+'haarcascade_frontalface_default.xml')
+                      faces=cas.detectMultiScale(cv2.equalizeHist(gray),scaleFactor=1.06,minNeighbors=4,minSize=(max(30,int(min(w,h)*.12)),)*2)
+                      if not len(faces):
+                          # Profile-oriented source: try profile detector in both directions.
+                          cas=cv2.CascadeClassifier(cv2.data.haarcascades+'haarcascade_profileface.xml')
+                          faces=list(cas.detectMultiScale(gray,1.06,4,minSize=(30,30)))+[(w-x-fw,y,fw,fh) for x,y,fw,fh in cas.detectMultiScale(cv2.flip(gray,1),1.06,4,minSize=(30,30))]
+                      if not len(faces):raise ValueError('face not detected; reject automatic crop')
+                      x,y,fw,fh=map(int,max(faces,key=lambda b:b[2]*b[3]))
+                      # Largest possible 4:5 crop; center on face, leave room above and below.
+                      ch=min(h,int(w*1.25));cw=int(ch*.8)
+                      left=max(0,min(w-cw,round(x+fw/2-cw/2)))
+                      top=max(0,min(h-ch,round(y+fh*.42-ch*.39)))
+                      # All detected facial bounds must fit with nonzero margin.
+                      margins=[(x-left)/cw,(left+cw-x-fw)/cw,(y-top)/ch,(top+ch-y-fh)/ch]
+                      if min(margins)<.015:raise ValueError('unsafe face crop '+str(margins))
+                      crop=im.crop((left,top,left+cw,top+ch))
+                      crop=crop.resize((640,800),Image.Resampling.LANCZOS)
+                      p=Path('assets/photos')/(hashlib.sha256((id+url+'face-safe-v1').encode()).hexdigest()[:24]+'.jpg')
+                      crop.save(p,'JPEG',quality=94,optimize=True)
+                      with Image.open(p) as test:assert test.size==(640,800);test.verify()
+                      # In wide detail view show upper part of the portrait so head stays in frame.
+                      result=dict(url='./'+str(p),originalUrl=url,source=src,film=film,filmYear=cards[id]['filmYear'],kind='role',artist='',license='외부 작품 사진 · 재사용 권리 미확인',verification='download_and_face_bounds_checked',evidence=evidence,reviewRevision='1990-6' if id.startswith('1990') else '1991-3',position='50% 0%',fit='cover',zoom=1,origin='center',faceBounds=[round((x-left)/cw,4),round((y-top)/ch,4),round(fw/cw,4),round(fh/ch,4)])
+                      print('NEW JPEG',id,p,im.size,'face margins',margins,flush=True)
+                      return id,result
+                  except Exception as e:print('REJECT',id,url,str(e),flush=True)
+              return id,None
+          with ThreadPoolExecutor(max_workers=3) as pool:results=dict(pool.map(one,rows))
+          for id,p in results.items():
+              if p:data['roles'][id]=p
+          mp.write_text(json.dumps(data,ensure_ascii=False,separators=(',',':')))
+          Path('/tmp/reframe-three.json').write_text(json.dumps(results,ensure_ascii=False))
+          assert all(results.values()),[k for k,v in results.items() if not v]
+          PY
+      - run: python -m playwright install --with-deps webkit
+      - name: Check actual card rendering, full-bleed image and visible face bounds
+        run: |
+          python -m http.server 8000 >/tmp/reframe-http.log 2>&1 &
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          from playwright.sync_api import sync_playwright
+          rows=json.loads(Path('/tmp/reframe-three.json').read_text())
+          with sync_playwright() as p:
+              browser=p.webkit.launch()
+              page=browser.new_page(**p.devices['iPhone 13'])
+              page.route('**/*',lambda r:r.continue_() if r.request.url.startswith('http://127.0.0.1:8000/') else r.abort())
+              for year in (1990,1991):
+                  page.goto(f'http://127.0.0.1:8000/index.html?preview={year}&roster=all',wait_until='domcontentloaded')
+                  page.wait_for_function('Object.keys(allCardPhotos.roles).length>0')
+                  for id,row in rows.items():
+                      if not id.startswith(str(year)):continue
+                      selector='[data-photo-id="'+id+'"] img'
+                      loc=page.locator(selector).first
+                      loc.scroll_into_view_if_needed()
+                      page.wait_for_function("""a=>{const i=document.querySelector(a[0]);return i&&i.complete&&i.naturalWidth===640&&i.naturalHeight===800&&!i.hidden&&i.currentSrc.endsWith(a[1])&&getComputedStyle(i).objectFit==='cover'}""",arg=[selector,row['url'][1:]],timeout=12000)
+                      bounds=loc.evaluate("""(i,b)=>{let r=i.getBoundingClientRect(),s=Math.max(r.width/i.naturalWidth,r.height/i.naturalHeight),w=i.naturalWidth*s,h=i.naturalHeight*s,dx=(r.width-w)/2,dy=0;return [dx+b[0]*w,dy+b[1]*h,r.width-(dx+(b[0]+b[2])*w),r.height-(dy+(b[1]+b[3])*h)]}""",row['faceBounds'])
+                      assert min(bounds)>-1,(id,bounds)
+                      loc.screenshot(path='/tmp/reframe-'+id.replace(':','-').replace(' ','-')+'.png')
+                      print('WEBKIT FULL FACE PASS',id,bounds,flush=True)
+              browser.close()
+          PY
+      - name: Commit validated JPEGs and photo metadata
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add all-card-photos.json assets/photos
+          git diff --cached --quiet || (git commit -m "Replace three cropped faces with verified 4:5 local film stills" && git pull --rebase origin main && git push origin HEAD:main)
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: three-reframed-cards
+          path: /tmp/reframe-*.png
