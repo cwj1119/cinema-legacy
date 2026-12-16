@@ -1,0 +1,77 @@
+name: Cache Tommy Lee Jones JFK still
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/fix-tommy-jfk.yml']
+permissions:
+  contents: write
+jobs:
+  fix:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - run: pip install requests pymupdf pillow playwright
+      - name: Extract exact courtroom film still and store JPEG
+        run: |
+          python - <<'PY'
+          import requests, fitz, io, json
+          from PIL import Image
+          from pathlib import Path
+          url='https://www.doctormacro.com/Movie%20Star%20Pages/Nick%20Zegarac/Reviews/NZ%20Review%20-%20J.F.K.pdf'
+          r=requests.get(url,headers={'User-Agent':'Mozilla/5.0'},timeout=35)
+          r.raise_for_status()
+          doc=fitz.open(stream=r.content,filetype='pdf')
+          page=doc[18]
+          # Source page 18 (PDF page 19), lower-left still: Clay Shaw in profile holding a cigarette.
+          # Normalized bounds from the inspected source page; crop to the actor's side.
+          w,h=page.rect.width,page.rect.height
+          clip=fitz.Rect(w*0.043,h*0.727,w*0.263,h*0.918)
+          pix=page.get_pixmap(matrix=fitz.Matrix(3,3),clip=clip,alpha=False)
+          im=Image.open(io.BytesIO(pix.tobytes('png'))).convert('RGB')
+          assert min(im.size)>=180,im.size
+          path=Path('assets/photos/8db0331329fa32be621a9911.jpg')
+          im.save(path,'JPEG',quality=94,optimize=True)
+          with Image.open(path) as test:test.verify()
+          p=Path('all-card-photos.json')
+          d=json.loads(p.read_text())
+          d['roles']['1991:Tommy Lee Jones']=dict(url='./'+str(path),source=url+'#page=19',film='JFK',filmYear=1991,kind='role',artist='',license='외부 작품 사진 · 재사용 권리 미확인',verification='source_still_download_validated',evidence='JFK (1991), Clay Shaw courtroom still, review page 18, lower-left image',reviewRevision='1991-3',position='50% 15%',fit='cover',zoom=1,origin='center')
+          p.write_text(json.dumps(d,ensure_ascii=False,separators=(',',':')))
+          print('JPEG',path,im.size,flush=True)
+          PY
+      - run: python -m playwright install --with-deps webkit
+      - name: Verify all five local JPEGs in mobile WebKit
+        run: |
+          python -m http.server 8000 >/tmp/jfk-http.log 2>&1 &
+          python - <<'PY'
+          from playwright.sync_api import sync_playwright
+          import json
+          from pathlib import Path
+          roles=json.loads(Path('all-card-photos.json').read_text())['roles']
+          ids=['1990:Mary McDonnell','1990:Meryl Streep','1990:Tom Cruise','1991:Tommy Lee Jones','1991:Al Pacino']
+          with sync_playwright() as p:
+              browser=p.webkit.launch()
+              page=browser.new_page(**p.devices['iPhone 13'])
+              page.route('**/*',lambda r:r.continue_() if r.request.url.startswith('http://127.0.0.1:8000/') else r.abort())
+              for year in (1990,1991):
+                  page.goto(f'http://127.0.0.1:8000/index.html?preview={year}&roster=all',wait_until='domcontentloaded')
+                  page.wait_for_function('Object.keys(allCardPhotos.roles).length>0')
+                  for id in ids:
+                      if not id.startswith(str(year)):continue
+                      url=roles[id]['url']
+                      assert url.startswith('./assets/photos/') and Path(url).is_file()
+                      selector='[data-photo-id="'+id+'"] img'
+                      page.locator(selector).first.scroll_into_view_if_needed()
+                      page.wait_for_function("""a=>{const i=document.querySelector(a[0]);return i&&i.complete&&i.naturalWidth>0&&!i.hidden&&i.currentSrc.endsWith(a[1])&&getComputedStyle(i).objectFit==='cover'}""",arg=[selector,url[1:]],timeout=12000)
+                      print('WEBKIT PASS',id,flush=True)
+              browser.close()
+          PY
+      - name: Commit validated still
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add all-card-photos.json assets/photos/8db0331329fa32be621a9911.jpg
+          git diff --cached --quiet || (git commit -m "Cache Tommy Lee Jones JFK courtroom still and verify all five repairs" && git pull --rebase origin main && git push origin HEAD:main)
