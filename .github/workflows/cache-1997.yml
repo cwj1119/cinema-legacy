@@ -16,7 +16,7 @@ jobs:
           python - <<'PY'
           import json, urllib.request, io, pathlib, hashlib, concurrent.futures
           from PIL import Image
-          candidates=json.loads(r'''[{"id":"1997:Jack Nicholson","film":"As Good as It Gets","filmYear":1997,"candidates":[{"url":"https://i.pinimg.com/originals/69/a8/f0/69a8f01688b13cf51dde4714a1422aac.jpg","source":"https://uk.pinterest.com/pin/jack-nicholson-as-melvin-udall-in-as-good-as-it-gets-1997--505106914439745231/","position":"50% 25%","zoom":1},{"url":"https://img2.rtve.es/im/16785180/?w=900","source":"https://www.rtve.es/television/20251026/mejor-imposible-ultima-pelicula-doblete-oscar-mejor-actor-actriz-rtve-play/16783888.shtml","position":"50% 15%","zoom":1},{"url":"https://ilarge.lisimg.com/image/5725179/740full-as-good-as-it-gets-screenshot.jpg","source":"https://www.listal.com/viewimage/5725179","position":"25% 25%","zoom":1}]}]''')
+          candidates=json.loads(r'''[{"id":"1997:Robert De Niro","film":"Jackie Brown","filmYear":1997,"candidates":[{"url":"https://cdn1.faroutmagazine.co.uk/uploads/1/2023/03/Louis-Gara-Robert-De-Niro-Jackie-Brown-1997-Quentin-Tarantino-Far-Out-Magazine-1140x855.jpg","source":"https://faroutmagazine.co.uk/one-smile-took-robert-de-niro-three-days-to-shoot/","position":"50% 0%","zoom":1}]},{"id":"1997:Kevin Spacey","film":"L.A. Confidential","filmYear":1997,"candidates":[{"url":"https://thefilmexperience.net/storage/LAConfidential-Spacey.jpg?__SQUARESPACE_CACHEVERSION=1657906082210","source":"https://thefilmexperience.net/blog/2022/7/15/ranking-the-men-of-la-confidential.html","position":"50% 0%","zoom":1},{"url":"https://m.media-amazon.com/images/M/MV5BOWFmY2IwNGItMzNmYy00MmIwLThiNmEtNDFmYTBhNzIzZDFhXkEyXkFqcGc%40._V1_.jpg","source":"https://www.imdb.com/title/tt0119488/mediaviewer/rm3322774529/","position":"50% 0%","zoom":1}]}]''')
           p=pathlib.Path('all-card-photos.json')
           j=json.loads(p.read_text())
           def cache(a):
@@ -37,17 +37,18 @@ jobs:
                           dest.parent.mkdir(parents=True,exist_ok=True)
                           im.convert('RGB').save(dest,quality=90)
                       if min(size)<200: raise ValueError('image too small')
-                      return a['id'],dict(c,url='./'+str(dest),originalUrl=c.get('originalUrl',url),film=a['film'],filmYear=a['filmYear'],kind='role',artist=c.get('artist',''),license=c.get('license','외부 작품 사진 · 재사용 권리 미확인'),verification='local_jpeg_decoded',reviewRevision='1997-2'),str(size)
+                      return a['id'],dict(c,url='./'+str(dest),originalUrl=c.get('originalUrl',url),film=a['film'],filmYear=a['filmYear'],kind='role',artist=c.get('artist',''),license=c.get('license','외부 작품 사진 · 재사용 권리 미확인'),verification='local_jpeg_decoded',reviewRevision='1997-3'),str(size)
                   except Exception as e: print('SOURCE FAIL',a['id'],url,str(e),flush=True)
               return a['id'],None,'FAILED'
           with concurrent.futures.ThreadPoolExecutor(max_workers=10) as pool: results=list(pool.map(cache,candidates))
           for id,result,size in results:
               if result: j['roles'][id]=result
               print(id,size,flush=True)
+          assert all(x[1] for x in results), 'Replacement download failed'
           p.write_text(json.dumps(j,ensure_ascii=False,indent=2)+'\n')
           html=pathlib.Path('index.html')
           import re
-          html.write_text(re.sub(r'all-card-photos\.json\?v=[^\x27\x22]+','all-card-photos.json?v=1997-2',html.read_text()))
+          html.write_text(re.sub(r'all-card-photos\.json\?v=[^\x27\x22]+','all-card-photos.json?v=1997-3',html.read_text()))
           missing=[a['id'] for a in candidates if not j['roles'].get(a['id'],{}).get('url','').startswith('./assets/photos/')]
           print('MISSING',missing,flush=True)
           print('SUCCESS',sum(bool(x[1]) for x in results),'OF',len(candidates))
@@ -72,7 +73,7 @@ jobs:
               browser=p.webkit.launch()
               page=browser.new_page(**p.devices['iPhone 13'])
               page.route('**/*',lambda r:r.continue_() if r.request.url.startswith('http://127.0.0.1:8000/') else r.abort())
-              page.goto('http://127.0.0.1:8000/?preview=1997&v=1997-2')
+              page.goto('http://127.0.0.1:8000/?preview=1997&v=1997-3')
               page.wait_for_function('allCardPhotos.coverage!==null')
               assert page.locator('#app .photoCard').count()==30
               try:
