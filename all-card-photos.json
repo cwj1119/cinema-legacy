@@ -838,14 +838,14 @@
       "originalUrl": "https://books.openbookpublishers.com/10.11647/obp.0283/image/fig-15.jpg"
     },
     "1990:Kathy Bates": {
-      "url": "https://static.wixstatic.com/media/cc392c_1d1a067b524b4e37af422d3a9d19aa15~mv2.jpg/v1/fill/w_1000%2Ch_578%2Cal_c%2Cq_85%2Cusm_0.66_1.00_0.01/cc392c_1d1a067b524b4e37af422d3a9d19aa15~mv2.jpg",
+      "url": "./assets/photos/fd497ef5098e519e40b05c18.jpg",
       "source": "https://www.thefrightclubni.com/post/king-s-corner-misery-1990",
       "film": "Misery",
       "filmYear": 1990,
       "kind": "role",
       "artist": "",
       "license": "외부 작품 사진 · 재사용 권리 미확인",
-      "verification": "source_still",
+      "verification": "source_download_validated",
       "evidence": "Annie Wilkes with wide eyes and intense expression, plaid shirt",
       "originalUrl": "https://static.wixstatic.com/media/cc392c_1d1a067b524b4e37af422d3a9d19aa15~mv2.jpg/v1/fill/w_1000%2Ch_578%2Cal_c%2Cq_85%2Cusm_0.66_1.00_0.01/cc392c_1d1a067b524b4e37af422d3a9d19aa15~mv2.jpg",
       "reviewRevision": "1990-5",
@@ -874,14 +874,14 @@
       "position": "50% 45%"
     },
     "1990:Julia Roberts": {
-      "url": "https://imagenes.elpais.com/resizer/v2/2L3WQWTT2RBYLDOUA3E5ZQGIVQ.jpeg?auth=4f32da8ecbcc67149da227c6909a09bc65b316bccf5b5ae11bf2f3f4fac804f3&focal=1710%2C150&height=1470&width=1960",
+      "url": "./assets/photos/f0d450889e5cd48e487733ac.jpg",
       "source": "https://elpais.com/cultura/2023-03-23/la-risa-de-las-mujeres-menades-giocondas-y-mujeres-divertidas.html",
       "film": "Pretty Woman",
       "filmYear": 1990,
       "kind": "role",
       "artist": "",
       "license": "외부 작품 사진 · 재사용 권리 미확인",
-      "verification": "source_still",
+      "verification": "source_download_validated",
       "evidence": "Vivian laughing in iconic red opera gown during jewelry box scene",
       "originalUrl": "https://imagenes.elpais.com/resizer/v2/2L3WQWTT2RBYLDOUA3E5ZQGIVQ.jpeg?auth=4f32da8ecbcc67149da227c6909a09bc65b316bccf5b5ae11bf2f3f4fac804f3&focal=1710%2C150&height=1470&width=1960",
       "reviewRevision": "1990-5",
@@ -1593,7 +1593,7 @@
       "alternates": []
     },
     "1990:Anjelica Huston": {
-      "url": "https://4.bp.blogspot.com/-oZj2eGrmKjw/UbnJnJRyiPI/AAAAAAAAAhQ/pi0MSgvcHtA/s1600/grifterslilly.jpg",
+      "url": "./assets/photos/912ebaba31d7e17e1c32f977.jpg",
       "originalUrl": "https://4.bp.blogspot.com/-oZj2eGrmKjw/UbnJnJRyiPI/AAAAAAAAAhQ/pi0MSgvcHtA/s1600/grifterslilly.jpg",
       "source": "https://btchflcks.com/2013/06/the-grifters-yeuch.html",
       "film": "The Grifters",
@@ -1601,7 +1601,7 @@
       "kind": "role",
       "artist": "",
       "license": "외부 작품 사진 링크 · 재사용 권리 미확인",
-      "verification": "source_matched",
+      "verification": "source_download_validated",
       "reviewRevision": "new-card-stills-v1",
       "position": "50% 25%",
       "zoom": 1
@@ -6828,34 +6828,36 @@
       "reviewRevision": "2003-1"
     },
     "1990:Kevin Costner": {
-      "url": "https://focus.telerama.fr/2026/02/25/193/71/2596/1731/1600/1067/60/0/c2e6cc0_upload-1-pdqbjtytivm1-4-danseaveclesloups199004.jpg",
+      "url": "./assets/photos/6751ccf0246e4ef6edce0fa1.jpg",
       "source": "https://www.telerama.fr/cinema/danse-avec-les-loups-de-kevin-costner-le-mega-succes-des-annees-1990-a-re-voir-arte-5706_cri-7026077.php",
       "film": "Dances with Wolves",
       "filmYear": 1990,
       "kind": "role",
       "artist": "",
       "license": "외부 작품 사진 · 재사용 권리 미확인",
-      "verification": "source_still",
+      "verification": "source_download_validated",
       "evidence": "Kevin Costner — Dances with Wolves",
       "position": "50% 0%",
       "zoom": 1,
       "fit": "cover",
-      "reviewRevision": "1990-6"
+      "reviewRevision": "1990-6",
+      "originalUrl": "https://focus.telerama.fr/2026/02/25/193/71/2596/1731/1600/1067/60/0/c2e6cc0_upload-1-pdqbjtytivm1-4-danseaveclesloups199004.jpg"
     },
     "1990:Gérard Depardieu": {
-      "url": "https://i.pinimg.com/736x/f3/b9/df/f3b9df8241b4c46c2a4d37330eeb31b9.jpg",
+      "url": "./assets/photos/eb04e96a5db53b64f2ea8a02.jpg",
       "source": "https://www.pinterest.com/pin/333055334925077526/",
       "film": "Cyrano de Bergerac",
       "filmYear": 1990,
       "kind": "role",
       "artist": "",
       "license": "외부 작품 사진 · 재사용 권리 미확인",
-      "verification": "source_still",
+      "verification": "source_download_validated",
       "evidence": "Gérard Depardieu — Cyrano de Bergerac",
       "position": "50% 0%",
       "zoom": 1,
       "fit": "cover",
-      "reviewRevision": "1990-6"
+      "reviewRevision": "1990-6",
+      "originalUrl": "https://i.pinimg.com/736x/f3/b9/df/f3b9df8241b4c46c2a4d37330eeb31b9.jpg"
     },
     "1990:Richard Harris": {
       "url": "https://www.irishexaminer.com/cms_media/module_img/10003/5001614_13_articleinline_003_20RICHARD_20HARRIS_20AS_20THE_20BULL_20MCCABE.jpg",
@@ -6873,19 +6875,20 @@
       "reviewRevision": "1990-6"
     },
     "1990:Andy Garcia": {
-      "url": "https://br.web.img3.acsta.net/pictures/20/11/04/15/25/0115661.jpg",
+      "url": "./assets/photos/01b605633cace4dae1243aa5.jpg",
       "source": "https://www.adorocinema.com/personalidades/personalidade-1793/fotos/detalhe/?cmediafile=21775586",
       "film": "The Godfather Part III",
       "filmYear": 1990,
       "kind": "role",
       "artist": "",
       "license": "외부 작품 사진 · 재사용 권리 미확인",
-      "verification": "source_still",
+      "verification": "source_download_validated",
       "evidence": "Andy Garcia — The Godfather Part III",
       "position": "50% 0%",
       "zoom": 1,
       "fit": "cover",
-      "reviewRevision": "1990-6"
+      "reviewRevision": "1990-6",
+      "originalUrl": "https://br.web.img3.acsta.net/pictures/20/11/04/15/25/0115661.jpg"
     },
     "1990:Graham Greene": {
       "url": "https://s.yimg.com/ny/api/res/1.2/QHGjxtuXD3d7N7LM1EWbKA--/YXBwaWQ9aGlnaGxhbmRlcjt3PTEyNDI7aD02NTI7Y2Y9d2VicA--/https%3A/media.zenfs.com/en/we_are_the_mighty_690/3234029c0db8f89ce1d389ce7251896b",
@@ -6903,19 +6906,20 @@
       "reviewRevision": "1990-6"
     },
     "1990:Al Pacino": {
-      "url": "https://static.independent.co.uk/2020/12/08/08/newFile-2.jpg?fit=crop&height=900&width=1200",
+      "url": "./assets/photos/222b133b53ad57f2941211d4.jpg",
       "source": "https://www.independent.co.uk/arts-entertainment/films/news/the-godfather-part-3-al-pacino-francis-ford-coppola-b1767829.html",
       "film": "The Godfather Part III",
       "filmYear": 1990,
       "kind": "role",
       "artist": "",
       "license": "외부 작품 사진 · 재사용 권리 미확인",
-      "verification": "source_still",
+      "verification": "source_download_validated",
       "evidence": "Al Pacino — The Godfather Part III",
       "position": "50% 0%",
       "zoom": 1,
       "fit": "cover",
-      "reviewRevision": "1990-6"
+      "reviewRevision": "1990-6",
+      "originalUrl": "https://static.independent.co.uk/2020/12/08/08/newFile-2.jpg?fit=crop&height=900&width=1200"
     },
     "1990:Meryl Streep": {
       "url": "./assets/photos/572bab3f3188ced25b3b2f67.jpg",
@@ -6956,19 +6960,20 @@
       "reviewRevision": "1990-6"
     },
     "1990:Annette Bening": {
-      "url": "https://cdn.mos.cms.futurecdn.net/saczphg5nRJFV4wzG6E74N-1024-80.jpg",
+      "url": "./assets/photos/e2b422183b51699ae17fbaa4.jpg",
       "source": "https://www.cinemablend.com/movies/sneaky-great-movies-about-con-artists",
       "film": "The Grifters",
       "filmYear": 1990,
       "kind": "role",
       "artist": "",
       "license": "외부 작품 사진 · 재사용 권리 미확인",
-      "verification": "source_still",
+      "verification": "source_download_validated",
       "evidence": "Annette Bening — The Grifters",
       "position": "50% 0%",
       "zoom": 1,
       "fit": "cover",
-      "reviewRevision": "1990-6"
+      "reviewRevision": "1990-6",
+      "originalUrl": "https://cdn.mos.cms.futurecdn.net/saczphg5nRJFV4wzG6E74N-1024-80.jpg"
     },
     "1990:Diane Ladd": {
       "url": "https://m.media-amazon.com/images/M/MV5BYTBhNmVhYjAtZTYwNi00NWE5LTg5ZDUtNzViYmU4OTc2OGE2XkEyXkFqcGc%40._V1_FMjpg_UX1000_.jpg",
@@ -7003,49 +7008,52 @@
       "origin": "center"
     },
     "1990:Michelle Pfeiffer": {
-      "url": "https://m.media-amazon.com/images/M/MV5BZjk3ZThlNzYtMTVmNy00ZDVlLTkwM2MtZWRkODEwYWE4NGM2XkEyXkFqcGc%40._V1_.jpg",
+      "url": "./assets/photos/56e799692ef59db483e85613.jpg",
       "source": "https://www.imdb.com/title/tt0100530/mediaviewer/rm76504576",
       "film": "The Russia House",
       "filmYear": 1990,
       "kind": "role",
       "artist": "",
       "license": "외부 작품 사진 · 재사용 권리 미확인",
-      "verification": "source_still",
+      "verification": "source_download_validated",
       "evidence": "Michelle Pfeiffer — The Russia House",
       "position": "50% 0%",
       "zoom": 1,
       "fit": "cover",
-      "reviewRevision": "1990-6"
+      "reviewRevision": "1990-6",
+      "originalUrl": "https://m.media-amazon.com/images/M/MV5BZjk3ZThlNzYtMTVmNy00ZDVlLTkwM2MtZWRkODEwYWE4NGM2XkEyXkFqcGc%40._V1_.jpg"
     },
     "1990:Ahn Sung-ki": {
-      "url": "https://cphoto.asiae.co.kr/listimglink/1/2020092114191993295_1600665559.jpg",
+      "url": "./assets/photos/2664e9b0e94e71157f91b856.jpg",
       "source": "https://www.asiae.co.kr/article/2020092114243646429",
       "film": "Nambugun",
       "filmYear": 1990,
       "kind": "role",
       "artist": "",
       "license": "외부 작품 사진 · 재사용 권리 미확인",
-      "verification": "source_still",
+      "verification": "source_download_validated",
       "evidence": "Ahn Sung-ki — Nambugun",
       "position": "50% 0%",
       "zoom": 1,
       "fit": "cover",
-      "reviewRevision": "1990-6"
+      "reviewRevision": "1990-6",
+      "originalUrl": "https://cphoto.asiae.co.kr/listimglink/1/2020092114191993295_1600665559.jpg"
     },
     "1990:Nicolas Cage": {
-      "url": "https://www.slashfilm.com/img/gallery/the-bizarre-improvised-nicolas-cage-song-that-was-cut-from-wild-at-heart/l-intro-1648134234.jpg",
+      "url": "./assets/photos/9b310c1730be506046c83fdb.jpg",
       "source": "https://www.slashfilm.com/809558/the-bizarre-improvised-nicolas-cage-song-that-was-cut-from-wild-at-heart/",
       "film": "Wild at Heart",
       "filmYear": 1990,
       "kind": "role",
       "artist": "",
       "license": "외부 작품 사진 · 재사용 권리 미확인",
-      "verification": "source_still",
+      "verification": "source_download_validated",
       "evidence": "Nicolas Cage — Wild at Heart",
       "position": "50% 0%",
       "zoom": 1,
       "fit": "cover",
-      "reviewRevision": "1990-6"
+      "reviewRevision": "1990-6",
+      "originalUrl": "https://www.slashfilm.com/img/gallery/the-bizarre-improvised-nicolas-cage-song-that-was-cut-from-wild-at-heart/l-intro-1648134234.jpg"
     },
     "1990:Laura Dern": {
       "url": "https://res.cloudinary.com/ct-cloudinary/image/upload/c_fill%2Cdpr_3.0%2Cf_auto%2Cg_center%2Ch_440%2Cq_80%2Cw_779/v1744028639/sailor-et-lula_beldbt",
@@ -7078,49 +7086,52 @@
       "reviewRevision": "1990-6"
     },
     "1990:Bruce Willis": {
-      "url": "https://awsimages.detik.net.id/community/media/visual/2023/06/26/die-hard-2-1_169.png?w=1200",
+      "url": "./assets/photos/1e33962d68b4458030e2239f.jpg",
       "source": "https://hot.detik.com/movie/d-6792668/ini-dialog-yang-dibenci-bruce-willis-di-die-hard-2",
       "film": "Die Hard 2",
       "filmYear": 1990,
       "kind": "role",
       "artist": "",
       "license": "외부 작품 사진 · 재사용 권리 미확인",
-      "verification": "source_still",
+      "verification": "source_download_validated",
       "evidence": "Bruce Willis — Die Hard 2",
       "position": "50% 0%",
       "zoom": 1,
       "fit": "cover",
-      "reviewRevision": "1990-6"
+      "reviewRevision": "1990-6",
+      "originalUrl": "https://awsimages.detik.net.id/community/media/visual/2023/06/26/die-hard-2-1_169.png?w=1200"
     },
     "1990:Tony Leung": {
-      "url": "https://ilarge.lisimg.com/image/21978173/1118full-bullet-in-the-head-screenshot.jpg",
+      "url": "./assets/photos/951a84d65170502fd5195a6b.jpg",
       "source": "https://www.listal.com/viewimage/21978173",
       "film": "Bullet in the Head",
       "filmYear": 1990,
       "kind": "role",
       "artist": "",
       "license": "외부 작품 사진 · 재사용 권리 미확인",
-      "verification": "source_still",
+      "verification": "source_download_validated",
       "evidence": "Tony Leung — Bullet in the Head",
       "position": "50% 0%",
       "zoom": 1,
       "fit": "cover",
-      "reviewRevision": "1990-6"
+      "reviewRevision": "1990-6",
+      "originalUrl": "https://ilarge.lisimg.com/image/21978173/1118full-bullet-in-the-head-screenshot.jpg"
     },
     "1990:Michael J. Fox": {
-      "url": "https://kennedymarshall.com/uploads/gallery/202312/20231215033201_192306662.jpg",
+      "url": "./assets/photos/295095f6d3ee227b29369a16.jpg",
       "source": "https://kennedymarshall.com/previous-films/back-to-the-future-iii/",
       "film": "Back to the Future Part III",
       "filmYear": 1990,
       "kind": "role",
       "artist": "",
       "license": "외부 작품 사진 · 재사용 권리 미확인",
-      "verification": "source_still",
+      "verification": "source_download_validated",
       "evidence": "Michael J. Fox — Back to the Future Part III",
       "position": "50% 0%",
       "zoom": 1,
       "fit": "cover",
-      "reviewRevision": "1990-6"
+      "reviewRevision": "1990-6",
+      "originalUrl": "https://kennedymarshall.com/uploads/gallery/202312/20231215033201_192306662.jpg"
     },
     "1990:Christopher Lloyd": {
       "url": "https://www.kinonews.ru/insimgs/shotimg/shotimg23402_8.jpg",
@@ -7176,79 +7187,84 @@
       "reviewRevision": "1990-6"
     },
     "1990:Denzel Washington": {
-      "url": "https://m.media-amazon.com/images/M/MV5BMjliMzIzNGYtMjdkNi00N2Y4LTk2ZTYtZTFkNDhmNDJkYWI2XkEyXkFqcGc%40._V1_.jpg",
+      "url": "./assets/photos/efa1eedf413d1a900c5c001f.jpg",
       "source": "https://m.imdb.com/title/tt0100168/mediaviewer/rm2881849601/",
       "film": "Mo' Better Blues",
       "filmYear": 1990,
       "kind": "role",
       "artist": "",
       "license": "외부 작품 사진 · 재사용 권리 미확인",
-      "verification": "source_still",
+      "verification": "source_download_validated",
       "evidence": "Denzel Washington — Mo' Better Blues",
       "position": "50% 0%",
       "zoom": 1,
       "fit": "cover",
-      "reviewRevision": "1990-6"
+      "reviewRevision": "1990-6",
+      "originalUrl": "https://m.media-amazon.com/images/M/MV5BMjliMzIzNGYtMjdkNi00N2Y4LTk2ZTYtZTFkNDhmNDJkYWI2XkEyXkFqcGc%40._V1_.jpg"
     },
     "1990:Stephen Chow": {
-      "url": "https://photo.znews.vn/w660/Uploaded/xbhunku/2016_02_09/ctt1_1.jpg",
+      "url": "./assets/photos/1c45083b3fe0a121fb62fb6f.jpg",
       "source": "https://znews.vn/nhung-bo-phim-hay-nhat-den-tu-chau-tinh-tri-post625575.html",
       "film": "All for the Winner",
       "filmYear": 1990,
       "kind": "role",
       "artist": "",
       "license": "외부 작품 사진 · 재사용 권리 미확인",
-      "verification": "source_still",
+      "verification": "source_download_validated",
       "evidence": "Stephen Chow — All for the Winner",
       "position": "50% 0%",
       "zoom": 1,
       "fit": "cover",
-      "reviewRevision": "1990-6"
+      "reviewRevision": "1990-6",
+      "originalUrl": "https://photo.znews.vn/w660/Uploaded/xbhunku/2016_02_09/ctt1_1.jpg"
     },
     "1990:Andy Lau": {
-      "url": "https://www.fareastfilm.com/Archivi/FEFJ/ALL/0011/11761A.jpg",
+      "url": "./assets/photos/9dd118b6e78e38373933088b.jpg",
       "source": "https://www.fareastfilm.com/eng/archive/2023/a-moment-of-romance/?IDLYT=15535",
       "film": "A Moment of Romance",
       "filmYear": 1990,
       "kind": "role",
       "artist": "",
       "license": "외부 작품 사진 · 재사용 권리 미확인",
-      "verification": "source_still",
+      "verification": "source_download_validated",
       "evidence": "Andy Lau — A Moment of Romance",
       "position": "32% 0%",
       "zoom": 1,
       "fit": "cover",
-      "reviewRevision": "1990-6"
+      "reviewRevision": "1990-6",
+      "originalUrl": "https://www.fareastfilm.com/Archivi/FEFJ/ALL/0011/11761A.jpg"
     },
     "1990:Gong Li": {
-      "url": "https://m.media-amazon.com/images/M/MV5BMmEwMDE2YjAtZDJiMi00ZDE0LWE4NTQtOGYyOWViMGFkY2E2XkEyXkFqcGc%40._V1_.jpg",
+      "url": "./assets/photos/b8f8d9468164f963215b549b.jpg",
       "source": "https://www.imdb.com/title/tt0099902/mediaviewer/rm2257996800/",
       "film": "Ju Dou",
       "filmYear": 1990,
       "kind": "role",
       "artist": "",
       "license": "외부 작품 사진 · 재사용 권리 미확인",
-      "verification": "source_still",
+      "verification": "source_download_validated",
       "evidence": "Gong Li — Ju Dou",
       "position": "50% 0%",
       "zoom": 1,
       "fit": "cover",
-      "reviewRevision": "1990-6"
+      "reviewRevision": "1990-6",
+      "originalUrl": "https://m.media-amazon.com/images/M/MV5BMmEwMDE2YjAtZDJiMi00ZDE0LWE4NTQtOGYyOWViMGFkY2E2XkEyXkFqcGc%40._V1_.jpg"
     },
     "1990:Tim Robbins": {
-      "url": "https://assets.eyefilm.nl/images/production/_2900x1631_crop_center-center_none/jacobs_ladder_still_5.jpg",
+      "url": "./assets/photos/9edc8b4c052e83e87ddd989f.jpg",
       "source": "https://www.eyefilm.nl/en/whats-on/jacobs-ladder/265977",
       "film": "Jacob's Ladder",
       "filmYear": 1990,
       "kind": "role",
       "artist": "",
       "license": "외부 작품 사진 · 재사용 권리 미확인",
-      "verification": "source_still",
+      "verification": "source_download_validated",
       "evidence": "Tim Robbins — Jacob's Ladder",
       "position": "50% 0%",
       "zoom": 1,
       "fit": "cover",
-      "reviewRevision": "1990-6"
+      "reviewRevision": "1990-6",
+      "originalUrl": "https://assets.eyefilm.nl/images/production/_2900x1631_crop_center-center_none/jacobs_ladder_still_5.jpg"
     },
     "1991:Annette Bening": {
       "url": "https://m.media-amazon.com/images/M/MV5BMTczODExNzM0NV5BMl5BanBnXkFtZTcwNjk3MTUyNA%40%40._V1_QL75_UX608_.jpg",
@@ -7936,7 +7952,7 @@
       ]
     },
     "1990:Gary Oldman": {
-      "url": "https://i0.wp.com/www.seanpcarlin.com/wp-content/uploads/2018/03/Oldman-Wright-Penn.jpg",
+      "url": "./assets/photos/6a2e59fd266747ad74b6ea3a.jpg",
       "originalUrl": "https://i0.wp.com/www.seanpcarlin.com/wp-content/uploads/2018/03/Oldman-Wright-Penn.jpg",
       "source": "https://www.seanpcarlin.com/state-grace-movie/",
       "film": "State of Grace",
@@ -7944,13 +7960,13 @@
       "kind": "role",
       "artist": "",
       "license": "외부 작품 사진 · 재사용 권리 미확인",
-      "verification": "source_caption",
+      "verification": "source_download_validated",
       "reviewRevision": "1990-6",
       "position": "22% 0%",
       "zoom": 1
     },
     "1990:Mel Gibson": {
-      "url": "https://m.media-amazon.com/images/M/MV5BNzZkZWUwNzYtOTVkZC00MjQ1LWFiZjAtZjVhNWYzMjA2MjI3XkEyXkFqcGc%40._V1_FMjpg_UX1000_.jpg",
+      "url": "./assets/photos/f90ff45650c4a68deda69782.jpg",
       "originalUrl": "https://m.media-amazon.com/images/M/MV5BNzZkZWUwNzYtOTVkZC00MjQ1LWFiZjAtZjVhNWYzMjA2MjI3XkEyXkFqcGc%40._V1_FMjpg_UX1000_.jpg",
       "source": "https://www.imdb.com/title/tt0099726/mediaviewer/rm280724993/",
       "film": "Hamlet",
@@ -7958,13 +7974,13 @@
       "kind": "role",
       "artist": "",
       "license": "외부 작품 사진 · 재사용 권리 미확인",
-      "verification": "source_caption",
+      "verification": "source_download_validated",
       "reviewRevision": "1990-6",
       "position": "50% 0%",
       "zoom": 1
     },
     "1990:Glenn Close": {
-      "url": "https://www.cinematheque.fr/media/01-films/le-mystere-von-bulow-barbet-schroeder-cycle.jpg",
+      "url": "./assets/photos/99e90e26365ebbaf42276560.jpg",
       "originalUrl": "https://www.cinematheque.fr/media/01-films/le-mystere-von-bulow-barbet-schroeder-cycle.jpg",
       "source": "https://www.cinematheque.fr/seance/40200.html",
       "film": "Reversal of Fortune",
@@ -7972,13 +7988,13 @@
       "kind": "role",
       "artist": "",
       "license": "외부 작품 사진 · 재사용 권리 미확인",
-      "verification": "source_caption",
+      "verification": "source_download_validated",
       "reviewRevision": "1990-6",
       "position": "50% 0%",
       "zoom": 1
     },
     "1990:Eddie Murphy": {
-      "url": "https://clip.cafe/2x1/reggie-hammond.jpg",
+      "url": "./assets/photos/6b07d9de4b5a085ca0ed725c.jpg",
       "originalUrl": "https://clip.cafe/2x1/reggie-hammond.jpg",
       "source": "https://clip.cafe/another-48-hrs-1990/reggie-hammond/",
       "film": "Another 48 Hrs.",
@@ -7986,13 +8002,13 @@
       "kind": "role",
       "artist": "",
       "license": "외부 작품 사진 · 재사용 권리 미확인",
-      "verification": "source_caption",
+      "verification": "source_download_validated",
       "reviewRevision": "1990-6",
       "position": "55% 0%",
       "zoom": 1
     },
     "1990:Tom Hanks": {
-      "url": "https://akns-images.eonline.com/eol_images/Entire_Site/201961/rs_634x1024-190701091614-634-Tom-Hanks-Joe-Vs-The-Volcano-LT-070119-shutterstock_editorial_1597197a_huge.jpg?crop=776%3A1254%3Bcenter%2Ctop&fit=around%7C776%3A1254&output-quality=90",
+      "url": "./assets/photos/cdcaa8828adff982ba2232d1.jpg",
       "originalUrl": "https://akns-images.eonline.com/eol_images/Entire_Site/201961/rs_634x1024-190701091614-634-Tom-Hanks-Joe-Vs-The-Volcano-LT-070119-shutterstock_editorial_1597197a_huge.jpg?crop=776%3A1254%3Bcenter%2Ctop&fit=around%7C776%3A1254&output-quality=90",
       "source": "https://www.eonline.com/photos/5582/tom-hanks-best-roles",
       "film": "Joe Versus the Volcano",
@@ -8000,7 +8016,7 @@
       "kind": "role",
       "artist": "",
       "license": "외부 작품 사진 · 재사용 권리 미확인",
-      "verification": "source_caption",
+      "verification": "source_download_validated",
       "reviewRevision": "1990-6",
       "position": "50% 0%",
       "zoom": 1
@@ -8020,7 +8036,7 @@
       "zoom": 1
     },
     "1990:Anne Parillaud": {
-      "url": "https://media3.woopic.com/api/v1/images/1825%2Fwebedia-cine-diaporama%2Fa58%2Fe83%2F9a82d4cfa5765b1a2a3e22531d%2F1494028-dans-nikita-de-luc-besson-1990-ce-n-orig-2.jpg?facedetect=1&quality=85",
+      "url": "./assets/photos/c4cf2f17f286f4d6cec48033.jpg",
       "originalUrl": "https://media3.woopic.com/api/v1/images/1825%2Fwebedia-cine-diaporama%2Fa58%2Fe83%2F9a82d4cfa5765b1a2a3e22531d%2F1494028-dans-nikita-de-luc-besson-1990-ce-n-orig-2.jpg?facedetect=1&quality=85",
       "source": "https://divertissements.orange.fr/cinema-series/les-diapos-photos-cinema/les-10-espionnes-les-plus-sexy-du-cinema-CNT000001mdWB0/",
       "film": "Nikita",
@@ -8028,13 +8044,13 @@
       "kind": "role",
       "artist": "",
       "license": "외부 작품 사진 · 재사용 권리 미확인",
-      "verification": "source_caption",
+      "verification": "source_download_validated",
       "reviewRevision": "1990-6",
       "position": "50% 0%",
       "zoom": 1
     },
     "1990:Sylvester Stallone": {
-      "url": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2016/01/28/5fa2b2a3b4e5d.jpeg",
+      "url": "./assets/photos/97d528b05b8905b1f48796b2.jpg",
       "originalUrl": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2016/01/28/5fa2b2a3b4e5d.jpeg",
       "source": "https://www.lavanguardia.com/hemeroteca/20160128/301727353226/peliculas-rocky-v-sylvester-stallone.html",
       "film": "Rocky V",
@@ -8042,13 +8058,13 @@
       "kind": "role",
       "artist": "",
       "license": "외부 작품 사진 · 재사용 권리 미확인",
-      "verification": "source_caption",
+      "verification": "source_download_validated",
       "reviewRevision": "1990-6",
       "position": "50% 0%",
       "zoom": 1
     },
     "1990:Warren Beatty": {
-      "url": "https://www.denofgeek.com/wp-content/uploads/2025/08/Warren-Beatty-in-Dick-Tracy.jpg?resize=768%2C432",
+      "url": "./assets/photos/f217695f65130fac773c9d5f.jpg",
       "originalUrl": "https://www.denofgeek.com/wp-content/uploads/2025/08/Warren-Beatty-in-Dick-Tracy.jpg?resize=768%2C432",
       "source": "https://www.denofgeek.com/movies/dick-tracy-warning-modern-superhero-movies/",
       "film": "Dick Tracy",
@@ -8056,13 +8072,13 @@
       "kind": "role",
       "artist": "",
       "license": "외부 작품 사진 · 재사용 권리 미확인",
-      "verification": "source_caption",
+      "verification": "source_download_validated",
       "reviewRevision": "1990-6",
       "position": "50% 0%",
       "zoom": 1
     },
     "1990:Joey Wong": {
-      "url": "https://m.media-amazon.com/images/M/MV5BNzUwNDQ1NzEtMGVhMC00Yzg2LWExNDItZTdjOGIxYTA5N2QyXkEyXkFqcGc%40._V1_.jpg",
+      "url": "./assets/photos/953f0458ccd4770e313cda40.jpg",
       "originalUrl": "https://m.media-amazon.com/images/M/MV5BNzUwNDQ1NzEtMGVhMC00Yzg2LWExNDItZTdjOGIxYTA5N2QyXkEyXkFqcGc%40._V1_.jpg",
       "source": "https://www.imdb.com/title/tt0100625/mediaviewer/rm3943078144/",
       "film": "A Chinese Ghost Story II",
@@ -8070,7 +8086,7 @@
       "kind": "role",
       "artist": "",
       "license": "외부 작품 사진 · 재사용 권리 미확인",
-      "verification": "source_caption",
+      "verification": "source_download_validated",
       "reviewRevision": "1990-6",
       "position": "50% 0%",
       "zoom": 1
