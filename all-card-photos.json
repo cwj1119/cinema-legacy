@@ -5548,6 +5548,34 @@
       "license": "외부 작품 사진 · 재사용 권리 미확인",
       "verification": "local_jpeg_decoded",
       "reviewRevision": "1998-1"
+    },
+    "1998:Matt Damon": {
+      "url": "./assets/photos/c5c0b8b0bdd29c26a3875c9a.jpg",
+      "source": "https://www.fotogramas.es/noticias-cine/g19473128/salvar-al-soldado-ryan-pelicula-reparto-curiosidades-premios/",
+      "position": "50% 0%",
+      "zoom": 1,
+      "originalUrl": "https://hips.hearstapps.com/es.h-cdn.co/fotoes/images/cinefilia/salvar-al-soldado-ryan-cumple-veinte-anos-siete-claves-del-clasico-belico-de-steven-spielberg/ryandamon/138150458-1-esl-ES/ryandamon.jpg",
+      "film": "Saving Private Ryan",
+      "filmYear": 1998,
+      "kind": "role",
+      "artist": "",
+      "license": "외부 작품 사진 · 재사용 권리 미확인",
+      "verification": "local_jpeg_decoded",
+      "reviewRevision": "1998-2"
+    },
+    "1998:John Goodman": {
+      "url": "./assets/photos/cc4566d554a7359bef1b3bdf.jpg",
+      "source": "https://www.focusfeatures.com/the-big-lebowski",
+      "position": "40% 0%",
+      "zoom": 1,
+      "originalUrl": "https://images.contentstack.io/v3/assets/blt223a4a92692ca457/bltf01eb8d1dcb40a11/68a37a97fc126f1c6ff5984d/35_TBL.jpeg?branch=production&width=3840",
+      "film": "The Big Lebowski",
+      "filmYear": 1998,
+      "kind": "role",
+      "artist": "",
+      "license": "외부 작품 사진 · 재사용 권리 미확인",
+      "verification": "local_jpeg_decoded",
+      "reviewRevision": "1998-2"
     }
   },
   "tagged": {},
