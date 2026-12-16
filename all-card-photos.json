@@ -235,14 +235,18 @@
       "originalUrl": "https://thedissenter.org/content/images/2021/09/Screen-Shot-2021-09-03-at-9.26.07-AM.png"
     },
     "1998:Cate Blanchett": {
-      "url": "./assets/photos/adc9c3b76adf4ea28b533cc0.jpg",
-      "source": "https://publications.newberry.org/elizabeth/exhibit/legacylegend/6.30_lg.html",
+      "url": "./assets/photos/79cae5050bcfbd86c2fe0ca4.jpg",
+      "source": "https://www.cate-blanchett.com/2023/09/08/25-years-of-cate-blanchetts-reign-as-queen/",
+      "position": "50% 0%",
+      "zoom": 1,
+      "originalUrl": "https://cateblanchettpictures.com/albums/films/1998%20Elizabeth/Stills/Elizabeth-Stills_098.jpg",
       "film": "Elizabeth",
       "filmYear": 1998,
       "kind": "role",
       "artist": "",
-      "license": "외부 작품 사진 · 권리 미확인",
-      "originalUrl": "https://publications.newberry.org/elizabeth/exhibit/images/6.30.jpg"
+      "license": "외부 작품 사진 · 재사용 권리 미확인",
+      "verification": "local_jpeg_decoded",
+      "reviewRevision": "1998-4"
     },
     "1998:Jim Carrey": {
       "url": "./assets/photos/3dd720fe170f962bac95dc9e.jpg",
@@ -5340,18 +5344,18 @@
       "reviewRevision": "1998-1"
     },
     "1998:Cameron Diaz": {
-      "url": "./assets/photos/b7626da14415fc91b47b0a0d.jpg",
-      "source": "https://www.tvtime.com/ar/movie/c4404f1a-5d84-48ef-842e-a960ff99af1c",
+      "url": "./assets/photos/fd0696f23d6cde26b2642fcf.jpg",
+      "source": "https://www.imdb.com/title/tt0129387/mediaviewer/rm598585345/",
       "position": "50% 0%",
       "zoom": 1,
-      "originalUrl": "https://artworks.thetvdb.com/banners/v4/movie/857/backgrounds/690af0aad4261.jpg",
+      "originalUrl": "https://m.media-amazon.com/images/M/MV5BMGE0YTIyYzYtOTk0YS00Y2FjLTgwYjItNTgwYmIyZmQ2Yjk4XkEyXkFqcGc%40._V1_.jpg",
       "film": "There's Something About Mary",
       "filmYear": 1998,
       "kind": "role",
       "artist": "",
       "license": "외부 작품 사진 · 재사용 권리 미확인",
       "verification": "local_jpeg_decoded",
-      "reviewRevision": "1998-1"
+      "reviewRevision": "1998-4"
     },
     "1998:George Clooney": {
       "url": "./assets/photos/9ff7fc1c5ea761ba132ac50b.jpg",
