@@ -1,0 +1,76 @@
+name: Reframe six 2002 actor cards
+on:
+  push:
+    paths:
+      - '.github/workflows/reframe-2002-six.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: reframe-2002-six
+  cancel-in-progress: false
+jobs:
+  patch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - run: python -m pip install pillow
+      - name: Crop six selected images using individually reviewed face positions
+        run: |
+          python - <<'PY'
+          import json, pathlib, hashlib, urllib.request, io, re
+          from PIL import Image, ImageOps
+          p=pathlib.Path('all-card-photos.json')
+          j=json.loads(p.read_text())
+          centers={'Adrien Brody':0.26,'Chris Cooper':0.29,'Daniel Day-Lewis':0.64,'Moon So-ri':0.31,'Meryl Streep':0.23,'Tony Leung':0.50}
+          report=[]
+          for name,cx in centers.items():
+              id='2002:'+name
+              v=j['roles'][id]
+              assert v['url'].startswith('./assets/photos/'),id
+              if name=='Tony Leung':
+                  url='https://s3.amazonaws.com/criterion-production/janus_stills/5490-/32453id_083_0000_32453id_180_w1600.jpg'
+                  req=urllib.request.Request(url,headers={'User-Agent':'Mozilla/5.0','Accept':'image/*'})
+                  with urllib.request.urlopen(req,timeout=25) as response:
+                      raw=response.read(16000000)
+                  im=Image.open(io.BytesIO(raw))
+                  v['originalUrl']=url
+                  v['source']='https://www.janusfilms.com/films/2085'
+              else:
+                  im=Image.open(v['url'])
+              im=ImageOps.exif_transpose(im).convert('RGB')
+              w,h=im.size
+              # 4:5 card image: use full source height whenever possible;
+              # horizontal position selected by looking at each source frame.
+              cw=min(w,round(h*0.8))
+              ch=min(h,round(w/0.8))
+              left=max(0,min(w-cw,round(cx*w-cw/2)))
+              top=0 if name=='Tony Leung' else max(0,(h-ch)//2)
+              crop=im.crop((left,top,left+cw,top+ch))
+              assert min(crop.size)>=160,id
+              crop=crop.resize((640,800),Image.Resampling.LANCZOS)
+              dest=pathlib.Path('assets/photos')/(hashlib.sha256((id+'|2002-4|'+v['originalUrl']).encode()).hexdigest()[:24]+'.jpg')
+              crop.save(dest,'JPEG',quality=92,optimize=True)
+              with Image.open(dest) as check:
+                  assert check.format=='JPEG' and check.size==(640,800)
+                  check.verify()
+              v.update(url='./'+dest.as_posix(),position='50% 20%' if name in ['Adrien Brody','Daniel Day-Lewis','Moon So-ri','Meryl Streep','Tony Leung'] else '50% 65%',fit='cover',zoom=1,reviewRevision='2002-4',verification='local_jpeg_decoded_individually_reframed')
+              report.append({'id':id,'url':v['url'],'sourceSize':[w,h],'crop':[left,top,cw,ch]})
+              print(id,report[-1],flush=True)
+          p.write_text(json.dumps(j,ensure_ascii=False,indent=2)+'\n')
+          h=pathlib.Path('index.html')
+          h.write_text(re.sub(r'all-card-photos\.json\?v=[^\x27\x22]+','all-card-photos.json?v=2002-4',h.read_text()))
+          pathlib.Path('data/2002-six-reframe-audit.json').write_text(json.dumps({'updated':len(report),'rows':report},ensure_ascii=False,indent=2)+'\n')
+          assert len(report)==6
+          PY
+      - name: Publish six individually reframed JPEGs
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/photos all-card-photos.json index.html data/2002-six-reframe-audit.json
+          git diff --cached --quiet || git commit -m "Individually reframe six 2002 cards and replace Tony Leung still"
+          git pull --rebase origin main
+          git push origin HEAD:main
