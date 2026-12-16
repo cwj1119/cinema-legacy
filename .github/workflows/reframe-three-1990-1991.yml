@@ -33,14 +33,8 @@ jobs:
           from concurrent.futures import ThreadPoolExecutor
           rows=[
             ('1990:Meryl Streep','Postcards from the Edge',[
-              ('https://images.squarespace-cdn.com/content/v1/5aa69ee35ffd2038888cd0de/1544248736863-TN85F3K8DLCH0FKXO6KZ/unnamed-26.jpg','https://www.mattheweng.net/postcards-from-the-edge','Suzanne Vale, black dress and necklace, smiling, upper body'),
-              ('https://m.media-amazon.com/images/M/MV5BZjFmZDc1M2UtYjEwOS00MTkzLTk2MDEtYTY3ZTA0YmU1MTI1XkEyXkFqcGc%40._V1_.jpg','https://www.imdb.com/title/tt0100395/mediaviewer/rm3747977217/','Suzanne Vale in police costume, upper body')]),
-            ('1990:Tom Cruise','Days of Thunder',[
-              ('https://cdn.mos.cms.futurecdn.net/v2/t%3A0%2Cl%3A160%2Ccw%3A960%2Cch%3A720%2Cq%3A80%2Cw%3A960/ybnjfBqDdX8g4iByUnWzwH.jpg','https://www.cinemablend.com/movies/tom-cruise-reportedly-plans-days-of-thunder-sequel-nascar-jeff-gordon-weighs-in','Cole Trickle in white racing suit'),
-              ('https://images.squarespace-cdn.com/content/v1/53f119fde4b0cc6081eeaacb/1420744812609-M9FMXYSSUE6SUNVVMXLG/image-asset.jpeg?format=750w','https://cinemasins.com/videos/everything-wrong-with-days-of-thunder-in-8-minutes-or-less','Cole Trickle in named racing helmet')]),
-            ('1991:Al Pacino','Frankie and Johnny',[
-              ('https://clip.cafe/clipimg/i-dont-believe-that.jpg','https://clip.cafe/frankie-johnny-1991/i-dont-believe-that/','Johnny in plaid shirt, diner conversation'),
-              ('https://m.media-amazon.com/images/S/pv-target-images/12f4e7bd6eb319cfe2453cb7786707c7e47bd93a7875e7e4330a04ddba9ddcbb.jpg','https://www.primevideo.com/detail/Frankie-Johnny/0OVFPA73AHMPGHDV4OX62M633E','Johnny in dark jacket at diner')])
+              ('https://m.media-amazon.com/images/M/MV5BZjFmZDc1M2UtYjEwOS00MTkzLTk2MDEtYTY3ZTA0YmU1MTI1XkEyXkFqcGc%40._V1_.jpg','https://www.imdb.com/title/tt0100395/mediaviewer/rm3747977217/','Suzanne Vale in police costume, upper body'),
+              ('https://images.squarespace-cdn.com/content/v1/5aa69ee35ffd2038888cd0de/1544248736863-TN85F3K8DLCH0FKXO6KZ/unnamed-26.jpg','https://www.mattheweng.net/postcards-from-the-edge','Suzanne Vale, black dress and necklace, smiling, upper body')])
           ]
           mp=Path('all-card-photos.json');data=json.loads(mp.read_text())
           db=json.loads(re.search(r'<script[^>]*id="data"[^>]*>(.*?)</script>',Path('index.html').read_text(),re.S).group(1))
@@ -54,6 +48,8 @@ jobs:
                       im=ImageOps.exif_transpose(Image.open(io.BytesIO(r.content))).convert('RGB')
                       w,h=im.size
                       if min(w,h)<200:raise ValueError('small source')
+                      if 'squarespace-cdn.com' in url:
+                          im=im.crop((w//2,0,w,h));w,h=im.size
                       gray=cv2.cvtColor(np.array(im),cv2.COLOR_RGB2GRAY)
                       cas=cv2.CascadeClassifier(cv2.data.haarcascades+'haarcascade_frontalface_default.xml')
                       faces=cas.detectMultiScale(cv2.equalizeHist(gray),scaleFactor=1.06,minNeighbors=4,minSize=(max(30,int(min(w,h)*.12)),)*2)
@@ -67,12 +63,13 @@ jobs:
                       ch=min(h,int(w*1.25));cw=int(ch*.8)
                       left=max(0,min(w-cw,round(x+fw/2-cw/2)))
                       top=max(0,min(h-ch,round(y+fh*.42-ch*.39)))
+                      if fw/cw<.28 or (y+fh/2-top)/ch>.65:raise ValueError('face too small or low in frame')
                       # All detected facial bounds must fit with nonzero margin.
                       margins=[(x-left)/cw,(left+cw-x-fw)/cw,(y-top)/ch,(top+ch-y-fh)/ch]
                       if min(margins)<.015:raise ValueError('unsafe face crop '+str(margins))
                       crop=im.crop((left,top,left+cw,top+ch))
                       crop=crop.resize((640,800),Image.Resampling.LANCZOS)
-                      p=Path('assets/photos')/(hashlib.sha256((id+url+'face-safe-v1').encode()).hexdigest()[:24]+'.jpg')
+                      p=Path('assets/photos')/(hashlib.sha256((id+url+'face-safe-v2').encode()).hexdigest()[:24]+'.jpg')
                       crop.save(p,'JPEG',quality=94,optimize=True)
                       with Image.open(p) as test:assert test.size==(640,800);test.verify()
                       # In wide detail view show upper part of the portrait so head stays in frame.
