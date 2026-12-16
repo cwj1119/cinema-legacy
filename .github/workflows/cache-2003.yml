@@ -1,0 +1,95 @@
+name: Cache 2003 class film stills
+on:
+  push:
+    paths:
+      - '.github/workflows/cache-2003.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: cache-2003
+  cancel-in-progress: false
+jobs:
+  cache:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - run: python -m pip install pillow opencv-python-headless
+      - name: Download actual film frames and adapt crop to face location
+        run: |
+          python - <<'PY'
+          import json, urllib.request, io, pathlib, hashlib, concurrent.futures, re, cv2, numpy as np
+          from PIL import Image, ImageOps
+          rows=json.loads(r'''[["Sean Penn","https://i.pinimg.com/564x/7b/d4/6a/7bd46a6ae052cb14730e187975311517.jpg","https://www.pinterest.com/pin/jimmy-markum-mystic-river--644718502898120981/"],["Charlize Theron","https://i.pinimg.com/originals/d4/c3/41/d4c341f31213c9089e8cd00d8d86003a.jpg","https://www.pinterest.com/pin/monster-movie-still-2003-producerstar-charlize-theron-as-aileen-wuornos-theron-gained-30-lbs-and-shav--371617406746681780/"],["Tim Robbins","https://www.looper.com/img/gallery/the-ending-of-mystic-river-explained-upgrade/the-films-unspoken-horror-lies-in-daves-abandonment-1710453400.jpg","https://www.looper.com/401026/the-end-of-mystic-river-explained/"],["Renee Zellweger","https://media.zenfs.com/en/usa_today_entertainment_893/696e0de96f94b98d99add9ba20b99139","https://www.yahoo.com/entertainment/movies/articles/best-supporting-actress-oscar-winner-180030447.html"],["Choi Min-sik","https://images4.alphacoders.com/608/60848.jpg","https://wall.alphacoders.com/big.php?i=60848"],["Song Kang-ho","https://look.atmovies.com.tw/news/1807/NF1807035184/NF1807035184-00.jpg","https://app2.atmovies.com.tw/news/NF1807035184/"],["Johnny Depp","https://media.senscritique.com/media/000019348501/1200/Pirates_des_Caraibes_La_Malediction_du_Black_Pearl.jpg","https://www.senscritique.com/film/pirates_des_caraibes_la_malediction_du_black_pearl/368560"],["Scarlett Johansson","https://ilarge.lisimg.com/image/6005165/740full-lost-in-translation-screenshot.jpg","https://www.listal.com/viewimage/6005165"],["Russell Crowe","https://images.everyeye.it/img-notizie/master-and-commander-troupe-andata-girare-nave-vera-nell-oceano-v4-667330-1280x720.webp","https://cinema.everyeye.it/notizie/master-and-commander-troupe-andata-girare-nave-vera-oceano-667330.html"],["Hugh Grant","https://images.bauerhosting.com/legacy/media/5dd9/22ae/0b0f/58d4/8e04/0d2f/maxresdefault-1.jpg?auto=format&q=80&w=1440","https://graziadaily.co.uk/celebrity/news/love-actually-cast-trivia/"],["Bill Murray","https://www.mensjournal.com/.image/c_fill%2Cw_1200%2Ch_900%2Cg_faces%3Acenter/MTk2MTM2Mzk5NDM4NjE5Nzkz/mj-618_348_bill-murray-suntory-whiskey-tktktktk.jpg","https://www.mensjournal.com/drink/how-bill-murray-sparked-the-japanese-whiskey-boom-20151103"],["Uma Thurman","https://img.voguehk.com/media/2023/09/MCDKIBI_EC030-853x1280.jpeg","https://www.voguehk.com/zh/article/fashion/onitsuka-tiger-mexico-66-trend/"],["Elijah Wood","https://hips.hearstapps.com/hmg-prod/images/return-of-the-king-1664-1585152822.jpg?crop=0.413xw%3A1.00xh%3B0.237xw%2C0&resize=640%3A%2A","https://www.digitalspy.com/movies/a31925985/lord-of-the-rings-ending-frodo-gollum/"],["Jude Law","https://media.port.hu/images/001/137/662.jpg","https://port.hu/adatlap/film/tv/hideghegy-cold-mountain/movie-61221"],["Yoo Ji-tae","https://shot.cafe/images/o/oldboy-2003-189-6539.jpg","https://shot.cafe/movie/oldboy-2003-189/interior"],["Kim Sang-kyung","https://image.idntimes.com/post/20220812/mov-20030046-5692-1-bb283fead267e58e98e2840b17468315-58f562c66072f7e167e10a14ea3cbce5.jpg","https://www.idntimes.com/korea/kdrama/profesi-kim-sang-kyung-di-film-dan-kdrama-c1c2-01-4ckq9-41k1jh"],["Orlando Bloom","https://img.cinematoday.jp/a/rpb1RUaE_zaX/_size_640x/_v_1674201097/main.jpg","https://www.cinematoday.jp/news/N0134704"],["Lucy Liu","https://m.media-amazon.com/images/M/MV5BYjcxYTk0YmEtMGM4Ny00MDUzLTg2NDQtZGY4ZjJmODljNzJkXkEyXkFqcGc%40._V1_.jpg","https://www.imdb.com/news/ni63283167/"],["Colin Firth","https://a1cf74336522e87f135f-2f21ace9a6cf0052456644b80fa06d4f.ssl.cf2.rackcdn.com/images/characters/large/800/Jamie-Love.Actually.webp","https://www.charactour.com/hub/characters/view/Jamie-Love.Actually"],["Viggo Mortensen","https://images.rtl.fr/~c/1200v800/rtl/www/1147294-viggo-mortensen-dans-le-seigneur-des-anneaux-le-retour-du-roi.jpeg","https://www.rtl.fr/culture/cine-series/le-seigneur-des-anneaux-viggo-mortensen-donne-de-nouveaux-details-sur-aragorn-7800937306"],["Christina Ricci","https://www.themarysue.com/wp-content/uploads/2023/03/Christina-Ricci-Selby-Wall-Monster.jpg?resize=1200%2C650","https://www.themarysue.com/best-christina-ricci-movies-and-tv-shows/"],["Kang Hye-jung","https://www.rbsdirect.com.br/filestore/4/9/2/3/2/8/4_ab2826c30c09a65/4823294_028551ce0daeea6.jpg?w=700","https://gauchazh.clicrbs.com.br/colunistas/ticiano-osorio/noticia/2024/05/o-melhor-filme-de-vinganca-clwgs6kh300ou012wbz6z00w1.html"],["Keira Knightley","https://images4.alphacoders.com/636/thumb-1920-636763.jpg","https://wall.alphacoders.com/big.php?i=636763"],["Vivica A. Fox","https://media.zenfs.com/en-US/homerun/indiewire_268/ce45f5c4bdbfc089b8843882503ec4e6","https://www.yahoo.com/entertainment/vivica-fox-remembers-uma-thurman-182101534.html"],["Geoffrey Rush","https://d23.com/app/uploads/1951/07/07.06.1951-geoffrey-rush-1180x600-780x440.jpg","https://d23.com/this-day/geoffrey-rush-is-born/"],["Daryl Hannah","https://v.wpimg.pl/MTUyMGJjYjU0Gzt0ZRFvIHdDby4jSGF2IFt3ZWVTfmItTH9wZQwkODALKDclRComIAksMDpEPTh6GD0uZRx8ezEQPjcmCzR7MBQvIi5FfWY3Sn0lel9gZ2BPfWp-CXo2eBh_JH9HLzJsT3xyeFovN2NLbzo","https://film.wp.pl/tarantino-poszedl-na-calosc-ponad-4-i-pol-godziny-siedzenie-w-kinie-7230318156790688a"]]''')
+          p=pathlib.Path('all-card-photos.json')
+          j=json.loads(p.read_text())
+          html=pathlib.Path('index.html')
+          db=json.loads(re.search(r'<script[^>]*id="data"[^>]*>(.*?)</script>',html.read_text(),re.S).group(1))
+          cards={a['id']:a for a in db['cards'] if a['year']==2003}
+          assert len(cards)==30
+          curated={'2003:'+r[0]:r for r in rows}
+          def cache(item):
+              id,a=item
+              old=j['roles'].get(id,{})
+              if old.get('reviewRevision')=='2003-1' and old.get('url','').startswith('./assets/photos/') and pathlib.Path(old['url']).is_file():
+                  with Image.open(old['url']) as im: im.verify()
+                  return id,old
+              r=curated.get(id)
+              url,source=(r[1],r[2]) if r else (old.get('url'),old.get('source'))
+              if not url: return id,None
+              for referer in ['',source]:
+                  try:
+                      if url.startswith('./assets/photos/'): raw=pathlib.Path(url).read_bytes()
+                      else:
+                          headers={'User-Agent':'Mozilla/5.0','Accept':'image/*,*/*;q=0.8'}
+                          if referer: headers['Referer']=referer
+                          with urllib.request.urlopen(urllib.request.Request(url,headers=headers),timeout=15) as resp:raw=resp.read(16_000_001)
+                          assert len(raw)<=16_000_000
+                      with Image.open(io.BytesIO(raw)) as im:
+                          im=ImageOps.exif_transpose(im).convert('RGB')
+                          assert min(im.size)>=160
+                          im.thumbnail((1600,1600))
+                          w,h=im.size
+                          gray=cv2.cvtColor(np.array(im),cv2.COLOR_RGB2GRAY)
+                          detector=cv2.CascadeClassifier(cv2.data.haarcascades+'haarcascade_frontalface_default.xml')
+                          faces=detector.detectMultiScale(cv2.equalizeHist(gray),scaleFactor=1.08,minNeighbors=5,minSize=(35,35))
+                          cw=min(w,round(h*0.8)); ch=min(h,round(w/0.8))
+                          if len(faces):
+                              fx,fy,fw,fh=max(faces,key=lambda q:q[2]*q[3])
+                              x=fx+fw/2
+                              y=fy+fh/2+ch*0.13
+                          else:
+                              x=w/2;y=ch/2
+                          left=max(0,min(w-cw,round(x-cw/2)))
+                          top=max(0,min(h-ch,round(y-ch/2)))
+                          crop=im.crop((left,top,left+cw,top+ch)).resize((640,800),Image.Resampling.LANCZOS)
+                          dest=pathlib.Path('assets/photos')/(hashlib.sha256((id+'|2003-1|'+url).encode()).hexdigest()[:24]+'.jpg')
+                          crop.save(dest,'JPEG',quality=90,optimize=True)
+                      with Image.open(dest) as check:
+                          assert check.format=='JPEG' and check.size==(640,800)
+                          check.verify()
+                      return id,dict(url='./'+dest.as_posix(),originalUrl=url,source=source,film=a['film'],filmYear=2003,kind='role',artist='',license='외부 작품 사진 · 재사용 권리 미확인',position='50% 15%',zoom=1,fit='cover',verification='local_jpeg_decoded',reviewRevision='2003-1')
+                  except Exception as e: print('SOURCE FAIL',id,str(e),flush=True)
+              return id,None
+          with concurrent.futures.ThreadPoolExecutor(max_workers=10) as pool:
+              results=list(pool.map(cache,cards.items()))
+          for id,result in results:
+              if result:j['roles'][id]=result
+              print(id,'OK' if result else 'FAILED',flush=True)
+          p.write_text(json.dumps(j,ensure_ascii=False,indent=2)+'\n')
+          html.write_text(re.sub(r'all-card-photos\.json\?v=[^\x27\x22]+','all-card-photos.json?v=2003-1',html.read_text()))
+          report={'year':2003,'total':len(cards),'saved':sum(bool(x[1]) for x in results),'missing':[x[0] for x in results if not x[1]]}
+          pathlib.Path('data/2003-photo-audit.json').write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n')
+          print(report,flush=True)
+          PY
+      - name: Publish JPEGs and audit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/photos all-card-photos.json index.html data/2003-photo-audit.json
+          git diff --cached --quiet || git commit -m "Cache 2003 class film stills as local JPEGs"
+          git pull --rebase origin main
+          git push origin HEAD:main
