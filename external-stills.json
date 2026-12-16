@@ -1351,6 +1351,80 @@
           "zoom": 1
         }
       ]
+    },
+    "1993:Meg Ryan": {
+      "url": "https://i.pinimg.com/originals/51/7d/56/517d561be9a319932788f23be9fcba51.jpg",
+      "source": "https://www.pinterest.com/pin/classic-romantic-comedy-sleepless-in-seattle--342273640412543994/",
+      "position": "55% 20%",
+      "zoom": 1,
+      "alternates": [
+        {
+          "url": "https://pixel.disco.nowtv.com/uuid/4180b8b7-43fe-3894-ba6f-75a6e50fa6bd/SCENE_CLEAN_WIDE?language=en-GB&proposition=NOWOTT&version=a1544d84-54a8-3a7e-8d32-71bc3ef05c02",
+          "source": "https://www.nowtv.com/watch/sleepless-in-seattle/A5EK6sKrAaydZZw3nBVSQ",
+          "position": "50% 15%",
+          "zoom": 1
+        }
+      ],
+      "film": "Sleepless in Seattle",
+      "filmYear": 1993,
+      "kind": "role",
+      "artist": "",
+      "license": "외부 작품 사진 · 재사용 권리 미확인",
+      "fit": "cover",
+      "reviewRevision": "1993-reselect-v3",
+      "verification": "source_image_preview"
+    },
+    "1993:Laurence Fishburne": {
+      "url": "https://www.slashfilm.com/img/gallery/is-the-1994-best-actor-race-the-most-competitive-oscars-category-of-all-time-an-investigation/the-case-for-laurence-fishburne-1670273667.jpg",
+      "source": "https://www.slashfilm.com/1127188/is-the-1994-best-actor-race-the-most-competitive-oscars-category-of-all-time-an-investigation/",
+      "position": "50% 20%",
+      "zoom": 1,
+      "film": "What's Love Got to Do with It",
+      "filmYear": 1993,
+      "kind": "role",
+      "artist": "",
+      "license": "외부 작품 사진 · 재사용 권리 미확인",
+      "fit": "cover",
+      "reviewRevision": "1993-reselect-v3",
+      "verification": "source_image_preview"
+    },
+    "1993:Julianne Moore": {
+      "url": "https://static1.1.sqspcdn.com/static/f/709071/25866456/1421546377207/ShortCuts-JulianneMoore.jpg?token=GwiWAC5LUc1OOLMeWpptB2A9h4g%3D",
+      "source": "https://thefilmexperience.net/blog/2015/1/20/top-ten-best-julianne-moore-performances.html",
+      "position": "90% 15%",
+      "zoom": 1.12,
+      "origin": "75% 25%",
+      "alternates": [
+        {
+          "url": "https://m.media-amazon.com/images/M/MV5BMTgxMjMxMTAyNl5BMl5BanBnXkFtZTcwOTU0NzU0NA%40%40._V1_.jpg",
+          "source": "https://www.imdb.com/title/tt0108122/mediaviewer/rm1471724032/",
+          "position": "65% 15%",
+          "zoom": 1,
+          "origin": "center"
+        }
+      ],
+      "film": "Short Cuts",
+      "filmYear": 1993,
+      "kind": "role",
+      "artist": "",
+      "license": "외부 작품 사진 · 재사용 권리 미확인",
+      "fit": "cover",
+      "reviewRevision": "1993-reselect-v3",
+      "verification": "source_image_preview"
+    },
+    "1993:Juliette Binoche": {
+      "url": "https://cdn.sanity.io/images/m2obzhc2/production/18d9b064a16976fa8705f4573c15eb5d73405011-1170x773.jpg?fit=max&h=773&q=90&w=1170",
+      "source": "https://www.qagoma.qld.gov.au/stories/5-unmissable-films-featuring-juliette-binoche",
+      "position": "50% 20%",
+      "zoom": 1,
+      "film": "Three Colors: Blue",
+      "filmYear": 1993,
+      "kind": "role",
+      "artist": "",
+      "license": "외부 작품 사진 · 재사용 권리 미확인",
+      "fit": "cover",
+      "reviewRevision": "1993-reselect-v3",
+      "verification": "source_image_preview"
     }
   },
   "coverage": {
