@@ -1,0 +1,84 @@
+name: Cache Brad Pitt 1992 film still
+on:
+  push:
+    paths:
+      - '.github/workflows/cache-brad-pitt-1992.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  cache:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - run: pip install pillow requests
+      - name: Cache and validate the exact film still
+        run: |
+          python - <<'PY'
+          import json,re,io,hashlib,requests
+          from pathlib import Path
+          from PIL import Image,ImageOps
+          path=Path('index.html')
+          db=json.loads(re.search(r'<script id="data" type="application/json">(.*?)</script>',path.read_text(),re.S).group(1))
+          cards=[a for a in db['cards'] if a['year']==1992]
+          assert len(cards)==50
+          a=next(a for a in cards if a['id']=='1992:Brad Pitt')
+          assert a['film']=='A River Runs Through It' and not any(x['id']=='1992:Richard Harris' for x in cards)
+          role=a['roleImage']
+          for candidate in [role,*role['alternates']]:
+              url=candidate['url']; source=candidate['source']
+              try:
+                  r=requests.get(url,headers={'User-Agent':'Mozilla/5.0','Referer':source,'Accept':'image/*'},timeout=15)
+                  r.raise_for_status()
+                  im=ImageOps.exif_transpose(Image.open(io.BytesIO(r.content))).convert('RGB')
+                  w,h=im.size
+                  assert min(w,h)>=200
+                  # Keep the complete head in a centered portrait, no vertical crop.
+                  cw=min(w,round(h*.9)); left=max(0,(w-cw)//2)
+                  im=im.crop((left,0,left+cw,h))
+                  im.thumbnail((800,1000))
+                  target=Path('assets/photos')/(hashlib.sha256((url+'-brad-pitt-1992-v1').encode()).hexdigest()[:24]+'.jpg')
+                  im.save(target,'JPEG',quality=92,optimize=True)
+                  with Image.open(target) as check:
+                      check.load()
+                      assert check.format=='JPEG'
+                  p=Path('all-card-photos.json')
+                  d=json.loads(p.read_text())
+                  d['roles'][a['id']]={**role,'url':'./'+target.as_posix(),'originalUrl':url,'source':source,'position':'50% 50%','fit':'contain','zoom':1,'verification':'local_jpeg_decoded'}
+                  p.write_text(json.dumps(d,ensure_ascii=False,separators=(',',':')))
+                  print('VERIFIED JPEG',target,im.size,flush=True)
+                  break
+              except Exception as e:
+                  print('Source failed',url,str(e),flush=True)
+          else:
+              raise RuntimeError('All film still sources failed')
+          PY
+      - name: Commit local JPEG
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add all-card-photos.json assets/photos
+          git diff --cached --quiet || (git commit -m "Cache Brad Pitt 1992 film still as verified local JPEG" && git pull --rebase origin main && git push origin HEAD:main)
+      - run: pip install playwright && python -m playwright install --with-deps webkit
+      - name: Verify Safari-style mobile review with external network disabled
+        run: |
+          python -m http.server 8000 >/tmp/pitt-http.log 2>&1 &
+          python - <<'PY'
+          from playwright.sync_api import sync_playwright
+          with sync_playwright() as p:
+              b=p.webkit.launch()
+              page=b.new_page(**p.devices['iPhone 13'])
+              page.route('**/*',lambda r:r.continue_() if r.request.url.startswith('http://127.0.0.1:8000/') else r.abort())
+              page.goto('http://127.0.0.1:8000/index.html?preview=1992&roster=all',wait_until='domcontentloaded')
+              page.wait_for_function("Object.keys(allCardPhotos.roles).length>0")
+              loc=page.locator('[data-photo-id="1992:Brad Pitt"] img').first
+              loc.scroll_into_view_if_needed()
+              page.wait_for_function("""()=>{let i=document.querySelector('[data-photo-id="1992:Brad Pitt"] img');return i&&i.complete&&!i.hidden&&i.naturalWidth>0&&i.currentSrc.includes('/assets/photos/')}""",timeout=15000)
+              ids=page.evaluate("""Array.from(new Set(Array.from(document.querySelectorAll('[data-photo-id^="1992:"] img')).map(i=>i.closest('[data-photo-id]').dataset.photoId)))""")
+              assert len(ids)==50,ids
+              print('WEBKIT PASS',len(ids),loc.evaluate('i=>i.currentSrc'))
+              b.close()
+          PY
