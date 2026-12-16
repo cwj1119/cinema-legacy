@@ -1,0 +1,89 @@
+name: Cache 1998 class film stills
+on:
+  push:
+    paths:
+      - '.github/workflows/cache-1998.yml'
+permissions:
+  contents: write
+jobs:
+  cache:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python -m pip install pillow
+      - name: Download 1998 class role stills
+        run: |
+          python - <<'PY'
+          import json, urllib.request, io, pathlib, hashlib, concurrent.futures
+          from PIL import Image
+          candidates=json.loads(r'''[{"id":"1998:Judi Dench","film":"Shakespeare in Love","filmYear":1998,"candidates":[{"url":"https://m.media-amazon.com/images/M/MV5BMTQ5Nzg1MjQ1N15BMl5BanBnXkFtZTcwMjY2ODAxNw%40%40._V1_.jpg","source":"https://www.imdb.com/title/tt0138097/mediaviewer/rm2991333632/","position":"50% 0%","zoom":1}]},{"id":"1998:James Coburn","film":"Affliction","filmYear":1998,"candidates":[{"url":"https://cdn11.bigcommerce.com/s-yzgoj/images/stencil/1280x1280/products/3061380/6046855/MVM05066__78577.1706644928.jpg?c=2","source":"https://www.posterazzi.com/james-coburn-close-up-in-affliction-photo-print-8-x-10/","position":"70% 0%","zoom":1},{"url":"https://m.media-amazon.com/images/M/MV5BZDBhNzE2NjAtOGI1MS00YjhkLTliYWMtZGNhNjIxOTNkNWRmXkEyXkFqcGc%40._V1_.jpg","source":"https://www.imdb.com/title/tt0118564/mediaviewer/rm3268695296","position":"50% 0%","zoom":1}]},{"id":"1998:Tom Hanks","film":"Saving Private Ryan","filmYear":1998,"candidates":[{"url":"https://wp.en.aleteia.org/wp-content/uploads/sites/2/2019/06/web-rescatando-al-soldado-ryan-saving-private-ryan-movie-77-paramount-pictures.jpg","source":"https://aleteia.org/2020/07/11/10-great-movies-about-the-greatest-generation-and-the-war-they-fought/","position":"50% 0%","zoom":1},{"url":"https://cdn.mos.cms.futurecdn.net/HSGe78mn5KBWDQmQeHmXie.png","source":"https://www.cinemablend.com/news/2484853/the-10-best-tom-hanks-movies-ranked","position":"90% 0%","zoom":1}]},{"id":"1998:Sean Penn","film":"The Thin Red Line","filmYear":1998,"candidates":[{"url":"https://m.media-amazon.com/images/M/MV5BMmIwZGZiNzQtMDEzNy00ODYyLWIyODAtY2U2MzljMTc5MDQ2XkEyXkFqcGc%40._V1_.jpg","source":"https://www.imdb.com/title/tt0120863/characters/nm0000576/","position":"50% 0%","zoom":1}]},{"id":"1998:Cameron Diaz","film":"There's Something About Mary","filmYear":1998,"candidates":[{"url":"https://artworks.thetvdb.com/banners/v4/movie/857/backgrounds/690af0aad4261.jpg","source":"https://www.tvtime.com/ar/movie/c4404f1a-5d84-48ef-842e-a960ff99af1c","position":"50% 0%","zoom":1}]},{"id":"1998:George Clooney","film":"Out of Sight","filmYear":1998,"candidates":[{"url":"https://www.cinemamoderne.com/wp-content/uploads/2022/08/out-of-sight-still1.jpg","source":"https://www.cinemamoderne.com/en/films/details/out-of-sight/","position":"25% 0%","zoom":1}]},{"id":"1998:Matt Damon","film":"Saving Private Ryan","filmYear":1998,"candidates":[{"url":"https://img.peliplat.com/api/resize/v1?imagePath=peliplat%2Farticle%2F20230516%2F6ac21cbe74290df8cb70b6ec4e957fbb.jpeg&source=s3-peliplat","source":"https://www.peliplat.com/en/article/10004601/saving-private-ryan-war-sacrifice-and-survival-on-the-silver-screen","position":"50% 0%","zoom":1}]},{"id":"1998:Julianne Moore","film":"The Big Lebowski","filmYear":1998,"candidates":[{"url":"https://www.looper.com/img/gallery/every-julianne-moore-movie-ranked-worst-to-best/the-big-lebowski-1733436005.jpg","source":"https://www.looper.com/859450/every-julianne-moore-movie-ranked-worst-to-best/","position":"50% 0%","zoom":1}]},{"id":"1998:Laura Linney","film":"The Truman Show","filmYear":1998,"candidates":[{"url":"https://ilarge.lisimg.com/image/7808323/1024full-the-truman-show-screenshot.jpg","source":"https://www.listal.com/viewimage/7808323","position":"60% 0%","zoom":1}]},{"id":"1998:John Goodman","film":"The Big Lebowski","filmYear":1998,"candidates":[{"url":"https://a2.tvspielfilm.de/imedia/8498/12748498%2CZ7x21mAsp_NGg1CIN0ih7LD6V6IXbnVpUZR24YXZkDN3GBGukCsoNsSF4rtNbGVrIqljGFYF6HujoOuKqV5AsQ%3D%3D.jpg","source":"https://www.tvspielfilm.de/news/filme/the-big-lebowski-dude-schockt-fans-mit-neuer-theorie%2C12748496%2CApplicationArticle.html","position":"65% 0%","zoom":1}]},{"id":"1998:Bruce Willis","film":"The Siege","filmYear":1998,"candidates":[{"url":"https://www.eyeforfilm.co.uk/images/newsite/thesiege_1200.webp","source":"https://www.eyeforfilm.co.uk/review/the-siege-film-review-by-angus-wolfe-murray","position":"50% 0%","zoom":1}]},{"id":"1998:Edward Furlong","film":"American History X","filmYear":1998,"candidates":[{"url":"https://images.uznayvse.ru/1600x900/p/images/content/2023/8/8/edward-furlong-in-the-movie-american-history-x_3.jpg","source":"https://uznayvse.ru/znamenitosti/biografiya-edvard-ferlong.html","position":"50% 0%","zoom":1}]},{"id":"1998:Ben Stiller","film":"There's Something About Mary","filmYear":1998,"candidates":[{"url":"https://s2-monet.glbimg.com/rrp-nP0KOPYUI_2M5KR6Trp9mmI%3D/0x0%3A1920x1080/984x0/smart/filters%3Astrip_icc%28%29/i.s3.glbimg.com/v1/AUTH_e7c91519bbbb4fadb4e509085746275d/internal_photos/bs/2024/X/K/MAwHR8S8mcV8V6mKBxiQ/mv5bzjjizty5otatnjmwny00zmqylwi2njctmdaxoddkm2u3n2fkxkeyxkfqcgc-.-v1-.jpg","source":"https://revistamonet.globo.com/filmes/noticia/2024/12/ben-stiller-revela-a-maior-dor-da-sua-carreira-de-ator-e-algo-que-me-assombra-ate-hoje.ghtml","position":"50% 0%","zoom":1}]},{"id":"1998:Joseph Fiennes","film":"Shakespeare in Love","filmYear":1998,"candidates":[{"url":"https://cdn.arageek.com/magazine/shakespeare-in-love.jpg","source":"https://www.arageek.com/art/movies-adapted-from-shakespeare-plays","position":"50% 0%","zoom":1}]},{"id":"1998:Jim Caviezel","film":"The Thin Red Line","filmYear":1998,"candidates":[{"url":"https://gcdn.emol.cl/los-90/files/2019/03/thin-JC.jpg","source":"https://www.guioteca.com/los-90/como-luce-hoy-el-elenco-de-la-pelicula-belica-la-delgada-linea-roja-20-anos-despues/","position":"50% 0%","zoom":1}]},{"id":"1998:Jennifer Lopez","film":"Out of Sight","filmYear":1998,"candidates":[{"url":"https://statcdn.fandango.com/MPX/image/NBCU_Fandango/203/891/3857.png","source":"https://www.rottentomatoes.com/m/1083436-1083436-out_of_sight/videos/LNX34b8_zqZn","position":"50% 0%","zoom":1}]},{"id":"1998:Annette Bening","film":"The Siege","filmYear":1998,"candidates":[{"url":"https://image.pmgstatic.com/cache/resized/w663/files/images/film/photos/169/371/169371255_krzr9l.jpg","source":"https://www.csfd.cz/en/film/16602-the-siege/overview/","position":"5% 0%","zoom":1},{"url":"https://www.kinomania.ru/sites/default/files/styles/frame/public/film_frames/122025/9034ae285d083dbb7b3b7500a7373ea4.jpeg?itok=0KI52eTv","source":"https://www.kinomania.ru/person/annett-bening/frames","position":"50% 0%","zoom":1}]},{"id":"1998:Tom Sizemore","film":"Saving Private Ryan","filmYear":1998,"candidates":[{"url":"https://akm-img-a-in.tosshub.com/sites/dailyo/resources/202302/screenshot-2023-02-28-135549280223015655.png","source":"https://www.dailyo.in/entertainment/saving-private-ryan-star-tom-sizemores-family-asked-to-consider-end-of-life-decision-39058","position":"50% 0%","zoom":1}]},{"id":"1998:Ed Harris","film":"The Truman Show","filmYear":1998,"candidates":[{"url":"https://acmi-website-media-prod.s3.ap-southeast-2.amazonaws.com/media/images/59_1141.width-1431.jpg","source":"https://www.acmi.net.au/stories-and-ideas/truman-show-25-pt-1-prescient-cautionary-film/","position":"50% 0%","zoom":1}]},{"id":"1998:Steve Buscemi","film":"The Big Lebowski","filmYear":1998,"candidates":[{"url":"https://www.looper.com/img/gallery/steve-buscemi-knows-why-the-big-lebowski-wasnt-a-hit-when-it-came-out/intro-1682283006.jpg","source":"https://www.looper.com/1265981/steve-buscemi-knows-the-big-lebowski-hit-came-out/","position":"50% 0%","zoom":1}]},{"id":"1998:Barry Pepper","film":"Saving Private Ryan","filmYear":1998,"candidates":[{"url":"https://cdn.mos.cms.futurecdn.net/SBYa7SarmnnqWeKtF4UmJg.jpg","source":"https://www.cinemablend.com/news/2559647/what-the-saving-private-ryan-cast-is-doing-now","position":"55% 0%","zoom":1},{"url":"https://m.media-amazon.com/images/M/MV5BNDEwMzVhNzctNGMzZS00M2Y5LTk2NjctZDRkN2Y3Mzg4MDEyXkEyXkFqcGc%40._V1_FMjpg_UX1000_.jpg","source":"https://www.imdb.com/title/tt0120815/mediaviewer/rm2035307776/","position":"50% 0%","zoom":1}]},{"id":"1998:Meg Ryan","film":"You've Got Mail","filmYear":1998,"candidates":[{"url":"https://media.vogue.co.jp/photos/5f0d46dc0ea231a77b473751/1%3A1/w_801%2Ch_801%2Cc_limit/VJ-travel-meg-ryan-love-comedy-01.jpg","source":"https://www.vogue.co.jp/lifestyle/article/travel-meg-ryan-love-comedy","position":"50% 0%","zoom":1}]}]''')
+          p=pathlib.Path('all-card-photos.json')
+          j=json.loads(p.read_text())
+          def cache(a):
+              for c in a['candidates']:
+                  try:
+                      url=c['url']
+                      if url.startswith('./'):
+                          dest=pathlib.Path(url)
+                          with Image.open(dest) as im: im.load(); size=im.size
+                      else:
+                          req=urllib.request.Request(url,headers={'User-Agent':'Mozilla/5.0','Accept':'image/*,*/*;q=0.8'})
+                          with urllib.request.urlopen(req,timeout=15) as response: data=response.read(12000000)
+                          im=Image.open(io.BytesIO(data)); im.load()
+                          if min(im.size)<200: raise ValueError('image too small')
+                          im.thumbnail((960,960))
+                          size=im.size
+                          dest=pathlib.Path('assets/photos/'+hashlib.sha256(url.encode()).hexdigest()[:24]+'.jpg')
+                          dest.parent.mkdir(parents=True,exist_ok=True)
+                          im.convert('RGB').save(dest,quality=90)
+                      if min(size)<200: raise ValueError('image too small')
+                      return a['id'],dict(c,url='./'+str(dest),originalUrl=c.get('originalUrl',url),film=a['film'],filmYear=a['filmYear'],kind='role',artist=c.get('artist',''),license=c.get('license','외부 작품 사진 · 재사용 권리 미확인'),verification='local_jpeg_decoded',reviewRevision='1998-1'),str(size)
+                  except Exception as e: print('SOURCE FAIL',a['id'],url,str(e),flush=True)
+              return a['id'],None,'FAILED'
+          with concurrent.futures.ThreadPoolExecutor(max_workers=10) as pool: results=list(pool.map(cache,candidates))
+          for id,result,size in results:
+              if result: j['roles'][id]=result
+              print(id,size,flush=True)
+          p.write_text(json.dumps(j,ensure_ascii=False,indent=2)+'\n')
+          html=pathlib.Path('index.html')
+          import re
+          html.write_text(re.sub(r'all-card-photos\.json\?v=[^\x27\x22]+','all-card-photos.json?v=1998-1',html.read_text()))
+          missing=[a['id'] for a in candidates if not j['roles'].get(a['id'],{}).get('url','').startswith('./assets/photos/')]
+          print('MISSING',missing,flush=True)
+          print('SUCCESS',sum(bool(x[1]) for x in results),'OF',len(candidates))
+          PY
+      - name: Commit validated local images
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/photos all-card-photos.json index.html
+          git diff --cached --quiet || git commit -m "Cache 1998 class role stills with unique asset paths"
+          git pull --rebase origin main
+          git push origin HEAD:main
+
+      - run: pip install playwright
+      - run: python -m playwright install --with-deps webkit
+      - name: Verify 30 cards locally in mobile WebKit
+        run: |
+          python -m http.server 8000 >/tmp/http96.log 2>&1 &
+          python - <<'PY'
+          from playwright.sync_api import sync_playwright
+          with sync_playwright() as p:
+              browser=p.webkit.launch()
+              page=browser.new_page(**p.devices['iPhone 13'])
+              page.route('**/*',lambda r:r.continue_() if r.request.url.startswith('http://127.0.0.1:8000/') else r.abort())
+              page.goto('http://127.0.0.1:8000/?preview=1998&v=1998-1')
+              page.wait_for_function('allCardPhotos.coverage!==null')
+              assert page.locator('#app .photoCard').count()==30
+              try:
+                  page.wait_for_function("""()=>[...document.querySelectorAll('#app .photoCard img')].length===30&&[...document.querySelectorAll('#app .photoCard img')].every(i=>i.naturalWidth>0&&!i.hidden&&i.currentSrc.includes('/assets/photos/'))""",timeout=30000)
+              finally:
+                  print('1998 AUDIT',page.locator('#app .photoCard img').evaluate_all("(imgs)=>imgs.map(i=>({id:i.closest('[data-photo-id]').dataset.photoId,loaded:!!i.naturalWidth&&!i.hidden,url:i.currentSrc}))"),flush=True)
+                  page.screenshot(path='/tmp/1998-webkit.png',full_page=True)
+              browser.close()
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: review-1998-webkit
+          path: /tmp/1998-webkit.png
