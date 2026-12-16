@@ -1,0 +1,173 @@
+name: Repair five 1990 and 1991 film stills
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/fix-five-1990-1991-photos.yml']
+permissions:
+  contents: write
+concurrency:
+  group: five-film-stills
+  cancel-in-progress: false
+jobs:
+  cache:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - run: pip install requests beautifulsoup4 pillow pymupdf playwright
+      - name: Download caption-matched film stills and save JPEGs
+        run: |
+          python - <<'PY'
+          import requests, re, json, io, hashlib, pathlib, urllib.parse, fitz
+          from bs4 import BeautifulSoup
+          from PIL import Image, ImageOps
+          from concurrent.futures import ThreadPoolExecutor
+          root=pathlib.Path('.')
+          mp=root/'all-card-photos.json'
+          db=json.loads(re.search(r'<script[^>]*id="data"[^>]*>(.*?)</script>',(root/'index.html').read_text(),re.S).group(1))
+          cards={a['id']:a for a in db['cards']}
+          data=json.loads(mp.read_text())
+          rows=[
+            ('1990:Mary McDonnell','mary_mcdonnell','Dances with Wolves','tt0099348','nm0001521','50% 20%'),
+            ('1990:Meryl Streep','meryl_streep','Postcards from the Edge','tt0100395','nm0000658','70% 15%'),
+            ('1990:Tom Cruise','tom_cruise','Days of Thunder','tt0099371','nm0000129','50% 15%'),
+            ('1991:Tommy Lee Jones','tommy_lee_jones','JFK','tt0102138','nm0000169','50% 15%'),
+            ('1991:Al Pacino','al_pacino','Frankie and Johnny','tt0101912','nm0000199','75% 15%')
+          ]
+          ua='Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36'
+          def fetch(url,ref=''):
+              res=requests.get(url,headers={'User-Agent':ua,'Accept':'*/*','Referer':ref},timeout=18)
+              res.raise_for_status()
+              return res.content
+          def norm(x):
+              return ' '.join(re.sub(r'[^a-z0-9]+',' ',str(x).lower()).split())
+          def img_urls(tag,source):
+              for attr in ['src','data-src','data-lazy-src','data-original','srcset','data-srcset']:
+                  val=tag.get(attr)
+                  if not val:continue
+                  for item in (val.split(',') if 'srcset' in attr else [val]):
+                      u=urllib.parse.urljoin(source,item.strip().split(' ')[0])
+                      if u.startswith('https://') and not u.endswith('.svg'):yield u
+          def from_page(source,name,film):
+              soup=BeautifulSoup(fetch(source),'html.parser')
+              out=[]
+              for el in soup.find_all(['img','rt-img']):
+                  alt=' '.join(str(el.get(k,'')) for k in ('alt','title','description','aria-label'))
+                  n=norm(alt)
+                  if not (norm(name) in n and norm(film) in n):
+                      parent=el.parent
+                      if not parent:continue
+                      caption=parent.find(['figcaption','caption'])
+                      if not caption:continue
+                      alt=caption.get_text(' ',strip=True)
+                      n=norm(alt)
+                  if norm(name) not in n or norm(film) not in n:continue
+                  if any(x in n for x in ['premiere','red carpet','on set','director ','poster','arrivals','behind the scenes']):continue
+                  # Prefer single-actor caption, before ensemble stills.
+                  score=100 if n.startswith(norm(film)+' '+norm(name)) or n.startswith(norm(name)+' in '+norm(film)) else 10
+                  if any(x in n for x in ['from left','from right',' and ',' l r ',' with ']):score-=5
+                  if n==norm(film+' '+name+' '+str(1990 if film in ['Dances with Wolves','Postcards from the Edge','Days of Thunder'] else 1991)):score+=100
+                  for u in img_urls(el,source):out.append((score,u,source,alt))
+              return sorted(out,reverse=True)
+          def save(im,id,source,url,evidence,pos,film):
+              im=ImageOps.exif_transpose(im).convert('RGB')
+              if min(im.size)<180:raise ValueError('small source '+str(im.size))
+              im.thumbnail((1200,1200),Image.Resampling.LANCZOS)
+              p=root/'assets/photos'/ (hashlib.sha256((id+'|'+url).encode()).hexdigest()[:24]+'.jpg')
+              im.save(p,'JPEG',quality=92,optimize=True)
+              with Image.open(p) as check:check.verify()
+              return dict(url='./'+str(p),originalUrl=url,source=source,film=film,filmYear=cards[id]['filmYear'],kind='role',artist='',license='외부 작품 사진 · 재사용 권리 미확인',verification='caption_matched_download_validated',evidence=evidence,reviewRevision='1990-6' if id.startswith('1990:') else '1991-3',position=pos,fit='cover',zoom=1,origin='center')
+          def one(row):
+              id,slug,film,tt,nm,pos=row
+              assert cards[id]['film']==film
+              name=cards[id]['name']
+              sources=['https://www.rottentomatoes.com/celebrity/'+slug+'/pictures','https://www.imdb.com/title/'+tt+'/characters/'+nm+'/','https://www.imdb.com/title/'+tt+'/mediaindex/']
+              if slug=='meryl_streep':sources+=['https://www.rottentomatoes.com/celebrity/gene_hackman/pictures','https://www.rottentomatoes.com/celebrity/shirley_maclaine/pictures']
+              for src in sources:
+                  try:
+                      for score,url,source,caption in from_page(src,name,film)[:15]:
+                          try:
+                              im=Image.open(io.BytesIO(fetch(url,source)));im.load()
+                              p=save(im,id,source,url,caption,pos,film)
+                              print('CACHED',id,p['url'],caption,flush=True)
+                              return id,p
+                          except Exception as e:print('IMAGE ERROR',id,str(e)[:180],flush=True)
+                  except Exception as e:print('PAGE ERROR',id,str(e)[:180],flush=True)
+              if slug=='tommy_lee_jones':
+                  # Source identifies the single portrait on this printed interview page.
+                  url='https://www.craftfilmschool.com/userfiles/files/Figures%20of%20Light_%20Actors%20and%20Directors%20Illuminate%20the%20Art%20of%20Film%20Acting.pdf'
+                  try:
+                      pdf=fitz.open(stream=fetch(url),filetype='pdf')
+                      for page in pdf:
+                          t=norm(page.get_text())
+                          if 'tommy lee jones in jfk' not in t:continue
+                          images=page.get_image_info(xrefs=True)
+                          if len(images)!=1:continue
+                          rec=images[0]
+                          if not rec['xref']:continue
+                          im=Image.open(io.BytesIO(pdf.extract_image(rec['xref'])['image']))
+                          p=save(im,id,url+'#page='+str(page.number+1),url,'Tommy Lee Jones in JFK, directed by Oliver Stone. Warner Brothers, 1991',pos,film)
+                          print('CACHED PDF STILL',id,p['url'],flush=True)
+                          return id,p
+                  except Exception as e:print('PDF ERROR',id,str(e)[:180],flush=True)
+              old=data['roles'].get(id,{})
+              if old.get('url','').startswith('https://'):
+                  try:
+                      im=Image.open(io.BytesIO(fetch(old['url'],old['source'])))
+                      p=save(im,id,old['source'],old['url'],old['evidence'],old.get('position',pos),film)
+                      print('CACHED EXISTING',id,p['url'],flush=True)
+                      return id,p
+                  except Exception as e:print('OLD IMAGE ERROR',id,str(e)[:180],flush=True)
+              print('UNRESOLVED',id,flush=True)
+              return id,None
+          with ThreadPoolExecutor(max_workers=5) as pool:results=dict(pool.map(one,rows))
+          for id,p in results.items():
+              if p:data['roles'][id]=p
+          mp.write_text(json.dumps(data,ensure_ascii=False,separators=(',',':')))
+          pathlib.Path('/tmp/five-results.json').write_text(json.dumps(results,ensure_ascii=False))
+          print('JPEG RESULTS',sum(bool(p) for p in results.values()),'/5',flush=True)
+          PY
+      - run: python -m playwright install --with-deps webkit
+      - name: Verify same-origin JPEG loading in mobile WebKit
+        run: |
+          python -m http.server 8000 >/tmp/five-http.log 2>&1 &
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          from playwright.sync_api import sync_playwright
+          results=json.loads(Path('/tmp/five-results.json').read_text())
+          with sync_playwright() as p:
+              browser=p.webkit.launch()
+              page=browser.new_page(**p.devices['iPhone 13'])
+              page.route('**/*',lambda r:r.continue_() if r.request.url.startswith('http://127.0.0.1:8000/') else r.abort())
+              for year in (1990,1991):
+                  page.goto(f'http://127.0.0.1:8000/index.html?preview={year}&roster=all',wait_until='domcontentloaded')
+                  page.wait_for_function('Object.keys(allCardPhotos.roles).length>0')
+                  for id,row in results.items():
+                      if not row or not id.startswith(str(year)+':'):continue
+                      loc=page.locator('[data-photo-id="'+id+'"] img').first
+                      loc.scroll_into_view_if_needed()
+                      page.wait_for_function("""a=>{const i=document.querySelector(a[0]);return i&&i.complete&&i.naturalWidth>0&&!i.hidden&&i.currentSrc.endsWith(a[1])&&getComputedStyle(i).objectFit==='cover'}""",arg=['[data-photo-id="'+id+'"] img',row['url'][1:]],timeout=12000)
+                      print('WEBKIT PASS',id,flush=True)
+                      loc.screenshot(path='/tmp/five-'+id.replace(':','-').replace(' ','-')+'.png')
+              browser.close()
+          PY
+      - name: Commit only successfully downloaded and browser-tested photos
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add all-card-photos.json assets/photos
+          git diff --cached --quiet || (git commit -m "Cache verified 1990–1991 repair stills as local JPEGs" && git pull --rebase origin main && git push origin HEAD:main)
+          python - <<'PY'
+          import json
+          r=json.load(open('/tmp/five-results.json'))
+          assert all(r.values()),[k for k,v in r.items() if not v]
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: repaired-five-card-screenshots
+          path: /tmp/five-*.png
