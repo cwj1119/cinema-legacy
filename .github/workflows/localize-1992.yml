@@ -1,0 +1,126 @@
+name: Localize and verify all 1992 role photos
+on:
+  push:
+    paths:
+      - .github/workflows/localize-1992.yml
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  repair:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install pillow requests 'numpy<2' opencv-python-headless==4.10.0.84 playwright
+      - name: Download and normalize exact film stills
+        run: |
+          python - <<'PY'
+          import json,re,io,hashlib,requests
+          from pathlib import Path
+          from PIL import Image,ImageOps
+          from concurrent.futures import ThreadPoolExecutor
+          import cv2,numpy as np
+          new={r[0]:r[1:] for r in json.loads("[[\"Angela Bassett\",\"https://images.squarespace-cdn.com/content/v1/618d24e5c528565c096a6b39/83f9ecb9-a5da-488c-a754-ae3b758bca37/Betty%2BShabazz.png\",\"https://www.ruthecarter.com/collection/malcolm-x\",0.32],[\"Stephen Rea\",\"https://m.media-amazon.com/images/M/MV5BZGY0YTJhZjctYWM1MS00ZmEwLWFiNGItMzI4ZmU0MTc0MWUxXkEyXkFqcGc%40._V1_.jpg\",\"https://www.imdb.com/title/tt0104036/characters/nm0001653/\",0.5],[\"Jaye Davidson\",\"https://ilarge.lisimg.com/image/5731596/740full-the-crying-game-screenshot.jpg\",\"https://www.listal.com/viewimage/5731596\",0.5],[\"Tim Robbins\",\"https://www.wa.de/assets/images/41/923/41923523-tim-robbins-als-griffin-mill-sitzt-laessig-auf-einem-ledersofa-hinter-ihm-haengen-filmplakate-szene-aus-robert-altmans-the-player-1992-39ef.jpg\",\"https://www.wa.de/stars-tv/in-diesem-film-spielen-die-meisten-oscar-preistraeger-mit-zr-94225001.html\",0.5],[\"Susan Sarandon\",\"https://www.virtual-history.com/movie/photo/pr62/large/lorenzos_oil1.jpg\",\"https://www.virtual-history.com/movie/person/361/susan-sarandon/photographs\",0.5],[\"Nick Nolte\",\"https://m.media-amazon.com/images/M/MV5BM2M5OGFiMWMtZTQ0My00MTgwLTg0YzQtNGEyMzRmNDQzMDdkXkEyXkFqcGc%40._V1_.jpg\",\"https://m.imdb.com/title/tt0104756/mediaviewer/rm3810758144/\",0.5],[\"Jack Lemmon\",\"https://www.filmtv.it/imgbank/GALLERYXL/R201701/ame23.jpg\",\"https://www.filmtv.it/film/9206/americani/recensioni/961325/\",0.5],[\"Alec Baldwin\",\"https://media.vanityfair.com/photos/633b490861a5fa19b93f125b/16%3A9/w_1280%2Cc_limit/glengarry-glen-ross-coffee-is-for-closers-scene-alec-baldwin.jpg?mbid=social_retweet\",\"https://www.vanityfair.com/hollywood/2022/10/how-the-glengarry-glen-ross-coffee-is-for-closers-scene-got-made\",0.5],[\"Judy Davis\",\"https://static.independent.co.uk/2022/07/01/14/shutterstock_editorial_5883235o.jpg\",\"https://www.independent.co.uk/arts-entertainment/films/features/judy-davis-interview-nitram-b2113840.html\",0.8],[\"Woody Allen\",\"https://static.independent.co.uk/2022/07/01/14/shutterstock_editorial_5883235o.jpg\",\"https://www.independent.co.uk/arts-entertainment/films/features/judy-davis-interview-nitram-b2113840.html\",0.5],[\"Robert Downey Jr.\",\"https://m.media-amazon.com/images/M/MV5BNTEwMmE0NmEtYWIwMS00MWIxLWFlMWUtZWE1NTg3OTcwMjI5XkEyXkFqcGc%40._V1_.jpg\",\"https://m.imdb.com/title/tt0103939/mediaviewer/rm1692565505/\",0.5],[\"Madeleine Stowe\",\"https://image.pmgstatic.com/cache/resized/w663/files/images/film/photos/000/401/401103_e45a35.jpg\",\"https://www.filmbooster.com.au/film/6449-the-last-of-the-mohicans/gallery/?page=2\",0.5],[\"Kiefer Sutherland\",\"https://clip.cafe/2x1/private-santiago-dead.jpg\",\"https://clip.cafe/a-few-good-men-1992/private-santiago-dead/\",0.5],[\"Whitney Houston\",\"https://img.cinemablend.com/filter%3Ascale/quill/6/d/9/5/9/3/6d959336b06912fd8e157af261c6a12a28fbac2a.jpg?mw=600\",\"https://www.cinemablend.com/news/2558236/whitney-houston-movies-and-where-to-rent-or-stream-them\",0.5],[\"Anthony Wong\",\"https://m.media-amazon.com/images/M/MV5BNGY1Zjk4M2MtYzI1Yi00MjMwLWE3MTktZTEwYWNjZmI0MmQ4XkEyXkFqcGc%40._V1_.jpg\",\"https://www.imdb.com/title/tt0104684/mediaviewer/rm2991770625/\",0.72],[\"Catherine Deneuve\",\"https://www.eyeforfilm.co.uk/images/newsite/indochine1.jpg\",\"https://www.eyeforfilm.co.uk/review/indochine-1992-film-review-by-amber-wilkinson\",0.3],[\"Jane March\",\"https://m.media-amazon.com/images/M/MV5BNzNiODI4MWQtYjYwMC00ZDZjLTg0MzQtNmYxNjNkYTBmODY0XkEyXkFqcGc%40._V1_FMjpg_UX1000_.jpg\",\"https://www.imdb.com/title/tt0101316/mediaviewer/rm1624508160/\",0.5],[\"Tony Leung Ka-fai\",\"https://i.pinimg.com/736x/61/21/54/6121549f2549c5f204ce85fc11683136--the-lover-this-man.jpg\",\"https://www.pinterest.com/pin/45950858675039911/\",0.5],[\"Whoopi Goldberg\",\"https://s2-techtudo.glbimg.com/WAeDhkn23JIJnHsne6eS5PArTw0%3D/0x0%3A1170x780/888x0/smart/filters%3Astrip_icc%28%29/i.s3.glbimg.com/v1/AUTH_08fbf48bc0524877943fe86e43087e7a/internal_photos/bs/2024/N/Q/i9osOwQWuFUSTGot4Q2g/imagem-2024-04-16-190538716.png\",\"https://www.techtudo.com.br/listas/2024/06/veja-12-filmes-de-comedia-dos-anos-90-para-assistir-agora-mesmo-no-streaming-streaming.ghtml\",0.5],[\"Mel Gibson\",\"https://www.thegoldencloset.com/merchant/graphics/00000001/P00706i.jpg\",\"https://www.thegoldencloset.com/merchant/merchant.mvc?Product_Code=P00706&Screen=PROD\",0.5]]")}
+          p=Path('all-card-photos.json')
+          d=json.loads(p.read_text())
+          db=json.loads(re.search(r'<script[^>]*id="data"[^>]*>(.*?)</script>',Path('index.html').read_text(),re.S).group(1))
+          cards=[a for a in db['cards'] if a['year']==1992]
+          def run(a):
+              id=a['id'];old=d['roles'].get(id,{})
+              if old.get('url','').startswith('./assets/photos/'):
+                  try:
+                      with Image.open(old['url']) as im: im.verify()
+                      return id,old,None
+                  except Exception: pass
+              name=a['name']
+              candidates=[]
+              if name in new:
+                  u,src,cx=new[name];candidates.append((u,src,cx))
+              else:
+                  for u in [old.get('url'),old.get('originalUrl')]:
+                      if u and u.startswith('https://'):
+                          candidates.append((u,old.get('source',''),.5))
+              for u,src,cx in candidates:
+                  try:
+                      r=requests.get(u,headers={'User-Agent':'Mozilla/5.0','Referer':src},timeout=18);r.raise_for_status()
+                      im=ImageOps.exif_transpose(Image.open(io.BytesIO(r.content))).convert('RGB')
+                      w,h=im.size
+                      if min(w,h)<140:raise ValueError('too small')
+                      ch=min(h,round(w/0.8));cw=round(ch*.8)
+                      # Choose the largest nearby face if detected; retain manual subject target for group shots.
+                      g=cv2.cvtColor(np.array(im),cv2.COLOR_RGB2GRAY)
+                      cas=cv2.CascadeClassifier(cv2.data.haarcascades+'haarcascade_frontalface_default.xml')
+                      faces=cas.detectMultiScale(cv2.equalizeHist(g),scaleFactor=1.08,minNeighbors=5,minSize=(max(25,int(min(w,h)*.08)),)*2)
+                      if len(faces):
+                          x,y,fw,fh=min(faces,key=lambda f:abs((f[0]+f[2]/2)/w-cx)-.25*f[2]/w)
+                          if abs((x+fw/2)/w-cx)<.27:
+                              cx=(x+fw/2)/w
+                              top=max(0,min(h-ch,round(y+fh*.45-ch*.39)))
+                          else:top=0
+                      else:top=0
+                      left=max(0,min(w-cw,round(cx*w-cw/2)))
+                      im=im.crop((left,top,left+cw,top+ch)).resize((640,800),Image.Resampling.LANCZOS)
+                      out=Path('assets/photos')/(hashlib.sha256((id+u+'1992-local-v2').encode()).hexdigest()[:24]+'.jpg')
+                      im.save(out,'JPEG',quality=93,optimize=True)
+                      with Image.open(out) as check:check.verify()
+                      row={**old,'url':'./'+str(out),'originalUrl':u,'source':src,'film':a['film'],'filmYear':a['filmYear'],'kind':'role','artist':'','license':'외부 작품 사진 · 재사용 권리 미확인','position':'50% 0%','zoom':1,'fit':'cover','origin':'center','reviewRevision':'1992-1','verification':'local_jpeg_decoded'}
+                      return id,row,None
+                  except Exception as e: last=str(e)
+              return id,None,locals().get('last','no source')
+          with ThreadPoolExecutor(max_workers=10) as pool: results=list(pool.map(run,cards))
+          failed=[]
+          for id,row,err in results:
+              if row:
+                  d['roles'][id]=row
+                  print('LOCAL JPEG',id,row['url'],flush=True)
+              else:
+                  failed.append([id,err]);print('FAILED',id,err,flush=True)
+          p.write_text(json.dumps(d,ensure_ascii=False,separators=(',',':')))
+          Path('/tmp/1992-failed.json').write_text(json.dumps(failed))
+          print('LOCAL COUNT',len(cards)-len(failed),'/',len(cards),flush=True)
+          PY
+      - name: Commit verified JPEG files and mappings
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add all-card-photos.json assets/photos
+          git diff --cached --quiet || (git commit -m "Local JPEGs for 1992 class film stills" && git pull --rebase origin main && git push origin HEAD:main)
+      - run: python -m playwright install --with-deps webkit
+      - name: Test all 50 cards with external network disabled
+        run: |
+          python -m http.server 8000 >/tmp/1992-http.log 2>&1 &
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          from playwright.sync_api import sync_playwright
+          with sync_playwright() as p:
+              b=p.webkit.launch()
+              page=b.new_page(**p.devices['iPhone 13'])
+              page.route('**/*',lambda r:r.continue_() if r.request.url.startswith('http://127.0.0.1:8000/') else r.abort())
+              page.goto('http://127.0.0.1:8000/index.html?preview=1992&roster=all',wait_until='domcontentloaded')
+              page.wait_for_function('Object.keys(allCardPhotos.roles).length>0')
+              page.wait_for_timeout(1500)
+              ids=page.evaluate("Array.from(new Set(Array.from(document.querySelectorAll('[data-photo-id^=\"1992:\"] img')).map(i=>i.closest('[data-photo-id]').dataset.photoId)))")
+              results=[]
+              for id in ids:
+                  loc=page.locator('[data-photo-id="'+id+'"] img').first
+                  loc.scroll_into_view_if_needed()
+                  try:
+                      page.wait_for_function("id=>{let i=document.querySelector('[data-photo-id='+JSON.stringify(id)+'] img');return i&&i.complete&&!i.hidden&&i.naturalWidth>0&&i.currentSrc.includes('/assets/photos/')}",arg=id,timeout=1800)
+                      results.append([id,True])
+                  except Exception:results.append([id,False])
+              print('WEBKIT RESULTS',json.dumps(results),flush=True)
+              page.screenshot(path='/tmp/1992-review.png',full_page=True)
+              b.close()
+              assert len(ids)==50 and all(x[1] for x in results),results
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: class-1992-review
+          path: |
+            /tmp/1992-review.png
+            /tmp/1992-failed.json
