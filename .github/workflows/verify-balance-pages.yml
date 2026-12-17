@@ -17,7 +17,7 @@ jobs:
           python-version: '3.12'
       - run: pip install playwright
       - run: python -m playwright install --with-deps webkit
-      - name: Check all 1992 and 1993 cards in local and live Safari WebKit
+      - name: Check all 1992–1994 cards in local and live Safari WebKit
         run: |
           python -m http.server 8000 >/tmp/balance-http.log 2>&1 &
           python - <<'PY'
@@ -71,6 +71,19 @@ jobs:
               a=next(a for a in db['cards'] if a['id']==actor_id)
               assert len(a['genreAffinity'])==len(genres)
               assert all(a['genreAffinity'][genres.index(g)]==v for g,v in checks.items())
+          expected94={a['id']:{'ovr':int(sum(a['stats'])/6+0.5),'stats':a['stats'],'tier':a['tier']} for a in db['cards'] if a['year']==1994}
+          assert len(expected94)==50
+          assert Counter(a['tier'] for a in expected94.values())=={'S':4,'A':20,'B':18,'C':7,'D':1}
+          new94={'1994:Jodie Foster':('Nell',90,'A'),'1994:Chow Yun-fat':('God of Gamblers Returns',87,'A'),'1994:Stephen Chow':('From Beijing with Love',87,'A'),'1994:Jackie Chan':('Drunken Master II',90,'S')}
+          for actor_id,(film,ovr,tier) in new94.items():
+              a=next(a for a in db['cards'] if a['id']==actor_id)
+              assert a['film']==film and a['roleImage']['film']==film and a['roleImage']['filmYear']==1994
+              assert expected94[actor_id]['ovr']==ovr and expected94[actor_id]['tier']==tier
+          assert all('1994:'+n not in expected94 for n in ['Patricia Arquette','Danny Aiello',"Brian O'Halloran",'Andie MacDowell'])
+          assert expected94['1994:Takeshi Kaneshiro']['ovr']==75
+          assert expected94['1994:Tom Hanks']['ovr']==95 and expected94['1994:Jim Carrey']['ovr']==93
+          assert expected94['1994:Bob Gunton']['tier']=='D'
+          photo_failures=[]
           with sync_playwright() as p:
               b=p.webkit.launch()
               for base in ['http://127.0.0.1:8000/','https://cwj1119.github.io/cinema-legacy/']:
@@ -114,8 +127,34 @@ jobs:
                       page.locator('.rosterGrid .photoCard').first.wait_for(timeout=5000)
                   print('BALANCE WEBKIT PASS 1993',base,'50 cards; all six stats, OVR and tiers match; Kitano and Meg genre checks and detail views pass',flush=True)
                   page.screenshot(path='/tmp/balance-1993-'+('live' if base.startswith('https') else 'local')+'.png',full_page=False)
+                  for attempt in range(24):
+                      try:
+                          page.goto(base+'index.html?preview=1994&roster=all&v=1994balance2-'+str(time.time_ns()),wait_until='domcontentloaded',timeout=15000)
+                          page.wait_for_function("""expected=>Object.entries(expected).every(([id,e])=>{const a=DB.cards.find(x=>x.id===id);const el=document.querySelector('.rosterGrid [data-photo-id='+JSON.stringify(id)+']');const card=el?.closest('.photoCard');return a&&JSON.stringify(a.stats)===JSON.stringify(e.stats)&&a.tier===e.tier&&card&&parseInt(card.querySelector('.miniOvr').textContent)===e.ovr&&card.querySelector('.miniTop b').textContent===e.tier})""",arg=expected94,timeout=5000)
+                          assert page.locator('.rosterGrid .photoCard').count()==50
+                          assert page.evaluate("()=>genreScore(DB.cards.find(a=>a.id==='1994:Jim Carrey'),'코미디')===99 && genreScore(DB.cards.find(a=>a.id==='1994:Hugh Grant'),'로맨스')===98")
+                          break
+                      except Exception:
+                          if attempt==23:raise
+                          time.sleep(3)
+                  print('BALANCE WEBKIT PASS 1994',base,'50 cards; roster replacements, six stats, OVR and tiers match',flush=True)
+                  for actor_id in new94:
+                      card=page.locator('.rosterGrid .photoCard').filter(has=page.locator('[data-photo-id='+json.dumps(actor_id)+']'))
+                      card.scroll_into_view_if_needed()
+                      try:
+                          page.wait_for_function("""id=>{const el=document.querySelector('.rosterGrid [data-photo-id='+JSON.stringify(id)+'] img');return el&&el.complete&&el.naturalWidth>0&&!el.hidden}""",arg=actor_id,timeout=15000)
+                          print('PHOTO PASS',base,actor_id,flush=True)
+                      except Exception:
+                          photo_failures.append((base,actor_id))
+                          print('PHOTO FAIL',base,actor_id,flush=True)
+                  card=page.locator('.rosterGrid .photoCard').filter(has=page.locator('[data-photo-id="1994:Jackie Chan"]'))
+                  card.locator('button').click()
+                  detail=page.locator('#sampleDetail')
+                  assert detail.locator('.cinemaDetail').count()==1 and '90' in detail.inner_text()
+                  page.screenshot(path='/tmp/balance-1994-'+('live' if base.startswith('https') else 'local')+'.png',full_page=False)
                   page.close()
               b.close()
+          assert not photo_failures, photo_failures
           PY
       - uses: actions/upload-artifact@v4
         if: always()
