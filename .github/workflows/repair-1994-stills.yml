@@ -32,6 +32,13 @@ jobs:
           assert len(cards)==20
           def fetch(a):
               p=a['roleImage']
+              existing=catalog['roles'].get(a['id'],{})
+              local=existing.get('url','')
+              if local.startswith('./assets/photos/') and (root/local).is_file() and existing.get('film')==a['film']:
+                  with Image.open(root/local) as check:
+                      assert check.format=='JPEG'
+                      check.verify()
+                  return a['id'],existing
               for candidate in [p]+[{**p,**alt} for alt in p.get('alternates',[])]:
                   try:
                       url=candidate['url']
@@ -71,6 +78,7 @@ jobs:
           git add all-card-photos.json assets/photos/
           if ! git diff --cached --quiet; then
             git commit -m "Store verified 1994 role stills as local JPEG assets"
+            git pull --rebase origin main
             git push origin HEAD:main
           fi
       - run: python -m playwright install --with-deps webkit
