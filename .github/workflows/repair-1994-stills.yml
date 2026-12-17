@@ -1,0 +1,106 @@
+name: Repair and verify 1994 role JPEGs
+on:
+  push:
+    paths:
+      - .github/workflows/repair-1994-stills.yml
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  repair:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install pillow requests playwright
+      - name: Download and validate role JPEG files
+        run: |
+          python - <<'PY'
+          import hashlib, io, json, re
+          from pathlib import Path
+          from concurrent.futures import ThreadPoolExecutor
+          import requests
+          from PIL import Image, ImageOps
+          root=Path('.')
+          db=json.loads(re.search(r'<script[^>]*id="data"[^>]*>(.*?)</script>',(root/'index.html').read_text(),re.S).group(1))
+          map_path=root/'all-card-photos.json'
+          catalog=json.loads(map_path.read_text())
+          cards=[a for a in db['cards'] if a['year']==1994 and a.get('roleImage',{}).get('reviewRevision') in ('1994-photo-v3','1994-reselect-v1')]
+          assert len(cards)==20
+          def fetch(a):
+              p=a['roleImage']
+              for candidate in [p]+[{**p,**alt} for alt in p.get('alternates',[])]:
+                  try:
+                      url=candidate['url']
+                      r=requests.get(url,headers={'User-Agent':'Mozilla/5.0','Accept':'image/*'},timeout=18)
+                      r.raise_for_status()
+                      im=ImageOps.exif_transpose(Image.open(io.BytesIO(r.content))).convert('RGB')
+                      if min(im.size)<160: raise ValueError('image too small')
+                      im.thumbnail((1200,1200),Image.Resampling.LANCZOS)
+                      key=hashlib.sha256((a['id']+'|'+url).encode()).hexdigest()[:24]
+                      file=root/'assets/photos'/f'{key}.jpg'
+                      file.parent.mkdir(parents=True,exist_ok=True)
+                      im.save(file,'JPEG',quality=90,optimize=True)
+                      with Image.open(file) as check:
+                          assert check.format=='JPEG'
+                          check.verify()
+                      out={k:v for k,v in candidate.items() if k!='alternates'}
+                      out.update(url='./'+str(file),originalUrl=url,verification='downloaded_jpeg',reviewRevision='1994-photo-v3')
+                      print('JPEG OK',a['id'],im.size,flush=True)
+                      return a['id'],out
+                  except Exception as e:
+                      print('JPEG attempt failed',a['id'],str(e)[:180],flush=True)
+              return a['id'],None
+          with ThreadPoolExecutor(max_workers=8) as executor:
+              results=list(executor.map(fetch,cards))
+          for key,p in results:
+              if p: catalog['roles'][key]=p
+          catalog['coverage']['actors']['curated']=sum(a['id'] in catalog['roles'] for a in db['cards'])
+          map_path.write_text(json.dumps(catalog,ensure_ascii=False,separators=(',',':'))+'\n')
+          failures=[key for key,p in results if not p]
+          print('JPEG SUMMARY',20-len(failures),'/20; failures:',failures,flush=True)
+          Path('/tmp/1994-jpeg-failures.json').write_text(json.dumps(failures))
+          PY
+      - name: Commit verified local JPEG assets
+        run: |
+          git config user.name "cinema-legacy image repair"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add all-card-photos.json assets/photos/
+          if ! git diff --cached --quiet; then
+            git commit -m "Store verified 1994 role stills as local JPEG assets"
+            git push origin HEAD:main
+          fi
+      - run: python -m playwright install --with-deps webkit
+      - name: Check all 50 cards and image loads in local WebKit
+        run: |
+          python -m http.server 8000 >/tmp/1994-http.log 2>&1 &
+          python - <<'PY'
+          import json
+          from playwright.sync_api import sync_playwright
+          with sync_playwright() as p:
+              b=p.webkit.launch()
+              page=b.new_page(**p.devices['iPhone 13'])
+              page.goto('http://127.0.0.1:8000/index.html?preview=1994&roster=all&v=photos3',wait_until='domcontentloaded')
+              page.locator('.rosterGrid .photoCard').first.wait_for()
+              assert page.locator('.rosterGrid .photoCard').count()==50
+              try:
+                  page.wait_for_function("()=>[...document.querySelectorAll('.rosterGrid img')].length===50&&[...document.querySelectorAll('.rosterGrid img')].every(i=>i.complete&&i.naturalWidth>0&&!i.hidden)",timeout=30000)
+              except Exception: pass
+              results=page.evaluate("()=>[...document.querySelectorAll('.rosterGrid [data-photo-id]')].map(e=>({id:e.dataset.photoId,ok:e.querySelector('img').naturalWidth>0&&!e.querySelector('img').hidden,src:e.querySelector('img').getAttribute('src')}))")
+              failures=[x for x in results if not x['ok']]
+              print('1994 PHOTO AUDIT',len(results)-len(failures),'/50',json.dumps(failures),flush=True)
+              page.screenshot(path='/tmp/1994-photo-review.png',full_page=False)
+              b.close()
+              assert not failures, failures
+              assert not json.load(open('/tmp/1994-jpeg-failures.json'))
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: 1994-photo-review
+          path: |
+            /tmp/1994-photo-review.png
+            /tmp/1994-jpeg-failures.json
