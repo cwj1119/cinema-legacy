@@ -30,14 +30,22 @@ jobs:
           assert len(expected)==50
           assert expected['1992:Al Pacino']=={'ovr':95,'stats':[99,92,99,99,90,91],'tier':'S'}
           assert expected['1992:Tom Cruise']=={'ovr':90,'stats':[90,99,96,84,85,86],'tier':'A'}
-          assert Counter(a['tier'] for a in expected.values())=={'S':5,'A':14,'B':20,'C':8,'D':3}
+          assert expected['1992:Chow Yun-fat']=={'ovr':87,'stats':[89,88,96,82,83,85],'tier':'A'}
+          assert expected['1992:Jackie Chan']=={'ovr':88,'stats':[78,94,96,73,99,89],'tier':'A'}
+          assert expected['1992:Brigitte Lin']=={'ovr':85,'stats':[90,84,97,79,78,84],'tier':'B'}
+          assert expected['1992:Stephen Chow']=={'ovr':87,'stats':[87,96,97,78,78,84],'tier':'A'}
+          assert expected['1992:Jet Li']=={'ovr':85,'stats':[79,88,95,66,99,85],'tier':'B'}
+          assert expected['1992:Tony Leung']=={'ovr':83,'stats':[91,71,92,83,78,82],'tier':'B'}
+          assert expected['1992:Tony Leung Ka-fai']=={'ovr':83,'stats':[94,72,93,89,65,83],'tier':'B'}
+          assert expected['1992:Anthony Wong']=={'ovr':74,'stats':[90,32,91,81,74,78],'tier':'D'}
+          assert Counter(a['tier'] for a in expected.values())=={'S':5,'A':12,'B':22,'C':8,'D':3}
           with sync_playwright() as p:
               b=p.webkit.launch()
               for base in ['http://127.0.0.1:8000/','https://cwj1119.github.io/cinema-legacy/']:
                   page=b.new_page(**p.devices['iPhone 13'])
                   for attempt in range(24):
                       try:
-                          page.goto(base+'index.html?preview=1992&roster=all&v=1992balance6-'+str(time.time_ns()),wait_until='domcontentloaded',timeout=15000)
+                          page.goto(base+'index.html?preview=1992&roster=all&v=1992balance7-'+str(time.time_ns()),wait_until='domcontentloaded',timeout=15000)
                           page.wait_for_function("""expected=>Object.entries(expected).every(([id,e])=>{const a=DB.cards.find(x=>x.id===id);const el=document.querySelector('.rosterGrid [data-photo-id='+JSON.stringify(id)+']');const card=el?.closest('.photoCard');return a&&JSON.stringify(a.stats)===JSON.stringify(e.stats)&&a.tier===e.tier&&card&&parseInt(card.querySelector('.miniOvr').textContent)===e.ovr&&card.querySelector('.miniTop b').textContent===e.tier})""",arg=expected,timeout=5000)
                           assert page.locator('.rosterGrid .photoCard').count()==50
                           break
