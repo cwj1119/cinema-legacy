@@ -1,12 +1,8 @@
 {
   "year": 2000,
   "total": 50,
-  "saved": 47,
-  "missing": [
-    "2000:Lee Byung-hun",
-    "2000:Mel Gibson",
-    "2000:George Clooney"
-  ],
+  "saved": 50,
+  "missing": [],
   "rows": [
     {
       "id": "2000:Benicio del Toro",
@@ -154,11 +150,12 @@
     },
     {
       "id": "2000:Lee Byung-hun",
-      "local": false,
-      "size": null,
-      "errors": [
-        "HTTP Error 503: Service Unavailable"
-      ]
+      "local": true,
+      "size": [
+        1000,
+        661
+      ],
+      "errors": []
     },
     {
       "id": "2000:Ellen Burstyn",
@@ -396,11 +393,12 @@
     },
     {
       "id": "2000:Mel Gibson",
-      "local": false,
-      "size": null,
-      "errors": [
-        "<urlopen error [Errno -2] Name or service not known>"
-      ]
+      "local": true,
+      "size": [
+        1200,
+        675
+      ],
+      "errors": []
     },
     {
       "id": "2000:Hugh Jackman",
@@ -431,11 +429,12 @@
     },
     {
       "id": "2000:George Clooney",
-      "local": false,
-      "size": null,
-      "errors": [
-        "HTTP Error 404: Not Found"
-      ]
+      "local": true,
+      "size": [
+        960,
+        720
+      ],
+      "errors": []
     },
     {
       "id": "2000:Björk",
