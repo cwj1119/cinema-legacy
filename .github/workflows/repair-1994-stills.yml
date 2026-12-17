@@ -95,9 +95,9 @@ jobs:
               page.locator('.rosterGrid .photoCard').first.wait_for()
               assert page.locator('.rosterGrid .photoCard').count()==50
               try:
-                  page.wait_for_function("()=>[...document.querySelectorAll('.rosterGrid img')].length===50&&[...document.querySelectorAll('.rosterGrid img')].every(i=>i.complete&&i.naturalWidth>0&&!i.hidden)",timeout=30000)
+                  page.wait_for_function("()=>[...document.querySelectorAll('.rosterGrid .portrait[data-photo-id] img')].length===50&&[...document.querySelectorAll('.rosterGrid .portrait[data-photo-id] img')].every(i=>i.complete&&i.naturalWidth>0&&!i.hidden)",timeout=30000)
               except Exception: pass
-              results=page.evaluate("()=>[...document.querySelectorAll('.rosterGrid [data-photo-id]')].map(e=>({id:e.dataset.photoId,ok:e.querySelector('img').naturalWidth>0&&!e.querySelector('img').hidden,src:e.querySelector('img').getAttribute('src')}))")
+              results=page.evaluate("()=>[...document.querySelectorAll('.rosterGrid .portrait[data-photo-id]')].map(e=>({id:e.dataset.photoId,ok:e.querySelector('img').naturalWidth>0&&!e.querySelector('img').hidden,src:e.querySelector('img').getAttribute('src')}))")
               failures=[x for x in results if not x['ok']]
               print('1994 PHOTO AUDIT',len(results)-len(failures),'/50',json.dumps(failures),flush=True)
               page.screenshot(path='/tmp/1994-photo-review.png',full_page=False)
