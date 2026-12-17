@@ -1,0 +1,63 @@
+name: Verify 2000 cards in mobile WebKit
+on:
+  push:
+    paths:
+      - '.github/workflows/verify-2000-photos.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - run: pip install playwright
+      - run: python -m playwright install --with-deps webkit
+      - name: Verify local and published JPEGs
+        run: |
+          python - <<'PY'
+          import json,re,time,subprocess,pathlib
+          from playwright.sync_api import sync_playwright
+          for i in range(35):
+              subprocess.run(['git','pull','--ff-only','origin','main'],check=True)
+              p=pathlib.Path('data/2000-photo-audit.json')
+              if p.exists() and json.loads(p.read_text())['saved']==50: break
+              time.sleep(4)
+          else: raise RuntimeError('JPEG audit did not reach 50')
+          db=json.loads(re.search(r'<script[^>]*id="data"[^>]*>(.*?)</script>',pathlib.Path('index.html').read_text(),re.S).group(1))
+          expected={a['id']:a['film'] for a in db['cards'] if a['year']==2000}
+          assert len(expected)==50
+          roles=json.loads(pathlib.Path('all-card-photos.json').read_text())['roles']
+          assert all(roles[k]['film']==f and roles[k]['url'].startswith('./assets/photos/') and pathlib.Path(roles[k]['url']).exists() for k,f in expected.items())
+          subprocess.Popen(['python','-m','http.server','8000'],stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL)
+          with sync_playwright() as pw:
+              browser=pw.webkit.launch()
+              for base,kind in [('http://127.0.0.1:8000/','local'),('https://cwj1119.github.io/cinema-legacy/','live')]:
+                  page=browser.new_page(**pw.devices['iPhone 13'])
+                  errors=[]
+                  for attempt in range(18 if kind=='live' else 2):
+                      try:
+                          page.goto(base+'?preview=2000&roster=all&v='+str(time.time_ns()),wait_until='domcontentloaded',timeout=20000)
+                          page.locator('.rosterGrid .photoCard').first.wait_for(timeout=10000)
+                          assert page.locator('.rosterGrid .photoCard').count()==50
+                          page.evaluate("()=>document.querySelectorAll('.rosterGrid img').forEach(i=>i.loading='eager')")
+                          page.wait_for_function("""ids=>ids.every(id=>{let i=document.querySelector('.rosterGrid [data-photo-id='+JSON.stringify(id)+'] img');return i&&i.complete&&i.naturalWidth>0&&!i.hidden&&i.getAttribute('src')?.startsWith('./assets/photos/')})""",arg=list(expected),timeout=15000)
+                          break
+                      except Exception as e:
+                          errors=page.evaluate("""ids=>ids.filter(id=>{let i=document.querySelector('.rosterGrid [data-photo-id='+JSON.stringify(id)+'] img');return !i||!i.complete||!i.naturalWidth||i.hidden||!i.getAttribute('src')?.startsWith('./assets/photos/')})""",list(expected))
+                          print(kind,'attempt',attempt,'missing',errors,flush=True)
+                          if attempt==(17 if kind=='live' else 1): raise
+                          time.sleep(4)
+                  print('WEBKIT PASS',kind,'50/50 local JPEGs decoded in cards',flush=True)
+                  page.screenshot(path='/tmp/2000-'+kind+'.png',full_page=True)
+                  page.close()
+              browser.close()
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: 2000-mobile-review
+          path: /tmp/2000-*.png
