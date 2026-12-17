@@ -30,7 +30,7 @@ jobs:
           def cache(item):
               id,v=item
               errors=[]
-              for url in dict.fromkeys([v['url'],v.get('originalUrl')]):
+              for url in dict.fromkeys([v['url'],v.get('originalUrl'),*v.get('alternates',[])]):
                   if not url: continue
                   try:
                       if url.startswith('./'):
@@ -42,13 +42,13 @@ jobs:
                           im=ImageOps.exif_transpose(src).convert('RGB')
                       assert min(im.size)>=180, im.size
                       im.thumbnail((1200,1200))
-                      dest=pathlib.Path('assets/photos')/(hashlib.sha256((id+'|'+url).encode()).hexdigest()[:24]+'.jpg')
+                      dest=pathlib.Path(url) if url.startswith('./') else pathlib.Path('assets/photos')/(hashlib.sha256((id+'|'+url).encode()).hexdigest()[:24]+'.jpg')
                       dest.parent.mkdir(parents=True,exist_ok=True)
                       im.save(dest,'JPEG',quality=92,optimize=True)
                       with Image.open(dest) as check:
                           assert check.format=='JPEG'
                           check.load()
-                      return id,dict(v,url='./'+dest.as_posix(),originalUrl=v.get('originalUrl',url),verification='local_jpeg_decoded',reviewRevision='2000-photo-v3'),list(im.size),errors
+                      return id,dict(v,url='./'+dest.as_posix(),originalUrl=v.get('originalUrl',url),verification='local_jpeg_decoded',reviewRevision='2000-photo-v4'),list(im.size),errors
                   except Exception as e: errors.append(str(e))
               return id,None,None,errors
           with concurrent.futures.ThreadPoolExecutor(max_workers=16) as pool:
@@ -61,7 +61,7 @@ jobs:
           audit=dict(year=2000,total=50,saved=sum(r['local'] for r in rows),missing=[r['id'] for r in rows if not r['local']],rows=rows)
           pathlib.Path('data/2000-photo-audit.json').write_text(json.dumps(audit,ensure_ascii=False,indent=2)+'\n')
           h=pathlib.Path('index.html')
-          h.write_text(re.sub(r'all-card-photos\.json\?v=[^\x27\x22]+','all-card-photos.json?v=2000-photo-v3',h.read_text()))
+          h.write_text(re.sub(r'all-card-photos\.json\?v=[^\x27\x22]+','all-card-photos.json?v=2000-photo-v4',h.read_text()))
           print(json.dumps(audit,ensure_ascii=False))
           PY
       - name: Commit JPEG assets and audit
