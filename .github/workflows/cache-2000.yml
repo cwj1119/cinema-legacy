@@ -1,0 +1,76 @@
+name: Cache and verify 2000 class JPEG stills
+on:
+  push:
+    paths:
+      - '.github/workflows/cache-2000.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: cache-2000
+  cancel-in-progress: false
+jobs:
+  cache:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - run: pip install pillow
+      - name: Decode and save the 50 selected film stills
+        run: |
+          python - <<'PY'
+          import pathlib,json,hashlib,io,urllib.request,concurrent.futures,re
+          from PIL import Image,ImageOps
+          p=pathlib.Path('all-card-photos.json')
+          j=json.loads(p.read_text())
+          manifest=json.loads(pathlib.Path('data/2000-photo-sources.json').read_text())
+          assert len(manifest)==50
+          def cache(item):
+              id,v=item
+              errors=[]
+              for url in dict.fromkeys([v['url'],v.get('originalUrl')]):
+                  if not url: continue
+                  try:
+                      if url.startswith('./'):
+                          data=pathlib.Path(url).read_bytes()
+                      else:
+                          req=urllib.request.Request(url,headers={'User-Agent':'Mozilla/5.0','Accept':'image/*,*/*;q=0.8','Referer':v.get('source',url)})
+                          with urllib.request.urlopen(req,timeout=15) as r: data=r.read(16000000)
+                      with Image.open(io.BytesIO(data)) as src:
+                          im=ImageOps.exif_transpose(src).convert('RGB')
+                      assert min(im.size)>=180, im.size
+                      im.thumbnail((1200,1200))
+                      dest=pathlib.Path('assets/photos')/(hashlib.sha256((id+'|'+url).encode()).hexdigest()[:24]+'.jpg')
+                      dest.parent.mkdir(parents=True,exist_ok=True)
+                      im.save(dest,'JPEG',quality=92,optimize=True)
+                      with Image.open(dest) as check:
+                          assert check.format=='JPEG'
+                          check.load()
+                      return id,dict(v,url='./'+dest.as_posix(),originalUrl=v.get('originalUrl',url),verification='local_jpeg_decoded',reviewRevision='2000-photo-v3'),list(im.size),errors
+                  except Exception as e: errors.append(str(e))
+              return id,None,None,errors
+          with concurrent.futures.ThreadPoolExecutor(max_workers=16) as pool:
+              results=list(pool.map(cache,manifest.items()))
+          rows=[]
+          for id,v,size,errors in results:
+              if v: j['roles'][id]=v
+              rows.append(dict(id=id,local=bool(v),size=size,errors=errors))
+          p.write_text(json.dumps(j,ensure_ascii=False,indent=2)+'\n')
+          audit=dict(year=2000,total=50,saved=sum(r['local'] for r in rows),missing=[r['id'] for r in rows if not r['local']],rows=rows)
+          pathlib.Path('data/2000-photo-audit.json').write_text(json.dumps(audit,ensure_ascii=False,indent=2)+'\n')
+          h=pathlib.Path('index.html')
+          h.write_text(re.sub(r'all-card-photos\.json\?v=[^\x27\x22]+','all-card-photos.json?v=2000-photo-v3',h.read_text()))
+          print(json.dumps(audit,ensure_ascii=False))
+          PY
+      - name: Commit JPEG assets and audit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/photos all-card-photos.json index.html data/2000-photo-audit.json
+          git diff --cached --quiet || git commit -m "Cache 2000 class stills and record actual JPEG results"
+          git pull --rebase origin main
+          git push origin HEAD:main
+      - name: Assert all 50 JPEGs were saved
+        run: python -c "import json; j=json.load(open('data/2000-photo-audit.json')); assert j['saved']==50, j['missing']"
