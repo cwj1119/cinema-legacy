@@ -140,9 +140,8 @@ jobs:
                   print('BALANCE WEBKIT PASS 1994',base,'50 cards; roster replacements, six stats, OVR and tiers match',flush=True)
                   for actor_id in expected94:
                       card=page.locator('.rosterGrid .photoCard').filter(has=page.locator('[data-photo-id='+json.dumps(actor_id)+']'))
-                      card.scroll_into_view_if_needed()
                       try:
-                          page.wait_for_function("""id=>{const el=document.querySelector('.rosterGrid [data-photo-id='+JSON.stringify(id)+'] img');return el&&el.complete&&el.naturalWidth>0&&!el.hidden&&el.getAttribute('src')?.startsWith('./assets/photos/')}""",arg=actor_id,timeout=15000)
+                          page.wait_for_function("""id=>{const el=document.querySelector('.rosterGrid .portrait[data-photo-id='+JSON.stringify(id)+'] img');return el&&el.complete&&el.naturalWidth>0&&!el.hidden&&el.getAttribute('src')?.startsWith('./assets/photos/')}""",arg=actor_id,timeout=15000)
                           print('PHOTO PASS',base,actor_id,flush=True)
                       except Exception:
                           photo_failures.append((base,actor_id))
