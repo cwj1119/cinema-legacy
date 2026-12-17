@@ -38,14 +38,15 @@ jobs:
           assert expected['1992:Tony Leung']=={'ovr':83,'stats':[91,71,92,83,78,82],'tier':'B'}
           assert expected['1992:Tony Leung Ka-fai']=={'ovr':83,'stats':[94,72,93,89,65,83],'tier':'B'}
           assert expected['1992:Anthony Wong']=={'ovr':74,'stats':[90,32,91,81,74,78],'tier':'D'}
-          assert Counter(a['tier'] for a in expected.values())=={'S':5,'A':12,'B':22,'C':8,'D':3}
+          assert expected['1992:Sharon Stone']=={'ovr':85,'stats':[90,91,99,75,75,81],'tier':'A'}
+          assert Counter(a['tier'] for a in expected.values())=={'S':5,'A':13,'B':21,'C':8,'D':3}
           with sync_playwright() as p:
               b=p.webkit.launch()
               for base in ['http://127.0.0.1:8000/','https://cwj1119.github.io/cinema-legacy/']:
                   page=b.new_page(**p.devices['iPhone 13'])
                   for attempt in range(24):
                       try:
-                          page.goto(base+'index.html?preview=1992&roster=all&v=1992balance7-'+str(time.time_ns()),wait_until='domcontentloaded',timeout=15000)
+                          page.goto(base+'index.html?preview=1992&roster=all&v=1992balance8-'+str(time.time_ns()),wait_until='domcontentloaded',timeout=15000)
                           page.wait_for_function("""expected=>Object.entries(expected).every(([id,e])=>{const a=DB.cards.find(x=>x.id===id);const el=document.querySelector('.rosterGrid [data-photo-id='+JSON.stringify(id)+']');const card=el?.closest('.photoCard');return a&&JSON.stringify(a.stats)===JSON.stringify(e.stats)&&a.tier===e.tier&&card&&parseInt(card.querySelector('.miniOvr').textContent)===e.ovr&&card.querySelector('.miniTop b').textContent===e.tier})""",arg=expected,timeout=5000)
                           assert page.locator('.rosterGrid .photoCard').count()==50
                           break
@@ -60,7 +61,7 @@ jobs:
                   detail=page.locator('#sampleDetail')
                   assert detail.locator('.cinemaDetail').count()==1
                   assert '95' in detail.inner_text()
-                  print('BALANCE WEBKIT PASS',base,'50 cards; all six stats and tiers match; all rendered OVRs match; Pacino 95 S; Cruise 90 A; saved edits ignored',flush=True)
+                  print('BALANCE WEBKIT PASS',base,'50 cards; all six stats and tiers match; all rendered OVRs match; Pacino 95 S; Cruise 90 A; Stone 85 A; saved edits ignored',flush=True)
                   page.screenshot(path='/tmp/balance-'+('live' if base.startswith('https') else 'local')+'.png',full_page=False)
                   page.close()
               b.close()
