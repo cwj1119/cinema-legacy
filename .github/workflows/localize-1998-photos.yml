@@ -1,0 +1,81 @@
+name: Localize 1998 film stills
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/localize-1998-photos.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  localize:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install pillow requests
+      - name: Download and validate exact film stills
+        shell: bash
+        run: |
+          python - <<'PY'
+          import re,json,pathlib,hashlib,io,concurrent.futures
+          import requests
+          from PIL import Image,ImageOps
+          p=pathlib.Path('index.html')
+          html=p.read_text()
+          m=re.search(r'(<script[^>]*id="data"[^>]*>)([\s\S]*?)(</script>)',html)
+          db=json.loads(m[2])
+          actors=[a for a in db['cards'] if a.get('year')==1998 and not a.get('retired')]
+          assert len(actors)==50
+          root=pathlib.Path('assets/photos'); root.mkdir(parents=True,exist_ok=True)
+          def process(a):
+              q=a['roleImage']
+              if q['url'].startswith('./assets/'):
+                  try:
+                      with Image.open(q['url'][2:]) as im:
+                          im.verify()
+                          assert im.format=='JPEG'
+                      return a['name'],'existing'
+                  except Exception:
+                      pass
+              urls=list(dict.fromkeys([q.get('url'),q.get('originalUrl')]+[x.get('url') for x in q.get('alternates',[])]))
+              for u in urls:
+                  if not u or not u.startswith('https://'): continue
+                  try:
+                      resp=requests.get(u,headers={'User-Agent':'Mozilla/5.0','Referer':q.get('source','')},timeout=12)
+                      resp.raise_for_status()
+                      if len(resp.content)>20_000_000: continue
+                      with Image.open(io.BytesIO(resp.content)) as im:
+                          im=ImageOps.exif_transpose(im).convert('RGB')
+                          if min(im.size)<150: continue
+                          im.thumbnail((1000,1000))
+                          dest=root/(hashlib.sha256((a['id']+'|'+u).encode()).hexdigest()[:24]+'.jpg')
+                          im.save(dest,'JPEG',quality=90,optimize=True)
+                      with Image.open(dest) as check: check.verify()
+                      q['url']='./'+dest.as_posix()
+                      q['originalUrl']=u
+                      q['verification']='local_jpeg_decoded'
+                      q['reviewRevision']='1998-photo-local-v1'
+                      return a['name'],'localized'
+                  except Exception as e:
+                      print(a['name'],type(e).__name__,flush=True)
+              return a['name'],'unresolved'
+          with concurrent.futures.ThreadPoolExecutor(max_workers=6) as ex:
+              report=list(ex.map(process,actors))
+          print(json.dumps(report,ensure_ascii=False))
+          assert len(report)==50
+          p.write_text(html[:m.start(2)]+json.dumps(db,ensure_ascii=False,separators=(',',':'))+html[m.end(2):])
+          with open('1998-photo-validation.json','w') as f: json.dump(report,f,ensure_ascii=False,indent=2)
+          PY
+      - name: Commit verified JPEG files
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add index.html assets/photos 1998-photo-validation.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Localize and validate 1998 actor film stills"
+            git push origin HEAD:main
+          fi
