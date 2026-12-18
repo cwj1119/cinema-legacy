@@ -1,0 +1,71 @@
+name: Verify annual balance data and live roster
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'index.html'
+      - '.github/workflows/verify-annual-balance.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: validate-annual-balance
+  cancel-in-progress: true
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install playwright
+      - run: python -m playwright install --with-deps webkit
+      - name: Check annual data and mobile roster in repository and live deployment
+        run: |
+          python - <<'PY'
+          import collections, json, math, pathlib, re, subprocess, time
+          from playwright.sync_api import sync_playwright
+          raw=pathlib.Path('index.html').read_text()
+          db=json.loads(re.search(r'<script[^>]*id="data"[^>]*>(.*?)</script>',raw,re.S).group(1))
+          cards=db['cards']
+          assert len({a['id'] for a in cards})==len(cards), 'duplicate card IDs'
+          annual=[a for a in cards if isinstance(a['year'],int)]
+          assert collections.Counter(a['year'] for a in annual)=={y:50 for y in range(1990,2027)}
+          def overall(a): return math.floor(sum(a['stats'])/6+0.5)
+          def tier(n): return 'S' if n>=90 else 'A' if n>=85 else 'B' if n>=79 else 'C' if n>=74 else 'D' if n>=69 else 'E'
+          for a in annual:
+              assert len(a['stats'])==6 and all(type(n)==int and 0<=n<=100 for n in a['stats']), a['id']
+              if a.get('balanceRationale'):
+                  assert a.get('balanceRevision') and a['tier']==tier(overall(a)), a['id']
+              if a.get('balanceRevision','').endswith('-manual'):
+                  assert a.get('balanceRationale'), a['id']
+          reviewed={y:sum(bool(a.get('balanceRevision')) for a in annual if a['year']==y) for y in range(1990,2027)}
+          print('BALANCE DATA PASS:',sum(reviewed.values()),'/1850; counts',reviewed,flush=True)
+          complete=[y for y in range(2001,2027) if reviewed[y]==50]
+          years=[1999]+complete[-3:]
+          subprocess.Popen(['python','-m','http.server','8000'],stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL)
+          with sync_playwright() as pw:
+              browser=pw.webkit.launch()
+              for base,kind in [('http://127.0.0.1:8000/','local'),('https://cwj1119.github.io/cinema-legacy/','live')]:
+                  page=browser.new_page(**pw.devices['iPhone 13'])
+                  for year in years:
+                      expected={a['id']:{'ovr':overall(a),'tier':a['tier']} for a in annual if a['year']==year}
+                      js="""() => Object.fromEntries([...document.querySelectorAll('.rosterGrid .photoCard')].map(c=>[c.querySelector('.portrait').dataset.photoId,{ovr:parseInt(c.querySelector('.miniOvr').textContent),tier:c.querySelector('.miniTop b').textContent.trim(),name:c.querySelector('.miniBody h3').textContent.trim()}]))"""
+                      for i in range(18 if kind=='live' else 3):
+                          try:
+                              page.goto(base+'?preview='+str(year)+'&roster=all&v='+str(time.time_ns()),wait_until='domcontentloaded',timeout=20000)
+                              page.locator('.rosterGrid .photoCard').first.wait_for(timeout=10000)
+                              actual=page.evaluate(js)
+                              assert len(actual)==50, len(actual)
+                              assert set(actual)==set(expected), 'roster differs'
+                              differences=[id for id in expected if actual[id]['ovr']!=expected[id]['ovr'] or actual[id]['tier']!=expected[id]['tier'] or not re.search('[가-힣]',actual[id]['name'])]
+                              assert not differences, differences
+                              assert str(reviewed[year])+'/50장' in page.locator('p.muted').filter(has_text='능력치 개별 재평가 기록').inner_text()
+                              break
+                          except Exception as e:
+                              print(kind,year,'attempt',i,repr(e),flush=True)
+                              if i==(17 if kind=='live' else 2): raise
+                              time.sleep(5)
+                      print('BALANCE RENDER PASS',kind,year,'50/50 names, tiers, OVRs match repository and review count',flush=True)
+                  page.close()
+              browser.close()
+          PY
