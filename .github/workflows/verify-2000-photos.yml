@@ -52,7 +52,7 @@ jobs:
                           if attempt==(17 if kind=='live' else 1): raise
                           time.sleep(4)
                   print('WEBKIT PASS',kind,'50/50 local JPEGs decoded in cards',flush=True)
-                  page.screenshot(path='/tmp/2000-'+kind+'.png',full_page=True)
+                  page.screenshot(path='/tmp/2000-'+kind+'.png',full_page=True,scale='css')
                   page.close()
               browser.close()
           PY
