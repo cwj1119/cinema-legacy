@@ -1,6 +1,6 @@
 {
   "year": 2002,
-  "revision": "2002-roster-v2 / 2002-balance-v3-manual / 2002-photo-v4",
+  "revision": "2002-roster-v2 / 2002-balance-v3-manual / 2002-photo-v4 / Walken B79",
   "ratingMethod": "S90/A85/B79/C74/D69 rounded arithmetic mean; estimates for fictional game",
   "removed": [
     "Thomas Kretschmann",
@@ -476,15 +476,15 @@
       "film": "Catch Me If You Can",
       "tier": "B",
       "stats": [
-        96,
-        64,
         91,
-        90,
+        64,
+        85,
+        86,
         63,
         84
       ],
-      "overall": 81,
-      "rationale": "캐치 미 이프 유 캔의 아버지 조연, 오스카 후보와 제한된 비중을 고려.",
+      "overall": 79,
+      "rationale": "캐치 미 이프 유 캔의 절제된 부성·몰락 연기와 오스카 후보 및 BAFTA 조연상 인정. 쿠퍼·대포·뉴먼 대비 과대평가된 연기력·카리스마·스펙트럼 조정; 사용자 승인 B79.",
       "fee": 0.75,
       "photo": "./assets/photos/d646b0cf61d305b61f6e86a5.jpg",
       "photoSource": "https://www.imdb.com/title/tt0264464/mediaviewer/rm3013116928",
