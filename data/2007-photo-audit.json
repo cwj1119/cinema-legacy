@@ -133,7 +133,7 @@
       "id": "2007:Jake Gyllenhaal",
       "film": "Zodiac",
       "role": "Robert Graysmith",
-      "url": "./assets/photos/8e119a5201f7aa53e954aeeb.jpg",
+      "url": "./assets/photos/bb3ee6496146e637847835c8.jpg",
       "source": "https://www.primevideo.com/-/pt/detail/Zodiac---Directors-Cut/0LCQA4CG3ZPSAZT2O9JEG8UNUM",
       "format": "JPEG",
       "size": [
@@ -144,10 +144,10 @@
         1920,
         1080
       ],
-      "sha256": "116fe641cadd249130f6643f72bffe2783ad70aae202fd49753cd3b27fc65b71",
+      "sha256": "a0334e6e45aadec1a28dfe5cd485edced2e5aec21061bb3cb182df5c6dc1a392",
       "faceCount": 0,
       "crop": [
-        495,
+        729,
         0,
         810,
         1013
@@ -157,24 +157,24 @@
       "id": "2007:Song Kang-ho",
       "film": "Secret Sunshine",
       "role": "김종찬",
-      "url": "./assets/photos/b0489176e945581d07fc6e70.jpg",
-      "source": "https://www.allocine.fr/personne/fichepersonne-68739/photos/detail/?cmediafile=18812817",
+      "url": "./assets/photos/5d3fd68fe1e547c170162506.jpg",
+      "source": "https://www.myvideo.net.tw/details/0/210853",
       "format": "JPEG",
       "size": [
         640,
         800
       ],
       "sourceSize": [
-        600,
-        400
+        640,
+        426
       ],
-      "sha256": "c393bb4783605e11291c5ea51605da9c8414b94c8710b6627f2fd40b221563ef",
+      "sha256": "ebd7169c42c9798d58f41e17acce239a3798ac4838b469ed0c70c1090d74b535",
       "faceCount": 0,
       "crop": [
-        140,
+        150,
         0,
-        320,
-        400
+        341,
+        426
       ]
     },
     {
@@ -229,7 +229,7 @@
       "id": "2007:Matt Damon",
       "film": "The Bourne Ultimatum",
       "role": "Jason Bourne",
-      "url": "./assets/photos/32c1911629f8fd700d813012.jpg",
+      "url": "./assets/photos/099c61cbe6032e5d841ccba9.jpg",
       "source": "https://www.rottentomatoes.com/m/bourne_ultimatum/videos/KYPsFYEB1onu",
       "format": "JPEG",
       "size": [
@@ -301,24 +301,24 @@
       "id": "2007:Elliot Page",
       "film": "Juno",
       "role": "Juno MacGuff",
-      "url": "./assets/photos/d260c5cfee84ca5605ce10ee.jpg",
-      "source": "https://www.looper.com/347406/the-scene-from-juno-that-elliot-page-regrets-filming/",
+      "url": "./assets/photos/b6b835355f73a650eec9215c.jpg",
+      "source": "https://www.imdb.com/title/tt0467406/mediaviewer/rm3925295617/",
       "format": "JPEG",
       "size": [
         640,
         800
       ],
       "sourceSize": [
-        1000,
-        563
+        1920,
+        1036
       ],
-      "sha256": "02e187e4ee96636ad149456342a03b3e2cf1ed7cc61cac38395c06f570d44195",
+      "sha256": "c9d43bc0e9c0301fabb846518a74eaa37f77b54cfa377400c0f71b39c07bc528",
       "faceCount": 0,
       "crop": [
-        275,
+        512,
         0,
-        450,
-        563
+        777,
+        971
       ]
     },
     {
@@ -493,7 +493,7 @@
       "id": "2007:Robert Downey Jr.",
       "film": "Zodiac",
       "role": "Paul Avery",
-      "url": "./assets/photos/29bfb83dc8ee2315b0d141e9.jpg",
+      "url": "./assets/photos/761c91c1896ce0ed8e9307c7.jpg",
       "source": "https://medium.com/the-film-project-150-favorite-movies/150-favorite-movies-8-zodiac-87f7ca579228",
       "format": "JPEG",
       "size": [
@@ -504,10 +504,10 @@
         1400,
         788
       ],
-      "sha256": "3252d6114460e8876a34c64ea5b582629552c42271e59541d22f9d41a5a8edfc",
+      "sha256": "3400230dc2fb75cf9c9c7bd02eea033906ed03811005fe41a9c003eece442ef8",
       "faceCount": 0,
       "crop": [
-        385,
+        567,
         0,
         630,
         788
@@ -589,7 +589,7 @@
       "id": "2007:Laura Linney",
       "film": "The Savages",
       "role": "",
-      "url": "./assets/photos/c7694a234d79c33fc3927d87.jpg",
+      "url": "./assets/photos/9d3d5f5361cd7374b1bae2a7.jpg",
       "source": "https://www.nziff.co.nz/2008/archive/the-savages/",
       "format": "JPEG",
       "size": [
@@ -600,20 +600,20 @@
         3466,
         2578
       ],
-      "sha256": "b08eff45da76e25e42002647b8a75f1c16c5f79bab054f869d2b0fc39274522a",
+      "sha256": "7ff5bf1e7575f42e6f69080af7039a3bc05a35c2dea8f113ea177ff58eeb9faf",
       "faceCount": 0,
       "crop": [
-        35,
+        22,
         0,
-        974,
-        1217
+        857,
+        1071
       ]
     },
     {
       "id": "2007:Philip Seymour Hoffman",
       "film": "The Savages",
       "role": "",
-      "url": "./assets/photos/51796a72f2d5e3898124fdd6.jpg",
+      "url": "./assets/photos/a14adf35866a2ddc03fd6059.jpg",
       "source": "https://www.criterion.com/current/posts/8563-philip-seymour-hoffman-s-human-scaled-artistry-in-the-savages",
       "format": "JPEG",
       "size": [
@@ -624,10 +624,10 @@
         2400,
         1350
       ],
-      "sha256": "a1efcbb97e0ddbc2fe57e13cb6c9ad6d84b0e56196b742f538cfc7b4a08c8395",
+      "sha256": "4a7858c00949e9254c3f5b2f762bc02dd300882435b14acad9546f1ff3b53c5c",
       "faceCount": 0,
       "crop": [
-        495,
+        117,
         0,
         810,
         1013
@@ -637,7 +637,7 @@
       "id": "2007:Vincent Cassel",
       "film": "Eastern Promises",
       "role": "",
-      "url": "./assets/photos/d59a0b58a4d9f9a9083c9f19.jpg",
+      "url": "./assets/photos/2bb36c0ab87084fc6090f0cf.jpg",
       "source": "https://www.watchbus.com/modules.php?file=article&name=News&sid=1214",
       "format": "JPEG",
       "size": [
@@ -648,13 +648,13 @@
         960,
         1442
       ],
-      "sha256": "c9c6ff33745ad50d887c9c19e76e08018c691684a1fc8e998706687ad423a0fd",
+      "sha256": "84726161c39b74ae5fd6a6dd99b7fd1511986e8b39615de7dae1a10e5471bb93",
       "faceCount": 0,
       "crop": [
-        0,
-        0,
-        960,
-        1200
+        80,
+        5,
+        800,
+        1000
       ]
     },
     {
@@ -685,31 +685,31 @@
       "id": "2007:Amy Ryan",
       "film": "Gone Baby Gone",
       "role": "",
-      "url": "./assets/photos/d274110e0d8870590f01aa5c.jpg",
-      "source": "https://www.allocine.fr/personne/fichepersonne-1193/photos/detail/?cmediafile=18824840",
+      "url": "./assets/photos/897f3da25794224be3feed2e.jpg",
+      "source": "https://www.andsoitbeginsfilms.com/2013/05/in-character-amy-ryan.html",
       "format": "JPEG",
       "size": [
         640,
         800
       ],
       "sourceSize": [
-        600,
-        400
+        784,
+        464
       ],
-      "sha256": "32ce22ecf9f585a6fd5d5114e6b47368ea10a212f0bfa45d935a579879e3e1b4",
+      "sha256": "1244f85b8080c2c9afe0f4af11cc50bc39d772cffd6dedbbf2f891167cc9716e",
       "faceCount": 0,
       "crop": [
-        140,
+        254,
         0,
-        320,
-        400
+        275,
+        344
       ]
     },
     {
       "id": "2007:Julie Christie",
       "film": "Away from Her",
       "role": "",
-      "url": "./assets/photos/e5a8d9ed4af87ce5f4394f59.jpg",
+      "url": "./assets/photos/f88e91ebc3527847ca30b933.jpg",
       "source": "https://m.imdb.com/title/tt0491747/mediaviewer/rm1707376897/",
       "format": "JPEG",
       "size": [
@@ -720,10 +720,10 @@
         1023,
         574
       ],
-      "sha256": "d5c6cb8f7bf508525ef53d069f982e383e5199d8baeff64d7bba641446496498",
+      "sha256": "e1757dfd1765d6fde21aa37db814282f44b94859be2cea5bc21dee54928a3592",
       "faceCount": 0,
       "crop": [
-        282,
+        415,
         0,
         459,
         574
@@ -733,31 +733,31 @@
       "id": "2007:Cate Blanchett",
       "film": "I'm Not There",
       "role": "",
-      "url": "./assets/photos/f36670173cb5700f09a89b3c.jpg",
-      "source": "https://www.gala.de/lifestyle/film-tv-musik/kinotipp--filmszenen-aus--i-m-not-there-_20377394-20377414.html",
+      "url": "./assets/photos/4f246da53fcc1e97c941e3f7.jpg",
+      "source": "https://www.cate-blanchett.com/career/filmography/im-not-there-2007/",
       "format": "JPEG",
       "size": [
         640,
         800
       ],
       "sourceSize": [
-        1440,
-        1440
+        1029,
+        683
       ],
-      "sha256": "4c8f61fc1c6cbf8df6aebe4149bb2ab15af40f6a0f13f6d7641374dcd9afb255",
+      "sha256": "39a7852b3ef5aba9c979f87aa0b472aba21275d3ae7005bbddc4315f3debdc73",
       "faceCount": 0,
       "crop": [
-        144,
+        242,
         0,
-        1152,
-        1440
+        546,
+        683
       ]
     },
     {
       "id": "2007:Mathieu Amalric",
       "film": "The Diving Bell and the Butterfly",
       "role": "",
-      "url": "./assets/photos/9a7858241f86bb0da589f31c.jpg",
+      "url": "./assets/photos/cde1ac76ff3cce7ecd5162e4.jpg",
       "source": "https://time.com/collections/50-most-underappreciated-movies/7353537/the-diving-bell-and-the-butterfly/",
       "format": "JPEG",
       "size": [
@@ -768,10 +768,10 @@
         3840,
         2560
       ],
-      "sha256": "9ee289686b3780883580d1ae03343bc58a1547523994d2499a4aa1b888d24c9d",
+      "sha256": "8b77e1011dccef2d3c74ecc4786810fc0a212eec3f45164d5e8eea7c10ccaa27",
       "faceCount": 0,
       "crop": [
-        420,
+        168,
         0,
         960,
         1200
@@ -829,7 +829,7 @@
       "id": "2007:Ethan Hawke",
       "film": "Before the Devil Knows You're Dead",
       "role": "",
-      "url": "./assets/photos/0242c053c547964d73e0ba59.jpg",
+      "url": "./assets/photos/b687a5b02cd909a08199536a.jpg",
       "source": "https://www.filmstarts.de/personen/3336/bilder/detail/?cmediafile=18802339",
       "format": "JPEG",
       "size": [
@@ -840,13 +840,13 @@
         400,
         600
       ],
-      "sha256": "7fc937c40feaa39498dfb4eb0e7492c62db7e90bf8fb2defbb98e5e8956ae495",
+      "sha256": "6e80f8006db82a69d1c82a14e33271e76a099bf9ad47956a24ecb2af921ecef3",
       "faceCount": 0,
       "crop": [
-        0,
-        0,
-        400,
-        500
+        52,
+        19,
+        296,
+        370
       ]
     },
     {
@@ -901,7 +901,7 @@
       "id": "2007:Shia LaBeouf",
       "film": "Transformers",
       "role": "",
-      "url": "./assets/photos/8f6d9808310c7981cea90272.jpg",
+      "url": "./assets/photos/5f7a5df805701f2bc8a8797e.jpg",
       "source": "https://earlygame.com/de/guides/entertainment/20-schauspieler-die-von-einer-rolle-fur-immer-verandert-wurden",
       "format": "JPEG",
       "size": [
@@ -912,10 +912,10 @@
         1617,
         909
       ],
-      "sha256": "c14de8cad652b6974d95e7cd01857f9f1d09e47ec9b8932f01e3357c2adf10f1",
+      "sha256": "815a5b44672739f675ac84d983c68f627cc6e2d20d0f15c12d8bbd3eebfdf35c",
       "faceCount": 0,
       "crop": [
-        445,
+        316,
         0,
         727,
         909
@@ -1045,7 +1045,7 @@
       "id": "2007:Tom Hanks",
       "film": "Charlie Wilson's War",
       "role": "Charlie Wilson",
-      "url": "./assets/photos/fefa868285ad37e1ecf1c750.jpg",
+      "url": "./assets/photos/a0ec27220a715e872c4987c9.jpg",
       "source": "https://www.imdb.com/title/tt0472062/mediaviewer/rm1223789824",
       "format": "JPEG",
       "size": [
@@ -1056,20 +1056,20 @@
         2048,
         1364
       ],
-      "sha256": "634e09c2aaf7f045319d576a6d2f92a51da0c149741eb7c1d8664249bdb94988",
+      "sha256": "6eb1e34813d4b746908b7af31ee1583305c703ff3cc891d41a94dcdd1e11df6a",
       "faceCount": 0,
       "crop": [
-        420,
+        864,
         0,
-        959,
-        1199
+        685,
+        856
       ]
     },
     {
       "id": "2007:Simon Pegg",
       "film": "Hot Fuzz",
       "role": "Nicholas Angel",
-      "url": "./assets/photos/b673d5609c306bcfefa3f580.jpg",
+      "url": "./assets/photos/061c63134c3e21a336576abf.jpg",
       "source": "https://www.focusfeatures.com/article/legacy_hotfuzz_10-year-anniversary",
       "format": "JPEG",
       "size": [
@@ -1080,10 +1080,10 @@
         3840,
         1689
       ],
-      "sha256": "e708a4b93772fd449dacb7cab3e4cff1d02c5436797b364205a99700c6bd836c",
+      "sha256": "7c4623af2ac8c9d2a0e9029accba3df37ed0b93f5396528e94298c8d0d7673bc",
       "faceCount": 0,
       "crop": [
-        583,
+        403,
         0,
         634,
         792
@@ -1117,7 +1117,7 @@
       "id": "2007:Ben Foster",
       "film": "3:10 to Yuma",
       "role": "Charlie Prince",
-      "url": "./assets/photos/61a54a1c2eb3f188da24c011.jpg",
+      "url": "./assets/photos/84fe2a974a857604c10bf81e.jpg",
       "source": "https://www.sensacine.com/actores/actor-34883/fotos/detalle/?cmediafile=18791957",
       "format": "JPEG",
       "size": [
@@ -1128,37 +1128,37 @@
         400,
         600
       ],
-      "sha256": "5a64438393b981f8985f47b13295505ab667d95397c747324b8e42cfd5ca2e69",
+      "sha256": "693c69ebdf65bc295d2afedaf6c9bc92a866ac774fea9148ff82a51d09c380aa",
       "faceCount": 0,
       "crop": [
+        62,
         0,
-        0,
-        400,
-        500
+        276,
+        345
       ]
     },
     {
       "id": "2007:Jodie Foster",
       "film": "The Brave One",
       "role": "Erica Bain",
-      "url": "./assets/photos/edf2ecdebe0040ee6e8d27ff.jpg",
-      "source": "https://www.primevideo.com/-/es/detail/The-Brave-One/0PTVSY5Q236K08L9Z45C319S0N",
+      "url": "./assets/photos/211afe9e528f96c86d541bd6.jpg",
+      "source": "https://www.imdb.com/title/tt0476964/",
       "format": "JPEG",
       "size": [
         640,
         800
       ],
       "sourceSize": [
-        1080,
-        608
+        2048,
+        1370
       ],
-      "sha256": "0d6ac4199c679b36f3fa94e2db9a14aefb0a79c0491a51237b1a9958d5127c89",
+      "sha256": "7e0016407122a84d41a98a7a972cb6ef1e1d8588becf389daa137b08a2375ec7",
       "faceCount": 0,
       "crop": [
-        297,
+        418,
         0,
-        486,
-        608
+        963,
+        1204
       ]
     },
     {
@@ -1189,7 +1189,7 @@
       "id": "2007:Don Cheadle",
       "film": "Talk to Me",
       "role": "Petey Greene",
-      "url": "./assets/photos/5fe21fa33453b13638520749.jpg",
+      "url": "./assets/photos/669045357652e62e44f17958.jpg",
       "source": "https://www.primevideo.com/detail/Talk-to-Me/0GDNEQO0MA6D1QDYNTVT88YW5I",
       "format": "JPEG",
       "size": [
@@ -1200,13 +1200,13 @@
         3840,
         2160
       ],
-      "sha256": "e6d6503272eddc8eac3cb78737b3122f6b9e18f74a9645e18dc9902fad944ba2",
+      "sha256": "a1441e44a51f01d74dc5ab2428aa53ff5008134adb30878b5d5ba4ded7068219",
       "faceCount": 0,
       "crop": [
-        495,
+        766,
         0,
-        810,
-        1013
+        736,
+        921
       ]
     }
   ]
