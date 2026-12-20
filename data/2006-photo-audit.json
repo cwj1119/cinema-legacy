@@ -1,0 +1,1191 @@
+{
+  "year": 2006,
+  "total": 50,
+  "saved": 49,
+  "missing": [
+    "2006:Sergi López"
+  ],
+  "dimensions": [
+    640,
+    800
+  ],
+  "rosterAndStats": "Unchanged",
+  "rows": [
+    {
+      "id": "2006:Forest Whitaker",
+      "film": "The Last King of Scotland",
+      "role": "Idi Amin",
+      "url": "./assets/photos/8dc51ac8b95ecc192dd2016d.jpg",
+      "source": "https://www.ultimatemovierankings.com/forest-whitaker-movies/",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        1024,
+        576
+      ],
+      "sha256": "8a57cbc1150a62ba709943d49dde1de7c26c4ea4ed7ea33c7aa8d3e32c238d94",
+      "faceCount": 0,
+      "crop": [
+        282,
+        0,
+        461,
+        576
+      ]
+    },
+    {
+      "id": "2006:Leonardo DiCaprio",
+      "film": "The Departed",
+      "role": "Billy Costigan",
+      "url": "./assets/photos/2b0c1a26b82b14a9c2d38dab.jpg",
+      "source": "https://www.independent.co.uk/arts-entertainment/films/news/the-departed-key-scene-that-scorsese-loved-but-didn-t-make-it-into-the-final-cut-a6892891.html",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        1200,
+        630
+      ],
+      "sha256": "ed990d98026f10e531e300321372469169449240a965c5e7f37a0da6bd41ceba",
+      "faceCount": 0,
+      "crop": [
+        348,
+        0,
+        504,
+        630
+      ]
+    },
+    {
+      "id": "2006:Helen Mirren",
+      "film": "The Queen",
+      "role": "Elizabeth II",
+      "url": "./assets/photos/cc416006dd8cff6046f5031e.jpg",
+      "source": "https://www.linternaute.com/cinema/star-cinema/2487149-de-jacques-chirac-a-jfk-ces-acteurs-se-sont-transformes-en-figures-historiques/2487187-la-reine-elizabeth-ii",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        1240,
+        827
+      ],
+      "sha256": "6a3b781576fa4a278d3bbe4af0afe29f7edcfd034b8789f65cac125c1303d8af",
+      "faceCount": 0,
+      "crop": [
+        289,
+        0,
+        662,
+        827
+      ]
+    },
+    {
+      "id": "2006:Meryl Streep",
+      "film": "The Devil Wears Prada",
+      "role": "Miranda Priestly",
+      "url": "./assets/photos/23375f1103de53d1ccd2c487.jpg",
+      "source": "https://www.pinterest.com/pin/meryl-streep-as-miranda-priestly-production-still--3025924743154171/",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        968,
+        1105
+      ],
+      "sha256": "c477057fdcb5a41d604e057facca83be364ad35aacb1ff477067260b84a7a4b3",
+      "faceCount": 0,
+      "crop": [
+        42,
+        0,
+        884,
+        1105
+      ]
+    },
+    {
+      "id": "2006:Ulrich Mühe",
+      "film": "The Lives of Others",
+      "role": "",
+      "url": "./assets/photos/8a857bb5e0b1acaf8ddc6c9e.jpg",
+      "source": "https://www.afisha.ru/movie/zhizn-drugih-177835/reviews/",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        2560,
+        1440
+      ],
+      "sha256": "3644b485412f2f40671c97633b72f52120b9566d48c6b93d2a7e4e557a628128",
+      "faceCount": 0,
+      "crop": [
+        495,
+        0,
+        810,
+        1013
+      ]
+    },
+    {
+      "id": "2006:Will Smith",
+      "film": "The Pursuit of Happyness",
+      "role": "",
+      "url": "./assets/photos/d324ff343e566d30b8f71841.jpg",
+      "source": "https://www.imdb.com/title/tt0454921/mediaviewer/rm2245692416",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        2048,
+        1365
+      ],
+      "sha256": "5d2b473868d644c1b2c0105f4713b04b0395af8d6fa8ffab8e8983986c7f708d",
+      "faceCount": 0,
+      "crop": [
+        420,
+        0,
+        960,
+        1200
+      ]
+    },
+    {
+      "id": "2006:Daniel Craig",
+      "film": "Casino Royale",
+      "role": "James Bond",
+      "url": "./assets/photos/2089a238187f0002b6ec90fe.jpg",
+      "source": "https://www.imdb.com/title/tt0381061/mediaviewer/rm1896194561/",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        2560,
+        1440
+      ],
+      "sha256": "36341038130ac326207adcd41c921d1d6b6105119a5624a43321c5f6292a44ca",
+      "faceCount": 0,
+      "crop": [
+        495,
+        0,
+        810,
+        1013
+      ]
+    },
+    {
+      "id": "2006:Penelope Cruz",
+      "film": "Volver",
+      "role": "",
+      "url": "./assets/photos/0ba3a04a91409663c407803c.jpg",
+      "source": "https://www.imdb.com/es-es/title/tt0441909/mediaviewer/rm2887255296/",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        1280,
+        546
+      ],
+      "sha256": "bcfbcb1f46d585c8031a4b12dad1a6ba68987eca2fa59f24e04eed8025dd0e87",
+      "faceCount": 0,
+      "crop": [
+        422,
+        0,
+        437,
+        546
+      ]
+    },
+    {
+      "id": "2006:Cate Blanchett",
+      "film": "Notes on a Scandal",
+      "role": "",
+      "url": "./assets/photos/86a408b50820b2e7b4bf8caf.jpg",
+      "source": "https://www.csfd.sk/en/film/224833-notes-on-a-scandal/overview/",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        663,
+        419
+      ],
+      "sha256": "724af6e6f422b5faa95a7f92610767a2ee73685923f0d66706696ba5f54bf296",
+      "faceCount": 0,
+      "crop": [
+        164,
+        0,
+        335,
+        419
+      ]
+    },
+    {
+      "id": "2006:Sacha Baron Cohen",
+      "film": "Borat",
+      "role": "",
+      "url": "./assets/photos/7af9d4729bd804711a79a1b6.jpg",
+      "source": "https://uk.news.yahoo.com/borat-director-stopped-talking-sacha-170525826.html",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        1200,
+        680
+      ],
+      "sha256": "8ba2334e0cf8b76e4ba1abca7c24c2aeddce1180bf3b6dbe604535fe93f05291",
+      "faceCount": 0,
+      "crop": [
+        328,
+        0,
+        544,
+        680
+      ]
+    },
+    {
+      "id": "2006:Christian Bale",
+      "film": "The Prestige",
+      "role": "Alfred Borden",
+      "url": "./assets/photos/99d33b27c6f12115f615c901.jpg",
+      "source": "https://www.imdb.com/title/tt0482571/characters/nm0000288/",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        2048,
+        1359
+      ],
+      "sha256": "5046cffaba4bb1b880dd8eb11a47a3f88e2c01677eb5fa09252a667c29e7e3e3",
+      "faceCount": 0,
+      "crop": [
+        422,
+        0,
+        955,
+        1194
+      ]
+    },
+    {
+      "id": "2006:Judi Dench",
+      "film": "Notes on a Scandal",
+      "role": "",
+      "url": "./assets/photos/4f405af7fff7bd32b53df64b.jpg",
+      "source": "https://mubi.com/tr/us/films/notes-on-a-scandal",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        1280,
+        720
+      ],
+      "sha256": "b7374af4f3235ad886e0f44fb6cae11be9bb590afe49515286466310d81b1909",
+      "faceCount": 0,
+      "crop": [
+        352,
+        0,
+        576,
+        720
+      ]
+    },
+    {
+      "id": "2006:Song Kang-ho",
+      "film": "The Host",
+      "role": "박강두",
+      "url": "./assets/photos/b33431f6a0395724013b9d86.jpg",
+      "source": "https://lfq.salisbury.edu/_issues/50_4/bong_joon_hos_the_host_as_cinematic_beowulf.html",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        1000,
+        563
+      ],
+      "sha256": "6380df4254c8cf3d2906da7bf36fc42761e60b82ea9352e27f677fcd54a14807",
+      "faceCount": 0,
+      "crop": [
+        275,
+        0,
+        450,
+        563
+      ]
+    },
+    {
+      "id": "2006:Ryan Gosling",
+      "film": "Half Nelson",
+      "role": "",
+      "url": "./assets/photos/344a1096b8906a349c83b1a2.jpg",
+      "source": "https://www.eonline.com/ca/news/1265377/ryan-gosling-jennifer-garner-and-more-hollywood-teachers-who-passed-the-acting-test",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        1200,
+        1200
+      ],
+      "sha256": "cbc7c9a400401f9a01d0250774d5c22d7a27ccad14279623a20d139dbd7d3499",
+      "faceCount": 0,
+      "crop": [
+        120,
+        0,
+        960,
+        1200
+      ]
+    },
+    {
+      "id": "2006:Clive Owen",
+      "film": "Children of Men",
+      "role": "Theo Faron",
+      "url": "./assets/photos/d3970d879a12efaca2241bd1.jpg",
+      "source": "https://www.looper.com/282429/why-children-of-men-is-the-best-sci-fi-movie-of-all-time/",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        1600,
+        899
+      ],
+      "sha256": "76806be6636554949b85cc1467bfb0845d6408cf86ba7e394bdb6f40799e676c",
+      "faceCount": 0,
+      "crop": [
+        440,
+        0,
+        719,
+        899
+      ]
+    },
+    {
+      "id": "2006:Kate Winslet",
+      "film": "Little Children",
+      "role": "",
+      "url": "./assets/photos/1c06198e1301e7c3919be257.jpg",
+      "source": "https://www.primevideo.com/detail/Little-Children/0IR3T53J0UTJ6AIR056JYHJXAB",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        1920,
+        1080
+      ],
+      "sha256": "17186a347ea36dbb14cc101288c0d8710662aa3405ab310bb8f1977a9bbaa13d",
+      "faceCount": 0,
+      "crop": [
+        495,
+        0,
+        810,
+        1013
+      ]
+    },
+    {
+      "id": "2006:Jack Nicholson",
+      "film": "The Departed",
+      "role": "Frank Costello",
+      "url": "./assets/photos/ce18e1a8b011d64275025907.jpg",
+      "source": "https://www.imdb.com/title/tt0407887/mediaviewer/rm2687399424",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        942,
+        391
+      ],
+      "sha256": "ac93691a75ab305f3c31d16439d687c4dfed4e90f90ee2ab1dfdab8e7a4edfdc",
+      "faceCount": 0,
+      "crop": [
+        314,
+        0,
+        313,
+        391
+      ]
+    },
+    {
+      "id": "2006:Denzel Washington",
+      "film": "Inside Man",
+      "role": "Keith Frazier",
+      "url": "./assets/photos/bbfc7a3597838e8f415aed5d.jpg",
+      "source": "https://www.film-rezensionen.de/2022/05/inside-man/",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        1024,
+        667
+      ],
+      "sha256": "52b5a890703865cdd130c5a67172cfa7524cf0a4b366654d177678b44d587af8",
+      "faceCount": 0,
+      "crop": [
+        245,
+        0,
+        534,
+        667
+      ]
+    },
+    {
+      "id": "2006:Jet Li",
+      "film": "Fearless",
+      "role": "Huo Yuanjia",
+      "url": "./assets/photos/55dcc84e194083dcfdab5888.jpg",
+      "source": "https://letterboxd.com/film/fearless-2006/",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        1200,
+        675
+      ],
+      "sha256": "b05e59b3c8347f5367d0ed863be6b64b97870c9f3045dc376f228229bc0545bd",
+      "faceCount": 0,
+      "crop": [
+        330,
+        0,
+        540,
+        675
+      ]
+    },
+    {
+      "id": "2006:Edward Norton",
+      "film": "The Illusionist",
+      "role": "Eisenheim",
+      "url": "./assets/photos/72ad0bb92eb9d1db7dc2f417.jpg",
+      "source": "https://www.imdb.com/title/tt0443543/mediaviewer/rm2148548096/",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        1000,
+        563
+      ],
+      "sha256": "b557397050f652cbf104c3159a1374b34bffaad971da931df83f9717d8e7e184",
+      "faceCount": 0,
+      "crop": [
+        275,
+        0,
+        450,
+        563
+      ]
+    },
+    {
+      "id": "2006:Jennifer Hudson",
+      "film": "Dreamgirls",
+      "role": "Effie White",
+      "url": "./assets/photos/1278f3988a19f219346f998d.jpg",
+      "source": "https://www.estrelando.com.br/foto/2020/09/26/atrizes-que-sao-rainhas-dos-musicais-214903",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        730,
+        800
+      ],
+      "sha256": "3df508790152ed31be494f0e98db528e0a0dec785584389b10eb5cac5a0c2df4",
+      "faceCount": 0,
+      "crop": [
+        45,
+        0,
+        640,
+        800
+      ]
+    },
+    {
+      "id": "2006:Hugh Jackman",
+      "film": "The Prestige",
+      "role": "Robert Angier",
+      "url": "./assets/photos/22e9e5e65231d17ac76ac380.jpg",
+      "source": "https://www.looper.com/101634/ending-prestige-explained/",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        780,
+        438
+      ],
+      "sha256": "6b95031a164ce11eb4f5c43165d421fc42a283f1784408c182df7866198093f4",
+      "faceCount": 0,
+      "crop": [
+        215,
+        0,
+        350,
+        438
+      ]
+    },
+    {
+      "id": "2006:Matt Damon",
+      "film": "The Departed",
+      "role": "Colin Sullivan",
+      "url": "./assets/photos/4ce57a2f7fffde132883f8ab.jpg",
+      "source": "https://www.slashfilm.com/1932764/matt-damon-the-departed-best-movies-21st-century/",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        1600,
+        899
+      ],
+      "sha256": "69a0db0dad30d9128641fa30ebb21122dfc1297ac2886b8705427f1f662d173a",
+      "faceCount": 0,
+      "crop": [
+        440,
+        0,
+        719,
+        899
+      ]
+    },
+    {
+      "id": "2006:Tom Cruise",
+      "film": "Mission: Impossible III",
+      "role": "",
+      "url": "./assets/photos/585707282864d3a65af0c061.jpg",
+      "source": "https://www.allocine.fr/personne/fichepersonne-1722/photos/detail/?cmediafile=18606335",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        600,
+        400
+      ],
+      "sha256": "a2db1b05e20060f3607d93d9a8588619de1abba031fc47f72c57cf899133114b",
+      "faceCount": 0,
+      "crop": [
+        140,
+        0,
+        320,
+        400
+      ]
+    },
+    {
+      "id": "2006:Jackie Earle Haley",
+      "film": "Little Children",
+      "role": "",
+      "url": "./assets/photos/a36ad41a98ca959789bce7f1.jpg",
+      "source": "https://www.imdb.com/title/tt0404203/characters/nm0355097/",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        1280,
+        524
+      ],
+      "sha256": "ebc87144fe29081a949925133df61198338e305e6822d00eafaf560dc9245647",
+      "faceCount": 0,
+      "crop": [
+        430,
+        0,
+        419,
+        524
+      ]
+    },
+    {
+      "id": "2006:Aaron Eckhart",
+      "film": "Thank You for Smoking",
+      "role": "Nick Naylor",
+      "url": "./assets/photos/89668caf2881772def7f0bae.jpg",
+      "source": "https://www.listal.com/viewimage/25964596",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        480,
+        720
+      ],
+      "sha256": "4f693bb2f5220094ea9a1fa155048fd03ca53a5d439bf7d16d21c73a8dcb9ade",
+      "faceCount": 0,
+      "crop": [
+        0,
+        0,
+        480,
+        600
+      ]
+    },
+    {
+      "id": "2006:Naomi Watts",
+      "film": "The Painted Veil",
+      "role": "Kitty Fane",
+      "url": "./assets/photos/95da7f679cb24ac93cedccf4.jpg",
+      "source": "https://kinopushkin.ru/movies/2006/razrisovannaya-vual/",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        960,
+        638
+      ],
+      "sha256": "f3159d6e381c30556b3528d1c2618f4cd15c992d55ce80fdedd739b47fff5fcd",
+      "faceCount": 0,
+      "crop": [
+        225,
+        0,
+        510,
+        638
+      ]
+    },
+    {
+      "id": "2006:Mark Wahlberg",
+      "film": "The Departed",
+      "role": "Dignam",
+      "url": "./assets/photos/c48ce7391324256850176534.jpg",
+      "source": "https://fandomwire.com/originally-i-was-supposed-to-play-another-part-mark-wahlberg-was-never-planning-to-play-dignam-in-the-departed/",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        1600,
+        901
+      ],
+      "sha256": "6a10b5febab0dae29803b393e19c23ed13002ba50e881d425349558f0b24b52e",
+      "faceCount": 0,
+      "crop": [
+        440,
+        0,
+        721,
+        901
+      ]
+    },
+    {
+      "id": "2006:Ken Watanabe",
+      "film": "Letters from Iwo Jima",
+      "role": "Tadamichi Kuribayashi",
+      "url": "./assets/photos/d7b1dad9875e304c2ca8563d.jpg",
+      "source": "https://www.imdb.com/title/tt0498380/mediaviewer/rm2834072576/",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        1365,
+        2048
+      ],
+      "sha256": "acf4965c35e65a7d4bd3f684aa45b4a6ea87be5c5780e75cf07e5a5060a42bea",
+      "faceCount": 0,
+      "crop": [
+        0,
+        0,
+        1200,
+        1500
+      ]
+    },
+    {
+      "id": "2006:Philip Seymour Hoffman",
+      "film": "Mission: Impossible III",
+      "role": "",
+      "url": "./assets/photos/002137e9947de1a7fe0bcbb5.jpg",
+      "source": "https://clip.cafe/mission-impossible-iii-2006/the-rabbits-foot/",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        1600,
+        1600
+      ],
+      "sha256": "ea78f327389116e687236507fe8dcc7f77fdce77ae515e80e862641373d2d7f6",
+      "faceCount": 0,
+      "crop": [
+        160,
+        0,
+        1280,
+        1600
+      ]
+    },
+    {
+      "id": "2006:Mads Mikkelsen",
+      "film": "Casino Royale",
+      "role": "Le Chiffre",
+      "url": "./assets/photos/8c795afa355f207a0dd67906.jpg",
+      "source": "https://www.dfi.dk/en/english/many-faces-mads",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        1020,
+        510
+      ],
+      "sha256": "cc6297f861fca780bd6f7ac04f0ca5d9de740fb877a2a0373990180b7de73543",
+      "faceCount": 0,
+      "crop": [
+        306,
+        0,
+        408,
+        510
+      ]
+    },
+    {
+      "id": "2006:Cillian Murphy",
+      "film": "The Wind That Shakes the Barley",
+      "role": "",
+      "url": "./assets/photos/62bafcf1ae9a4e4de75af605.jpg",
+      "source": "https://cinevillepass.be/fr-BE/films/the-wind-that-shakes-the-barley",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        1066,
+        600
+      ],
+      "sha256": "80ecce451cbef4e977053cecb51828ad5f08f11be34f3bdaca2affef23245b9d",
+      "faceCount": 0,
+      "crop": [
+        293,
+        0,
+        480,
+        600
+      ]
+    },
+    {
+      "id": "2006:Alan Arkin",
+      "film": "Little Miss Sunshine",
+      "role": "Edwin Hoover",
+      "url": "./assets/photos/8746d5fbe387762074ab0148.jpg",
+      "source": "https://www.imdb.com/title/tt0449059/characters/nm0000273/",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        1168,
+        1752
+      ],
+      "sha256": "4a90fba267f963622c883f3d91371b3c07fac20dff7cb8377e029105209ffd83",
+      "faceCount": 0,
+      "crop": [
+        0,
+        0,
+        1168,
+        1460
+      ]
+    },
+    {
+      "id": "2006:Brad Pitt",
+      "film": "Babel",
+      "role": "Richard Jones",
+      "url": "./assets/photos/c287f4fc6b6f56049eed4e2c.jpg",
+      "source": "https://www.yardbarker.com/entertainment/articles/the_best_brad_pitt_roles/s1__37740142",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        700,
+        489
+      ],
+      "sha256": "2c68fc8935a1df4b9d8162e0bd4b93f16771d09cdd54f2133a1201ffa14ab70f",
+      "faceCount": 0,
+      "crop": [
+        154,
+        0,
+        391,
+        489
+      ]
+    },
+    {
+      "id": "2006:Rinko Kikuchi",
+      "film": "Babel",
+      "role": "",
+      "url": "./assets/photos/f97ca81a8cc0ca26756f2aa7.jpg",
+      "source": "https://filmustage.com/blog/a-tribute-to-mexican-genius-alejandro-g-inarritu/",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        1163,
+        650
+      ],
+      "sha256": "22b33f6714eafef9b6f619852f1d91d5a64f4cc589c25ad2b3b3ad43a2db1653",
+      "faceCount": 0,
+      "crop": [
+        322,
+        0,
+        520,
+        650
+      ]
+    },
+    {
+      "id": "2006:Eva Green",
+      "film": "Casino Royale",
+      "role": "Vesper Lynd",
+      "url": "./assets/photos/b8790ceb3fa0f042408e3968.jpg",
+      "source": "https://007store.com/blogs/007storenews/i-think-ill-call-that-a-vesper-james-bond-cocktail-making",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        1024,
+        1024
+      ],
+      "sha256": "a0d52a88c2c1f74256b9246a6b6e55bbbd19ae2a5fff2d07806df0a801848a3c",
+      "faceCount": 0,
+      "crop": [
+        102,
+        0,
+        819,
+        1024
+      ]
+    },
+    {
+      "id": "2006:Adam Sandler",
+      "film": "Click",
+      "role": "Michael Newman",
+      "url": "./assets/photos/d69a6e3567a5921e0da36498.jpg",
+      "source": "https://www.imdb.com/pt/title/tt0389860/mediaviewer/rm971151616/",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        1000,
+        666
+      ],
+      "sha256": "0a1cdc6a1a44412b23c63644dd3d1ea94578a765bc6f155cc002addcc65531e7",
+      "faceCount": 0,
+      "crop": [
+        234,
+        0,
+        533,
+        666
+      ]
+    },
+    {
+      "id": "2006:Adriana Barraza",
+      "film": "Babel",
+      "role": "",
+      "url": "./assets/photos/f1e16b360fc7f7a25d0778a1.jpg",
+      "source": "https://www.imdb.com/name/nm0056770/mediaviewer/rm1167623168/",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        2048,
+        1361
+      ],
+      "sha256": "dcef1032604c3353c591419e40b35b0cd07867f3059d247ac6d6ea7fa9f57890",
+      "faceCount": 0,
+      "crop": [
+        422,
+        0,
+        957,
+        1196
+      ]
+    },
+    {
+      "id": "2006:Kazunari Ninomiya",
+      "film": "Letters from Iwo Jima",
+      "role": "",
+      "url": "./assets/photos/408792cbbf225b40d247128b.jpg",
+      "source": "https://www.timeout.com/movies/letters-from-iwo-jima",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        1000,
+        1500
+      ],
+      "sha256": "d867fe203e7778f41aecefadf3c6dd8f606e6ae62f6968d8fdfad048d1bb9ea4",
+      "faceCount": 0,
+      "crop": [
+        0,
+        0,
+        1000,
+        1250
+      ]
+    },
+    {
+      "id": "2006:Ben Stiller",
+      "film": "Night at the Museum",
+      "role": "Larry Daley",
+      "url": "./assets/photos/3d7d295f471e9465f20b2c21.jpg",
+      "source": "https://www.videobuster.de/dvd-bluray-verleih/86401/nachts-im-museum",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        838,
+        627
+      ],
+      "sha256": "a461de00a9219beee4498e7ef3f4f3a304f56a4a1c29d1fcf75c246efbc0eae1",
+      "faceCount": 0,
+      "crop": [
+        168,
+        0,
+        502,
+        627
+      ]
+    },
+    {
+      "id": "2006:Steve Carell",
+      "film": "Little Miss Sunshine",
+      "role": "Frank",
+      "url": "./assets/photos/551d3b02124910c58085bbee.jpg",
+      "source": "https://www.lahiguera.net/cinemania/actores/steve_carell/fotos/3553/",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        396,
+        500
+      ],
+      "sha256": "6474b76b7e5b7d0c34230e7de1bf88e0c74b23e49fc275897895bcfa1684fb2e",
+      "faceCount": 0,
+      "crop": [
+        0,
+        0,
+        396,
+        495
+      ]
+    },
+    {
+      "id": "2006:James McAvoy",
+      "film": "The Last King of Scotland",
+      "role": "",
+      "url": "./assets/photos/e79a87b09459e425fc08f66d.jpg",
+      "source": "https://www.espinof.com/disney-plus/esta-disney-plus-gano-1-oscar-mejores-peliculas-james-mcavoy",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        1200,
+        900
+      ],
+      "sha256": "95a71636e7bf389c247d8bdc80fb2e844a2c47a3ec38976ec88a5e312586abd6",
+      "faceCount": 0,
+      "crop": [
+        240,
+        0,
+        720,
+        900
+      ]
+    },
+    {
+      "id": "2006:Michael Sheen",
+      "film": "The Queen",
+      "role": "Tony Blair",
+      "url": "./assets/photos/5c473d7814e54a15648572c9.jpg",
+      "source": "https://www.imdb.com/title/tt0436697/mediaviewer/rm2862600961/",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        2550,
+        1433
+      ],
+      "sha256": "763d65c7c70c644fc74323a65b18ad29ba18dda5219690c3655c456902531bfc",
+      "faceCount": 0,
+      "crop": [
+        495,
+        0,
+        810,
+        1012
+      ]
+    },
+    {
+      "id": "2006:Cameron Diaz",
+      "film": "The Holiday",
+      "role": "Amanda Woods",
+      "url": "./assets/photos/e9a50636e2361c195475f65f.jpg",
+      "source": "https://www.fandango.com/theholiday_97764/moviephotosposters",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        975,
+        650
+      ],
+      "sha256": "43a402833a6b8f703f829f2df48aadbb1e7c93bddffc4bf5ddb53a82361ac1e5",
+      "faceCount": 0,
+      "crop": [
+        228,
+        0,
+        520,
+        650
+      ]
+    },
+    {
+      "id": "2006:Jason Statham",
+      "film": "Crank",
+      "role": "Chev Chelios",
+      "url": "./assets/photos/bb9e8b02a2de16547306e0ac.jpg",
+      "source": "https://cinema.everyeye.it/articoli/speciale-crank-15-anni-folle-anarchico-film-jason-statham-54204.html",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        1280,
+        830
+      ],
+      "sha256": "5ec002a6a2e7ebc2db8fbf9774a5b28d7b5dd1e1671a335bab6d8e515e3561e9",
+      "faceCount": 0,
+      "crop": [
+        308,
+        0,
+        664,
+        830
+      ]
+    },
+    {
+      "id": "2006:Anne Hathaway",
+      "film": "The Devil Wears Prada",
+      "role": "Andy Sachs",
+      "url": "./assets/photos/adb6fb80978b2ccc547a437d.jpg",
+      "source": "https://www.marieclaire.co.uk/life/work/9-awkward-office-moments-you-ve-probably-experienced-3129",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        1000,
+        750
+      ],
+      "sha256": "bc661aedb6b58c566133b12245737066b933f782ce1ea3a73c819ebdd3cc4ade",
+      "faceCount": 0,
+      "crop": [
+        200,
+        0,
+        600,
+        750
+      ]
+    },
+    {
+      "id": "2006:Josh Hartnett",
+      "film": "Lucky Number Slevin",
+      "role": "Slevin Kelevra",
+      "url": "./assets/photos/e219d81e747261201ec0b62b.jpg",
+      "source": "https://www.ecartelera.com/noticias/las-10-mejores-interpretaciones-de-josh-hartnett-76737/",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        1050,
+        700
+      ],
+      "sha256": "1ddc8122a97cbe28a3ebd9241e603665e0ebcf19a19be0a6c567f13f9fb41f79",
+      "faceCount": 0,
+      "crop": [
+        245,
+        0,
+        560,
+        700
+      ]
+    },
+    {
+      "id": "2006:Bae Doona",
+      "film": "The Host",
+      "role": "",
+      "url": "./assets/photos/c43783c3ff061f8ff70439bb.jpg",
+      "source": "https://asianwiki.com/The_Host",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        678,
+        451
+      ],
+      "sha256": "4ef7ea4b2cc0cd5d3d558b73d9cd82d04ddcd249e77ecd8919e854324e84b77a",
+      "faceCount": 0,
+      "crop": [
+        158,
+        0,
+        361,
+        451
+      ]
+    },
+    {
+      "id": "2006:Emily Blunt",
+      "film": "The Devil Wears Prada",
+      "role": "Emily",
+      "url": "./assets/photos/643fac64d2b57167dfc73508.jpg",
+      "source": "https://www.nylon.com/articles/emily-blunt-the-devil-wears-prada-sequel",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        1200,
+        900
+      ],
+      "sha256": "3f2f8ac931487a4c8d8df89020ff6d04867c2c1ff0c1f75e85bc5e221a271a71",
+      "faceCount": 0,
+      "crop": [
+        240,
+        0,
+        720,
+        900
+      ]
+    }
+  ]
+}
