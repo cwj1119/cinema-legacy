@@ -1,0 +1,141 @@
+name: Cache and verify 2001 class JPEG stills
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'data/2001-photo-sources.json'
+      - '.github/workflows/cache-2001.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: cache-2001
+  cancel-in-progress: false
+jobs:
+  cache:
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - run: pip install pillow opencv-python-headless
+      - name: Download and decode selected 2001 stills
+        run: |
+          python - <<'PY'
+          import pathlib,json,hashlib,io,urllib.request,concurrent.futures,re
+          from PIL import Image,ImageOps
+          import cv2, numpy as np
+          p=pathlib.Path('all-card-photos.json')
+          j=json.loads(p.read_text())
+          manifest=json.loads(pathlib.Path('data/2001-photo-sources.json').read_text())
+          db=json.loads(re.search(r'<script[^>]*id="data"[^>]*>(.*?)</script>',pathlib.Path('index.html').read_text(),re.S).group(1))
+          actual={a['id']:a for a in db['cards'] if a['year']==2001}
+          assert len(manifest)==len(actual)==50 and set(manifest)==set(actual)
+          for id,v in manifest.items():
+              assert v['film']==actual[id]['film'] and v['filmYear']==2001 and re.search('[가-힣]',v['nameKo'])
+          def position(im):
+              # Preserve the source image; adjust CSS framing toward the most prominent detected face.
+              gray=cv2.cvtColor(np.asarray(im),cv2.COLOR_RGB2GRAY)
+              cascade=cv2.CascadeClassifier(cv2.data.haarcascades+'haarcascade_frontalface_default.xml')
+              found=cascade.detectMultiScale(gray,scaleFactor=1.1,minNeighbors=5,minSize=(32,32))
+              if len(found)==0: return '50% 25%',False
+              x,y,w,h=max(found,key=lambda box:box[2]*box[3])
+              iw,ih=im.size; cw=min(iw,ih*0.8)
+              pct=50 if iw<=cw+1 else 100*max(0,min(1,(x+w/2-cw/2)/(iw-cw)))
+              ch=min(ih,iw/0.8)
+              yp=25 if ih<=ch+1 else 100*max(0,min(1,(y+h/2-ch*0.40)/(ih-ch)))
+              return f'{pct:.0f}% {yp:.0f}%',True
+          def cache(item):
+              id,v=item
+              errors=[]
+              for q in [v,*v.get('alternates',[])]:
+                  url=q['url']
+                  try:
+                      if url.startswith('./assets/photos/'):
+                          data=pathlib.Path(url).read_bytes()
+                      else:
+                          req=urllib.request.Request(url,headers={'User-Agent':'Mozilla/5.0','Accept':'image/*,*/*;q=0.8','Referer':q.get('source',url)})
+                          with urllib.request.urlopen(req,timeout=15) as r: data=r.read(16000000)
+                      with Image.open(io.BytesIO(data)) as src:
+                          im=ImageOps.exif_transpose(src).convert('RGB')
+                      assert min(im.size)>=180, im.size
+                      im.thumbnail((1200,1200))
+                      dest=pathlib.Path('assets/photos')/(hashlib.sha256((id+'|'+url).encode()).hexdigest()[:24]+'.jpg')
+                      dest.parent.mkdir(parents=True,exist_ok=True)
+                      im.save(dest,'JPEG',quality=92,optimize=True)
+                      with Image.open(dest) as check:
+                          assert check.format=='JPEG'
+                          check.load()
+                      pos,face=position(im)
+                      result=dict(v,source=q.get('source',v['source']),url='./'+dest.as_posix(),originalUrl=q.get('originalUrl',url),evidence=q.get('evidence',''),verification='local_jpeg_decoded',reviewRevision='2001-photo-v1',position=pos)
+                      return id,result,list(im.size),face,errors,hashlib.sha256(dest.read_bytes()).hexdigest()
+                  except Exception as e: errors.append(str(e))
+              return id,None,None,False,errors,None
+          with concurrent.futures.ThreadPoolExecutor(max_workers=14) as pool:
+              results=list(pool.map(cache,manifest.items()))
+          rows=[]
+          for id,v,size,face,errors,digest in results:
+              if v: j['roles'][id]=v
+              rows.append(dict(id=id,local=bool(v),size=size,faceDetected=face,errors=errors,sha256=digest,url=v['url'] if v else None))
+          p.write_text(json.dumps(j,ensure_ascii=False,indent=2)+'\n')
+          audit=dict(year=2001,total=50,saved=sum(r['local'] for r in rows),missing=[r['id'] for r in rows if not r['local']],rows=rows)
+          pathlib.Path('data/2001-photo-audit.json').write_text(json.dumps(audit,ensure_ascii=False,indent=2)+'\n')
+          print('CACHE RESULT',json.dumps(audit,ensure_ascii=False),flush=True)
+          PY
+      - name: Commit decoded JPEGs and audit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/photos all-card-photos.json data/2001-photo-audit.json
+          git diff --cached --quiet || git commit -m "Cache 2001 class exact-film JPEGs and framing audit"
+          git pull --rebase origin main
+          git push origin HEAD:main
+      - name: Install mobile WebKit
+        run: |
+          pip install playwright
+          python -m playwright install --with-deps webkit
+      - name: Check all 50 cards locally and on GitHub Pages
+        run: |
+          python - <<'PY'
+          import json,re,pathlib,subprocess,time
+          from PIL import Image
+          from playwright.sync_api import sync_playwright
+          manifest=json.loads(pathlib.Path('data/2001-photo-sources.json').read_text())
+          audit=json.loads(pathlib.Path('data/2001-photo-audit.json').read_text())
+          assert audit['saved']==50, audit['missing']
+          assert len(set(row['sha256'] for row in audit['rows']))==50,'duplicate JPEG'
+          expected={id:v['nameKo'] for id,v in manifest.items()}
+          db=json.loads(re.search(r'<script[^>]*id="data"[^>]*>(.*?)</script>',pathlib.Path('index.html').read_text(),re.S).group(1))
+          cards={a['id']:a for a in db['cards'] if a['year']==2001}
+          subprocess.Popen(['python','-m','http.server','8000'],stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL)
+          with sync_playwright() as pw:
+              browser=pw.webkit.launch()
+              for kind,base,attempts in [('local','http://127.0.0.1:8000/',3),('live','https://cwj1119.github.io/cinema-legacy/',18)]:
+                  page=browser.new_page(**pw.devices['iPhone 13'])
+                  for i in range(attempts):
+                      try:
+                          page.goto(base+'?preview=2001&roster=all&v='+str(time.time_ns()),wait_until='domcontentloaded',timeout=25000)
+                          page.wait_for_function("""() => {const cs=[...document.querySelectorAll('.rosterGrid .photoCard')]; return cs.length===50 && cs.every(c=>{let im=c.querySelector('img.portraitImage'); return im && !im.hidden && im.complete && im.naturalWidth>0 && /assets\/photos\/[a-f0-9]{24}\.jpg/.test(im.src)})}""",timeout=15000)
+                          observed=page.evaluate("""() => Object.fromEntries([...document.querySelectorAll('.rosterGrid .photoCard')].map(c=>[c.querySelector('.portrait').dataset.photoId,{name:c.querySelector('.miniBody h3').textContent.trim(),ovr:parseInt(c.querySelector('.miniOvr').textContent),tier:c.querySelector('.miniTop b').textContent.trim(),src:c.querySelector('img').src}]))""")
+                          assert set(expected)==set(observed)
+                          diff=[id for id,c in cards.items() if observed[id]['name']!=expected[id] or observed[id]['ovr']!=int(sum(c['stats'])/6+0.5) or observed[id]['tier']!=c['tier']]
+                          assert not diff,diff
+                          print('2001 RENDER PASS',kind,'50/50 Korean names, OVRs, tiers, unique decoded JPEGs',flush=True)
+                          if kind=='live':
+                              page.screenshot(path='2001-mobile.png',timeout=12000)
+                          break
+                      except Exception as e:
+                          print(kind,'attempt',i,repr(e),flush=True)
+                          if i==attempts-1: raise
+                          time.sleep(5)
+                  page.close()
+              browser.close()
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: class-2001-audit
+          path: |
+            data/2001-photo-audit.json
+            2001-mobile.png
