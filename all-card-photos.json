@@ -13110,7 +13110,7 @@
       "reviewRevision": "2005-v2"
     },
     "2005:Jodie Foster": {
-      "url": "./assets/photos/fdfdb7d75ca9846449724c57.jpg",
+      "url": "./assets/photos/bf7de5b74e4e91ed3af2e434.jpg",
       "originalUrl": "https://hips.hearstapps.com/hmg-prod/images/jodie-foster-flightplan-688b449796407.jpg?crop=0.502xw%3A0.757xh%3B0.257xw%2C0.150xh&resize=1200%3A%2A",
       "source": "https://www.digitalspy.com/movies/a65562085/flightplan-netflix-top-10/",
       "film": "Flightplan",
@@ -13121,8 +13121,8 @@
       "position": "50% 50%",
       "zoom": 1,
       "fit": "cover",
-      "verification": "local_jpeg_decoded",
-      "reviewRevision": "2005-v2"
+      "verification": "baseline_jpeg_decoded",
+      "reviewRevision": "2005-jodie-v4"
     },
     "2005:Juliette Binoche": {
       "url": "./assets/photos/9deb8958c2c3ab5c2ba2c6b9.jpg",

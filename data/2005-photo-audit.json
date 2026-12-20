@@ -792,7 +792,7 @@
       "id": "2005:Jodie Foster",
       "film": "Flightplan",
       "role": "Kyle Pratt",
-      "url": "./assets/photos/fdfdb7d75ca9846449724c57.jpg",
+      "url": "./assets/photos/bf7de5b74e4e91ed3af2e434.jpg",
       "source": "https://www.digitalspy.com/movies/a65562085/flightplan-netflix-top-10/",
       "format": "JPEG",
       "size": [
@@ -803,8 +803,8 @@
         1200,
         1202
       ],
-      "sha256": "5b3535c196daf71454fbf9bcaab0fd04d9bbbf88c1b1708a9f36a2e105518386",
-      "framing": "portrait-crop-pending-visual-qa",
+      "sha256": "248ec7bf26d684d3250bc0e9fe1e6b773af6d56929c312bece271e8ab2f70cb5",
+      "framing": "visually-verified-baseline-jpeg",
       "faceCount": 0
     },
     {
