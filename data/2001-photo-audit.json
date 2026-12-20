@@ -1,691 +1,612 @@
 {
   "year": 2001,
   "total": 50,
-  "saved": 0,
-  "missing": [
-    "2001:Denzel Washington",
-    "2001:Jennifer Connelly",
-    "2001:Halle Berry",
-    "2001:Jim Broadbent",
-    "2001:Nicole Kidman",
-    "2001:Audrey Tautou",
-    "2001:Daniel Radcliffe",
-    "2001:George Clooney",
-    "2001:Isabelle Huppert",
-    "2001:Naomi Watts",
-    "2001:Elijah Wood",
-    "2001:Brad Pitt",
-    "2001:Gene Hackman",
-    "2001:Jun Ji-hyun",
-    "2001:Ian McKellen",
-    "2001:Ethan Hawke",
-    "2001:Ewan McGregor",
-    "2001:Ed Harris",
-    "2001:Laura Harring",
-    "2001:Viggo Mortensen",
-    "2001:Sean Bean",
-    "2001:Alan Rickman",
-    "2001:Ben Stiller",
-    "2001:Sissy Spacek",
-    "2001:Tom Wilkinson",
-    "2001:Russell Crowe",
-    "2001:Sean Penn",
-    "2001:Michelle Pfeiffer",
-    "2001:Billy Bob Thornton",
-    "2001:Maggie Smith",
-    "2001:Helen Mirren",
-    "2001:Gwyneth Paltrow",
-    "2001:Haley Joel Osment",
-    "2001:Jake Gyllenhaal",
-    "2001:Brendan Fraser",
-    "2001:Rachel Weisz",
-    "2001:Vin Diesel",
-    "2001:Branko Đurić",
-    "2001:Benoît Magimel",
-    "2001:Shu Qi",
-    "2001:Will Smith",
-    "2001:Renee Zellweger",
-    "2001:Stephen Chow",
-    "2001:Tom Cruise",
-    "2001:Choi Min-sik",
-    "2001:Jackie Chan",
-    "2001:Jude Law",
-    "2001:Reese Witherspoon",
-    "2001:Angelina Jolie",
-    "2001:Jang Dong-gun"
-  ],
+  "saved": 50,
+  "missing": [],
   "rows": [
     {
       "id": "2001:Denzel Washington",
-      "local": false,
-      "size": null,
-      "faceDetected": false,
-      "errors": [
-        "module 'cv2' has no attribute 'CascadeClassifier'",
-        "module 'cv2' has no attribute 'CascadeClassifier'"
+      "local": true,
+      "size": [
+        1200,
+        674
       ],
-      "sha256": null,
-      "url": null
+      "faceDetected": false,
+      "errors": [],
+      "sha256": "5cc9525a631c13c921b80c8ed740c2cf01978571718c72786980bdb36d54b406",
+      "url": "./assets/photos/9c1eeeffa7fca7b808836e4c.jpg"
     },
     {
       "id": "2001:Jennifer Connelly",
-      "local": false,
-      "size": null,
-      "faceDetected": false,
-      "errors": [
-        "HTTP Error 415: Unsupported Media Type",
-        "module 'cv2' has no attribute 'CascadeClassifier'",
-        "module 'cv2' has no attribute 'CascadeClassifier'"
+      "local": true,
+      "size": [
+        850,
+        470
       ],
-      "sha256": null,
-      "url": null
+      "faceDetected": false,
+      "errors": [],
+      "sha256": "d3b7006af331463c9343be853eebc8d50bf169dbe442ec9db17b3adddace8cee",
+      "url": "./assets/photos/ea6809a8631cc58de000d027.jpg"
     },
     {
       "id": "2001:Halle Berry",
-      "local": false,
-      "size": null,
-      "faceDetected": false,
-      "errors": [
-        "module 'cv2' has no attribute 'CascadeClassifier'",
-        "The read operation timed out",
-        "module 'cv2' has no attribute 'CascadeClassifier'"
+      "local": true,
+      "size": [
+        1024,
+        759
       ],
-      "sha256": null,
-      "url": null
+      "faceDetected": false,
+      "errors": [],
+      "sha256": "7d6a9a7bd5d182a0a784e68e602fd84eb073409360573cd70c582a8761003328",
+      "url": "./assets/photos/3d0a1af3c6c7d1cee5bc64d0.jpg"
     },
     {
       "id": "2001:Jim Broadbent",
-      "local": false,
-      "size": null,
-      "faceDetected": false,
-      "errors": [
-        "module 'cv2' has no attribute 'CascadeClassifier'",
-        "module 'cv2' has no attribute 'CascadeClassifier'",
-        "module 'cv2' has no attribute 'CascadeClassifier'"
+      "local": true,
+      "size": [
+        550,
+        440
       ],
-      "sha256": null,
-      "url": null
+      "faceDetected": false,
+      "errors": [],
+      "sha256": "b4e4c0c1b92e9f5962aa37bc638efb89b8122a9d9145209888dec2a22a3520f7",
+      "url": "./assets/photos/2974672367bd6d9a0fb19066.jpg"
     },
     {
       "id": "2001:Nicole Kidman",
-      "local": false,
-      "size": null,
-      "faceDetected": false,
-      "errors": [
-        "module 'cv2' has no attribute 'CascadeClassifier'",
-        "module 'cv2' has no attribute 'CascadeClassifier'",
-        "<urlopen error [Errno -2] Name or service not known>",
-        "module 'cv2' has no attribute 'CascadeClassifier'"
+      "local": true,
+      "size": [
+        960,
+        720
       ],
-      "sha256": null,
-      "url": null
+      "faceDetected": false,
+      "errors": [],
+      "sha256": "bb9b621b000ffe321d56c79a76f2ef7e581306c16adf3e18a01539ee6d9ab974",
+      "url": "./assets/photos/4c6e6ca187d2331aab921bb1.jpg"
     },
     {
       "id": "2001:Audrey Tautou",
-      "local": false,
-      "size": null,
-      "faceDetected": false,
-      "errors": [
-        "module 'cv2' has no attribute 'CascadeClassifier'",
-        "module 'cv2' has no attribute 'CascadeClassifier'"
+      "local": true,
+      "size": [
+        1200,
+        697
       ],
-      "sha256": null,
-      "url": null
+      "faceDetected": false,
+      "errors": [],
+      "sha256": "73dcb84efa6c493a05a97edebc0e91eafc36af2b4187cf3763ea172e407bc9a2",
+      "url": "./assets/photos/c68e4e5054c5a6e970b2e045.jpg"
     },
     {
       "id": "2001:Daniel Radcliffe",
-      "local": false,
-      "size": null,
-      "faceDetected": false,
-      "errors": [
-        "module 'cv2' has no attribute 'CascadeClassifier'",
-        "module 'cv2' has no attribute 'CascadeClassifier'",
-        "module 'cv2' has no attribute 'CascadeClassifier'"
+      "local": true,
+      "size": [
+        1200,
+        675
       ],
-      "sha256": null,
-      "url": null
+      "faceDetected": false,
+      "errors": [],
+      "sha256": "4b2304fafd5ff7f6a4c8d9b523b1161b47e1258320ab296718beeee0b0309342",
+      "url": "./assets/photos/5f5081cd436e5dcb2eafce63.jpg"
     },
     {
       "id": "2001:George Clooney",
-      "local": false,
-      "size": null,
-      "faceDetected": false,
-      "errors": [
-        "module 'cv2' has no attribute 'CascadeClassifier'",
-        "module 'cv2' has no attribute 'CascadeClassifier'",
-        "module 'cv2' has no attribute 'CascadeClassifier'"
+      "local": true,
+      "size": [
+        780,
+        438
       ],
-      "sha256": null,
-      "url": null
+      "faceDetected": false,
+      "errors": [],
+      "sha256": "9d5c8d1232a319e2c6ca8f7de18088ee61b23f30d6cd9b1ee121bd4fae1c5ebf",
+      "url": "./assets/photos/fe9a24c568785bf0efa01ec7.jpg"
     },
     {
       "id": "2001:Isabelle Huppert",
-      "local": false,
-      "size": null,
-      "faceDetected": false,
-      "errors": [
-        "module 'cv2' has no attribute 'CascadeClassifier'",
-        "module 'cv2' has no attribute 'CascadeClassifier'"
+      "local": true,
+      "size": [
+        708,
+        407
       ],
-      "sha256": null,
-      "url": null
+      "faceDetected": false,
+      "errors": [],
+      "sha256": "1f1896837691550c8bdfb13c18ce9847f932a58cc4e84398ea9d9604a27bd34c",
+      "url": "./assets/photos/b107838ad4f4db591f8b02d2.jpg"
     },
     {
       "id": "2001:Naomi Watts",
-      "local": false,
-      "size": null,
-      "faceDetected": false,
-      "errors": [
-        "module 'cv2' has no attribute 'CascadeClassifier'",
-        "The read operation timed out",
-        "module 'cv2' has no attribute 'CascadeClassifier'"
+      "local": true,
+      "size": [
+        1200,
+        900
       ],
-      "sha256": null,
-      "url": null
+      "faceDetected": false,
+      "errors": [],
+      "sha256": "a78fa05e0673829f4eb02bbb273658d0dc9890f1d0f10f55518fb49db35907df",
+      "url": "./assets/photos/24cf4f17a15d2dfa60f194d6.jpg"
     },
     {
       "id": "2001:Elijah Wood",
-      "local": false,
-      "size": null,
-      "faceDetected": false,
-      "errors": [
-        "module 'cv2' has no attribute 'CascadeClassifier'",
-        "module 'cv2' has no attribute 'CascadeClassifier'",
-        "module 'cv2' has no attribute 'CascadeClassifier'"
+      "local": true,
+      "size": [
+        780,
+        438
       ],
-      "sha256": null,
-      "url": null
+      "faceDetected": false,
+      "errors": [],
+      "sha256": "342cf29eaf1433c70c7038e844d9ff62ed3aa4b57eeedc3a026afcb848e80f98",
+      "url": "./assets/photos/a2e65c5cc3082d7a60717d2d.jpg"
     },
     {
       "id": "2001:Brad Pitt",
-      "local": false,
-      "size": null,
-      "faceDetected": false,
-      "errors": [
-        "module 'cv2' has no attribute 'CascadeClassifier'",
-        "module 'cv2' has no attribute 'CascadeClassifier'",
-        "module 'cv2' has no attribute 'CascadeClassifier'"
+      "local": true,
+      "size": [
+        1000,
+        681
       ],
-      "sha256": null,
-      "url": null
+      "faceDetected": false,
+      "errors": [],
+      "sha256": "86459568da78bf07e11a9188d091b04df441031dd0be5ce8512aeb14c3d91bbc",
+      "url": "./assets/photos/3903e9e1634942d2364bba6e.jpg"
     },
     {
       "id": "2001:Gene Hackman",
-      "local": false,
-      "size": null,
-      "faceDetected": false,
-      "errors": [
-        "module 'cv2' has no attribute 'CascadeClassifier'",
-        "module 'cv2' has no attribute 'CascadeClassifier'",
-        "module 'cv2' has no attribute 'CascadeClassifier'"
+      "local": true,
+      "size": [
+        1200,
+        675
       ],
-      "sha256": null,
-      "url": null
+      "faceDetected": false,
+      "errors": [],
+      "sha256": "51448f98e9df42a893b9d10df8166f5da043e68205bd4fc950c0b51b280e491f",
+      "url": "./assets/photos/55b198dc851e7b50355e5d95.jpg"
     },
     {
       "id": "2001:Jun Ji-hyun",
-      "local": false,
-      "size": null,
-      "faceDetected": false,
-      "errors": [
-        "module 'cv2' has no attribute 'CascadeClassifier'",
-        "module 'cv2' has no attribute 'CascadeClassifier'",
-        "module 'cv2' has no attribute 'CascadeClassifier'"
+      "local": true,
+      "size": [
+        1000,
+        529
       ],
-      "sha256": null,
-      "url": null
+      "faceDetected": false,
+      "errors": [],
+      "sha256": "f3844f40e8a0e321a7b9a07cf2991fc128f1e4d55e343d28ab55e86989f6c07d",
+      "url": "./assets/photos/d6d6b3fa053a3298b8917e29.jpg"
     },
     {
       "id": "2001:Ian McKellen",
-      "local": false,
-      "size": null,
-      "faceDetected": false,
-      "errors": [
-        "module 'cv2' has no attribute 'CascadeClassifier'",
-        "module 'cv2' has no attribute 'CascadeClassifier'",
-        "module 'cv2' has no attribute 'CascadeClassifier'"
+      "local": true,
+      "size": [
+        1200,
+        900
       ],
-      "sha256": null,
-      "url": null
+      "faceDetected": false,
+      "errors": [],
+      "sha256": "04827acab1f203294a38593ac89c2bcf7c92040bf83a795f500cbd0edfcbe2f2",
+      "url": "./assets/photos/d831c3b321294cffccf2285f.jpg"
     },
     {
       "id": "2001:Ethan Hawke",
-      "local": false,
-      "size": null,
-      "faceDetected": false,
-      "errors": [
-        "module 'cv2' has no attribute 'CascadeClassifier'",
-        "module 'cv2' has no attribute 'CascadeClassifier'"
+      "local": true,
+      "size": [
+        919,
+        782
       ],
-      "sha256": null,
-      "url": null
+      "faceDetected": false,
+      "errors": [],
+      "sha256": "6d3e7f238751fdc72aec16427491275d283a27c3effc17bf7915039bf7bf9d75",
+      "url": "./assets/photos/666eb02878cf8878fe8fe9c2.jpg"
     },
     {
       "id": "2001:Ewan McGregor",
-      "local": false,
-      "size": null,
-      "faceDetected": false,
-      "errors": [
-        "module 'cv2' has no attribute 'CascadeClassifier'",
-        "module 'cv2' has no attribute 'CascadeClassifier'"
+      "local": true,
+      "size": [
+        1200,
+        796
       ],
-      "sha256": null,
-      "url": null
+      "faceDetected": false,
+      "errors": [],
+      "sha256": "30473539cc3f05d062f96cf8d4a9c6f92800573261c902d7e1cda2a8e562ab5d",
+      "url": "./assets/photos/5b1e0bf0c10abd6fad2b5a60.jpg"
     },
     {
       "id": "2001:Ed Harris",
-      "local": false,
-      "size": null,
-      "faceDetected": false,
-      "errors": [
-        "module 'cv2' has no attribute 'CascadeClassifier'",
-        "module 'cv2' has no attribute 'CascadeClassifier'",
-        "HTTP Error 415: Unsupported Media Type"
+      "local": true,
+      "size": [
+        1200,
+        650
       ],
-      "sha256": null,
-      "url": null
+      "faceDetected": false,
+      "errors": [],
+      "sha256": "620f08e917df0b6ad3370b332748c9a5674a0dfd07472afee351e61726670a3e",
+      "url": "./assets/photos/8ca18d5ab5d902ef22beb813.jpg"
     },
     {
       "id": "2001:Laura Harring",
-      "local": false,
-      "size": null,
-      "faceDetected": false,
-      "errors": [
-        "module 'cv2' has no attribute 'CascadeClassifier'",
-        "module 'cv2' has no attribute 'CascadeClassifier'",
-        "module 'cv2' has no attribute 'CascadeClassifier'",
-        "module 'cv2' has no attribute 'CascadeClassifier'",
-        "module 'cv2' has no attribute 'CascadeClassifier'"
+      "local": true,
+      "size": [
+        674,
+        1024
       ],
-      "sha256": null,
-      "url": null
+      "faceDetected": false,
+      "errors": [],
+      "sha256": "5818c76ddc1ad86d8195319ddb64a16fba0d8ddb53155ede83461fce45abe13e",
+      "url": "./assets/photos/7827a69fcf8c40ac0d9858e0.jpg"
     },
     {
       "id": "2001:Viggo Mortensen",
-      "local": false,
-      "size": null,
-      "faceDetected": false,
-      "errors": [
-        "module 'cv2' has no attribute 'CascadeClassifier'"
+      "local": true,
+      "size": [
+        1200,
+        827
       ],
-      "sha256": null,
-      "url": null
+      "faceDetected": false,
+      "errors": [],
+      "sha256": "4a6de9c42f1bcf283f6494c5a53b84f3b4067a18c225d4a3c9036e5c0a092c94",
+      "url": "./assets/photos/e200f88e7ce83ea179938665.jpg"
     },
     {
       "id": "2001:Sean Bean",
-      "local": false,
-      "size": null,
-      "faceDetected": false,
-      "errors": [
-        "module 'cv2' has no attribute 'CascadeClassifier'",
-        "module 'cv2' has no attribute 'CascadeClassifier'"
+      "local": true,
+      "size": [
+        780,
+        438
       ],
-      "sha256": null,
-      "url": null
+      "faceDetected": false,
+      "errors": [],
+      "sha256": "ca2787888eacb414794a6f94b048c13805341fb9fb2b6e15027141409a8f0fde",
+      "url": "./assets/photos/2fb84ac8b27146c95d9b6d09.jpg"
     },
     {
       "id": "2001:Alan Rickman",
-      "local": false,
-      "size": null,
-      "faceDetected": false,
-      "errors": [
-        "module 'cv2' has no attribute 'CascadeClassifier'",
-        "module 'cv2' has no attribute 'CascadeClassifier'",
-        "module 'cv2' has no attribute 'CascadeClassifier'"
+      "local": true,
+      "size": [
+        1000,
+        622
       ],
-      "sha256": null,
-      "url": null
+      "faceDetected": false,
+      "errors": [],
+      "sha256": "903ed872647b0e962cb09aebb7acf4e71a3809df5849580b6df8d496a055d1e2",
+      "url": "./assets/photos/b8c8a0b366636b3f5b7fc6ac.jpg"
     },
     {
       "id": "2001:Ben Stiller",
-      "local": false,
-      "size": null,
-      "faceDetected": false,
-      "errors": [
-        "module 'cv2' has no attribute 'CascadeClassifier'",
-        "module 'cv2' has no attribute 'CascadeClassifier'"
+      "local": true,
+      "size": [
+        1198,
+        1200
       ],
-      "sha256": null,
-      "url": null
+      "faceDetected": false,
+      "errors": [],
+      "sha256": "e7304c9203f3a601b92ae1cd331072e5820e27c56fb0723b969a0546953bb9f6",
+      "url": "./assets/photos/1706eb3118546f3ef32da9df.jpg"
     },
     {
       "id": "2001:Sissy Spacek",
-      "local": false,
-      "size": null,
-      "faceDetected": false,
-      "errors": [
-        "module 'cv2' has no attribute 'CascadeClassifier'"
+      "local": true,
+      "size": [
+        960,
+        405
       ],
-      "sha256": null,
-      "url": null
+      "faceDetected": false,
+      "errors": [],
+      "sha256": "8adf0e37847b735e7ae15c73f3cb62672196732c4fe6a53d18070313e8879a79",
+      "url": "./assets/photos/3b6fe7511acf05b4c3a19fc7.jpg"
     },
     {
       "id": "2001:Tom Wilkinson",
-      "local": false,
-      "size": null,
-      "faceDetected": false,
-      "errors": [
-        "module 'cv2' has no attribute 'CascadeClassifier'",
-        "module 'cv2' has no attribute 'CascadeClassifier'",
-        "module 'cv2' has no attribute 'CascadeClassifier'"
+      "local": true,
+      "size": [
+        1000,
+        422
       ],
-      "sha256": null,
-      "url": null
+      "faceDetected": false,
+      "errors": [],
+      "sha256": "088f6d45d6f87d0f7334cd078405dbb70bb80421165acd3ee3771afc4c64033c",
+      "url": "./assets/photos/7ce39fd9ef2d324b7b30effa.jpg"
     },
     {
       "id": "2001:Russell Crowe",
-      "local": false,
-      "size": null,
-      "faceDetected": false,
-      "errors": [
-        "module 'cv2' has no attribute 'CascadeClassifier'",
-        "module 'cv2' has no attribute 'CascadeClassifier'",
-        "module 'cv2' has no attribute 'CascadeClassifier'"
+      "local": true,
+      "size": [
+        1200,
+        768
       ],
-      "sha256": null,
-      "url": null
+      "faceDetected": false,
+      "errors": [],
+      "sha256": "652f071dca28245be37930613143b904334d38bbf6e7a36f39613de9e84f303b",
+      "url": "./assets/photos/5bdd778965b97cde7d7b0b22.jpg"
     },
     {
       "id": "2001:Sean Penn",
-      "local": false,
-      "size": null,
-      "faceDetected": false,
-      "errors": [
-        "module 'cv2' has no attribute 'CascadeClassifier'",
-        "module 'cv2' has no attribute 'CascadeClassifier'",
-        "HTTP Error 403: Forbidden"
+      "local": true,
+      "size": [
+        896,
+        487
       ],
-      "sha256": null,
-      "url": null
+      "faceDetected": false,
+      "errors": [],
+      "sha256": "1b9cce51152baf6b0603a0b0a8f19c2cc527f6d646f03fb9a207ecf1a454a389",
+      "url": "./assets/photos/663691fa1db9241ab43e0055.jpg"
     },
     {
       "id": "2001:Michelle Pfeiffer",
-      "local": false,
-      "size": null,
-      "faceDetected": false,
-      "errors": [
-        "module 'cv2' has no attribute 'CascadeClassifier'",
-        "module 'cv2' has no attribute 'CascadeClassifier'",
-        "module 'cv2' has no attribute 'CascadeClassifier'",
-        "module 'cv2' has no attribute 'CascadeClassifier'"
+      "local": true,
+      "size": [
+        852,
+        480
       ],
-      "sha256": null,
-      "url": null
+      "faceDetected": false,
+      "errors": [],
+      "sha256": "f38c42e80e7e6a9cd8225d0089e686a1f3d4bccba2642241747006259aa43664",
+      "url": "./assets/photos/36c652edec08f4d006784d9e.jpg"
     },
     {
       "id": "2001:Billy Bob Thornton",
-      "local": false,
-      "size": null,
-      "faceDetected": false,
-      "errors": [
-        "module 'cv2' has no attribute 'CascadeClassifier'",
-        "module 'cv2' has no attribute 'CascadeClassifier'"
+      "local": true,
+      "size": [
+        800,
+        439
       ],
-      "sha256": null,
-      "url": null
+      "faceDetected": false,
+      "errors": [],
+      "sha256": "8f67a3776d8882a033b41a962292726a2f9b68462e8eefa7f3f6c7e8944fb68d",
+      "url": "./assets/photos/cbd553d9c86f472273fbdfaf.jpg"
     },
     {
       "id": "2001:Maggie Smith",
-      "local": false,
-      "size": null,
-      "faceDetected": false,
-      "errors": [
-        "module 'cv2' has no attribute 'CascadeClassifier'",
-        "module 'cv2' has no attribute 'CascadeClassifier'"
+      "local": true,
+      "size": [
+        900,
+        600
       ],
-      "sha256": null,
-      "url": null
+      "faceDetected": false,
+      "errors": [],
+      "sha256": "6d89566097f9bf0eaa81a23c718ecad3af6d3e1cea39f0d36a44d8059ac65485",
+      "url": "./assets/photos/621e586ba8c97853afc559ee.jpg"
     },
     {
       "id": "2001:Helen Mirren",
-      "local": false,
-      "size": null,
-      "faceDetected": false,
-      "errors": [
-        "module 'cv2' has no attribute 'CascadeClassifier'"
+      "local": true,
+      "size": [
+        608,
+        454
       ],
-      "sha256": null,
-      "url": null
+      "faceDetected": false,
+      "errors": [],
+      "sha256": "3c51be2d4a2eb22dd963b7cdffe34091854993a1e4af2b8948a3c42876adfb60",
+      "url": "./assets/photos/7c1f3e5e13c2b58675604353.jpg"
     },
     {
       "id": "2001:Gwyneth Paltrow",
-      "local": false,
-      "size": null,
-      "faceDetected": false,
-      "errors": [
-        "module 'cv2' has no attribute 'CascadeClassifier'",
-        "module 'cv2' has no attribute 'CascadeClassifier'",
-        "The read operation timed out"
+      "local": true,
+      "size": [
+        1120,
+        630
       ],
-      "sha256": null,
-      "url": null
+      "faceDetected": false,
+      "errors": [],
+      "sha256": "d5db19ae47a216aa18a75a3dd2e74635d896cdb5f61d268d98a05b96927170d2",
+      "url": "./assets/photos/3b435a4837379afdfa27e9b0.jpg"
     },
     {
       "id": "2001:Haley Joel Osment",
-      "local": false,
-      "size": null,
+      "local": true,
+      "size": [
+        800,
+        800
+      ],
       "faceDetected": false,
       "errors": [
-        "HTTP Error 403: Forbidden",
-        "module 'cv2' has no attribute 'CascadeClassifier'",
-        "module 'cv2' has no attribute 'CascadeClassifier'"
+        "HTTP Error 403: Forbidden"
       ],
-      "sha256": null,
-      "url": null
+      "sha256": "d80c8504b9afecbb6c0306a887b96c090142caae7cbb7560e0bbca9c4df4472a",
+      "url": "./assets/photos/2dc0454cad03db82a41843ed.jpg"
     },
     {
       "id": "2001:Jake Gyllenhaal",
-      "local": false,
-      "size": null,
-      "faceDetected": false,
-      "errors": [
-        "module 'cv2' has no attribute 'CascadeClassifier'",
-        "module 'cv2' has no attribute 'CascadeClassifier'",
-        "module 'cv2' has no attribute 'CascadeClassifier'"
+      "local": true,
+      "size": [
+        1200,
+        797
       ],
-      "sha256": null,
-      "url": null
+      "faceDetected": false,
+      "errors": [],
+      "sha256": "78d3fad6326614ff972b6fbed5bb9bca3c82c17a694a7d493fa4f02516f72ee2",
+      "url": "./assets/photos/5b4ca17a7a360460bb9980bb.jpg"
     },
     {
       "id": "2001:Brendan Fraser",
-      "local": false,
-      "size": null,
-      "faceDetected": false,
-      "errors": [
-        "module 'cv2' has no attribute 'CascadeClassifier'",
-        "module 'cv2' has no attribute 'CascadeClassifier'"
+      "local": true,
+      "size": [
+        1080,
+        720
       ],
-      "sha256": null,
-      "url": null
+      "faceDetected": false,
+      "errors": [],
+      "sha256": "c0dde7f95051b7cac12816832319a4fac5586d4139d8e578e4ffe683a218d6cc",
+      "url": "./assets/photos/3ed04d87107fee787f0c06ed.jpg"
     },
     {
       "id": "2001:Rachel Weisz",
-      "local": false,
-      "size": null,
-      "faceDetected": false,
-      "errors": [
-        "module 'cv2' has no attribute 'CascadeClassifier'",
-        "module 'cv2' has no attribute 'CascadeClassifier'",
-        "module 'cv2' has no attribute 'CascadeClassifier'",
-        "module 'cv2' has no attribute 'CascadeClassifier'"
+      "local": true,
+      "size": [
+        567,
+        777
       ],
-      "sha256": null,
-      "url": null
+      "faceDetected": false,
+      "errors": [],
+      "sha256": "b0a0f2dcd967e543046e151131ae87e36d4886e5673785c3c58c74dc3e5c4d6e",
+      "url": "./assets/photos/e786799222cb0ee61b8ffd1b.jpg"
     },
     {
       "id": "2001:Vin Diesel",
-      "local": false,
-      "size": null,
-      "faceDetected": false,
-      "errors": [
-        "module 'cv2' has no attribute 'CascadeClassifier'",
-        "HTTP Error 410: Gone"
+      "local": true,
+      "size": [
+        960,
+        720
       ],
-      "sha256": null,
-      "url": null
+      "faceDetected": false,
+      "errors": [],
+      "sha256": "794928c1a4b1e1a8e489c7a6c19bfa6e84b89d57c0c0b7d52a046ca810153312",
+      "url": "./assets/photos/7165a1d3759eb5e8eba1c696.jpg"
     },
     {
       "id": "2001:Branko Đurić",
-      "local": false,
-      "size": null,
-      "faceDetected": false,
-      "errors": [
-        "module 'cv2' has no attribute 'CascadeClassifier'",
-        "module 'cv2' has no attribute 'CascadeClassifier'"
+      "local": true,
+      "size": [
+        634,
+        480
       ],
-      "sha256": null,
-      "url": null
+      "faceDetected": false,
+      "errors": [],
+      "sha256": "db2219f7091f4076a026345e1eb6a703d8143b0a953e17f5355227c6dc0bc989",
+      "url": "./assets/photos/ca0646b454ca64a2694ced37.jpg"
     },
     {
       "id": "2001:Benoît Magimel",
-      "local": false,
-      "size": null,
-      "faceDetected": false,
-      "errors": [
-        "module 'cv2' has no attribute 'CascadeClassifier'"
+      "local": true,
+      "size": [
+        1000,
+        563
       ],
-      "sha256": null,
-      "url": null
+      "faceDetected": false,
+      "errors": [],
+      "sha256": "68e1637a5d192fb74f7d1f9d8ace17912766fb14869bf7e8fdd315a4663179e3",
+      "url": "./assets/photos/2f35276458c661befd591833.jpg"
     },
     {
       "id": "2001:Shu Qi",
-      "local": false,
-      "size": null,
-      "faceDetected": false,
-      "errors": [
-        "module 'cv2' has no attribute 'CascadeClassifier'",
-        "module 'cv2' has no attribute 'CascadeClassifier'",
-        "HTTP Error 403: Forbidden"
+      "local": true,
+      "size": [
+        1200,
+        857
       ],
-      "sha256": null,
-      "url": null
+      "faceDetected": false,
+      "errors": [],
+      "sha256": "b27b92e0bb418b0ac8e379c77a650d20abb065f4d9d88bf5da30a340853c051a",
+      "url": "./assets/photos/5404da4d1b0d2df9b1ee66a8.jpg"
     },
     {
       "id": "2001:Will Smith",
-      "local": false,
-      "size": null,
-      "faceDetected": false,
-      "errors": [
-        "module 'cv2' has no attribute 'CascadeClassifier'",
-        "module 'cv2' has no attribute 'CascadeClassifier'",
-        "module 'cv2' has no attribute 'CascadeClassifier'"
+      "local": true,
+      "size": [
+        1200,
+        1200
       ],
-      "sha256": null,
-      "url": null
+      "faceDetected": false,
+      "errors": [],
+      "sha256": "72e749136e9e888a2ae885d094964d3c528fbbaceaa7b674d9e86a97128f09cc",
+      "url": "./assets/photos/f17660f5b23bc78735499b83.jpg"
     },
     {
       "id": "2001:Renee Zellweger",
-      "local": false,
-      "size": null,
-      "faceDetected": false,
-      "errors": [
-        "module 'cv2' has no attribute 'CascadeClassifier'",
-        "module 'cv2' has no attribute 'CascadeClassifier'",
-        "<urlopen error [Errno -5] No address associated with hostname>"
+      "local": true,
+      "size": [
+        1200,
+        1200
       ],
-      "sha256": null,
-      "url": null
+      "faceDetected": false,
+      "errors": [],
+      "sha256": "152feea0995bcbac22eb1e39f3381c19fd6463dc84d5cf70f532ab9cfda0baf8",
+      "url": "./assets/photos/5d4ca04de6db15b944b22a0b.jpg"
     },
     {
       "id": "2001:Stephen Chow",
-      "local": false,
-      "size": null,
-      "faceDetected": false,
-      "errors": [
-        "module 'cv2' has no attribute 'CascadeClassifier'",
-        "module 'cv2' has no attribute 'CascadeClassifier'",
-        "module 'cv2' has no attribute 'CascadeClassifier'"
+      "local": true,
+      "size": [
+        800,
+        450
       ],
-      "sha256": null,
-      "url": null
+      "faceDetected": false,
+      "errors": [],
+      "sha256": "01b2cb0a807932e3ae3bf042996a44abc694af05a1455a6a33554527be0d2757",
+      "url": "./assets/photos/1797198692381cce3a5b5ef6.jpg"
     },
     {
       "id": "2001:Tom Cruise",
-      "local": false,
-      "size": null,
-      "faceDetected": false,
-      "errors": [
-        "cannot identify image file <_io.BytesIO object at 0x7fcc38a58c20>",
-        "module 'cv2' has no attribute 'CascadeClassifier'"
+      "local": true,
+      "size": [
+        800,
+        450
       ],
-      "sha256": null,
-      "url": null
+      "faceDetected": false,
+      "errors": [],
+      "sha256": "eb80f16af3a10031c3d64b664dd783def33cc30527ae8f8f2ae0159e1b05b031",
+      "url": "./assets/photos/14992518ce6bbcb52b420004.jpg"
     },
     {
       "id": "2001:Choi Min-sik",
-      "local": false,
-      "size": null,
-      "faceDetected": false,
-      "errors": [
-        "module 'cv2' has no attribute 'CascadeClassifier'",
-        "module 'cv2' has no attribute 'CascadeClassifier'",
-        "module 'cv2' has no attribute 'CascadeClassifier'"
+      "local": true,
+      "size": [
+        1200,
+        675
       ],
-      "sha256": null,
-      "url": null
+      "faceDetected": false,
+      "errors": [],
+      "sha256": "60ffe9803044c95484999ee674dc9dcaae92faef0f69400e3785ad8bdb14d22d",
+      "url": "./assets/photos/eeb18cab536fa6b2a806b430.jpg"
     },
     {
       "id": "2001:Jackie Chan",
-      "local": false,
-      "size": null,
-      "faceDetected": false,
-      "errors": [
-        "module 'cv2' has no attribute 'CascadeClassifier'",
-        "module 'cv2' has no attribute 'CascadeClassifier'",
-        "module 'cv2' has no attribute 'CascadeClassifier'"
+      "local": true,
+      "size": [
+        1200,
+        500
       ],
-      "sha256": null,
-      "url": null
+      "faceDetected": false,
+      "errors": [],
+      "sha256": "5eb32f147787956bf2967e83242d59f2b72eba02a753d271f092d6e7547615ed",
+      "url": "./assets/photos/765ffb69386de20eb8d2636b.jpg"
     },
     {
       "id": "2001:Jude Law",
-      "local": false,
-      "size": null,
+      "local": true,
+      "size": [
+        650,
+        985
+      ],
       "faceDetected": false,
       "errors": [
-        "HTTP Error 403: Forbidden",
-        "module 'cv2' has no attribute 'CascadeClassifier'",
-        "module 'cv2' has no attribute 'CascadeClassifier'"
+        "HTTP Error 403: Forbidden"
       ],
-      "sha256": null,
-      "url": null
+      "sha256": "31d398ef699d2eba14b618bdc71e9bd7952187cd283f8ac79f0c64724a11a2be",
+      "url": "./assets/photos/22317ead8080f95ecdb4a2b2.jpg"
     },
     {
       "id": "2001:Reese Witherspoon",
-      "local": false,
-      "size": null,
-      "faceDetected": false,
-      "errors": [
-        "module 'cv2' has no attribute 'CascadeClassifier'",
-        "module 'cv2' has no attribute 'CascadeClassifier'"
+      "local": true,
+      "size": [
+        1200,
+        675
       ],
-      "sha256": null,
-      "url": null
+      "faceDetected": false,
+      "errors": [],
+      "sha256": "f30cf02951b99cd39c564f519815ec1bc15893f03a6f22dc8eb105c27c18f1ac",
+      "url": "./assets/photos/4a81b85e3335e2dc5d373d8b.jpg"
     },
     {
       "id": "2001:Angelina Jolie",
-      "local": false,
-      "size": null,
-      "faceDetected": false,
-      "errors": [
-        "module 'cv2' has no attribute 'CascadeClassifier'",
-        "module 'cv2' has no attribute 'CascadeClassifier'",
-        "module 'cv2' has no attribute 'CascadeClassifier'"
+      "local": true,
+      "size": [
+        932,
+        524
       ],
-      "sha256": null,
-      "url": null
+      "faceDetected": false,
+      "errors": [],
+      "sha256": "943c49ad97dad034a205f44da92bc67812fa4a631417bbe6efb09775894a0845",
+      "url": "./assets/photos/476b1fc1ccfde699f1c908c5.jpg"
     },
     {
       "id": "2001:Jang Dong-gun",
-      "local": false,
-      "size": null,
-      "faceDetected": false,
-      "errors": [
-        "module 'cv2' has no attribute 'CascadeClassifier'",
-        "module 'cv2' has no attribute 'CascadeClassifier'"
+      "local": true,
+      "size": [
+        850,
+        600
       ],
-      "sha256": null,
-      "url": null
+      "faceDetected": false,
+      "errors": [],
+      "sha256": "9e6f288b212e5988e2fa8f055bf4ec9065ae04f9b4c4edf55e7dce0fdb783c40",
+      "url": "./assets/photos/2bb153146b2b52b17113283a.jpg"
     }
   ]
 }
