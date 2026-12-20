@@ -157,7 +157,7 @@
       "id": "2007:Song Kang-ho",
       "film": "Secret Sunshine",
       "role": "김종찬",
-      "url": "./assets/photos/5d3fd68fe1e547c170162506.jpg",
+      "url": "./assets/photos/c41754d5d8a5ea2e73f68baf.jpg",
       "source": "https://www.myvideo.net.tw/details/0/210853",
       "format": "JPEG",
       "size": [
@@ -168,13 +168,13 @@
         640,
         426
       ],
-      "sha256": "ebd7169c42c9798d58f41e17acce239a3798ac4838b469ed0c70c1090d74b535",
+      "sha256": "c8c9116060dd350a8bb99d1618478c4e5aba65e26039eb9cfdb280273091dd59",
       "faceCount": 0,
       "crop": [
-        150,
+        375,
         0,
-        341,
-        426
+        235,
+        294
       ]
     },
     {
@@ -229,24 +229,24 @@
       "id": "2007:Matt Damon",
       "film": "The Bourne Ultimatum",
       "role": "Jason Bourne",
-      "url": "./assets/photos/099c61cbe6032e5d841ccba9.jpg",
-      "source": "https://www.rottentomatoes.com/m/bourne_ultimatum/videos/KYPsFYEB1onu",
+      "url": "./assets/photos/537d8e5e4de83dca4fb83a90.jpg",
+      "source": "https://www.revistagq.com/noticias/galeria/matt-damon-peliculas-mejores-ordenadas",
       "format": "JPEG",
       "size": [
         640,
         800
       ],
       "sourceSize": [
-        1920,
-        1080
+        1280,
+        720
       ],
-      "sha256": "24b01df7ccdc410d019b6c43bbb5fa56b56edc20854eb6561e528cb0cf5a6c08",
+      "sha256": "5203988cf9ebcd5ba4d59d8e5848e4b17b905bc8a913145c9ef9f0266a801221",
       "faceCount": 0,
       "crop": [
-        495,
+        352,
         0,
-        810,
-        1013
+        576,
+        720
       ]
     },
     {
@@ -301,7 +301,7 @@
       "id": "2007:Elliot Page",
       "film": "Juno",
       "role": "Juno MacGuff",
-      "url": "./assets/photos/b6b835355f73a650eec9215c.jpg",
+      "url": "./assets/photos/43fb7f975584baccefd600b2.jpg",
       "source": "https://www.imdb.com/title/tt0467406/mediaviewer/rm3925295617/",
       "format": "JPEG",
       "size": [
@@ -312,10 +312,10 @@
         1920,
         1036
       ],
-      "sha256": "c9d43bc0e9c0301fabb846518a74eaa37f77b54cfa377400c0f71b39c07bc528",
+      "sha256": "33feab9c3cc2805f2a0643efb45cdeccbfdb5c03edd3493b55ba34b75d2aa754",
       "faceCount": 0,
       "crop": [
-        512,
+        260,
         0,
         777,
         971
@@ -589,7 +589,7 @@
       "id": "2007:Laura Linney",
       "film": "The Savages",
       "role": "",
-      "url": "./assets/photos/9d3d5f5361cd7374b1bae2a7.jpg",
+      "url": "./assets/photos/b1ca8648ca3fdc7d0f0c7bc4.jpg",
       "source": "https://www.nziff.co.nz/2008/archive/the-savages/",
       "format": "JPEG",
       "size": [
@@ -600,20 +600,20 @@
         3466,
         2578
       ],
-      "sha256": "7ff5bf1e7575f42e6f69080af7039a3bc05a35c2dea8f113ea177ff58eeb9faf",
+      "sha256": "a27fc433d367e2f29767c90d8d695aa6069f14b46436400a8657ac3a31a4d814",
       "faceCount": 0,
       "crop": [
-        22,
+        71,
         0,
-        857,
-        1071
+        974,
+        1217
       ]
     },
     {
       "id": "2007:Philip Seymour Hoffman",
       "film": "The Savages",
       "role": "",
-      "url": "./assets/photos/a14adf35866a2ddc03fd6059.jpg",
+      "url": "./assets/photos/597c5a8910b2776404b462ef.jpg",
       "source": "https://www.criterion.com/current/posts/8563-philip-seymour-hoffman-s-human-scaled-artistry-in-the-savages",
       "format": "JPEG",
       "size": [
@@ -624,10 +624,10 @@
         2400,
         1350
       ],
-      "sha256": "4a7858c00949e9254c3f5b2f762bc02dd300882435b14acad9546f1ff3b53c5c",
+      "sha256": "4925add721e7e4b0da0e632e7334431b1a61364eb8f7d6a1238e33a17b55d000",
       "faceCount": 0,
       "crop": [
-        117,
+        243,
         0,
         810,
         1013
@@ -685,7 +685,7 @@
       "id": "2007:Amy Ryan",
       "film": "Gone Baby Gone",
       "role": "",
-      "url": "./assets/photos/897f3da25794224be3feed2e.jpg",
+      "url": "./assets/photos/f4444d6c18ae0a6dac38317e.jpg",
       "source": "https://www.andsoitbeginsfilms.com/2013/05/in-character-amy-ryan.html",
       "format": "JPEG",
       "size": [
@@ -696,13 +696,13 @@
         784,
         464
       ],
-      "sha256": "1244f85b8080c2c9afe0f4af11cc50bc39d772cffd6dedbbf2f891167cc9716e",
+      "sha256": "09006b896933d9fa885a94e42006a2651104d8813a44206f67c450b075ddf579",
       "faceCount": 0,
       "crop": [
-        254,
+        228,
         0,
-        275,
-        344
+        218,
+        273
       ]
     },
     {
@@ -1141,7 +1141,7 @@
       "id": "2007:Jodie Foster",
       "film": "The Brave One",
       "role": "Erica Bain",
-      "url": "./assets/photos/211afe9e528f96c86d541bd6.jpg",
+      "url": "./assets/photos/6d68a494d108a21b1e2a2852.jpg",
       "source": "https://www.imdb.com/title/tt0476964/",
       "format": "JPEG",
       "size": [
@@ -1152,10 +1152,10 @@
         2048,
         1370
       ],
-      "sha256": "7e0016407122a84d41a98a7a972cb6ef1e1d8588becf389daa137b08a2375ec7",
+      "sha256": "c1e94996be081ca52755c8de6a435781754ba9a20b61ee1de53458aead04e3f7",
       "faceCount": 0,
       "crop": [
-        418,
+        688,
         0,
         963,
         1204
