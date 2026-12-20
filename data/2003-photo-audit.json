@@ -533,8 +533,8 @@
       "id": "2003:Ewan McGregor",
       "film": "Big Fish",
       "role": "Young Edward Bloom",
-      "url": "./assets/photos/8776c5aa3096f19091c446e1.jpg",
-      "source": "https://www.rottentomatoes.com/m/1127787-big_fish/",
+      "url": "./assets/photos/c3064ed1b7c06bbbf0b3e6b8.jpg",
+      "source": "https://www.looper.com/339144/the-underrated-tim-burton-classic-you-can-watch-on-amazon-prime/",
       "format": "JPEG",
       "size": [
         640,
@@ -634,5 +634,12 @@
     "nonKoreanNames": [],
     "missing": [],
     "browser": "Chrome"
+  },
+  "lastPhotoReplacement": {
+    "id": "2003:Ewan McGregor",
+    "previousUrl": "./assets/photos/8776c5aa3096f19091c446e1.jpg",
+    "newUrl": "./assets/photos/c3064ed1b7c06bbbf0b3e6b8.jpg",
+    "source": "https://www.looper.com/339144/the-underrated-tim-burton-classic-you-can-watch-on-amazon-prime/",
+    "liveBrowserVerified": false
   }
 }
