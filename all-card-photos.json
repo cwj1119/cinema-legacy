@@ -354,11 +354,13 @@
       "kind": "role",
       "artist": "",
       "license": "외부 작품 사진 · 재사용 권리 미확인",
-      "position": "50% 25%",
+      "position": "50% 20%",
       "zoom": 1,
       "fit": "cover",
-      "verification": "local_jpeg_decoded_no_added_padding",
-      "reviewRevision": "2002-3"
+      "verification": "local_jpeg_decoded_visual_review",
+      "reviewRevision": "2002-photo-v4",
+      "role": "Frank Abagnale Jr.",
+      "nameKo": "레오나르도 디카프리오"
     },
     "2004:Leonardo DiCaprio": {
       "url": "./assets/photos/09c2b688376a8ab1a468931c.jpg",
@@ -2013,11 +2015,13 @@
       "kind": "role",
       "artist": "",
       "license": "외부 작품 사진 · 재사용 권리 미확인",
-      "position": "50% 25%",
+      "position": "65% 20%",
       "zoom": 1,
       "fit": "cover",
-      "verification": "local_jpeg_decoded_no_added_padding",
-      "reviewRevision": "2002-3"
+      "verification": "local_jpeg_decoded_visual_review",
+      "reviewRevision": "2002-photo-v4",
+      "role": "Meg Altman",
+      "nameKo": "조디 포스터"
     },
     "2002:Adam Sandler": {
       "url": "./assets/photos/3bfcd1e9b7aeeb03b0a517a7.jpg",
@@ -2031,8 +2035,10 @@
       "position": "50% 25%",
       "zoom": 1,
       "fit": "cover",
-      "verification": "local_jpeg_decoded_no_added_padding",
-      "reviewRevision": "2002-3"
+      "verification": "local_jpeg_decoded_visual_review",
+      "reviewRevision": "2002-photo-v4",
+      "role": "Barry Egan",
+      "nameKo": "애덤 샌들러"
     },
     "2003:Keanu Reeves": {
       "url": "./assets/photos/b906386cb77ce33071b9c143.jpg",
@@ -6124,8 +6130,10 @@
       "position": "50% 20%",
       "zoom": 1,
       "fit": "cover",
-      "verification": "local_jpeg_decoded_individually_reframed",
-      "reviewRevision": "2002-4"
+      "verification": "local_jpeg_decoded_visual_review",
+      "reviewRevision": "2002-photo-v4",
+      "role": "Władysław Szpilman",
+      "nameKo": "애드리언 브로디"
     },
     "2002:Catherine Zeta-Jones": {
       "url": "./assets/photos/24d1f66a8720206b3a1b4796.jpg",
@@ -6136,26 +6144,31 @@
       "kind": "role",
       "artist": "",
       "license": "외부 작품 사진 · 재사용 권리 미확인",
-      "position": "50% 25%",
+      "position": "50% 20%",
       "zoom": 1,
       "fit": "cover",
-      "verification": "local_jpeg_decoded_no_added_padding",
-      "reviewRevision": "2002-3"
+      "verification": "local_jpeg_decoded_visual_review",
+      "reviewRevision": "2002-photo-v4",
+      "role": "Velma Kelly",
+      "nameKo": "캐서린 제타존스"
     },
     "2002:Chris Cooper": {
-      "url": "./assets/photos/b51e24841e3ef0c60712f2da.jpg",
-      "originalUrl": "https://images.squarespace-cdn.com/content/v1/56e03527555986dd8cca4916/1522940483664-BAIC31G6QQ5WG7V8Z67H/Movie%2Bstill",
-      "source": "https://plantpop.com/blog/2018/3/6/plantspotting-adaptation",
+      "url": "./assets/photos/f1f47ce0c7b4c25816d18a7d.jpg",
+      "originalUrl": "https://m.media-amazon.com/images/M/MV5BYzE1OGU1OTMtZWE2MS00OTMzLTgyMTAtYWUyZTk5ODhmNWUwXkEyXkFqcGc%40._V1_.jpg",
+      "source": "https://www.imdb.com/title/tt0268126/characters/nm0177933/",
       "film": "Adaptation",
       "filmYear": 2002,
+      "role": "John Laroche",
       "kind": "role",
       "artist": "",
       "license": "외부 작품 사진 · 재사용 권리 미확인",
-      "position": "50% 65%",
+      "position": "55% 20%",
       "zoom": 1,
       "fit": "cover",
-      "verification": "local_jpeg_decoded_individually_reframed",
-      "reviewRevision": "2002-4"
+      "verification": "local_jpeg_decoded_visual_review",
+      "reviewRevision": "2002-photo-v4",
+      "nameKo": "크리스 쿠퍼",
+      "evidence": "Chris Cooper embodies John Laroche in a greenhouse, carefully inspecting a jar of plant specimens. His intense gaze and the surrounding glass panels and hanging foliage highlight his dedication to studying plant adaptation. Laroche’s attire—a dark button‑down shirt—and the softly lit environment convey a serious, contemplative mood."
     },
     "2002:Daniel Day-Lewis": {
       "url": "./assets/photos/92a2be5d57611d3c817be7e7.jpg",
@@ -6169,38 +6182,46 @@
       "position": "50% 20%",
       "zoom": 1,
       "fit": "cover",
-      "verification": "local_jpeg_decoded_individually_reframed",
-      "reviewRevision": "2002-4"
+      "verification": "local_jpeg_decoded_visual_review",
+      "reviewRevision": "2002-photo-v4",
+      "role": "Bill the Butcher",
+      "nameKo": "다니엘 데이 루이스"
     },
     "2002:Tony Leung": {
-      "url": "./assets/photos/d109604c8fb46a818f516a2c.jpg",
-      "originalUrl": "https://s3.amazonaws.com/criterion-production/janus_stills/5490-/32453id_083_0000_32453id_180_w1600.jpg",
-      "source": "https://www.janusfilms.com/films/2085",
+      "url": "./assets/photos/2d22bbe035717b6055abdc6c.jpg",
+      "originalUrl": "https://m.media-amazon.com/images/M/MV5BN2U3NjZiN2EtZDRhMS00YzA2LThlZGQtZmI2NDViNWMzZWIwXkEyXkFqcGc%40._V1_FMjpg_UX1000_.jpg",
+      "source": "https://www.imdb.com/fr/title/tt0338564/mediaviewer/rm409404160/",
       "film": "Infernal Affairs",
       "filmYear": 2002,
+      "role": "Chan Wing-yan",
+      "kind": "role",
+      "artist": "",
+      "license": "외부 작품 사진 · 재사용 권리 미확인",
+      "position": "49% 20%",
+      "zoom": 1,
+      "fit": "cover",
+      "verification": "local_jpeg_decoded_visual_review",
+      "reviewRevision": "2002-photo-v4",
+      "nameKo": "양조위",
+      "evidence": "Tony Leung Chiu-wai appears in a tense office scene from the 2002 Hong Kong crime thriller Infernal Affairs. Seated in a swivel chair and dressed in a dark jacket, he gazes pensively to the side as striped shadows from Venetian blinds fall across the room. The muted lighting and minimalist office setting reflect the film’s noir aesthetic and the character’s internal struggle between loyalty and betrayal."
+    },
+    "2002:Tom Hanks": {
+      "url": "./assets/photos/9a4d125ba89a37f55c6d8d5b.jpg",
+      "originalUrl": "https://www.giantfreakinrobot.com/wp-content/uploads/2021/05/tom-hanks-catch-me-if-you-can-900x484.jpg",
+      "source": "https://www.giantfreakinrobot.com/ent/tom-hanks-strangest-film-streaming.html",
+      "film": "Catch Me If You Can",
+      "filmYear": 2002,
+      "role": "Carl Hanratty",
       "kind": "role",
       "artist": "",
       "license": "외부 작품 사진 · 재사용 권리 미확인",
       "position": "50% 20%",
       "zoom": 1,
       "fit": "cover",
-      "verification": "local_jpeg_decoded_individually_reframed",
-      "reviewRevision": "2002-4"
-    },
-    "2002:Tom Hanks": {
-      "url": "./assets/photos/4a35cfd0c9c51f4d30972080.jpg",
-      "originalUrl": "https://m.media-amazon.com/images/M/MV5BMTcxMTY5NjAwNl5BMl5BanBnXkFtZTcwNDM4OTcxNA%40%40._V1_.jpg",
-      "source": "https://www.imdb.com/de/title/tt0264464/mediaviewer/rm2862121984/",
-      "film": "Catch Me If You Can",
-      "filmYear": 2002,
-      "kind": "role",
-      "artist": "",
-      "license": "외부 작품 사진 · 재사용 권리 미확인",
-      "position": "50% 25%",
-      "zoom": 1,
-      "fit": "cover",
-      "verification": "local_jpeg_decoded_no_added_padding",
-      "reviewRevision": "2002-3"
+      "verification": "local_jpeg_decoded_visual_review",
+      "reviewRevision": "2002-photo-v4",
+      "nameKo": "톰 행크스",
+      "evidence": "In this still from Steven Spielberg’s Catch Me If You Can, Tom Hanks sits at a table in a warmly lit room, dressed in a dark suit, tie, and glasses. He holds a folder, his expression serious and focused, as he prepares to question or review evidence related to the case. The mid-century decor—floral curtains, ceramic lamps, and wooden furniture—evokes the early 1960s setting of the film."
     },
     "2002:Moon So-ri": {
       "url": "./assets/photos/558a6e307566c8481f1b3053.jpg",
@@ -6214,8 +6235,10 @@
       "position": "50% 20%",
       "zoom": 1,
       "fit": "cover",
-      "verification": "local_jpeg_decoded_individually_reframed",
-      "reviewRevision": "2002-4"
+      "verification": "local_jpeg_decoded_visual_review",
+      "reviewRevision": "2002-photo-v4",
+      "role": "한공주",
+      "nameKo": "문소리"
     },
     "2002:Matt Damon": {
       "url": "./assets/photos/c177a30d0031bde9b8eb8985.jpg",
@@ -6229,8 +6252,10 @@
       "position": "50% 25%",
       "zoom": 1,
       "fit": "cover",
-      "verification": "local_jpeg_decoded_no_added_padding",
-      "reviewRevision": "2002-3"
+      "verification": "local_jpeg_decoded_visual_review",
+      "reviewRevision": "2002-photo-v4",
+      "role": "Jason Bourne",
+      "nameKo": "맷 데이먼"
     },
     "2002:Tom Cruise": {
       "url": "./assets/photos/d88526a2b2f44e5ffc1ba7cd.jpg",
@@ -6244,8 +6269,10 @@
       "position": "50% 25%",
       "zoom": 1,
       "fit": "cover",
-      "verification": "local_jpeg_decoded_no_added_padding",
-      "reviewRevision": "2002-3"
+      "verification": "local_jpeg_decoded_visual_review",
+      "reviewRevision": "2002-photo-v4",
+      "role": "John Anderton",
+      "nameKo": "톰 크루즈"
     },
     "2002:Willem Dafoe": {
       "url": "./assets/photos/ac22c3b1b6efb982647efea3.jpg",
@@ -6259,8 +6286,10 @@
       "position": "50% 25%",
       "zoom": 1,
       "fit": "cover",
-      "verification": "local_jpeg_decoded_no_added_padding",
-      "reviewRevision": "2002-3"
+      "verification": "local_jpeg_decoded_visual_review",
+      "reviewRevision": "2002-photo-v4",
+      "role": "Norman Osborn",
+      "nameKo": "윌렘 대포"
     },
     "2002:Kirsten Dunst": {
       "url": "./assets/photos/b85784930d888f57bbc01cc8.jpg",
@@ -6271,11 +6300,13 @@
       "kind": "role",
       "artist": "",
       "license": "외부 작품 사진 · 재사용 권리 미확인",
-      "position": "50% 25%",
+      "position": "75% 20%",
       "zoom": 1,
       "fit": "cover",
-      "verification": "local_jpeg_decoded_no_added_padding",
-      "reviewRevision": "2002-3"
+      "verification": "local_jpeg_decoded_visual_review",
+      "reviewRevision": "2002-photo-v4",
+      "role": "Mary Jane Watson",
+      "nameKo": "커스틴 던스트"
     },
     "2002:Tobey Maguire": {
       "url": "./assets/photos/7eb872ef30c62086924b6984.jpg",
@@ -6289,8 +6320,10 @@
       "position": "50% 25%",
       "zoom": 1,
       "fit": "cover",
-      "verification": "local_jpeg_decoded_no_added_padding",
-      "reviewRevision": "2002-3"
+      "verification": "local_jpeg_decoded_visual_review",
+      "reviewRevision": "2002-photo-v4",
+      "role": "Peter Parker",
+      "nameKo": "토비 맥과이어"
     },
     "2002:Colin Farrell": {
       "url": "./assets/photos/73ccd897ded70d92f43ef2d5.jpg",
@@ -6304,8 +6337,10 @@
       "position": "50% 25%",
       "zoom": 1,
       "fit": "cover",
-      "verification": "local_jpeg_decoded_no_added_padding",
-      "reviewRevision": "2002-3"
+      "verification": "local_jpeg_decoded_visual_review",
+      "reviewRevision": "2002-photo-v4",
+      "role": "Danny Witwer",
+      "nameKo": "콜린 파렐"
     },
     "2002:Cameron Diaz": {
       "url": "./assets/photos/7cdeabb893eff3e1aa2d48fb.jpg",
@@ -6323,19 +6358,22 @@
       "reviewRevision": "2002-3"
     },
     "2002:Renee Zellweger": {
-      "url": "./assets/photos/65d2cc47049ab708e886df69.jpg",
-      "originalUrl": "https://cdn.mos.cms.futurecdn.net/owWVRWLNvSsKNq9HQGEfrT.jpg",
-      "source": "https://www.cinemablend.com/news/2492495/the-10-best-rene-zellweger-movies-ranked",
+      "url": "./assets/photos/bce2ac575368b2bfb63f6f67.jpg",
+      "originalUrl": "https://s3.r29static.com/bin/entry/1eb/x%2C80/1934431/image.jpg",
+      "source": "https://www.refinery29.com/en-us/oscar-best-picture-winners-women-lead",
       "film": "Chicago",
       "filmYear": 2002,
+      "role": "Roxie Hart",
       "kind": "role",
       "artist": "",
       "license": "외부 작품 사진 · 재사용 권리 미확인",
-      "position": "50% 25%",
+      "position": "50% 20%",
       "zoom": 1,
       "fit": "cover",
-      "verification": "local_jpeg_decoded_no_added_padding",
-      "reviewRevision": "2002-3"
+      "verification": "local_jpeg_decoded_visual_review",
+      "reviewRevision": "2002-photo-v4",
+      "nameKo": "르네 젤위거",
+      "evidence": "Renee Zellweger embodies Roxie Hart in a sultry 1920s Chicago nightclub, leaning casually against a post. Her short blonde bob and beaded halter dress catch the purple-hued stage lights, while a velvet coat drapes over her shoulders. The blurred silhouettes of patrons and warm string lights behind her evoke the era’s jazz-club atmosphere."
     },
     "2002:Sol Kyung-gu": {
       "url": "./assets/photos/78899ba928d90263f96970a7.jpg",
@@ -6349,8 +6387,10 @@
       "position": "50% 25%",
       "zoom": 1,
       "fit": "cover",
-      "verification": "local_jpeg_decoded_no_added_padding",
-      "reviewRevision": "2002-3"
+      "verification": "local_jpeg_decoded_visual_review",
+      "reviewRevision": "2002-photo-v4",
+      "role": "홍종두",
+      "nameKo": "설경구"
     },
     "2002:Andy Lau": {
       "url": "./assets/photos/26b8c2246df1f73d3d268545.jpg",
@@ -6364,8 +6404,10 @@
       "position": "50% 25%",
       "zoom": 1,
       "fit": "cover",
-      "verification": "local_jpeg_decoded_no_added_padding",
-      "reviewRevision": "2002-3"
+      "verification": "local_jpeg_decoded_visual_review",
+      "reviewRevision": "2002-photo-v4",
+      "role": "Lau Kin-ming",
+      "nameKo": "유덕화"
     },
     "2002:Thomas Kretschmann": {
       "url": "./assets/photos/ccf05506dd000887a6f38e08.jpg",
@@ -6394,8 +6436,10 @@
       "position": "50% 25%",
       "zoom": 1,
       "fit": "cover",
-      "verification": "local_jpeg_decoded_no_added_padding",
-      "reviewRevision": "2002-3"
+      "verification": "local_jpeg_decoded_visual_review",
+      "reviewRevision": "2002-photo-v4",
+      "role": "Billy Flynn",
+      "nameKo": "리처드 기어"
     },
     "2002:Christopher Walken": {
       "url": "./assets/photos/d646b0cf61d305b61f6e86a5.jpg",
@@ -6409,8 +6453,10 @@
       "position": "50% 25%",
       "zoom": 1,
       "fit": "cover",
-      "verification": "local_jpeg_decoded_no_added_padding",
-      "reviewRevision": "2002-3"
+      "verification": "local_jpeg_decoded_visual_review",
+      "reviewRevision": "2002-photo-v4",
+      "role": "Frank Abagnale Sr.",
+      "nameKo": "크리스토퍼 워컨"
     },
     "2002:Anthony Wong": {
       "url": "./assets/photos/fe27756668e7dd0ac4fab0d9.jpg",
@@ -6421,11 +6467,13 @@
       "kind": "role",
       "artist": "",
       "license": "외부 작품 사진 · 재사용 권리 미확인",
-      "position": "50% 25%",
+      "position": "78% 20%",
       "zoom": 1,
       "fit": "cover",
-      "verification": "local_jpeg_decoded_no_added_padding",
-      "reviewRevision": "2002-3"
+      "verification": "local_jpeg_decoded_visual_review",
+      "reviewRevision": "2002-photo-v4",
+      "role": "Wong Chi-shing",
+      "nameKo": "황추생"
     },
     "2002:James Franco": {
       "url": "./assets/photos/46d1c91242b9c3cb125d49b4.jpg",
@@ -6454,8 +6502,10 @@
       "position": "50% 25%",
       "zoom": 1,
       "fit": "cover",
-      "verification": "local_jpeg_decoded_no_added_padding",
-      "reviewRevision": "2002-3"
+      "verification": "local_jpeg_decoded_visual_review",
+      "reviewRevision": "2002-photo-v4",
+      "role": "Virginia Woolf",
+      "nameKo": "니콜 키드먼"
     },
     "2002:Meryl Streep": {
       "url": "./assets/photos/3f52060ef59161b8da08a805.jpg",
@@ -6469,23 +6519,28 @@
       "position": "50% 20%",
       "zoom": 1,
       "fit": "cover",
-      "verification": "local_jpeg_decoded_individually_reframed",
-      "reviewRevision": "2002-4"
+      "verification": "local_jpeg_decoded_visual_review",
+      "reviewRevision": "2002-photo-v4",
+      "role": "Clarissa Vaughan",
+      "nameKo": "메릴 스트립"
     },
     "2002:Julianne Moore": {
-      "url": "./assets/photos/19bde90c0240c4888538efd9.jpg",
-      "originalUrl": "https://i.pinimg.com/736x/18/38/c5/1838c509be817a44b5a09293531dc730.jpg",
-      "source": "https://www.pinterest.com/pin/318137161176877019/",
-      "film": "The Hours",
+      "url": "./assets/photos/75246579481c9e883d53b36f.jpg",
+      "originalUrl": "https://cinecafe.wordpress.com/wp-content/uploads/2013/01/far-from-heaven-watching-recommendation-superjumbo-v5.jpg?w=1200",
+      "source": "https://cinecafe.wordpress.com/2013/01/17/longe-do-paraiso-todd-haynes-2002/",
+      "film": "Far from Heaven",
       "filmYear": 2002,
+      "role": "Cathy Whitaker",
       "kind": "role",
       "artist": "",
       "license": "외부 작품 사진 · 재사용 권리 미확인",
-      "position": "50% 25%",
+      "position": "47% 20%",
       "zoom": 1,
       "fit": "cover",
-      "verification": "local_jpeg_decoded_no_added_padding",
-      "reviewRevision": "2002-3"
+      "verification": "local_jpeg_decoded_visual_review",
+      "reviewRevision": "2002-photo-v4",
+      "nameKo": "줄리앤 무어",
+      "evidence": "Julianne Moore’s Cathy Whitaker stands alone in a softly lit corridor, her red coat and lavender headscarf framing a face marked by disbelief. In this pivotal moment from Todd Haynes’s 2002 drama Far From Heaven, Cathy’s carefully constructed world begins to crumble as she processes her husband’s hidden life."
     },
     "2002:Viggo Mortensen": {
       "url": "./assets/photos/bf3033007104df0b7c9382f7.jpg",
@@ -6496,11 +6551,13 @@
       "kind": "role",
       "artist": "",
       "license": "외부 작품 사진 · 재사용 권리 미확인",
-      "position": "50% 25%",
+      "position": "80% 20%",
       "zoom": 1,
       "fit": "cover",
-      "verification": "local_jpeg_decoded_no_added_padding",
-      "reviewRevision": "2002-3"
+      "verification": "local_jpeg_decoded_visual_review",
+      "reviewRevision": "2002-photo-v4",
+      "role": "Aragorn",
+      "nameKo": "비고 모텐슨"
     },
     "2003:Sean Penn": {
       "url": "./assets/photos/7b93256e9706f8ffa29c1a48.jpg",
@@ -10661,6 +10718,438 @@
       ],
       "nameKo": "장동건",
       "verification": "local_jpeg_decoded"
+    },
+    "2002:Jack Nicholson": {
+      "url": "./assets/photos/201749c91a77277788da9567.jpg",
+      "originalUrl": "https://s.hdnux.com/photos/10/25/73/2187002/6/ratio16x9_1920.jpg",
+      "source": "https://www.sfgate.com/entertainment/article/The-taming-of-Jack-Nicholson-The-star-plays-2745565.php",
+      "film": "About Schmidt",
+      "filmYear": 2002,
+      "role": "Warren Schmidt",
+      "kind": "role",
+      "artist": "",
+      "license": "외부 작품 사진 · 재사용 권리 미확인",
+      "position": "77% 20%",
+      "zoom": 1,
+      "fit": "cover",
+      "verification": "local_jpeg_decoded_visual_review",
+      "reviewRevision": "2002-photo-v4",
+      "nameKo": "잭 니콜슨",
+      "evidence": "In Alexander Payne’s 2002 dramedy About Schmidt, Jack Nicholson sheds his trademark bravado to portray Warren Schmidt, a repressed, retired Omaha insurance actuary. After his wife of 42 years dies, Schmidt sets off in a mobile home, confronting loneliness and the emptiness of retirement. Nicholson’s performance is defined by small, telling details—an extreme comb-over, a waddling walk, and the soft clink of a spoon against a bowl to fill silence."
+    },
+    "2002:Kathy Bates": {
+      "url": "./assets/photos/5822be1e8b2b3d7c2a93572d.jpg",
+      "originalUrl": "https://ilarge.lisimg.com/image/27009322/740full-about-schmidt-screenshot.jpg",
+      "source": "https://www.listal.com/viewimage/27009322",
+      "film": "About Schmidt",
+      "filmYear": 2002,
+      "role": "Roberta Hertzel",
+      "kind": "role",
+      "artist": "",
+      "license": "외부 작품 사진 · 재사용 권리 미확인",
+      "position": "50% 20%",
+      "zoom": 1,
+      "fit": "cover",
+      "verification": "local_jpeg_decoded_visual_review",
+      "reviewRevision": "2002-photo-v4",
+      "nameKo": "캐시 베이츠",
+      "evidence": "Kathy Bates sits alone at a wooden dining table, surrounded by a plate of food, glassware, and a bottle of sauce. She wears round glasses, a patterned shawl, and multiple rings and bracelets, and appears to be peeling or eating a piece of food with focused attention. The deep red walls and warm lighting create an intimate, homey atmosphere."
+    },
+    "2002:Salma Hayek": {
+      "url": "./assets/photos/3508b4565394e13b600dd476.jpg",
+      "originalUrl": "https://vogue.com.tr/static/img/content/24-03/08/mceu_25122218721709890224720.jpg",
+      "source": "https://vogue.com.tr/sinema/guclu-kadin-karakterli-8-film",
+      "film": "Frida",
+      "filmYear": 2002,
+      "role": "Frida Kahlo",
+      "kind": "role",
+      "artist": "",
+      "license": "외부 작품 사진 · 재사용 권리 미확인",
+      "position": "50% 20%",
+      "zoom": 1,
+      "fit": "cover",
+      "verification": "local_jpeg_decoded_visual_review",
+      "reviewRevision": "2002-photo-v4",
+      "nameKo": "셀마 헤이엑",
+      "evidence": "Salma Hayek embodies the legendary Mexican painter Frida Kahlo in Julie Taymor’s 2002 biopic. She wears a traditional embroidered huipil in yellow and black, layered gold necklaces, and a crown of pink roses woven into her braided hair. Her direct gaze and signature unibrow capture Kahlo’s bold persona."
+    },
+    "2002:Alfred Molina": {
+      "url": "./assets/photos/dc12cf23e006dd7639d929c5.jpg",
+      "originalUrl": "https://m.media-amazon.com/images/M/MV5BOGI1YTQ0MWUtOGRjYi00ZDY5LWExMzctNWQ0NTdlODM0MjI1XkEyXkFqcGc%40._V1_.jpg",
+      "source": "https://www.imdb.com/title/tt0120679/characters/nm0000547/",
+      "film": "Frida",
+      "filmYear": 2002,
+      "role": "Diego Rivera",
+      "kind": "role",
+      "artist": "",
+      "license": "외부 작품 사진 · 재사용 권리 미확인",
+      "position": "39% 20%",
+      "zoom": 1,
+      "fit": "cover",
+      "verification": "local_jpeg_decoded_visual_review",
+      "reviewRevision": "2002-photo-v4",
+      "nameKo": "알프레드 몰리나",
+      "evidence": "Alfred Molina embodies Diego Rivera in a tense moment from the 2002 biopic Frida. Seated on a scaffold in front of a sprawling mural, Rivera’s expression is one of raw anger and frustration. His denim work jacket and overalls bear splatters of paint, underscoring his immersion in the creative process."
+    },
+    "2002:Nicolas Cage": {
+      "url": "./assets/photos/c7f9cf9f606833c8c61ba110.jpg",
+      "originalUrl": "https://images-prod.anothermag.com/1036/azure/another-prod/310/5/315468.jpg",
+      "source": "https://www.anothermag.com/fashion-beauty/3892/anothers-five-favourite-spike-jonze-characters",
+      "film": "Adaptation",
+      "filmYear": 2002,
+      "role": "Charlie Kaufman / Donald Kaufman",
+      "kind": "role",
+      "artist": "",
+      "license": "외부 작품 사진 · 재사용 권리 미확인",
+      "position": "50% 20%",
+      "zoom": 1,
+      "fit": "cover",
+      "verification": "local_jpeg_decoded_visual_review",
+      "reviewRevision": "2002-photo-v4",
+      "nameKo": "니콜라스 케이지",
+      "evidence": "Nicolas Cage embodies the frazzled screenwriter Charlie Kaufman in Spike Jonze’s 2002 film Adaptation. Seated in a dimly lit elevator, Cage’s character looks upward with a mix of confusion and desperation, his woolly curls and lumberjack-checked shirt underscoring his disheveled state. The muted browns and greens of his barbour jacket and the elevator’s interior reflect the film’s introspective tone."
+    },
+    "2002:Ed Harris": {
+      "url": "./assets/photos/1c6a319c51459c02b5bc7bb7.jpg",
+      "originalUrl": "https://m.media-amazon.com/images/M/MV5BMjIyNDU0MDIwM15BMl5BanBnXkFtZTcwOTA5ODAzMw%40%40._V1_.jpg",
+      "source": "https://www.imdb.com/title/tt0274558/mediaviewer/rm304385024/",
+      "film": "The Hours",
+      "filmYear": 2002,
+      "role": "Richard Brown",
+      "kind": "role",
+      "artist": "",
+      "license": "외부 작품 사진 · 재사용 권리 미확인",
+      "position": "40% 20%",
+      "zoom": 1,
+      "fit": "cover",
+      "verification": "local_jpeg_decoded_visual_review",
+      "reviewRevision": "2002-photo-v4",
+      "nameKo": "에드 해리스",
+      "evidence": "Ed Harris leans on a cane, hands clasped over its handle, wearing a gray beanie and layered, muted clothing. His gaze is distant and reflective, with soft, warm lighting accentuating the lines on his face and the texture of his attire. The subdued background and intimate framing create a contemplative atmosphere."
+    },
+    "2002:Paul Newman": {
+      "url": "./assets/photos/de1666e3e74801927518125d.jpg",
+      "originalUrl": "https://3.bp.blogspot.com/-PwPlvQkE-iM/TrLMBSTd0bI/AAAAAAAAC3o/jiUh-CdLQXU/s1600/Paul%2BNewman%2BRoad%2Bto%2BPerdition.PNG",
+      "source": "https://actoroscar.blogspot.com/2011/11/best-supporting-actor-2002-paul-newman.html",
+      "film": "Road to Perdition",
+      "filmYear": 2002,
+      "role": "John Rooney",
+      "kind": "role",
+      "artist": "",
+      "license": "외부 작품 사진 · 재사용 권리 미확인",
+      "position": "40% 18%",
+      "zoom": 1,
+      "fit": "cover",
+      "verification": "local_jpeg_decoded_visual_review",
+      "reviewRevision": "2002-photo-v4",
+      "nameKo": "폴 뉴먼",
+      "evidence": "Paul Newman embodies John Rooney, an aging Irish mob boss, in a stark winter scene from Sam Mendes’s 2002 film Road to Perdition. Clad in a dark overcoat and fedora, Rooney’s solemn gaze and weathered features reflect a man torn between paternal affection and the ruthless demands of his criminal life. The snowy, leafless backdrop heightens the film’s melancholic atmosphere, underscoring the character’s internal conflict and the story’s themes of "
+    },
+    "2002:Diane Lane": {
+      "url": "./assets/photos/132675c8cc3994c62bbc7d8f.jpg",
+      "originalUrl": "https://image.pmgstatic.com/cache/resized/w663/files/images/film/photos/160/319/160319625_4a8726.jpg",
+      "source": "https://www.filmbooster.co.uk/film/19622-unfaithful/gallery/?page=4",
+      "film": "Unfaithful",
+      "filmYear": 2002,
+      "role": "Connie Sumner",
+      "kind": "role",
+      "artist": "",
+      "license": "외부 작품 사진 · 재사용 권리 미확인",
+      "position": "50% 20%",
+      "zoom": 1,
+      "fit": "cover",
+      "verification": "local_jpeg_decoded_visual_review",
+      "reviewRevision": "2002-photo-v4",
+      "nameKo": "다이앤 레인",
+      "evidence": "Diane Lane is shown in a medium close-up from the 2002 film Unfaithful, wearing a dark coat and black top. Her light brown hair falls just above her shoulders, and she offers a gentle smile. The softly lit, out-of-focus background suggests an intimate indoor setting, capturing a quiet moment in the drama."
+    },
+    "2002:Alexandre Rodrigues": {
+      "url": "./assets/photos/f4d32a38e5fdc7fb62cca21f.jpg",
+      "originalUrl": "https://s2-gshow.glbimg.com/aJGLa2X8gfeAUWEJcuindT1J5_8%3D/2112x0/filters%3Aformat%28jpeg%29/https%3A/i.s3.glbimg.com/v1/AUTH_755cbb8e98bc4df6b024f1581a117b52/internal_photos/bs/2023/F/h/H7MbVARhut2qQPR5eyVg/cidade-de-deus-iii.jpg",
+      "source": "https://gshow.globo.com/cultura-pop/filmes/globo-filmes/generos/acao/cidadededeus.ghtml",
+      "film": "City of God",
+      "filmYear": 2002,
+      "role": "Buscapé (Rocket)",
+      "kind": "role",
+      "artist": "",
+      "license": "외부 작품 사진 · 재사용 권리 미확인",
+      "position": "63% 25%",
+      "zoom": 1,
+      "fit": "cover",
+      "verification": "local_jpeg_decoded_visual_review",
+      "reviewRevision": "2002-photo-v4",
+      "nameKo": "알레샨드리 호드리게스",
+      "evidence": "In this pivotal scene from Fernando Meirelles’s 2002 film Cidade de Deus, Buscapé stands against a graffiti-scarred wall, examining his camera with focused intensity. Dressed in a striped shirt, he embodies the film’s central theme of finding beauty and purpose amid the favela’s harsh realities. The gritty textures of the wall and the vintage camera lens highlight the early 1980s setting in Rio de Janeiro’s most dangerous neighborhood."
+    },
+    "2002:Leandro Firmino": {
+      "url": "./assets/photos/926a675e13ad9f9d628f30c5.jpg",
+      "originalUrl": "https://m.media-amazon.com/images/M/MV5BZjczZWExNzQtMDVhZC00MTUyLWJhOGItYTdjNDM5MmI1YmVkXkEyXkFqcGc%40._V1_.jpg",
+      "source": "https://www.imdb.com/title/tt0317248/mediaviewer/rm1996931329/",
+      "film": "City of God",
+      "filmYear": 2002,
+      "role": "Zé Pequeno (Li'l Zé)",
+      "kind": "role",
+      "artist": "",
+      "license": "외부 작품 사진 · 재사용 권리 미확인",
+      "position": "50% 20%",
+      "zoom": 1,
+      "fit": "cover",
+      "verification": "local_jpeg_decoded_visual_review",
+      "reviewRevision": "2002-photo-v4",
+      "nameKo": "레안드루 피르미누",
+      "evidence": "Leandro Firmino delivers a chilling performance as Li'l Zé in the acclaimed Brazilian crime drama City of God. In this close-up, his intense gaze and tightly pressed lips convey the ruthless ambition of a young gangster rising through the violent underworld of Rio de Janeiro’s favelas. The dim lighting and shadowed background underscore the film’s gritty realism and the character’s menacing presence."
+    },
+    "2002:Javier Cámara": {
+      "url": "./assets/photos/f32a84ebac46115a52eaf982.jpg",
+      "originalUrl": "https://thevision-media.s3.eu-south-1.amazonaws.com/uploads/2021/09/1475695719_hosp7.jpg",
+      "source": "https://thevision.com/atlas/parla-con-lei-almodovar/",
+      "film": "Talk to Her",
+      "filmYear": 2002,
+      "role": "Benigno Martín",
+      "kind": "role",
+      "artist": "",
+      "license": "외부 작품 사진 · 재사용 권리 미확인",
+      "position": "20% 25%",
+      "zoom": 1,
+      "fit": "cover",
+      "verification": "local_jpeg_decoded_visual_review",
+      "reviewRevision": "2002-photo-v4",
+      "nameKo": "하비에르 카마라",
+      "evidence": "In this intimate hospital scene from Pedro Almodóvar’s 2002 film Talk to Her, nurse Benigno gently holds Alicia’s hand as she lies comatose. The soft glow of a lava lamp on the bedside table bathes the room in warm, amber light, contrasting with the sterile medical environment. Benigno’s calm, focused expression and careful touch reveal his deep, unspoken devotion and the film’s exploration of care beyond words."
+    },
+    "2002:Kati Outinen": {
+      "url": "./assets/photos/3ae684722886692a4f20d369.jpg",
+      "originalUrl": "https://m.media-amazon.com/images/M/MV5BY2Q0YTU2MWUtNDgyYy00NmQ0LTg2ODEtZTFjMTRhNGFjMTAxXkEyXkFqcGc%40._V1_.jpg",
+      "source": "https://www.imdb.com/title/tt0311519/mediaviewer/rm4214896384",
+      "film": "The Man Without a Past",
+      "filmYear": 2002,
+      "role": "Irma",
+      "kind": "role",
+      "artist": "",
+      "license": "외부 작품 사진 · 재사용 권리 미확인",
+      "position": "22% 20%",
+      "zoom": 1,
+      "fit": "cover",
+      "verification": "local_jpeg_decoded_visual_review",
+      "reviewRevision": "2002-photo-v4",
+      "nameKo": "카티 오우티넨",
+      "evidence": "This still captures Kati Outinen and Markku Peltola in uniform beside a piece of industrial equipment, set against a backdrop of low‑rise buildings and a dusky sky. Outinen’s character, wearing a dark coat, cap, and gloves, stands attentively while Peltola’s character leans on the machinery in a suit and tie. The muted palette and evening light underscore the film’s understated, melancholic tone."
+    },
+    "2002:Jet Li": {
+      "url": "./assets/photos/e58a6cf9654637dd02ad79a4.jpg",
+      "originalUrl": "https://m.media-amazon.com/images/M/MV5BMDhmNjA5YTItMWQ2OS00Y2I0LTgyYmUtZDc0N2MxYzA0MmRiXkEyXkFqcGc%40._V1_.jpg",
+      "source": "https://www.imdb.com/title/tt0299977/mediaviewer/rm3571143680/",
+      "film": "Hero",
+      "filmYear": 2002,
+      "role": "Nameless",
+      "kind": "role",
+      "artist": "",
+      "license": "외부 작품 사진 · 재사용 권리 미확인",
+      "position": "50% 20%",
+      "zoom": 1,
+      "fit": "cover",
+      "verification": "local_jpeg_decoded_visual_review",
+      "reviewRevision": "2002-photo-v4",
+      "nameKo": "이연걸",
+      "evidence": "In this striking promotional still from the 2002 wuxia film *Hero*, Jet Li appears in a dark, traditional martial arts costume. He holds a long, double-edged sword horizontally at face level, his intense gaze aligned with the blade. The sword’s detailed hilt and the actor’s focused expression underscore the film’s themes of discipline and precision."
+    },
+    "2002:Maggie Cheung": {
+      "url": "./assets/photos/93a9ed2746541cc17917e49c.jpg",
+      "originalUrl": "https://media.timeout.com/images/105433508/750/562/image.jpg",
+      "source": "https://www.timeout.com/film/the-101-best-action-movies-ever-made",
+      "film": "Hero",
+      "filmYear": 2002,
+      "role": "Flying Snow",
+      "kind": "role",
+      "artist": "",
+      "license": "외부 작품 사진 · 재사용 권리 미확인",
+      "position": "50% 20%",
+      "zoom": 1,
+      "fit": "cover",
+      "verification": "local_jpeg_decoded_visual_review",
+      "reviewRevision": "2002-photo-v4",
+      "nameKo": "장만옥",
+      "evidence": "In Zhang Yimou’s visually stunning wuxia epic Hero, the assassin Flying Snow, portrayed by Maggie Cheung, sits poised on a tree branch draped in vibrant red robes. The autumnal setting, with golden leaves drifting through the air, frames her contemplative expression and the elegant lines of her sheathed sword. This image captures the film’s masterful interplay of color and nature, reflecting the character’s inner resolve and the story’s themes of"
+    },
+    "2002:Song Kang-ho": {
+      "url": "./assets/photos/9dfb40d01af0d921529b2772.jpg",
+      "originalUrl": "https://hips.hearstapps.com/es.h-cdn.co/fotoes/images/cinefilia/song-kang-ho-a-taxi-driver/2002.-sympathy-for-mr-vengeance/138088870-1-esl-ES/2002.-SYMPATHY-FOR-MR-VENGEANCE.jpg",
+      "source": "https://www.fotogramas.es/noticias-cine/g19468590/song-kang-ho-a-taxi-driver/",
+      "film": "Sympathy for Mr. Vengeance",
+      "filmYear": 2002,
+      "role": "Park Dong-jin",
+      "kind": "role",
+      "artist": "",
+      "license": "외부 작품 사진 · 재사용 권리 미확인",
+      "position": "50% 20%",
+      "zoom": 1,
+      "fit": "cover",
+      "verification": "local_jpeg_decoded_visual_review",
+      "reviewRevision": "2002-photo-v4",
+      "nameKo": "송강호",
+      "evidence": "Song Kang-ho appears in a dimly lit, neon-green corridor, his face marked by quiet determination and underlying tension. The metallic walls and glowing panels create a cold, clinical atmosphere that mirrors the film’s themes of loss and vengeance."
+    },
+    "2002:Shin Ha-kyun": {
+      "url": "./assets/photos/656431d917300593bd5ccf4f.jpg",
+      "originalUrl": "https://m.media-amazon.com/images/M/MV5BYjRhZTRlMzItYmU0Ni00ODlhLTg1ZjEtMmM4ODJkYTg2NTRkXkEyXkFqcGc%40._V1_.jpg",
+      "source": "https://www.imdb.com/title/tt0310775/mediaviewer/rm1279071488",
+      "film": "Sympathy for Mr. Vengeance",
+      "filmYear": 2002,
+      "role": "Ryu",
+      "kind": "role",
+      "artist": "",
+      "license": "외부 작품 사진 · 재사용 권리 미확인",
+      "position": "50% 20%",
+      "zoom": 1,
+      "fit": "cover",
+      "verification": "local_jpeg_decoded_visual_review",
+      "reviewRevision": "2002-photo-v4",
+      "nameKo": "신하균",
+      "evidence": "Shin Ha-kyun’s character sits in a deserted, half-constructed concrete building, his bright green hair contrasting sharply with the gray surroundings. The harsh backlighting and empty space underscore the character’s isolation and emotional turmoil."
+    },
+    "2002:Robin Williams": {
+      "url": "./assets/photos/7817ebb14d830ca6556a7960.jpg",
+      "originalUrl": "https://cdn1.faroutmagazine.co.uk/uploads/1/2023/02/One-Hour-Photo-Robin-Williams-1140x855.jpg",
+      "source": "https://faroutmagazine.co.uk/robin-williams-favourite-creepy-movie/",
+      "film": "One Hour Photo",
+      "filmYear": 2002,
+      "role": "Seymour Parrish",
+      "kind": "role",
+      "artist": "",
+      "license": "외부 작품 사진 · 재사용 권리 미확인",
+      "position": "50% 22%",
+      "zoom": 1,
+      "fit": "cover",
+      "verification": "local_jpeg_decoded_visual_review",
+      "reviewRevision": "2002-photo-v4",
+      "nameKo": "로빈 윌리엄스",
+      "evidence": "Robin Williams stars as Sy, a photo developer at Savmart, in the 2002 psychological thriller One Hour Photo. Clad in a blue vest and tie, he greets customers with a polite smile and the tagline “I’m here to help,” while quietly observing their lives through the photographs he processes. His courteous facade conceals a profound loneliness that drives him to vicariously inhabit the lives of a suburban family."
+    },
+    "2002:Al Pacino": {
+      "url": "./assets/photos/486f746a9dd3e46bf16569a3.jpg",
+      "originalUrl": "https://m.media-amazon.com/images/M/MV5BMTg2MDg2MTk1NV5BMl5BanBnXkFtZTYwNTE4MzM3._V1_FMjpg_UX1000_.jpg",
+      "source": "https://www.imdb.com/title/tt0278504/mediaviewer/rm3721435392",
+      "film": "Insomnia",
+      "filmYear": 2002,
+      "role": "Will Dormer",
+      "kind": "role",
+      "artist": "",
+      "license": "외부 작품 사진 · 재사용 권리 미확인",
+      "position": "50% 14%",
+      "zoom": 1,
+      "fit": "cover",
+      "verification": "local_jpeg_decoded_visual_review",
+      "reviewRevision": "2002-photo-v4",
+      "nameKo": "알 파치노",
+      "evidence": "Al Pacino appears in a promotional still from Christopher Nolan’s 2002 thriller Insomnia, wearing a dark leather jacket layered over a suit and tie. His tense expression and focused gaze convey the pressure faced by his detective character during the film’s unfolding mystery. The muted green walls and vertical blinds in the background suggest an office or police station setting, reinforcing the movie’s moody, suspenseful atmosphere."
+    },
+    "2002:Edward Norton": {
+      "url": "./assets/photos/5abea9c5e2046cdb1e58c34e.jpg",
+      "originalUrl": "https://m.media-amazon.com/images/M/MV5BODMzNjMzMzk0NF5BMl5BanBnXkFtZTYwMDUyNjU3._V1_FMjpg_UX1000_.jpg",
+      "source": "https://www.imdb.com/media/rm2493290752/nm0001570",
+      "film": "25th Hour",
+      "filmYear": 2002,
+      "role": "Monty Brogan",
+      "kind": "role",
+      "artist": "",
+      "license": "외부 작품 사진 · 재사용 권리 미확인",
+      "position": "50% 20%",
+      "zoom": 1,
+      "fit": "cover",
+      "verification": "local_jpeg_decoded_visual_review",
+      "reviewRevision": "2002-photo-v4",
+      "nameKo": "에드워드 노튼",
+      "evidence": "Edward Norton appears in a nighttime riverside scene from Spike Lee’s 2002 film \"25th Hour.\" Seated on a bench, he wears a dark leather jacket and multiple rings, his expression thoughtful and tense. Soft, out-of-focus lights in the background hint at an urban waterfront setting."
+    },
+    "2002:Michael Caine": {
+      "url": "./assets/photos/53c1495547dc4722470d5a66.jpg",
+      "originalUrl": "https://www.slashfilm.com/img/gallery/the-23-best-michael-caine-performances/the-quiet-american-1649189589.jpg",
+      "source": "https://www.slashfilm.com/824821/the-best-michael-caine-movies-ranked/",
+      "film": "The Quiet American",
+      "filmYear": 2002,
+      "role": "Thomas Fowler",
+      "kind": "role",
+      "artist": "",
+      "license": "외부 작품 사진 · 재사용 권리 미확인",
+      "position": "50% 20%",
+      "zoom": 1,
+      "fit": "cover",
+      "verification": "local_jpeg_decoded_visual_review",
+      "reviewRevision": "2002-photo-v4",
+      "nameKo": "마이클 케인",
+      "evidence": "Michael Caine portrays British journalist Thomas Fowler during the French war in Vietnam. In this still, Fowler kneels by a riverbank, his shirt damp and his gaze intense, embodying the character’s weary detachment and moral conflict. The muted colors and overcast sky underscore the film’s somber tone."
+    },
+    "2002:Mel Gibson": {
+      "url": "./assets/photos/e6fc718a98e5e95106f2069e.jpg",
+      "originalUrl": "https://conteudo.imguol.com.br/c/colunas/3c/2022/08/03/mgibson-abre-1659501389286_v2_4x3.jpg",
+      "source": "https://www.uol.com.br/splash/colunas/roberto-sadovski/2022/08/03/sinais-20-anos-do-filme-que-encerrou-a-carreira-de-mel-gibson-como-astro.htm",
+      "film": "Signs",
+      "filmYear": 2002,
+      "role": "Graham Hess",
+      "kind": "role",
+      "artist": "",
+      "license": "외부 작품 사진 · 재사용 권리 미확인",
+      "position": "45% 20%",
+      "zoom": 1,
+      "fit": "cover",
+      "verification": "local_jpeg_decoded_visual_review",
+      "reviewRevision": "2002-photo-v4",
+      "nameKo": "멜 깁슨",
+      "evidence": "Mel Gibson appears as a former pastor standing amid tall, verdant corn stalks on his Pennsylvania farm, eyes wide with concern. In M. Night Shyamalan’s 2002 thriller \"Signs,\" he and his family—brother Merrill (Joaquin Phoenix) and children Bo and Morgan (Abigail Breslin and Rory Culkin)—face an unsettling alien invasion that tests their faith and unity."
+    },
+    "2002:Hugh Grant": {
+      "url": "./assets/photos/6d0b244a785194f9a4ac9ea6.jpg",
+      "originalUrl": "https://cinemore.jp/images/a5479d9bf325925902c9b3bcb614ac4767c7901cb67680ee2482f91efc30bc48.jpg",
+      "source": "https://cinemore.jp/jp/erudition/985/article_1064_p2.html",
+      "film": "About a Boy",
+      "filmYear": 2002,
+      "role": "Will Freeman",
+      "kind": "role",
+      "artist": "",
+      "license": "외부 작품 사진 · 재사용 권리 미확인",
+      "position": "47% 20%",
+      "zoom": 1,
+      "fit": "cover",
+      "verification": "local_jpeg_decoded_visual_review",
+      "reviewRevision": "2002-photo-v4",
+      "nameKo": "휴 그랜트",
+      "evidence": "This still from the 2002 film About a Boy features Hugh Grant seated at a desk surrounded by computer monitors. He wears a headset and holds a cigarette, his gaze directed off-camera as if deep in thought. The casual setting, with muted lighting and blurred colleagues in the background, underscores the character’s introspective yet nonchalant demeanor."
+    },
+    "2002:John C. Reilly": {
+      "url": "./assets/photos/61ab5e588a56d912a4f85ddd.jpg",
+      "originalUrl": "https://pmd205465tn-a.akamaihd.net/Miramax/155/571/YwYTNyYTqbCxrkerNn5g7wXSwMlNAMjo_1920x1080_63948867688.jpg",
+      "source": "https://www.miramax.com/movie/chicago/",
+      "film": "Chicago",
+      "filmYear": 2002,
+      "role": "Amos Hart",
+      "kind": "role",
+      "artist": "",
+      "license": "외부 작품 사진 · 재사용 권리 미확인",
+      "position": "68% 20%",
+      "zoom": 1,
+      "fit": "cover",
+      "verification": "local_jpeg_decoded_visual_review",
+      "reviewRevision": "2002-photo-v4",
+      "nameKo": "존 C. 라일리",
+      "evidence": "In this striking still from Rob Marshall’s 2002 musical Chicago, John C. Reilly embodies the earnest and beleaguered Amos Hart. Clad in a worn suit, oversized bow tie, and classic bowler hat, Hart’s wide-eyed expression and outstretched arm convey both surprise and determination. The scene’s stark lighting isolates him against a pitch-black backdrop, underscoring the theatrical tension of the moment."
+    },
+    "2002:Andy Serkis": {
+      "url": "./assets/photos/78d9ad6777d2d009e6a99d20.jpg",
+      "originalUrl": "https://m.media-amazon.com/images/M/MV5BODQ0ZmI0ZDYtZmFhYy00NTk0LTlkZWEtZWU1MTY1MzNiZDA1XkEyXkFqcGc%40._V1_.jpg",
+      "source": "https://www.imdb.com/title/tt0167261/characters/nm0785227/",
+      "film": "The Lord of the Rings: The Two Towers",
+      "filmYear": 2002,
+      "role": "Gollum / Sméagol",
+      "kind": "role",
+      "artist": "",
+      "license": "외부 작품 사진 · 재사용 권리 미확인",
+      "position": "50% 20%",
+      "zoom": 1,
+      "fit": "cover",
+      "verification": "local_jpeg_decoded_visual_review",
+      "reviewRevision": "2002-photo-v4",
+      "nameKo": "앤디 서키스",
+      "evidence": "Gollum crouches on a rocky outcrop in a dimly lit, cave-like environment, his gaunt frame and sparse hair illuminated by a cold, bluish light. His large, pale-blue eyes fixate on an unseen object, while his sharp teeth and twisted expression reveal both menace and desperation. The creature’s pointed ears and emaciated limbs underscore his unnatural transformation."
     }
   },
   "tagged": {},
@@ -28970,14 +29459,13 @@
     ],
     "2002:Julianne Moore": [
       {
-        "title": "Far from Heaven",
-        "movieId": 10712,
-        "character": "Cathy Whitaker"
-      },
-      {
         "title": "World Traveler",
         "movieId": 59199,
         "character": "Dulcie"
+      },
+      {
+        "title": "The Hours",
+        "character": "Laura Brown"
       }
     ],
     "2006:Julianne Moore": [
@@ -37994,15 +38482,43 @@
         "movieId": 800510,
         "character": "Angela Childs"
       }
+    ],
+    "2002:Robin Williams": [
+      {
+        "title": "Insomnia",
+        "character": "Walter Finch"
+      }
+    ],
+    "2002:Edward Norton": [
+      {
+        "title": "Red Dragon",
+        "character": "Will Graham"
+      }
+    ],
+    "2002:Hugh Grant": [
+      {
+        "title": "Two Weeks Notice",
+        "character": "George Wade"
+      }
+    ],
+    "2002:John C. Reilly": [
+      {
+        "title": "Gangs of New York",
+        "character": "Happy Jack Mulraney"
+      },
+      {
+        "title": "The Hours",
+        "character": "Dan Brown"
+      }
     ]
   },
   "coverage": {
     "actors": {
       "cards": 1910,
-      "curated": 558,
+      "curated": 652,
       "tagged": 0,
-      "profileOnly": 1013,
-      "missing": 359
+      "profileOnly": 945,
+      "missing": 313
     },
     "directors": {
       "cards": 120,
@@ -38012,11 +38528,11 @@
       "missing": 1
     },
     "retired": {
-      "cards": 715,
-      "curated": 44,
+      "cards": 746,
+      "curated": 54,
       "tagged": 0,
-      "profileOnly": 470,
-      "missing": 201
+      "profileOnly": 479,
+      "missing": 213
     },
     "people": 766,
     "localProfiles": 675

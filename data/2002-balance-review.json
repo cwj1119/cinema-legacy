@@ -1,0 +1,1034 @@
+{
+  "year": 2002,
+  "revision": "2002-roster-v2 / 2002-balance-v2-manual / 2002-photo-v4",
+  "ratingMethod": "S90/A85/B79/C74/D69 rounded arithmetic mean; estimates for fictional game",
+  "removed": [
+    "Thomas Kretschmann",
+    "James Franco",
+    "Franka Potente",
+    "Dennis Haysbert",
+    "Cameron Diaz",
+    "Jude Law",
+    "Eric Tsang",
+    "Dennis Quaid"
+  ],
+  "added": [
+    "Robin Williams",
+    "Al Pacino",
+    "Edward Norton",
+    "Michael Caine",
+    "Mel Gibson",
+    "Hugh Grant",
+    "John C. Reilly",
+    "Andy Serkis"
+  ],
+  "tierDistribution": {
+    "A": 18,
+    "B": 24,
+    "S": 3,
+    "C": 4,
+    "D": 1
+  },
+  "cards": [
+    {
+      "id": "2002:Nicole Kidman",
+      "nameKo": "니콜 키드먼",
+      "film": "The Hours",
+      "tier": "A",
+      "stats": [
+        98,
+        89,
+        94,
+        97,
+        65,
+        87
+      ],
+      "overall": 88,
+      "rationale": "디 아워스의 내면 연기와 이미지 변신, 당시 상업 스타성.",
+      "fee": 9.5,
+      "photo": "./assets/photos/e48cb046c43e7e197b56a71c.jpg",
+      "photoSource": "https://www.imdb.com/title/tt0274558/mediaviewer/rm118440449",
+      "photoReview": "local_jpeg_decoded_visual_review"
+    },
+    {
+      "id": "2002:Adrien Brody",
+      "nameKo": "애드리언 브로디",
+      "film": "The Pianist",
+      "tier": "A",
+      "stats": [
+        99,
+        68,
+        96,
+        96,
+        87,
+        88
+      ],
+      "overall": 89,
+      "rationale": "피아니스트의 역사적 연기와 오스카 수상, 신체적 변신; 당대 스타성과 분리.",
+      "fee": 3.1,
+      "photo": "./assets/photos/6aa6d27d0b6f83584e23c880.jpg",
+      "photoSource": "https://www.granice.pl/news/pianista-film-opis-opinie-czy-warto-zobaczyc/16921",
+      "photoReview": "local_jpeg_decoded_visual_review"
+    },
+    {
+      "id": "2002:Catherine Zeta-Jones",
+      "nameKo": "캐서린 제타존스",
+      "film": "Chicago",
+      "tier": "A",
+      "stats": [
+        94,
+        76,
+        91,
+        83,
+        88,
+        78
+      ],
+      "overall": 85,
+      "rationale": "시카고의 오스카 조연상과 뮤지컬 표현력, 극 중 조연 비중과 티켓파워 분리.",
+      "fee": 0.51,
+      "photo": "./assets/photos/24d1f66a8720206b3a1b4796.jpg",
+      "photoSource": "https://www.imdb.com/media/rm3719409664/tt0299658",
+      "photoReview": "local_jpeg_decoded_visual_review"
+    },
+    {
+      "id": "2002:Chris Cooper",
+      "nameKo": "크리스 쿠퍼",
+      "film": "Adaptation",
+      "tier": "B",
+      "stats": [
+        98,
+        55,
+        89,
+        93,
+        69,
+        86
+      ],
+      "overall": 82,
+      "rationale": "어댑테이션의 기이하고 복합적인 라로슈; 조연 중심 시장.",
+      "fee": 0.51,
+      "photo": "./assets/photos/f1f47ce0c7b4c25816d18a7d.jpg",
+      "photoSource": "https://www.imdb.com/title/tt0268126/characters/nm0177933/",
+      "photoReview": "local_jpeg_decoded_visual_review"
+    },
+    {
+      "id": "2002:Daniel Day-Lewis",
+      "nameKo": "다니엘 데이 루이스",
+      "film": "Gangs of New York",
+      "tier": "S",
+      "stats": [
+        99,
+        84,
+        99,
+        99,
+        88,
+        91
+      ],
+      "overall": 93,
+      "rationale": "빌 더 부처의 압도적인 인물 변신과 신체·대사 표현.",
+      "fee": 6,
+      "photo": "./assets/photos/92a2be5d57611d3c817be7e7.jpg",
+      "photoSource": "https://www.watchmojo.com/articles/top-10-daniel-day-lewis-performances",
+      "photoReview": "local_jpeg_decoded_visual_review"
+    },
+    {
+      "id": "2002:Leonardo DiCaprio",
+      "nameKo": "레오나르도 디카프리오",
+      "film": "Catch Me If You Can",
+      "tier": "A",
+      "stats": [
+        94,
+        93,
+        95,
+        90,
+        79,
+        83
+      ],
+      "overall": 89,
+      "rationale": "캐치 미 이프 유 캔의 성향 변주와 갱스 오브 뉴욕의 주연 성과; 당대 최고급이지만 빌 더 부처의 전설적 연기와 구분.",
+      "fee": 20,
+      "photo": "./assets/photos/33703f6c1e46f6c213882b17.jpg",
+      "photoSource": "https://www.goodto.com/real-life/real-story-catch-me-if-you-can-533350",
+      "photoReview": "local_jpeg_decoded_visual_review"
+    },
+    {
+      "id": "2002:Tony Leung",
+      "nameKo": "양조위",
+      "film": "Infernal Affairs",
+      "tier": "S",
+      "stats": [
+        98,
+        87,
+        96,
+        93,
+        80,
+        86
+      ],
+      "overall": 90,
+      "rationale": "무간도의 절제와 이중 정체성, 홍콩 주연 시장; 글로벌 통합 OVR 기준 90.",
+      "fee": 1,
+      "photo": "./assets/photos/2d22bbe035717b6055abdc6c.jpg",
+      "photoSource": "https://www.imdb.com/fr/title/tt0338564/mediaviewer/rm409404160/",
+      "photoReview": "local_jpeg_decoded_visual_review"
+    },
+    {
+      "id": "2002:Tom Hanks",
+      "nameKo": "톰 행크스",
+      "film": "Catch Me If You Can",
+      "tier": "A",
+      "stats": [
+        94,
+        96,
+        92,
+        91,
+        69,
+        87
+      ],
+      "overall": 88,
+      "rationale": "한래티의 절제된 추적과 기존 톱스타성; 조연 역할 고려.",
+      "fee": 20,
+      "photo": "./assets/photos/9a4d125ba89a37f55c6d8d5b.jpg",
+      "photoSource": "https://www.giantfreakinrobot.com/ent/tom-hanks-strangest-film-streaming.html",
+      "photoReview": "local_jpeg_decoded_visual_review"
+    },
+    {
+      "id": "2002:Meryl Streep",
+      "nameKo": "메릴 스트립",
+      "film": "The Hours",
+      "tier": "A",
+      "stats": [
+        99,
+        86,
+        93,
+        98,
+        64,
+        90
+      ],
+      "overall": 88,
+      "rationale": "디 아워스의 심리적 정교함과 폭넓은 커리어.",
+      "fee": 4,
+      "photo": "./assets/photos/3f52060ef59161b8da08a805.jpg",
+      "photoSource": "https://viaplay.dk/store/the-hours-2002",
+      "photoReview": "local_jpeg_decoded_visual_review"
+    },
+    {
+      "id": "2002:Moon So-ri",
+      "nameKo": "문소리",
+      "film": "Oasis",
+      "tier": "B",
+      "stats": [
+        99,
+        50,
+        91,
+        90,
+        90,
+        84
+      ],
+      "overall": 84,
+      "rationale": "오아시스의 탁월한 연기·신체 표현 유지; 당시 티켓파워는 신인 배우 시장 기준.",
+      "fee": 0.25,
+      "photo": "./assets/photos/558a6e307566c8481f1b3053.jpg",
+      "photoSource": "https://star.ohmynews.com/NWS_Web/OhmyStar/at_pg.aspx?CNTN_CD=A0002396978",
+      "photoReview": "local_jpeg_decoded_visual_review"
+    },
+    {
+      "id": "2002:Matt Damon",
+      "nameKo": "맷 데이먼",
+      "film": "The Bourne Identity",
+      "tier": "B",
+      "stats": [
+        85,
+        83,
+        86,
+        78,
+        92,
+        80
+      ],
+      "overall": 84,
+      "rationale": "본 아이덴티티의 액션·신체 특화 유지; 이후 프랜차이즈의 성과를 2002년에 소급하지 않음.",
+      "fee": 8,
+      "photo": "./assets/photos/c177a30d0031bde9b8eb8985.jpg",
+      "photoSource": "https://www.theshot.com/movies/15-films-were-behind-the-scenes-nightmares",
+      "photoReview": "local_jpeg_decoded_visual_review"
+    },
+    {
+      "id": "2002:Tom Cruise",
+      "nameKo": "톰 크루즈",
+      "film": "Minority Report",
+      "tier": "A",
+      "stats": [
+        86,
+        96,
+        93,
+        80,
+        88,
+        85
+      ],
+      "overall": 88,
+      "rationale": "마이너리티 리포트의 SF 액션·주연 스타성.",
+      "fee": 20,
+      "photo": "./assets/photos/d88526a2b2f44e5ffc1ba7cd.jpg",
+      "photoSource": "https://www.yahoo.com/entertainment/minority-report-costume-designer-breaks-193242797.html",
+      "photoReview": "local_jpeg_decoded_visual_review"
+    },
+    {
+      "id": "2002:Willem Dafoe",
+      "nameKo": "윌렘 대포",
+      "film": "Spider-Man",
+      "tier": "B",
+      "stats": [
+        94,
+        70,
+        92,
+        89,
+        77,
+        82
+      ],
+      "overall": 84,
+      "rationale": "그린 고블린의 양면성과 과감한 캐릭터 표현.",
+      "fee": 1.15,
+      "photo": "./assets/photos/ac22c3b1b6efb982647efea3.jpg",
+      "photoSource": "https://www.businessinsider.com/spider-man-little-known-facts-2002-movie-2021-12",
+      "photoReview": "local_jpeg_decoded_visual_review"
+    },
+    {
+      "id": "2002:Julianne Moore",
+      "nameKo": "줄리앤 무어",
+      "film": "Far from Heaven",
+      "tier": "A",
+      "stats": [
+        99,
+        79,
+        94,
+        98,
+        74,
+        90
+      ],
+      "overall": 89,
+      "rationale": "파 프롬 헤븐 베니스 여우주연상, 디 아워스까지 아카데미 주·조연 동시 후보.",
+      "fee": 2.1,
+      "photo": "./assets/photos/75246579481c9e883d53b36f.jpg",
+      "photoSource": "https://cinecafe.wordpress.com/2013/01/17/longe-do-paraiso-todd-haynes-2002/",
+      "photoReview": "local_jpeg_decoded_visual_review"
+    },
+    {
+      "id": "2002:Kirsten Dunst",
+      "nameKo": "커스틴 던스트",
+      "film": "Spider-Man",
+      "tier": "B",
+      "stats": [
+        83,
+        78,
+        86,
+        79,
+        66,
+        80
+      ],
+      "overall": 79,
+      "rationale": "스파이더맨의 로맨스와 성장기 배우; 작품 흥행을 독립 티켓파워로 과대 반영하지 않음.",
+      "fee": 2.8,
+      "photo": "./assets/photos/b85784930d888f57bbc01cc8.jpg",
+      "photoSource": "https://portal-kultura.ru/articles/news/339179-kirsten-danst-rasskazala-kak-mozhet-vernutsya-v-kinovselennuyu-cheloveka-pauka/",
+      "photoReview": "local_jpeg_decoded_visual_review"
+    },
+    {
+      "id": "2002:Tobey Maguire",
+      "nameKo": "토비 맥과이어",
+      "film": "Spider-Man",
+      "tier": "B",
+      "stats": [
+        85,
+        84,
+        87,
+        80,
+        85,
+        82
+      ],
+      "overall": 84,
+      "rationale": "피터 파커의 성장 표현과 히어로 신체 연기.",
+      "fee": 4,
+      "photo": "./assets/photos/7eb872ef30c62086924b6984.jpg",
+      "photoSource": "https://medium.com/alittlescripted/unmasking-spider-man-are-powers-and-responsibility-the-true-measures-of-heroism-a809dd5d59a2",
+      "photoReview": "local_jpeg_decoded_visual_review"
+    },
+    {
+      "id": "2002:Colin Farrell",
+      "nameKo": "콜린 파렐",
+      "film": "Minority Report",
+      "tier": "C",
+      "stats": [
+        83,
+        70,
+        86,
+        78,
+        72,
+        79
+      ],
+      "overall": 78,
+      "rationale": "마이너리티 리포트 상대역, 톱스타 전 성장기 기준.",
+      "fee": 0.54,
+      "photo": "./assets/photos/73ccd897ded70d92f43ef2d5.jpg",
+      "photoSource": "https://malvadito.blogspot.com/2016/09/lamar-burgess.html",
+      "photoReview": "local_jpeg_decoded_visual_review"
+    },
+    {
+      "id": "2002:Viggo Mortensen",
+      "nameKo": "비고 모텐슨",
+      "film": "The Lord of the Rings: The Two Towers",
+      "tier": "B",
+      "stats": [
+        90,
+        73,
+        92,
+        80,
+        90,
+        79
+      ],
+      "overall": 84,
+      "rationale": "아라곤의 리더십·검술·액션 적성은 유지하되 당시 독립적 흥행 견인력은 구분.",
+      "fee": 2.55,
+      "photo": "./assets/photos/bf3033007104df0b7c9382f7.jpg",
+      "photoSource": "https://www.buzzfeed.com/briangalindo/the-best-any-actor-has-looked-in-a-movie",
+      "photoReview": "local_jpeg_decoded_visual_review"
+    },
+    {
+      "id": "2002:Renee Zellweger",
+      "nameKo": "르네 젤위거",
+      "film": "Chicago",
+      "tier": "A",
+      "stats": [
+        92,
+        80,
+        90,
+        82,
+        88,
+        78
+      ],
+      "overall": 85,
+      "rationale": "시카고 주연 퍼포먼스와 코미디·음악 표현 강점; A 하단으로 절제.",
+      "fee": 2.75,
+      "photo": "./assets/photos/bce2ac575368b2bfb63f6f67.jpg",
+      "photoSource": "https://www.refinery29.com/en-us/oscar-best-picture-winners-women-lead",
+      "photoReview": "local_jpeg_decoded_visual_review"
+    },
+    {
+      "id": "2002:Sol Kyung-gu",
+      "nameKo": "설경구",
+      "film": "Oasis",
+      "tier": "B",
+      "stats": [
+        97,
+        70,
+        89,
+        88,
+        78,
+        82
+      ],
+      "overall": 84,
+      "rationale": "오아시스의 인물 표현은 탁월하나 당시 상업 시장과 전 장르 OVR 분리.",
+      "fee": 0.3,
+      "photo": "./assets/photos/78899ba928d90263f96970a7.jpg",
+      "photoSource": "https://www.rottentomatoes.com/m/oasis_2003",
+      "photoReview": "local_jpeg_decoded_visual_review"
+    },
+    {
+      "id": "2002:Andy Lau",
+      "nameKo": "유덕화",
+      "film": "Infernal Affairs",
+      "tier": "A",
+      "stats": [
+        90,
+        86,
+        93,
+        82,
+        75,
+        84
+      ],
+      "overall": 85,
+      "rationale": "무간도의 이중성·카리스마와 홍콩 톱스타 입지, 양조위보다 낮은 총점.",
+      "fee": 1.25,
+      "photo": "./assets/photos/26b8c2246df1f73d3d268545.jpg",
+      "photoSource": "https://www.imdb.com/title/tt0338564/mediaviewer/rm3846178560/",
+      "photoReview": "local_jpeg_decoded_visual_review"
+    },
+    {
+      "id": "2002:Richard Gere",
+      "nameKo": "리처드 기어",
+      "film": "Chicago",
+      "tier": "B",
+      "stats": [
+        86,
+        85,
+        91,
+        80,
+        82,
+        82
+      ],
+      "overall": 84,
+      "rationale": "시카고의 쇼맨십·카리스마와 당시 상업적 주연 입지.",
+      "fee": 1.2,
+      "photo": "./assets/photos/fe5c8494e6c44ca347c0cd4d.jpg",
+      "photoSource": "https://www.businessinsider.com/chicago-movie-stars-actors-where-are-they-now-2022-12",
+      "photoReview": "local_jpeg_decoded_visual_review"
+    },
+    {
+      "id": "2002:Christopher Walken",
+      "nameKo": "크리스토퍼 워컨",
+      "film": "Catch Me If You Can",
+      "tier": "B",
+      "stats": [
+        96,
+        74,
+        92,
+        91,
+        64,
+        85
+      ],
+      "overall": 84,
+      "rationale": "캐치 미 이프 유 캔의 아버지 역할과 정서적 중량감.",
+      "fee": 0.75,
+      "photo": "./assets/photos/d646b0cf61d305b61f6e86a5.jpg",
+      "photoSource": "https://www.imdb.com/title/tt0264464/mediaviewer/rm3013116928",
+      "photoReview": "local_jpeg_decoded_visual_review"
+    },
+    {
+      "id": "2002:Anthony Wong",
+      "nameKo": "황추생",
+      "film": "Infernal Affairs",
+      "tier": "B",
+      "stats": [
+        94,
+        70,
+        91,
+        88,
+        65,
+        83
+      ],
+      "overall": 82,
+      "rationale": "무간도의 경찰 역할과 홍콩 캐릭터 배우 경력.",
+      "fee": 0.16,
+      "photo": "./assets/photos/fe27756668e7dd0ac4fab0d9.jpg",
+      "photoSource": "https://news.nextapple.com/international/20221228/C845B82DE39126A2E3CC9EE5176C8B89",
+      "photoReview": "local_jpeg_decoded_visual_review"
+    },
+    {
+      "id": "2002:Jodie Foster",
+      "nameKo": "조디 포스터",
+      "film": "Panic Room",
+      "tier": "B",
+      "stats": [
+        92,
+        84,
+        87,
+        88,
+        70,
+        84
+      ],
+      "overall": 84,
+      "rationale": "패닉 룸의 밀폐 공간 긴장·주연 견인력.",
+      "fee": 4.9,
+      "photo": "./assets/photos/296c583bb9c8d25580fbc421.jpg",
+      "photoSource": "https://www.senscritique.com/film/panic_room/496377",
+      "photoReview": "local_jpeg_decoded_visual_review"
+    },
+    {
+      "id": "2002:Adam Sandler",
+      "nameKo": "애덤 샌들러",
+      "film": "Punch-Drunk Love",
+      "tier": "B",
+      "stats": [
+        94,
+        89,
+        87,
+        88,
+        65,
+        81
+      ],
+      "overall": 84,
+      "rationale": "펀치 드렁크 러브의 감정 변주와 코미디 스타 파워.",
+      "fee": 20,
+      "photo": "./assets/photos/3bfcd1e9b7aeeb03b0a517a7.jpg",
+      "photoSource": "https://www.gq.com/story/best-adam-sandler-movie-is-now-on-netflix",
+      "photoReview": "local_jpeg_decoded_visual_review"
+    },
+    {
+      "id": "2002:Jack Nicholson",
+      "nameKo": "잭 니콜슨",
+      "film": "About Schmidt",
+      "tier": "A",
+      "stats": [
+        99,
+        88,
+        96,
+        96,
+        65,
+        90
+      ],
+      "overall": 89,
+      "rationale": "어바웃 슈미트의 노년·상실 표현과 당대 인정받은 주연 연기; A 상단.",
+      "fee": 4.95,
+      "photo": "./assets/photos/201749c91a77277788da9567.jpg",
+      "photoSource": "https://www.sfgate.com/entertainment/article/The-taming-of-Jack-Nicholson-The-star-plays-2745565.php",
+      "photoReview": "local_jpeg_decoded_visual_review"
+    },
+    {
+      "id": "2002:Kathy Bates",
+      "nameKo": "캐시 베이츠",
+      "film": "About Schmidt",
+      "tier": "B",
+      "stats": [
+        95,
+        64,
+        87,
+        88,
+        65,
+        81
+      ],
+      "overall": 80,
+      "rationale": "어바웃 슈미트의 아카데미 조연 후보 연기; 전문 조연 가치와 상업적 견인력 분리.",
+      "fee": 4.45,
+      "photo": "./assets/photos/5822be1e8b2b3d7c2a93572d.jpg",
+      "photoSource": "https://www.listal.com/viewimage/27009322",
+      "photoReview": "local_jpeg_decoded_visual_review"
+    },
+    {
+      "id": "2002:Salma Hayek",
+      "nameKo": "셀마 헤이엑",
+      "film": "Frida",
+      "tier": "B",
+      "stats": [
+        94,
+        74,
+        91,
+        86,
+        75,
+        82
+      ],
+      "overall": 84,
+      "rationale": "프리다의 인물 구축·신체 표현과 주연 존재감.",
+      "fee": 2.9,
+      "photo": "./assets/photos/3508b4565394e13b600dd476.jpg",
+      "photoSource": "https://vogue.com.tr/sinema/guclu-kadin-karakterli-8-film",
+      "photoReview": "local_jpeg_decoded_visual_review"
+    },
+    {
+      "id": "2002:Alfred Molina",
+      "nameKo": "알프레드 몰리나",
+      "film": "Frida",
+      "tier": "B",
+      "stats": [
+        94,
+        60,
+        87,
+        88,
+        68,
+        83
+      ],
+      "overall": 80,
+      "rationale": "프리다의 탄탄한 상대역, 캐릭터 전문 배우.",
+      "fee": 0.75,
+      "photo": "./assets/photos/dc12cf23e006dd7639d929c5.jpg",
+      "photoSource": "https://www.imdb.com/title/tt0120679/characters/nm0000547/",
+      "photoReview": "local_jpeg_decoded_visual_review"
+    },
+    {
+      "id": "2002:Nicolas Cage",
+      "nameKo": "니콜라스 케이지",
+      "film": "Adaptation",
+      "tier": "S",
+      "stats": [
+        98,
+        91,
+        94,
+        96,
+        77,
+        86
+      ],
+      "overall": 90,
+      "rationale": "어댑테이션의 쌍둥이 캐릭터 구분과 당대 티켓파워.",
+      "fee": 20,
+      "photo": "./assets/photos/c7f9cf9f606833c8c61ba110.jpg",
+      "photoSource": "https://www.anothermag.com/fashion-beauty/3892/anothers-five-favourite-spike-jonze-characters",
+      "photoReview": "local_jpeg_decoded_visual_review"
+    },
+    {
+      "id": "2002:Ed Harris",
+      "nameKo": "에드 해리스",
+      "film": "The Hours",
+      "tier": "B",
+      "stats": [
+        97,
+        73,
+        90,
+        90,
+        64,
+        85
+      ],
+      "overall": 83,
+      "rationale": "디 아워스의 감정적으로 무거운 조연 연기.",
+      "fee": 4.85,
+      "photo": "./assets/photos/1c6a319c51459c02b5bc7bb7.jpg",
+      "photoSource": "https://www.imdb.com/title/tt0274558/mediaviewer/rm304385024/",
+      "photoReview": "local_jpeg_decoded_visual_review"
+    },
+    {
+      "id": "2002:Paul Newman",
+      "nameKo": "폴 뉴먼",
+      "film": "Road to Perdition",
+      "tier": "B",
+      "stats": [
+        97,
+        75,
+        91,
+        91,
+        62,
+        88
+      ],
+      "overall": 84,
+      "rationale": "로드 투 퍼디션의 노년 권위·인간적 모순.",
+      "fee": 0.78,
+      "photo": "./assets/photos/de1666e3e74801927518125d.jpg",
+      "photoSource": "https://actoroscar.blogspot.com/2011/11/best-supporting-actor-2002-paul-newman.html",
+      "photoReview": "local_jpeg_decoded_visual_review"
+    },
+    {
+      "id": "2002:Diane Lane",
+      "nameKo": "다이앤 레인",
+      "film": "Unfaithful",
+      "tier": "B",
+      "stats": [
+        96,
+        76,
+        91,
+        88,
+        68,
+        85
+      ],
+      "overall": 84,
+      "rationale": "언페이스풀의 심리적 갈등과 주연 존재감.",
+      "fee": 0.31,
+      "photo": "./assets/photos/132675c8cc3994c62bbc7d8f.jpg",
+      "photoSource": "https://www.filmbooster.co.uk/film/19622-unfaithful/gallery/?page=4",
+      "photoReview": "local_jpeg_decoded_visual_review"
+    },
+    {
+      "id": "2002:Alexandre Rodrigues",
+      "nameKo": "알레샨드리 호드리게스",
+      "film": "City of God",
+      "tier": "D",
+      "stats": [
+        86,
+        48,
+        82,
+        76,
+        68,
+        78
+      ],
+      "overall": 73,
+      "rationale": "시티 오브 갓의 관찰자 시점과 신인 주연 표현.",
+      "fee": 0.05,
+      "photo": "./assets/photos/f4d32a38e5fdc7fb62cca21f.jpg",
+      "photoSource": "https://gshow.globo.com/cultura-pop/filmes/globo-filmes/generos/acao/cidadededeus.ghtml",
+      "photoReview": "local_jpeg_decoded_visual_review"
+    },
+    {
+      "id": "2002:Leandro Firmino",
+      "nameKo": "레안드루 피르미누",
+      "film": "City of God",
+      "tier": "C",
+      "stats": [
+        92,
+        44,
+        87,
+        79,
+        74,
+        80
+      ],
+      "overall": 76,
+      "rationale": "시티 오브 갓의 강렬한 신인 연기와 스타성 분리.",
+      "fee": 0.05,
+      "photo": "./assets/photos/926a675e13ad9f9d628f30c5.jpg",
+      "photoSource": "https://www.imdb.com/title/tt0317248/mediaviewer/rm1996931329/",
+      "photoReview": "local_jpeg_decoded_visual_review"
+    },
+    {
+      "id": "2002:Javier Cámara",
+      "nameKo": "하비에르 카마라",
+      "film": "Talk to Her",
+      "tier": "C",
+      "stats": [
+        95,
+        49,
+        87,
+        89,
+        64,
+        84
+      ],
+      "overall": 78,
+      "rationale": "그녀에게의 복합적 내면 연기, 당시 스페인 국내외 한정적 티켓파워.",
+      "fee": 0.17,
+      "photo": "./assets/photos/f32a84ebac46115a52eaf982.jpg",
+      "photoSource": "https://thevision.com/atlas/parla-con-lei-almodovar/",
+      "photoReview": "local_jpeg_decoded_visual_review"
+    },
+    {
+      "id": "2002:Kati Outinen",
+      "nameKo": "카티 오우티넨",
+      "film": "The Man Without a Past",
+      "tier": "C",
+      "stats": [
+        94,
+        49,
+        86,
+        91,
+        62,
+        84
+      ],
+      "overall": 78,
+      "rationale": "과거가 없는 남자의 미니멀한 정서 표현.",
+      "fee": 0.13,
+      "photo": "./assets/photos/3ae684722886692a4f20d369.jpg",
+      "photoSource": "https://www.imdb.com/title/tt0311519/mediaviewer/rm4214896384",
+      "photoReview": "local_jpeg_decoded_visual_review"
+    },
+    {
+      "id": "2002:Jet Li",
+      "nameKo": "이연걸",
+      "film": "Hero",
+      "tier": "B",
+      "stats": [
+        78,
+        84,
+        90,
+        69,
+        99,
+        84
+      ],
+      "overall": 84,
+      "rationale": "영웅의 무술·신체 연기 99 유지; 드라마 스펙트럼 및 독립 흥행력과 구분.",
+      "fee": 1.5,
+      "photo": "./assets/photos/e58a6cf9654637dd02ad79a4.jpg",
+      "photoSource": "https://www.imdb.com/title/tt0299977/mediaviewer/rm3571143680/",
+      "photoReview": "local_jpeg_decoded_visual_review"
+    },
+    {
+      "id": "2002:Maggie Cheung",
+      "nameKo": "장만옥",
+      "film": "Hero",
+      "tier": "A",
+      "stats": [
+        93,
+        79,
+        90,
+        87,
+        80,
+        81
+      ],
+      "overall": 85,
+      "rationale": "영웅의 무협·비극적 표현과 동아시아 스타성; 전성기 대표작 카드 대비 보수적 평가.",
+      "fee": 0.68,
+      "photo": "./assets/photos/93a9ed2746541cc17917e49c.jpg",
+      "photoSource": "https://www.timeout.com/film/the-101-best-action-movies-ever-made",
+      "photoReview": "local_jpeg_decoded_visual_review"
+    },
+    {
+      "id": "2002:Song Kang-ho",
+      "nameKo": "송강호",
+      "film": "Sympathy for Mr. Vengeance",
+      "tier": "B",
+      "stats": [
+        96,
+        73,
+        90,
+        89,
+        73,
+        83
+      ],
+      "overall": 84,
+      "rationale": "복수는 나의 것의 감정적 극한과 당대 한국 주연 경력.",
+      "fee": 0.25,
+      "photo": "./assets/photos/9dfb40d01af0d921529b2772.jpg",
+      "photoSource": "https://www.fotogramas.es/noticias-cine/g19468590/song-kang-ho-a-taxi-driver/",
+      "photoReview": "local_jpeg_decoded_visual_review"
+    },
+    {
+      "id": "2002:Shin Ha-kyun",
+      "nameKo": "신하균",
+      "film": "Sympathy for Mr. Vengeance",
+      "tier": "B",
+      "stats": [
+        94,
+        60,
+        87,
+        84,
+        75,
+        80
+      ],
+      "overall": 80,
+      "rationale": "복수는 나의 것의 비언어적 연기와 당대 신예 주연의 제한적 흥행력.",
+      "fee": 0.1,
+      "photo": "./assets/photos/656431d917300593bd5ccf4f.jpg",
+      "photoSource": "https://www.imdb.com/title/tt0310775/mediaviewer/rm1279071488",
+      "photoReview": "local_jpeg_decoded_visual_review"
+    },
+    {
+      "id": "2002:Robin Williams",
+      "nameKo": "로빈 윌리엄스",
+      "film": "One Hour Photo",
+      "tier": "A",
+      "stats": [
+        96,
+        91,
+        92,
+        96,
+        69,
+        84
+      ],
+      "overall": 88,
+      "rationale": "원 아워 포토와 인썸니아의 정적인 불안과 악역 변주; 코미디 스타성도 유지.",
+      "fee": 12,
+      "photo": "./assets/photos/7817ebb14d830ca6556a7960.jpg",
+      "photoSource": "https://faroutmagazine.co.uk/robin-williams-favourite-creepy-movie/",
+      "photoReview": "local_jpeg_decoded_visual_review"
+    },
+    {
+      "id": "2002:Al Pacino",
+      "nameKo": "알 파치노",
+      "film": "Insomnia",
+      "tier": "A",
+      "stats": [
+        97,
+        88,
+        94,
+        91,
+        69,
+        89
+      ],
+      "overall": 88,
+      "rationale": "인썸니아의 도덕적 모순과 피로를 절제한 연기; 당대 정상급 주연 시장.",
+      "fee": 10,
+      "photo": "./assets/photos/486f746a9dd3e46bf16569a3.jpg",
+      "photoSource": "https://www.imdb.com/title/tt0278504/mediaviewer/rm3721435392",
+      "photoReview": "local_jpeg_decoded_visual_review"
+    },
+    {
+      "id": "2002:Edward Norton",
+      "nameKo": "에드워드 노튼",
+      "film": "25th Hour",
+      "tier": "A",
+      "stats": [
+        96,
+        78,
+        93,
+        92,
+        78,
+        85
+      ],
+      "overall": 87,
+      "rationale": "25시의 불안·후회와 내면 표현, 레드 드래곤까지의 주연 경력.",
+      "fee": 3.5,
+      "photo": "./assets/photos/5abea9c5e2046cdb1e58c34e.jpg",
+      "photoSource": "https://www.imdb.com/media/rm2493290752/nm0001570",
+      "photoReview": "local_jpeg_decoded_visual_review"
+    },
+    {
+      "id": "2002:Michael Caine",
+      "nameKo": "마이클 케인",
+      "film": "The Quiet American",
+      "tier": "A",
+      "stats": [
+        98,
+        76,
+        92,
+        94,
+        68,
+        88
+      ],
+      "overall": 86,
+      "rationale": "콰이어트 아메리칸의 노련한 갈등·도덕적 양면성; 오스카 주연 후보.",
+      "fee": 1.5,
+      "photo": "./assets/photos/53c1495547dc4722470d5a66.jpg",
+      "photoSource": "https://www.slashfilm.com/824821/the-best-michael-caine-movies-ranked/",
+      "photoReview": "local_jpeg_decoded_visual_review"
+    },
+    {
+      "id": "2002:Mel Gibson",
+      "nameKo": "멜 깁슨",
+      "film": "Signs",
+      "tier": "A",
+      "stats": [
+        88,
+        94,
+        93,
+        85,
+        75,
+        81
+      ],
+      "overall": 86,
+      "rationale": "싸인의 가족 비극과 믿음의 위기, 2002년 상업 주연 시장.",
+      "fee": 20,
+      "photo": "./assets/photos/e6fc718a98e5e95106f2069e.jpg",
+      "photoSource": "https://www.uol.com.br/splash/colunas/roberto-sadovski/2022/08/03/sinais-20-anos-do-filme-que-encerrou-a-carreira-de-mel-gibson-como-astro.htm",
+      "photoReview": "local_jpeg_decoded_visual_review"
+    },
+    {
+      "id": "2002:Hugh Grant",
+      "nameKo": "휴 그랜트",
+      "film": "About a Boy",
+      "tier": "A",
+      "stats": [
+        90,
+        90,
+        90,
+        84,
+        71,
+        85
+      ],
+      "overall": 85,
+      "rationale": "어바웃 어 보이의 코미디와 감정 성장; 투 윅스 노티스의 장르 견인력.",
+      "fee": 5,
+      "photo": "./assets/photos/6d0b244a785194f9a4ac9ea6.jpg",
+      "photoSource": "https://cinemore.jp/jp/erudition/985/article_1064_p2.html",
+      "photoReview": "local_jpeg_decoded_visual_review"
+    },
+    {
+      "id": "2002:John C. Reilly",
+      "nameKo": "존 C. 라일리",
+      "film": "Chicago",
+      "tier": "B",
+      "stats": [
+        95,
+        57,
+        91,
+        92,
+        77,
+        86
+      ],
+      "overall": 83,
+      "rationale": "시카고의 비애와 뮤지컬 표현, 오스카 조연 후보; 흥행 견인력과 분리.",
+      "fee": 0.75,
+      "photo": "./assets/photos/61ab5e588a56d912a4f85ddd.jpg",
+      "photoSource": "https://www.miramax.com/movie/chicago/",
+      "photoReview": "local_jpeg_decoded_visual_review"
+    },
+    {
+      "id": "2002:Andy Serkis",
+      "nameKo": "앤디 서키스",
+      "film": "The Lord of the Rings: The Two Towers",
+      "tier": "B",
+      "stats": [
+        94,
+        42,
+        88,
+        88,
+        93,
+        81
+      ],
+      "overall": 81,
+      "rationale": "골룸의 선구적 모션 캡처·음성·신체 표현; 당시 독립적 티켓파워는 제한적.",
+      "fee": 0.25,
+      "photo": "./assets/photos/78d9ad6777d2d009e6a99d20.jpg",
+      "photoSource": "https://www.imdb.com/title/tt0167261/characters/nm0785227/",
+      "photoReview": "local_jpeg_decoded_visual_review"
+    }
+  ]
+}
