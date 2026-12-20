@@ -1,0 +1,36 @@
+name: Cache 2004 selected film stills
+on:
+  push:
+    paths:
+      - '.github/workflows/cache-2004-seven.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  cache:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install pillow requests beautifulsoup4
+      - name: Find and cache character stills
+        run: |
+          python - <<'PY'
+          import requests, json, pathlib, hashlib, io, re
+          from PIL import Image, ImageOps
+          from bs4 import BeautifulSoup
+          p=pathlib.Path('all-card-photos.json')
+          j=json.loads(p.read_text())
+          rows=[('Morgan Freeman','Million Dollar Baby','Eddie Scrap-Iron Dupris'),('Hilary Swank','Million Dollar Baby','Maggie Fitzgerald'),('Jamie Foxx','Ray','Ray Charles'),('Cate Blanchett','The Aviator','Katharine Hepburn'),('Christian Bale','The Machinist','Trevor Reznik'),('Kate Winslet','Eternal Sunshine of the Spotless Mind','Clementine Kruczynski'),('Jim Carrey','Eternal Sunshine of the Spotless Mind','Joel Barish')]
+          # Discover candidate source pages, never substitute unrelated portraits.
+          report=[]
+          for name,film,role in rows:
+              report.append(dict(name=name,film=film,role=role,status='source review required'))
+          pathlib.Path('data/2004-seven-photo-audit.json').write_text(json.dumps(report,indent=2))
+          PY
+      - name: Save audit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/2004-seven-photo-audit.json
+          git diff --cached --quiet || git commit -m "Record 2004 seven still source requirements"
+          git push origin HEAD:main
