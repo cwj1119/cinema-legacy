@@ -349,8 +349,32 @@
       "id": "2006:Clive Owen",
       "film": "Children of Men",
       "role": "Theo Faron",
-      "url": "./assets/photos/df76ca3718cb36b295bfe1b7.jpg",
-      "source": "https://www.looper.com/282429/why-children-of-men-is-the-best-sci-fi-movie-of-all-time/",
+      "url": "./assets/photos/dd0336a17462ee19ed4eaec7.jpg",
+      "source": "https://www.cinemablend.com/news/2550528/ways-alfonso-cuarons-children-of-men-hits-me-way-harder-now",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        1200,
+        600
+      ],
+      "sha256": "26a1a77b849a508d2cddf90f216c653fc80ef3f6878a2d1f0970a2331ba7bec0",
+      "faceCount": 0,
+      "crop": [
+        408,
+        0,
+        384,
+        480
+      ]
+    },
+    {
+      "id": "2006:Kate Winslet",
+      "film": "Little Children",
+      "role": "",
+      "url": "./assets/photos/1a58e41580a835b6f8d18af8.jpg",
+      "source": "https://www.looper.com/440344/the-kate-winslet-drama-hidden-gem-you-can-stream-on-hbo-max/",
       "format": "JPEG",
       "size": [
         640,
@@ -358,39 +382,15 @@
       ],
       "sourceSize": [
         1600,
-        899
+        900
       ],
-      "sha256": "d9b12f0821a1a81d2e18dd6b852011901fd9c245e24a4fd8b7e40f3d3561abdf",
+      "sha256": "c98e76d8613d809de92c9996d3bfc326cfdfe3c17d336476ae71adfe5aa148cb",
       "faceCount": 0,
       "crop": [
-        600,
+        440,
         0,
-        719,
-        899
-      ]
-    },
-    {
-      "id": "2006:Kate Winslet",
-      "film": "Little Children",
-      "role": "",
-      "url": "./assets/photos/bf446765ba529659e5c8d420.jpg",
-      "source": "https://www.sensacine.com/actores/actor-12973/fotos/detalle/?cmediafile=18721708",
-      "format": "JPEG",
-      "size": [
-        640,
-        800
-      ],
-      "sourceSize": [
-        600,
-        400
-      ],
-      "sha256": "77317ca5449d1f6930185d11adfb40ef40f1d4280b0e3321e9d24caa00976b04",
-      "faceCount": 0,
-      "crop": [
-        140,
-        0,
-        320,
-        400
+        720,
+        900
       ]
     },
     {
@@ -589,24 +589,24 @@
       "id": "2006:Jackie Earle Haley",
       "film": "Little Children",
       "role": "",
-      "url": "./assets/photos/7bacd37cbde0600d64f1eff4.jpg",
-      "source": "https://fortheloveofcinema.weebly.com/blog/little-children-2006-saat-orang-dewasa-bertingkah-seperti-anak-kecil",
+      "url": "./assets/photos/33cc1d485ff2b672535f6631.jpg",
+      "source": "https://www.ebay.com/itm/304235615514",
       "format": "JPEG",
       "size": [
         640,
         800
       ],
       "sourceSize": [
-        957,
-        390
+        1200,
+        957
       ],
-      "sha256": "4f1626ffa7849ff80bc9980d380bd41f700ef57db7c19bfca94ed273d5816e54",
+      "sha256": "a3b5e7f96a725193138174d38527e9d0ad8458a801dfa824b17474594a3f66ab",
       "faceCount": 0,
       "crop": [
-        322,
+        217,
         0,
-        312,
-        390
+        766,
+        957
       ]
     },
     {
