@@ -1,63 +1,963 @@
 {
   "year": 2005,
   "total": 50,
-  "saved": 0,
-  "missing": [
-    "2005:Philip Seymour Hoffman",
-    "2005:George Clooney",
-    "2005:Reese Witherspoon",
-    "2005:Rachel Weisz",
-    "2005:Joaquin Phoenix",
-    "2005:Christian Bale",
-    "2005:Ralph Fiennes",
-    "2005:Choi Min-sik",
-    "2005:Lee Byung-hun",
-    "2005:Jake Gyllenhaal",
-    "2005:Heath Ledger",
-    "2005:Keira Knightley",
-    "2005:Cillian Murphy",
-    "2005:Russell Crowe",
-    "2005:Natalie Portman",
-    "2005:Eric Bana",
-    "2005:Viggo Mortensen",
-    "2005:Lee Young-ae",
-    "2005:Tilda Swinton",
-    "2005:Michelle Williams",
-    "2005:Keanu Reeves",
-    "2005:Will Smith",
-    "2005:Catherine Keener",
-    "2005:Daniel Craig",
-    "2005:Johnny Depp",
-    "2005:Ewan McGregor",
-    "2005:Naomi Watts",
-    "2005:Owen Wilson",
-    "2005:Hayden Christensen",
-    "2005:Steve Carell",
-    "2005:Felicity Huffman",
-    "2005:Charlize Theron",
-    "2005:Judi Dench",
-    "2005:Maria Bello",
-    "2005:William Hurt",
-    "2005:Terrence Howard",
-    "2005:David Strathairn",
-    "2005:Jeff Daniels",
-    "2005:Laura Linney",
-    "2005:Mickey Rourke",
-    "2005:Colin Farrell",
-    "2005:Jodie Foster",
-    "2005:Juliette Binoche",
-    "2005:Daniel Auteuil",
-    "2005:Romain Duris",
-    "2005:Tom Cruise",
-    "2005:Adrien Brody",
-    "2005:Lee Joon-gi",
-    "2005:Brad Pitt",
-    "2005:Angelina Jolie"
-  ],
+  "saved": 50,
+  "missing": [],
   "dimensions": [
     640,
     800
   ],
   "rosterAndStats": "Unchanged",
-  "rows": []
+  "rows": [
+    {
+      "id": "2005:Philip Seymour Hoffman",
+      "film": "Capote",
+      "role": "Truman Capote",
+      "url": "./assets/photos/340edf0d419584d1a5274d78.jpg",
+      "source": "https://www.buzzfeed.com/adambvary/philip-seymour-hoffman-best-performances",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        1000,
+        563
+      ],
+      "sha256": "95c33d0f03ebac3701bf4cd25501ed1025ee111db6b264712518cdfdc654ec74",
+      "framing": "portrait-crop-pending-visual-qa",
+      "faceCount": 0
+    },
+    {
+      "id": "2005:George Clooney",
+      "film": "Syriana",
+      "role": "Bob Barnes",
+      "url": "./assets/photos/5ccdb72ad7c92633f865dcbf.jpg",
+      "source": "https://www.slashfilm.com/828998/george-clooney-put-himself-through-the-wringer-to-prepare-for-for-syriana/",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        780,
+        438
+      ],
+      "sha256": "78d2cf78f729610068dfdb9ac7ae19bdf2a9cf114045000c455dc95ff37f938a",
+      "framing": "portrait-crop-pending-visual-qa",
+      "faceCount": 0
+    },
+    {
+      "id": "2005:Reese Witherspoon",
+      "film": "Walk the Line",
+      "role": "June Carter",
+      "url": "./assets/photos/6d70d5629fa0cc3bc97ee242.jpg",
+      "source": "https://www.imdb.com/title/tt0358273/mediaviewer/rm3417574912/",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        671,
+        682
+      ],
+      "sha256": "7e4ff4f02e084c012d64b3b413d3a4f7a9a716797bcbfa77e241950bbafdad3b",
+      "framing": "portrait-crop-pending-visual-qa",
+      "faceCount": 0
+    },
+    {
+      "id": "2005:Rachel Weisz",
+      "film": "The Constant Gardener",
+      "role": "Tessa Quayle",
+      "url": "./assets/photos/d5408c863e06ab8dca2d3b88.jpg",
+      "source": "https://www.imdb.com/title/tt0387131/mediaviewer/rm702758656",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        1805,
+        1176
+      ],
+      "sha256": "9db8bbe2e7ee22c5e11e8f525059c943f539bb396c66a1687e2927e9970910fb",
+      "framing": "portrait-crop-pending-visual-qa",
+      "faceCount": 0
+    },
+    {
+      "id": "2005:Joaquin Phoenix",
+      "film": "Walk the Line",
+      "role": "Johnny Cash",
+      "url": "./assets/photos/7cf7fb55a47a3aea991e5ee5.jpg",
+      "source": "https://www.moviesteve.com/film-of-the-day-12-september-walk-the-line/",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        600,
+        422
+      ],
+      "sha256": "3d1f263a1011c8ab947055f59451b18afda0b72d27360e564cb65ab2ec05100d",
+      "framing": "portrait-crop-pending-visual-qa",
+      "faceCount": 0
+    },
+    {
+      "id": "2005:Christian Bale",
+      "film": "Batman Begins",
+      "role": "Bruce Wayne",
+      "url": "./assets/photos/5ac5ba3ae933ac41efcdfe88.jpg",
+      "source": "https://in.pinterest.com/pin/577234877273389763/",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        450,
+        675
+      ],
+      "sha256": "63e857b3f3fc4775b59378b53ae75b56e9f95d56c734eb3eb61f05f07aa23d24",
+      "framing": "portrait-crop-pending-visual-qa",
+      "faceCount": 0
+    },
+    {
+      "id": "2005:Ralph Fiennes",
+      "film": "The Constant Gardener",
+      "role": "Justin Quayle",
+      "url": "./assets/photos/07fe2da561d474abc48926c8.jpg",
+      "source": "https://www.charactour.com/hub/characters/view/Justin-Quayle.The-Constant-Gardener",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        800,
+        440
+      ],
+      "sha256": "5efdf411107f40dec3b5023a8e3317c1e6998c72fad10393f1aff478669506b7",
+      "framing": "portrait-crop-pending-visual-qa",
+      "faceCount": 0
+    },
+    {
+      "id": "2005:Choi Min-sik",
+      "film": "Sympathy for Lady Vengeance",
+      "role": "백 선생",
+      "url": "./assets/photos/4808cbfd7d6ac2fab459c3a0.jpg",
+      "source": "https://www.imdb.com/media/rm534090240/nm0158856",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        2048,
+        1365
+      ],
+      "sha256": "24c764aa546161b08ff8c0d416040a22e8d20f411667a6a5e0590fa88ba2c977",
+      "framing": "portrait-crop-pending-visual-qa",
+      "faceCount": 0
+    },
+    {
+      "id": "2005:Lee Byung-hun",
+      "film": "A Bittersweet Life",
+      "role": "김선우",
+      "url": "./assets/photos/0722ad4df0a5ea6b8329246b.jpg",
+      "source": "https://www.pinterest.com/pin/847380486172505344/",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        435,
+        585
+      ],
+      "sha256": "8d3e60830447bbb72b96769d2a5f909c37174810b61d97a1424255c5c6a3a5ca",
+      "framing": "portrait-crop-pending-visual-qa",
+      "faceCount": 0
+    },
+    {
+      "id": "2005:Jake Gyllenhaal",
+      "film": "Brokeback Mountain",
+      "role": "Jack Twist",
+      "url": "./assets/photos/fde52980a53d4c6e306ab080.jpg",
+      "source": "https://kino.mail.ru/cinema/movies/334247_gorbataja_gora/",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        1280,
+        720
+      ],
+      "sha256": "daecb5de2dd2a88b8dc81d4074c660f642b877732109f41391555729f3c39444",
+      "framing": "portrait-crop-pending-visual-qa",
+      "faceCount": 0
+    },
+    {
+      "id": "2005:Heath Ledger",
+      "film": "Brokeback Mountain",
+      "role": "Ennis Del Mar",
+      "url": "./assets/photos/e248b3b1fe02cedd2a925fc4.jpg",
+      "source": "https://www.imdb.com/name/nm0005132/mediaviewer/rm3094075649/",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        620,
+        412
+      ],
+      "sha256": "411c68af062fb3a40dc133d6c528068bb663a3e5cd5e09defa1bc8d6baf4c73c",
+      "framing": "portrait-crop-pending-visual-qa",
+      "faceCount": 0
+    },
+    {
+      "id": "2005:Keira Knightley",
+      "film": "Pride & Prejudice",
+      "role": "Elizabeth Bennet",
+      "url": "./assets/photos/a719288f1429fc12c1db0dc0.jpg",
+      "source": "https://www.pinterest.com/pin/417568196684960282/",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        959,
+        820
+      ],
+      "sha256": "bc03f51af4e4631d22597d7cddbe8cf9d4a435b511cafcfe8d47e3921ac3d9f6",
+      "framing": "portrait-crop-pending-visual-qa",
+      "faceCount": 0
+    },
+    {
+      "id": "2005:Cillian Murphy",
+      "film": "Batman Begins",
+      "role": "Jonathan Crane",
+      "url": "./assets/photos/2b02dbdfbf8197909aac4b9d.jpg",
+      "source": "https://earlygame.com/guides/shows-movies/25-actors-who-are-born-to-play-bad-guys",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        1280,
+        720
+      ],
+      "sha256": "727c7f6f102f0d851e0550d50c46451552c23405df7a2fbb8821b837aab4a62a",
+      "framing": "portrait-crop-pending-visual-qa",
+      "faceCount": 0
+    },
+    {
+      "id": "2005:Russell Crowe",
+      "film": "Cinderella Man",
+      "role": "James J. Braddock",
+      "url": "./assets/photos/1b9c09c0e893c8cce6829b45.jpg",
+      "source": "https://www.tvgids.nl/nieuws/film/cinderella-man-amerikaanse-biografische-dramafilm-russell-crowe-renee-zellweger-paramount-network",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        615,
+        400
+      ],
+      "sha256": "502f939df671fd3ac4e48d43712f6307a411b7e589bc57d2e7223e9cc915290a",
+      "framing": "portrait-crop-pending-visual-qa",
+      "faceCount": 0
+    },
+    {
+      "id": "2005:Natalie Portman",
+      "film": "Star Wars: Episode III - Revenge of the Sith",
+      "role": "Padmé Amidala",
+      "url": "./assets/photos/54dd57412dc593b4b5e4a3da.jpg",
+      "source": "https://www.imdb.com/title/tt0121766/mediaviewer/rm3908028161",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        1500,
+        1600
+      ],
+      "sha256": "18b7e07b8826aaa9f5a7bffb542b4376de1b6d45e230a75c730db5dd3d6f1ade",
+      "framing": "portrait-crop-pending-visual-qa",
+      "faceCount": 0
+    },
+    {
+      "id": "2005:Eric Bana",
+      "film": "Munich",
+      "role": "Avner",
+      "url": "./assets/photos/02d6c75124273d847b62def9.jpg",
+      "source": "https://amblin.com/movie/munich/",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        1920,
+        1080
+      ],
+      "sha256": "922edbd35f78f8e3b66682c0090717949ce6e6154cb75240c442791de638d055",
+      "framing": "portrait-crop-pending-visual-qa",
+      "faceCount": 0
+    },
+    {
+      "id": "2005:Viggo Mortensen",
+      "film": "A History of Violence",
+      "role": "Tom Stall",
+      "url": "./assets/photos/6f851cab068776c9463531e4.jpg",
+      "source": "https://www.theringer.com/2024/05/31/movies/viggo-mortensen-dead-dont-hurt-facial-hair-lord-of-the-rings",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        3000,
+        2000
+      ],
+      "sha256": "2b43cba1083abb09eaf9c8a02641625a6ec750caf2bd954fc99530daee38ef59",
+      "framing": "portrait-crop-pending-visual-qa",
+      "faceCount": 0
+    },
+    {
+      "id": "2005:Lee Young-ae",
+      "film": "Sympathy for Lady Vengeance",
+      "role": "이금자",
+      "url": "./assets/photos/ddd8384880419a1a5caab0e8.jpg",
+      "source": "https://asianmoviepulse.com/2021/04/park-chan-wooks-sympathy-lady-vengeance/",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        924,
+        589
+      ],
+      "sha256": "45daa99c5bc128e45e2e1299d7260b40b3d2bc0fa1c7127662dd84b79b312c85",
+      "framing": "portrait-crop-pending-visual-qa",
+      "faceCount": 0
+    },
+    {
+      "id": "2005:Tilda Swinton",
+      "film": "The Chronicles of Narnia: The Lion, the Witch and the Wardrobe",
+      "role": "White Witch",
+      "url": "./assets/photos/35cb0573beb9b8246547df06.jpg",
+      "source": "https://thefilmexperience.net/blog/2020/8/3/2005-when-tilda-swinton-went-full-hollywood.html",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        900,
+        680
+      ],
+      "sha256": "f1b2fa25298383af5e07a8c83e16e87a8506dec5b2629956898af559693ad777",
+      "framing": "portrait-crop-pending-visual-qa",
+      "faceCount": 0
+    },
+    {
+      "id": "2005:Michelle Williams",
+      "film": "Brokeback Mountain",
+      "role": "Alma",
+      "url": "./assets/photos/b0fe9e34bb8062aa93736e0a.jpg",
+      "source": "https://www.pinterest.com/pin/371617406744757396/",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        1920,
+        1292
+      ],
+      "sha256": "960f58f8d05c9283208bf0a491212dc5964f49745296c63b828e97144ec8da86",
+      "framing": "portrait-crop-pending-visual-qa",
+      "faceCount": 0
+    },
+    {
+      "id": "2005:Keanu Reeves",
+      "film": "Constantine",
+      "role": "John Constantine",
+      "url": "./assets/photos/aad864d93fb66c3da7bf47e8.jpg",
+      "source": "https://www.revistagq.com/noticias/articulo/constantine-keanu-reeves-pelicula",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        931,
+        931
+      ],
+      "sha256": "f95965fcc4fcc071de7ba9fd5f3dd56613059b6ecc5dac62bb2a9204c39a12d0",
+      "framing": "portrait-crop-pending-visual-qa",
+      "faceCount": 0
+    },
+    {
+      "id": "2005:Will Smith",
+      "film": "Hitch",
+      "role": "Alex Hitchens",
+      "url": "./assets/photos/458c77f300ffe2d466483931.jpg",
+      "source": "https://themoviemylife.com/2015/05/09/hitch-2005-the-two-best-scenes/",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        1466,
+        878
+      ],
+      "sha256": "1c4c39db1b2cae375b7d7c9cd0201bde0b589dff667bde6dabaff6f15c8e6c7c",
+      "framing": "portrait-crop-pending-visual-qa",
+      "faceCount": 0
+    },
+    {
+      "id": "2005:Catherine Keener",
+      "film": "Capote",
+      "role": "Nelle Harper Lee",
+      "url": "./assets/photos/4f1e4501b100d2a0d0ac3888.jpg",
+      "source": "https://www.virtual-history.com/movie/film/16649/capote",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        1000,
+        661
+      ],
+      "sha256": "2d5995adc5d03737fc687e27f924c65e8273e1e7a37babea2ca913cc10be729f",
+      "framing": "portrait-crop-pending-visual-qa",
+      "faceCount": 0
+    },
+    {
+      "id": "2005:Daniel Craig",
+      "film": "Munich",
+      "role": "Steve",
+      "url": "./assets/photos/4acf361fe4ed470862c05198.jpg",
+      "source": "https://www.imdb.com/fr/title/tt0408306/mediaviewer/rm592718592/",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        1000,
+        614
+      ],
+      "sha256": "e9da6da660b8189df1f096874aef5733bdc10f474e790737684d3b6d1a5d343b",
+      "framing": "portrait-crop-pending-visual-qa",
+      "faceCount": 0
+    },
+    {
+      "id": "2005:Johnny Depp",
+      "film": "Charlie and the Chocolate Factory",
+      "role": "Willy Wonka",
+      "url": "./assets/photos/2418beaf97b3c76043428989.jpg",
+      "source": "https://www.digitalspy.com/movies/a33442774/dwayne-johnson-tim-burton-willy-wonka-role/",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        951,
+        756
+      ],
+      "sha256": "6ee716d79924f666f918df03bbdbfd840ba1faabd1806b7d8f3accf46b1b8b82",
+      "framing": "portrait-crop-pending-visual-qa",
+      "faceCount": 0
+    },
+    {
+      "id": "2005:Ewan McGregor",
+      "film": "Star Wars: Episode III - Revenge of the Sith",
+      "role": "Obi-Wan Kenobi",
+      "url": "./assets/photos/ebb468b8c35c638f363d9963.jpg",
+      "source": "https://www.rtl.fr/culture/cine-series/star-wars-toutes-les-informations-sur-la-serie-obi-wan-kenobi-attendue-sur-disney-7800939734",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        2000,
+        1998
+      ],
+      "sha256": "78c704327f12e32517584ddfd506f8a787357cd7901da3ed36448e8bf480d7e2",
+      "framing": "portrait-crop-pending-visual-qa",
+      "faceCount": 0
+    },
+    {
+      "id": "2005:Naomi Watts",
+      "film": "King Kong",
+      "role": "Ann Darrow",
+      "url": "./assets/photos/bd896195363a4c3a25d973c6.jpg",
+      "source": "https://www.scifi-movies.com/en/stills/0001346/1/king-kong-2005/",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        688,
+        384
+      ],
+      "sha256": "a1d29021c673af53fc61af21e51f1176820d64d15e51ad299ad461680af52dc4",
+      "framing": "portrait-crop-pending-visual-qa",
+      "faceCount": 0
+    },
+    {
+      "id": "2005:Owen Wilson",
+      "film": "Wedding Crashers",
+      "role": "John Beckwith",
+      "url": "./assets/photos/b18bdc2e863b0c6222bb3872.jpg",
+      "source": "https://www.cinemablend.com/movies/wedding-crashers-quotes-that-still-make-me-laugh",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        1280,
+        720
+      ],
+      "sha256": "852ee3f37835689242dc690cb487c3fac064bfe65552e1d217543659d1dd6bc1",
+      "framing": "portrait-crop-pending-visual-qa",
+      "faceCount": 0
+    },
+    {
+      "id": "2005:Hayden Christensen",
+      "film": "Star Wars: Episode III - Revenge of the Sith",
+      "role": "Anakin Skywalker",
+      "url": "./assets/photos/9d6d07e33a71342fdabd76ea.jpg",
+      "source": "https://www.eonline.com/news/1217582/hayden-christensen-is-back-as-darth-vader-lando-is-getting-a-series-and-more-star-wars-tv-news",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        1200,
+        1200
+      ],
+      "sha256": "ad16a3830028b45857fbf74e5fab1b090560e662c536e398c87c323cdd567386",
+      "framing": "portrait-crop-pending-visual-qa",
+      "faceCount": 0
+    },
+    {
+      "id": "2005:Steve Carell",
+      "film": "The 40-Year-Old Virgin",
+      "role": "Andy Stitzer",
+      "url": "./assets/photos/0c732b6a7750f2f4511bee59.jpg",
+      "source": "https://www.yardbarker.com/entertainment/articles/the_best_steve_carell_roles_of_all_time/s1__37693266",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        700,
+        466
+      ],
+      "sha256": "4730b93fa2938a9b86aa2a0d9071687f1a8446d7dacee7fce4218451b50f61d0",
+      "framing": "portrait-crop-pending-visual-qa",
+      "faceCount": 0
+    },
+    {
+      "id": "2005:Felicity Huffman",
+      "film": "Transamerica",
+      "role": "",
+      "url": "./assets/photos/2646ff232cee304c81d5082c.jpg",
+      "source": "https://www.fromthefrontrow.net/home/revisiting-transamerica",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        1400,
+        933
+      ],
+      "sha256": "11dd71abf68bc7f277102e9530889ee5726eefc36fc38cad6afc499bf838dbf2",
+      "framing": "portrait-crop-pending-visual-qa",
+      "faceCount": 0
+    },
+    {
+      "id": "2005:Charlize Theron",
+      "film": "North Country",
+      "role": "",
+      "url": "./assets/photos/bd309ffee3699180dd61658f.jpg",
+      "source": "https://www.toledoblade.com/Movies/2005/10/21/Movie-review-North-Country.html",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        600,
+        449
+      ],
+      "sha256": "dda64c9a29e393fdc1cd6ab121d8f097b7fcd5b1402e17133b3713578482b3a0",
+      "framing": "portrait-crop-pending-visual-qa",
+      "faceCount": 0
+    },
+    {
+      "id": "2005:Judi Dench",
+      "film": "Mrs Henderson Presents",
+      "role": "",
+      "url": "./assets/photos/39c05782ffded0b174593ef8.jpg",
+      "source": "https://www.movieforums.com/reviews/1892566-mrs-henderson-presents.html",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        800,
+        523
+      ],
+      "sha256": "29c05dd11e2748406ab1b271c1ef1a20d060e43aa7ffdafebfd8e47d5999d731",
+      "framing": "portrait-crop-pending-visual-qa",
+      "faceCount": 0
+    },
+    {
+      "id": "2005:Maria Bello",
+      "film": "A History of Violence",
+      "role": "",
+      "url": "./assets/photos/f0235b0944ebe479400d30d5.jpg",
+      "source": "https://www.magazine-hd.com/apps/wp/historia-violencia-chegou-netflix-david-cronenberg-viggo-mortensen/",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        728,
+        385
+      ],
+      "sha256": "785d56a52365c8ae2bd78eb8426ec0e448ba712e44f7dd454f3cc4efc4dd2c49",
+      "framing": "portrait-crop-pending-visual-qa",
+      "faceCount": 0
+    },
+    {
+      "id": "2005:William Hurt",
+      "film": "A History of Violence",
+      "role": "",
+      "url": "./assets/photos/281753eb2e0e97efa0b923cf.jpg",
+      "source": "https://www.imdb.com/title/tt0399146/mediaviewer/rm2513680896/",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        2048,
+        1365
+      ],
+      "sha256": "31dbf09f11ef02e347df9e5f7156218214b6e785bb199e19d0d17a5c61ba2b57",
+      "framing": "portrait-crop-pending-visual-qa",
+      "faceCount": 0
+    },
+    {
+      "id": "2005:Terrence Howard",
+      "film": "Hustle & Flow",
+      "role": "",
+      "url": "./assets/photos/9ed56fb5218bfbdf847bfa0c.jpg",
+      "source": "https://homegrownpictures.com/film",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        647,
+        480
+      ],
+      "sha256": "39690a6bbc1a5a7adc58d98a89e0e8197963983540589e4551c540f14b7a26a6",
+      "framing": "portrait-crop-pending-visual-qa",
+      "faceCount": 0
+    },
+    {
+      "id": "2005:David Strathairn",
+      "film": "Good Night, and Good Luck.",
+      "role": "",
+      "url": "./assets/photos/e428b2fbcad210fc9ffb61cd.jpg",
+      "source": "https://www.moma.org/calendar/events/6783",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        775,
+        525
+      ],
+      "sha256": "a4973345c2486f567fa065c18e10d0b4184a7c30466cfa8a1ee32b4429585daf",
+      "framing": "portrait-crop-pending-visual-qa",
+      "faceCount": 0
+    },
+    {
+      "id": "2005:Jeff Daniels",
+      "film": "The Squid and the Whale",
+      "role": "",
+      "url": "./assets/photos/cc436fce177eae16913c445a.jpg",
+      "source": "https://melmagazine.com/en-us/story/jeff-daniels-movies",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        1440,
+        600
+      ],
+      "sha256": "298dc8bc40e25544e93086ec3e23ce5e41374c9b9d0d6de2444261894a8c5d4c",
+      "framing": "portrait-crop-pending-visual-qa",
+      "faceCount": 0
+    },
+    {
+      "id": "2005:Laura Linney",
+      "film": "The Squid and the Whale",
+      "role": "",
+      "url": "./assets/photos/0f0f7e14013f3599f33d1afd.jpg",
+      "source": "https://www.vanityfair.com/hollywood/story/squid-and-the-whale-oral-history",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        1600,
+        1184
+      ],
+      "sha256": "e017db30ffd722438390403dc7c6730b07dc03c11cb7a984d7af92ff7ec4a952",
+      "framing": "portrait-crop-pending-visual-qa",
+      "faceCount": 0
+    },
+    {
+      "id": "2005:Mickey Rourke",
+      "film": "Sin City",
+      "role": "Marv",
+      "url": "./assets/photos/6210ec85f538148da1d96946.jpg",
+      "source": "https://www.giantfreakinrobot.com/ent/mickey-rourke-best-sin-city.html",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        900,
+        506
+      ],
+      "sha256": "3668a0204d9897612bd191a906ec914669f77ee0c894740ae32573bfe9e4663e",
+      "framing": "portrait-crop-pending-visual-qa",
+      "faceCount": 0
+    },
+    {
+      "id": "2005:Colin Farrell",
+      "film": "The New World",
+      "role": "",
+      "url": "./assets/photos/051081ba8031c9dda612d2b9.jpg",
+      "source": "https://www.imdb.com/title/tt0402399/mediaviewer/rm2431667456/",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        960,
+        399
+      ],
+      "sha256": "5126771301281bd2f4a132a41190dd656ac10161a46390ab7d55ad324a442301",
+      "framing": "portrait-crop-pending-visual-qa",
+      "faceCount": 0
+    },
+    {
+      "id": "2005:Jodie Foster",
+      "film": "Flightplan",
+      "role": "Kyle Pratt",
+      "url": "./assets/photos/fdfdb7d75ca9846449724c57.jpg",
+      "source": "https://www.digitalspy.com/movies/a65562085/flightplan-netflix-top-10/",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        1200,
+        1202
+      ],
+      "sha256": "5b3535c196daf71454fbf9bcaab0fd04d9bbbf88c1b1708a9f36a2e105518386",
+      "framing": "portrait-crop-pending-visual-qa",
+      "faceCount": 0
+    },
+    {
+      "id": "2005:Juliette Binoche",
+      "film": "Cache",
+      "role": "",
+      "url": "./assets/photos/27f1fa2a2c3e4d376647c1c6.jpg",
+      "source": "https://mubi.com/pt/us/films/hidden",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        1280,
+        960
+      ],
+      "sha256": "0e00555185124e3db636737cb8cdf8776d69dcf8775278309a91251cbf3d4149",
+      "framing": "portrait-crop-pending-visual-qa",
+      "faceCount": 0
+    },
+    {
+      "id": "2005:Daniel Auteuil",
+      "film": "Cache",
+      "role": "",
+      "url": "./assets/photos/6f17a131b8e84df4269698e8.jpg",
+      "source": "https://www.senscritique.com/film/cache/417524",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        1920,
+        1080
+      ],
+      "sha256": "339c89c5d17763f76e0090e0bda9d744a3cb4f1c6ec4f64facc7f0d41fce1e82",
+      "framing": "portrait-crop-pending-visual-qa",
+      "faceCount": 0
+    },
+    {
+      "id": "2005:Romain Duris",
+      "film": "The Beat That My Heart Skipped",
+      "role": "",
+      "url": "./assets/photos/901e67399abf9cba9b26289f.jpg",
+      "source": "https://www.rogerebert.com/reviews/the-beat-that-my-heart-skipped-2005",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        800,
+        554
+      ],
+      "sha256": "4508c6694d3b31e7ef375db8e787d86c7b02a2bdee5ea9b91a248719dbbe98c4",
+      "framing": "portrait-crop-pending-visual-qa",
+      "faceCount": 0
+    },
+    {
+      "id": "2005:Tom Cruise",
+      "film": "War of the Worlds",
+      "role": "Ray Ferrier",
+      "url": "./assets/photos/260eacc0abb2c0681fb73d84.jpg",
+      "source": "https://www.imdb.com/title/tt0407304/mediaviewer/rm3911748608/",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        2048,
+        1347
+      ],
+      "sha256": "1bc016f0773eade15ed47f1b250dac96bd3e9c45218662053dfe74f09efd03ef",
+      "framing": "portrait-crop-pending-visual-qa",
+      "faceCount": 0
+    },
+    {
+      "id": "2005:Adrien Brody",
+      "film": "King Kong",
+      "role": "Jack Driscoll",
+      "url": "./assets/photos/435705340d6c32a050e60b72.jpg",
+      "source": "https://www.imdb.com/title/tt0360717/characters/nm0004778/",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        1500,
+        638
+      ],
+      "sha256": "a9a1f1e0dbeb5b394fe45a7314114d46395a668deb9ab2505fe48c546b7257e8",
+      "framing": "portrait-crop-pending-visual-qa",
+      "faceCount": 0
+    },
+    {
+      "id": "2005:Lee Joon-gi",
+      "film": "The King and the Clown",
+      "role": "",
+      "url": "./assets/photos/b285aa1f69495ec2cda2e13d.jpg",
+      "source": "https://www.pinterest.com/pin/446630488052631673/",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        736,
+        407
+      ],
+      "sha256": "2fde026e100785adacc14f7b47d61256f08765a496b186e5af01d3d3ea0dfdc0",
+      "framing": "portrait-crop-pending-visual-qa",
+      "faceCount": 0
+    },
+    {
+      "id": "2005:Brad Pitt",
+      "film": "Mr. & Mrs. Smith",
+      "role": "",
+      "url": "./assets/photos/f68e94acd15a1421dea380cf.jpg",
+      "source": "https://www.antena3.com/objetivotv/cine/brad-pitt-revive-iconico-corte-pelo-que-recupera-look-sra-smith_202505246831b71654e3973a6021244b.html",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        1280,
+        720
+      ],
+      "sha256": "66e549fa0b8f9ca72f0d1f483b11a0f9bedf8c10d40f3286883b42c02acbadac",
+      "framing": "portrait-crop-pending-visual-qa",
+      "faceCount": 0
+    },
+    {
+      "id": "2005:Angelina Jolie",
+      "film": "Mr. & Mrs. Smith",
+      "role": "",
+      "url": "./assets/photos/e73aca5ea626d57f6365b571.jpg",
+      "source": "https://filmboxplus.eu/cz/program/pan-a-pani-smithovi/",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        1024,
+        576
+      ],
+      "sha256": "292d9364fb9025101722adef1ca77f9f9d49f0c7226182f7d1441e42c6c1668f",
+      "framing": "portrait-crop-pending-visual-qa",
+      "faceCount": 0
+    }
+  ]
 }
