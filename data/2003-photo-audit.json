@@ -1,8 +1,617 @@
 {
   "year": 2003,
-  "total": 30,
-  "saved": 29,
-  "missing": [
-    "2003:Uma Thurman"
+  "total": 50,
+  "saved": 50,
+  "missing": [],
+  "keptLocal": 18,
+  "newLocal": 32,
+  "dimensions": [
+    640,
+    800
+  ],
+  "distinctUrls": 50,
+  "visualReview": "Source stills and crop contact sheets reviewed; live browser verification pending.",
+  "rosterAndStats": "Unchanged; photo map only",
+  "rows": [
+    {
+      "id": "2003:Sean Penn",
+      "film": "Mystic River",
+      "role": "Jimmy Markum",
+      "url": "./assets/photos/7b93256e9706f8ffa29c1a48.jpg",
+      "source": "https://www.pinterest.com/pin/jimmy-markum-mystic-river--644718502898120981/",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ]
+    },
+    {
+      "id": "2003:Charlize Theron",
+      "film": "Monster",
+      "role": "Aileen Wuornos",
+      "url": "./assets/photos/36eb8582a1edad12d7a95372.jpg",
+      "source": "https://www.pinterest.com/pin/monster-movie-still-2003-producerstar-charlize-theron-as-aileen-wuornos-theron-gained-30-lbs-and-shav--371617406746681780/",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ]
+    },
+    {
+      "id": "2003:Tim Robbins",
+      "film": "Mystic River",
+      "role": "Dave Boyle",
+      "url": "./assets/photos/0de97de5e3e381e36ee51804.jpg",
+      "source": "https://www.looper.com/401026/the-end-of-mystic-river-explained/",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ]
+    },
+    {
+      "id": "2003:Renee Zellweger",
+      "film": "Cold Mountain",
+      "role": "Ruby Thewes",
+      "url": "./assets/photos/13adeccb3e1ab8097850dc93.jpg",
+      "source": "https://www.yahoo.com/entertainment/movies/articles/best-supporting-actress-oscar-winner-180030447.html",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ]
+    },
+    {
+      "id": "2003:Choi Min-sik",
+      "film": "Oldboy",
+      "role": "오대수",
+      "url": "./assets/photos/84be8ea58051a991a605f310.jpg",
+      "source": "https://wall.alphacoders.com/big.php?i=60848",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ]
+    },
+    {
+      "id": "2003:Song Kang-ho",
+      "film": "Memories of Murder",
+      "role": "박두만",
+      "url": "./assets/photos/c5733afaa3fc73581e23f3e7.jpg",
+      "source": "https://app2.atmovies.com.tw/news/NF1807035184/",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ]
+    },
+    {
+      "id": "2003:Johnny Depp",
+      "film": "Pirates of the Caribbean: The Curse of the Black Pearl",
+      "role": "Jack Sparrow",
+      "url": "./assets/photos/7af9ee574e6c3b92b164692e.jpg",
+      "source": "https://www.senscritique.com/film/pirates_des_caraibes_la_malediction_du_black_pearl/368560",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ]
+    },
+    {
+      "id": "2003:Scarlett Johansson",
+      "film": "Lost in Translation",
+      "role": "Charlotte",
+      "url": "./assets/photos/bfa8947dffeb69a7894dc2db.jpg",
+      "source": "https://www.listal.com/viewimage/6005165",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ]
+    },
+    {
+      "id": "2003:Russell Crowe",
+      "film": "Master and Commander: The Far Side of the World",
+      "role": "Jack Aubrey",
+      "url": "./assets/photos/2003-russell-crowe.jpg",
+      "source": "https://www.theepochtimes.com/bright/popcorn-inspiration-master-and-commander-the-far-side-of-the-world-3281638",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ]
+    },
+    {
+      "id": "2003:Hugh Grant",
+      "film": "Love Actually",
+      "role": "David",
+      "url": "./assets/photos/a0a39964b2a8ec9bc03f4526.jpg",
+      "source": "https://graziadaily.co.uk/celebrity/news/love-actually-cast-trivia/",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ]
+    },
+    {
+      "id": "2003:Bill Murray",
+      "film": "Lost in Translation",
+      "role": "Bob Harris",
+      "url": "./assets/photos/314d7b7c56e4a6b82cc52c88.jpg",
+      "source": "https://www.mensjournal.com/drink/how-bill-murray-sparked-the-japanese-whiskey-boom-20151103",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ]
+    },
+    {
+      "id": "2003:Uma Thurman",
+      "film": "Kill Bill: Vol. 1",
+      "role": "The Bride",
+      "url": "./assets/photos/2003-uma-thurman.jpg",
+      "source": "https://www.imdb.com/title/tt0266697/mediaviewer/rm2754784257/",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ]
+    },
+    {
+      "id": "2003:Elijah Wood",
+      "film": "The Lord of the Rings: The Return of the King",
+      "role": "Frodo Baggins",
+      "url": "./assets/photos/940c98ba676b63447f1bf5ee.jpg",
+      "source": "https://www.digitalspy.com/movies/a31925985/lord-of-the-rings-ending-frodo-gollum/",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ]
+    },
+    {
+      "id": "2003:Jude Law",
+      "film": "Cold Mountain",
+      "role": "Inman",
+      "url": "./assets/photos/e84111dd4bbb049b71b4352f.jpg",
+      "source": "https://port.hu/adatlap/film/tv/hideghegy-cold-mountain/movie-61221",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ]
+    },
+    {
+      "id": "2003:Yoo Ji-tae",
+      "film": "Oldboy",
+      "role": "이우진",
+      "url": "./assets/photos/e1518716813d3d522df3e3b9.jpg",
+      "source": "https://shot.cafe/movie/oldboy-2003-189/interior",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ]
+    },
+    {
+      "id": "2003:Antonio Banderas",
+      "film": "Once Upon a Time in Mexico",
+      "role": "El Mariachi",
+      "url": "./assets/photos/2003-antonio-banderas.jpg",
+      "source": "https://www.netflix.com/title/60031203",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ]
+    },
+    {
+      "id": "2003:Sean Astin",
+      "film": "The Lord of the Rings: The Return of the King",
+      "role": "Samwise Gamgee",
+      "url": "./assets/photos/2003-sean-astin.jpg",
+      "source": "https://wegotthiscovered.com/celebrities/into-the-very-fires-of-mount-doom-sean-astin-loyalists-rush-to-his-defense-as-dnc-viewers-dub-him-bob-from-stranger-things/",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ]
+    },
+    {
+      "id": "2003:Lucy Liu",
+      "film": "Kill Bill: Vol. 1",
+      "role": "O-Ren Ishii",
+      "url": "./assets/photos/1948dfa06199ba8e9419b517.jpg",
+      "source": "https://www.imdb.com/news/ni63283167/",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ]
+    },
+    {
+      "id": "2003:Colin Firth",
+      "film": "Love Actually",
+      "role": "Jamie",
+      "url": "./assets/photos/bbd2795ef19e9ef9ff453fd6.jpg",
+      "source": "https://www.charactour.com/hub/characters/view/Jamie-Love.Actually",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ]
+    },
+    {
+      "id": "2003:Viggo Mortensen",
+      "film": "The Lord of the Rings: The Return of the King",
+      "role": "Aragorn",
+      "url": "./assets/photos/e043df5b2a285cb751ad7b54.jpg",
+      "source": "https://www.rtl.fr/culture/cine-series/le-seigneur-des-anneaux-viggo-mortensen-donne-de-nouveaux-details-sur-aragorn-7800937306",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ]
+    },
+    {
+      "id": "2003:Patricia Clarkson",
+      "film": "Pieces of April",
+      "role": "Joy Burns",
+      "url": "./assets/photos/2003-patricia-clarkson.jpg",
+      "source": "https://www.imdb.com/title/tt0311648/mediaviewer/rm4149555968/",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ]
+    },
+    {
+      "id": "2003:Billy Bob Thornton",
+      "film": "Bad Santa",
+      "role": "Willie T. Soke",
+      "url": "./assets/photos/2003-billy-bob-thornton.jpg",
+      "source": "https://www.miramax.com/movie/bad-santa/",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ]
+    },
+    {
+      "id": "2003:Robert Duvall",
+      "film": "Open Range",
+      "role": "Boss Spearman",
+      "url": "./assets/photos/2003-robert-duvall.jpg",
+      "source": "https://as.com/meristation/cine/kevin-costner-actor-y-director-robert-duvall-era-el-mas-vaquero-de-todos-f202602-n/",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ]
+    },
+    {
+      "id": "2003:Keira Knightley",
+      "film": "Pirates of the Caribbean: The Curse of the Black Pearl",
+      "role": "Elizabeth Swann",
+      "url": "./assets/photos/2d8474654e0a6786add428ed.jpg",
+      "source": "https://wall.alphacoders.com/big.php?i=636763",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ]
+    },
+    {
+      "id": "2003:Nicolas Cage",
+      "film": "Matchstick Men",
+      "role": "Roy Waller",
+      "url": "./assets/photos/2003-nicolas-cage.jpg",
+      "source": "https://iview.abc.net.au/show/matchstick-men",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ]
+    },
+    {
+      "id": "2003:Geoffrey Rush",
+      "film": "Pirates of the Caribbean: The Curse of the Black Pearl",
+      "role": "Barbossa",
+      "url": "./assets/photos/bfec9efcf7f2a535cb50bc9b.jpg",
+      "source": "https://d23.com/this-day/geoffrey-rush-is-born/",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ]
+    },
+    {
+      "id": "2003:Takeshi Kitano",
+      "film": "Zatoichi",
+      "role": "Zatoichi",
+      "url": "./assets/photos/2003-takeshi-kitano.jpg",
+      "source": "https://www.listal.com/viewimage/3258111",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ]
+    },
+    {
+      "id": "2003:Keanu Reeves",
+      "film": "The Matrix Reloaded",
+      "role": "Neo",
+      "url": "./assets/photos/2003-keanu-reeves.jpg",
+      "source": "https://www.imdb.com/media/rm2164624384/tt0234215",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ]
+    },
+    {
+      "id": "2003:Salma Hayek",
+      "film": "Once Upon a Time in Mexico",
+      "role": "Carolina",
+      "url": "./assets/photos/2003-salma-hayek.jpg",
+      "source": "https://www.imdb.com/title/tt0285823/mediaviewer/rm4260727808/",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ]
+    },
+    {
+      "id": "2003:Tadanobu Asano",
+      "film": "Zatoichi",
+      "role": "Hattori Genosuke",
+      "url": "./assets/photos/2003-tadanobu-asano.jpg",
+      "source": "https://blog.aladin.co.kr/boslbee/popup/660168",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ]
+    },
+    {
+      "id": "2003:Tom Cruise",
+      "film": "The Last Samurai",
+      "role": "Nathan Algren",
+      "url": "./assets/photos/2003-tom-cruise.jpg",
+      "source": "https://fandomwire.com/tom-cruise-is-an-absolute-badass-but-his-background-actor-who-stayed-in-character-after-getting-kicked-by-a-horse-is-as-tough-as-nails/",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ]
+    },
+    {
+      "id": "2003:Ken Watanabe",
+      "film": "The Last Samurai",
+      "role": "Katsumoto",
+      "url": "./assets/photos/2003-ken-watanabe.jpg",
+      "source": "https://www.slashfilm.com/870146/ken-watanabe-believes-the-last-samurai-was-a-turning-point-in-asian-representation-in-hollywood/",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ]
+    },
+    {
+      "id": "2003:Nicole Kidman",
+      "film": "Dogville",
+      "role": "Grace Margaret Mulligan",
+      "url": "./assets/photos/2003-nicole-kidman.jpg",
+      "source": "https://www.filmtekercs.hu/magazin/nicole-kidman-legjobb-alakitasai",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ]
+    },
+    {
+      "id": "2003:Naomi Watts",
+      "film": "21 Grams",
+      "role": "Cristina Peck",
+      "url": "./assets/photos/2003-naomi-watts.jpg",
+      "source": "https://www.imdb.com/title/tt0315733/characters/nm0915208/",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ]
+    },
+    {
+      "id": "2003:Benicio del Toro",
+      "film": "21 Grams",
+      "role": "Jack Jordan",
+      "url": "./assets/photos/2003-benicio-del-toro.jpg",
+      "source": "https://www.focusfeatures.com/21_grams",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ]
+    },
+    {
+      "id": "2003:Jim Carrey",
+      "film": "Bruce Almighty",
+      "role": "Bruce Nolan",
+      "url": "./assets/photos/2003-jim-carrey.jpg",
+      "source": "https://www.looper.com/884426/the-untold-truth-of-bruce-almighty/",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ]
+    },
+    {
+      "id": "2003:Jack Black",
+      "film": "School of Rock",
+      "role": "Dewey Finn",
+      "url": "./assets/photos/2003-jack-black.jpg",
+      "source": "https://www.eonline.com/news/565889/school-of-rock-tv-series-is-coming-to-nickelodeon-and-here-s-5-stars-who-could-totally-take-over-for-jack-black",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ]
+    },
+    {
+      "id": "2003:Ben Kingsley",
+      "film": "House of Sand and Fog",
+      "role": "Massoud Amir Behrani",
+      "url": "./assets/photos/2003-ben-kingsley.jpg",
+      "source": "https://www.listal.com/viewimage/14069306",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ]
+    },
+    {
+      "id": "2003:Jennifer Connelly",
+      "film": "House of Sand and Fog",
+      "role": "Kathy Nicolo",
+      "url": "./assets/photos/2003-jennifer-connelly.jpg",
+      "source": "https://www.listal.com/viewimage/14069757",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ]
+    },
+    {
+      "id": "2003:Jack Nicholson",
+      "film": "Something's Gotta Give",
+      "role": "Harry Sanborn",
+      "url": "./assets/photos/2003-jack-nicholson.jpg",
+      "source": "https://www.imdb.com/title/tt0337741/",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ]
+    },
+    {
+      "id": "2003:Diane Keaton",
+      "film": "Something's Gotta Give",
+      "role": "Erica Barry",
+      "url": "./assets/photos/2003-diane-keaton.jpg",
+      "source": "https://thelooker.thedailybeast.com/menopause-is-rarely-shown-in-movieseven-as-women-ask-for-it/",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ]
+    },
+    {
+      "id": "2003:Hugh Jackman",
+      "film": "X2",
+      "role": "Logan / Wolverine",
+      "url": "./assets/photos/2003-hugh-jackman.jpg",
+      "source": "https://extmovie.com/movietalk/4293733",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ]
+    },
+    {
+      "id": "2003:Paul Giamatti",
+      "film": "American Splendor",
+      "role": "Harvey Pekar",
+      "url": "./assets/photos/2003-paul-giamatti.jpg",
+      "source": "https://www.finaldraft.com/blog/agatha-christies-real-life-mystery-and-author-biopics-you-need-to-see",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ]
+    },
+    {
+      "id": "2003:Ewan McGregor",
+      "film": "Big Fish",
+      "role": "Young Edward Bloom",
+      "url": "./assets/photos/2003-ewan-mcgregor.jpg",
+      "source": "https://www.rottentomatoes.com/m/1127787-big_fish/",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ]
+    },
+    {
+      "id": "2003:Ian McKellen",
+      "film": "The Lord of the Rings: The Return of the King",
+      "role": "Gandalf",
+      "url": "./assets/photos/2003-ian-mckellen.jpg",
+      "source": "https://www.looper.com/351436/our-lord-of-the-rings-expert-answers-the-worlds-most-difficult-lotr-questions/",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ]
+    },
+    {
+      "id": "2003:Will Ferrell",
+      "film": "Elf",
+      "role": "Buddy",
+      "url": "./assets/photos/2003-will-ferrell.jpg",
+      "source": "https://www.thepioneerwoman.com/news-entertainment/g45778531/elf-cast-then-now-photos/",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ]
+    },
+    {
+      "id": "2003:Albert Finney",
+      "film": "Big Fish",
+      "role": "Edward Bloom",
+      "url": "./assets/photos/2003-albert-finney.jpg",
+      "source": "https://clip.cafe/big-fish-2003/i-dont-know-youre-aware-of-josephine/",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ]
+    },
+    {
+      "id": "2003:Shin Ha-kyun",
+      "film": "Save the Green Planet!",
+      "role": "Lee Byeong-gu",
+      "url": "./assets/photos/2003-shin-ha-kyun.jpg",
+      "source": "https://reactormag.com/save-the-green-planet-a-brutal-slapstick-descent-into-humanitys-madness/",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ]
+    },
+    {
+      "id": "2003:Cate Blanchett",
+      "film": "Veronica Guerin",
+      "role": "Veronica Guerin",
+      "url": "./assets/photos/2003-cate-blanchett.jpg",
+      "source": "https://www.hannah-blechman.com/schumacher/2018/9/30/veronica-guerin-2003",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ]
+    },
+    {
+      "id": "2003:Andy Lau",
+      "film": "Running on Karma",
+      "role": "Big",
+      "url": "./assets/photos/2003-andy-lau.jpg",
+      "source": "https://www.imdb.com/title/tt0374184/",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ]
+    }
   ]
 }
