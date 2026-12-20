@@ -296,13 +296,13 @@
       "id": "2001:Tom Wilkinson",
       "local": true,
       "size": [
-        1000,
-        422
+        728,
+        501
       ],
       "faceDetected": false,
       "errors": [],
-      "sha256": "088f6d45d6f87d0f7334cd078405dbb70bb80421165acd3ee3771afc4c64033c",
-      "url": "./assets/photos/7ce39fd9ef2d324b7b30effa.jpg"
+      "sha256": "990abd839983c43c2b8afc7868ccead0deee239fcff770790e6d07f5b14904af",
+      "url": "./assets/photos/6fbec50c0147b0c16cb44f7b.jpg"
     },
     {
       "id": "2001:Russell Crowe",
@@ -430,13 +430,13 @@
       "id": "2001:Rachel Weisz",
       "local": true,
       "size": [
-        567,
-        777
+        550,
+        413
       ],
       "faceDetected": false,
       "errors": [],
-      "sha256": "b0a0f2dcd967e543046e151131ae87e36d4886e5673785c3c58c74dc3e5c4d6e",
-      "url": "./assets/photos/e786799222cb0ee61b8ffd1b.jpg"
+      "sha256": "8ff060dc0cb65f4c4c71716bb2ee452e9b9472bbb76f4abce408c05a51b87cae",
+      "url": "./assets/photos/cdf6125fc21c1c74e7ebcb89.jpg"
     },
     {
       "id": "2001:Vin Diesel",
@@ -478,13 +478,13 @@
       "id": "2001:Shu Qi",
       "local": true,
       "size": [
-        1200,
-        857
+        870,
+        722
       ],
       "faceDetected": false,
       "errors": [],
-      "sha256": "b27b92e0bb418b0ac8e379c77a650d20abb065f4d9d88bf5da30a340853c051a",
-      "url": "./assets/photos/5404da4d1b0d2df9b1ee66a8.jpg"
+      "sha256": "14d2f90af1229a5cf69dd610bc7be3e33f698974af45bf6715c6ed070ec22591",
+      "url": "./assets/photos/fb29d17e88c3d1ccfb47621e.jpg"
     },
     {
       "id": "2001:Will Smith",
