@@ -36,7 +36,7 @@ jobs:
           db=json.loads(re.search(r'<script[^>]*id="data"[^>]*>(.*?)</script>',original,re.S).group(1))
           cards={a['id']:a for a in db['cards'] if a['year']==2006}
           assert len(cards)==50 and set(cards)==set(rows)
-          fix={"2006:Jackie Earle Haley":[0.38,0.4,1]}
+          fix={"2006:Jackie Earle Haley":[0.52,0.4,1]}
           prior={x['id']:x for x in json.loads(pathlib.Path('data/2006-photo-audit.json').read_text())['rows']}
           used={r['sha256'] for k,r in prior.items() if k not in fix}
           lock=threading.Lock()
@@ -75,7 +75,7 @@ jobs:
                                   cx=x+fw*.5;cy=y+fh*.95
                               left=max(0,min(w-cw,round(cx-cw/2)));top=max(0,min(h-ch,round(cy-ch/2)))
                               out=im.crop((left,top,left+cw,top+ch)).resize((640,800),Image.Resampling.LANCZOS)
-                              dest=pathlib.Path('assets/photos')/(hashlib.sha256((id+'|2006-v5|'+url).encode()).hexdigest()[:24]+'.jpg')
+                              dest=pathlib.Path('assets/photos')/(hashlib.sha256((id+'|2006-v6|'+url).encode()).hexdigest()[:24]+'.jpg')
                               out.save(dest,'JPEG',quality=88,subsampling=2,progressive=False,optimize=True)
                           with Image.open(dest) as check:
                               assert check.format=='JPEG' and check.size==(640,800)
@@ -84,7 +84,7 @@ jobs:
                           with lock:
                               assert digest not in used
                               used.add(digest)
-                          result=dict(url='./'+dest.as_posix(),originalUrl=url,source=source,film=a['film'],filmYear=2006,kind='role',artist='',license='외부 작품 사진 · 재사용 권리 미확인',position='50% 50%',zoom=1,fit='cover',verification='baseline_jpeg_decoded',reviewRevision='2006-v5')
+                          result=dict(url='./'+dest.as_posix(),originalUrl=url,source=source,film=a['film'],filmYear=2006,kind='role',artist='',license='외부 작품 사진 · 재사용 권리 미확인',position='50% 50%',zoom=1,fit='cover',verification='baseline_jpeg_decoded',reviewRevision='2006-v6')
                           audit=dict(id=id,film=a['film'],role=a.get('roleName',''),url=result['url'],source=source,format='JPEG',size=[640,800],sourceSize=original_size,sha256=digest,faceCount=len(faces),crop=[left,top,cw,ch])
                           return id,result,audit
                       except Exception as e: print('SOURCE FAIL',id,str(e),flush=True)
@@ -100,7 +100,7 @@ jobs:
           assert original.count(marker)==1
           rule="if(el.dataset.photoId?.startsWith('2006:')){const p=("+json.dumps(inline,ensure_ascii=False,separators=(',',':'))+")[el.dataset.photoId];if(p&&safeImage(p.url)&&!brokenPhotos.has(p.url))return p;}"
           updated=re.sub(r'function currentPhoto\(el\)\{if\(el\.dataset\.photoId\?\.startsWith\(\x272006:\x27\)\)\{const p=\(.*?\)\[el\.dataset\.photoId\];if\(p&&safeImage\(p\.url\)&&!brokenPhotos\.has\(p\.url\)\)return p;\}',lambda m:marker+rule,original,count=1)
-          updated=re.sub(r'all-card-photos\.json\?v=[^\x27\x22]+','all-card-photos.json?v=2006-photo-v5',updated)
+          updated=re.sub(r'all-card-photos\.json\?v=[^\x27\x22]+','all-card-photos.json?v=2006-photo-v6',updated)
           assert re.search(r'<script[^>]*id="data"[^>]*>(.*?)</script>',updated,re.S).group(1)==re.search(r'<script[^>]*id="data"[^>]*>(.*?)</script>',original,re.S).group(1)
           html.write_text(updated)
           report={'year':2006,'total':len(cards),'saved':sum(bool(x[1]) for x in results),'missing':[x[0] for x in results if not x[1]],'dimensions':[640,800],'rosterAndStats':'Unchanged','rows':[x[2] for x in results if x[2]]}
