@@ -1,10 +1,8 @@
 {
   "year": 2006,
   "total": 50,
-  "saved": 49,
-  "missing": [
-    "2006:Sergi López"
-  ],
+  "saved": 50,
+  "missing": [],
   "dimensions": [
     640,
     800
@@ -39,24 +37,24 @@
       "id": "2006:Leonardo DiCaprio",
       "film": "The Departed",
       "role": "Billy Costigan",
-      "url": "./assets/photos/2b0c1a26b82b14a9c2d38dab.jpg",
-      "source": "https://www.independent.co.uk/arts-entertainment/films/news/the-departed-key-scene-that-scorsese-loved-but-didn-t-make-it-into-the-final-cut-a6892891.html",
+      "url": "./assets/photos/e09e659625be339ebfd787bd.jpg",
+      "source": "https://www.imdb.com/title/tt0407887/mediaviewer/rm2952233985/",
       "format": "JPEG",
       "size": [
         640,
         800
       ],
       "sourceSize": [
-        1200,
-        630
+        1168,
+        1752
       ],
-      "sha256": "ed990d98026f10e531e300321372469169449240a965c5e7f37a0da6bd41ceba",
+      "sha256": "6b1064aa4df2cfa504559e6f7918c51d3226365d87aa4b25473abf695afcd099",
       "faceCount": 0,
       "crop": [
-        348,
         0,
-        504,
-        630
+        0,
+        1168,
+        1460
       ]
     },
     {
@@ -87,24 +85,24 @@
       "id": "2006:Meryl Streep",
       "film": "The Devil Wears Prada",
       "role": "Miranda Priestly",
-      "url": "./assets/photos/23375f1103de53d1ccd2c487.jpg",
-      "source": "https://www.pinterest.com/pin/meryl-streep-as-miranda-priestly-production-still--3025924743154171/",
+      "url": "./assets/photos/c8312df9db8300c147627047.jpg",
+      "source": "https://www.looper.com/332943/why-the-devil-wears-prada-2-never-happened/",
       "format": "JPEG",
       "size": [
         640,
         800
       ],
       "sourceSize": [
-        968,
-        1105
+        1000,
+        563
       ],
-      "sha256": "c477057fdcb5a41d604e057facca83be364ad35aacb1ff477067260b84a7a4b3",
+      "sha256": "b5c67eb968d7fa54fe3938b6a8dbcd069b104b64db3c338f31cc527d2ee975b1",
       "faceCount": 0,
       "crop": [
-        42,
+        275,
         0,
-        884,
-        1105
+        450,
+        563
       ]
     },
     {
@@ -183,7 +181,7 @@
       "id": "2006:Penelope Cruz",
       "film": "Volver",
       "role": "",
-      "url": "./assets/photos/0ba3a04a91409663c407803c.jpg",
+      "url": "./assets/photos/c6ba485ad23e3bcb0a172c6c.jpg",
       "source": "https://www.imdb.com/es-es/title/tt0441909/mediaviewer/rm2887255296/",
       "format": "JPEG",
       "size": [
@@ -194,10 +192,10 @@
         1280,
         546
       ],
-      "sha256": "bcfbcb1f46d585c8031a4b12dad1a6ba68987eca2fa59f24e04eed8025dd0e87",
+      "sha256": "c1dcca7ed3d1a9c9de9591021f72ccc026709a18c3c8ce1ee835a25ae26498fe",
       "faceCount": 0,
       "crop": [
-        422,
+        754,
         0,
         437,
         546
@@ -801,6 +799,30 @@
         0,
         1168,
         1460
+      ]
+    },
+    {
+      "id": "2006:Sergi López",
+      "film": "Pan's Labyrinth",
+      "role": "Vidal",
+      "url": "./assets/photos/e321cd3bfdc51a573a0906b1.jpg",
+      "source": "https://www.imdb.com/title/tt0457430/mediaviewer/rm381587201/",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        1000,
+        533
+      ],
+      "sha256": "c85c9311a09c9358e2f9ea8c94734008d94fa0e8e1cb7d76759adc1576604ef1",
+      "faceCount": 0,
+      "crop": [
+        287,
+        0,
+        426,
+        533
       ]
     },
     {
