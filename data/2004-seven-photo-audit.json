@@ -1,0 +1,44 @@
+[
+  {
+    "name": "Morgan Freeman",
+    "film": "Million Dollar Baby",
+    "role": "Eddie Scrap-Iron Dupris",
+    "status": "source review required"
+  },
+  {
+    "name": "Hilary Swank",
+    "film": "Million Dollar Baby",
+    "role": "Maggie Fitzgerald",
+    "status": "source review required"
+  },
+  {
+    "name": "Jamie Foxx",
+    "film": "Ray",
+    "role": "Ray Charles",
+    "status": "source review required"
+  },
+  {
+    "name": "Cate Blanchett",
+    "film": "The Aviator",
+    "role": "Katharine Hepburn",
+    "status": "source review required"
+  },
+  {
+    "name": "Christian Bale",
+    "film": "The Machinist",
+    "role": "Trevor Reznik",
+    "status": "source review required"
+  },
+  {
+    "name": "Kate Winslet",
+    "film": "Eternal Sunshine of the Spotless Mind",
+    "role": "Clementine Kruczynski",
+    "status": "source review required"
+  },
+  {
+    "name": "Jim Carrey",
+    "film": "Eternal Sunshine of the Spotless Mind",
+    "role": "Joel Barish",
+    "status": "source review required"
+  }
+]
