@@ -127,7 +127,7 @@
       "id": "2005:Ralph Fiennes",
       "film": "The Constant Gardener",
       "role": "Justin Quayle",
-      "url": "./assets/photos/07fe2da561d474abc48926c8.jpg",
+      "url": "./assets/photos/a0bcf8bd3384a6e3cf158ad2.jpg",
       "source": "https://www.charactour.com/hub/characters/view/Justin-Quayle.The-Constant-Gardener",
       "format": "JPEG",
       "size": [
@@ -138,8 +138,8 @@
         800,
         440
       ],
-      "sha256": "5efdf411107f40dec3b5023a8e3317c1e6998c72fad10393f1aff478669506b7",
-      "framing": "portrait-crop-pending-visual-qa",
+      "sha256": "a09ad490db91a350707b00b8f950b5e988063915907c8c461dd0ff8f4e63653f",
+      "framing": "portrait-crop-manually-adjusted",
       "faceCount": 0
     },
     {
@@ -298,7 +298,7 @@
       "id": "2005:Eric Bana",
       "film": "Munich",
       "role": "Avner",
-      "url": "./assets/photos/02d6c75124273d847b62def9.jpg",
+      "url": "./assets/photos/cdef63fafe41bc686958445d.jpg",
       "source": "https://amblin.com/movie/munich/",
       "format": "JPEG",
       "size": [
@@ -309,8 +309,8 @@
         1920,
         1080
       ],
-      "sha256": "922edbd35f78f8e3b66682c0090717949ce6e6154cb75240c442791de638d055",
-      "framing": "portrait-crop-pending-visual-qa",
+      "sha256": "025096228e01f06b165237aab22ca0cec1700b53372189adf0ef7705fb4c9ec1",
+      "framing": "portrait-crop-manually-adjusted",
       "faceCount": 0
     },
     {
@@ -697,7 +697,7 @@
       "id": "2005:David Strathairn",
       "film": "Good Night, and Good Luck.",
       "role": "",
-      "url": "./assets/photos/e428b2fbcad210fc9ffb61cd.jpg",
+      "url": "./assets/photos/af6fb0cfa2f9381b9f591f40.jpg",
       "source": "https://www.moma.org/calendar/events/6783",
       "format": "JPEG",
       "size": [
@@ -708,8 +708,8 @@
         775,
         525
       ],
-      "sha256": "a4973345c2486f567fa065c18e10d0b4184a7c30466cfa8a1ee32b4429585daf",
-      "framing": "portrait-crop-pending-visual-qa",
+      "sha256": "c79af25c0f5207d019c74e3a16236b27b1400cd125335e37e3a928043ac3ee4b",
+      "framing": "portrait-crop-manually-adjusted",
       "faceCount": 0
     },
     {
@@ -811,7 +811,7 @@
       "id": "2005:Juliette Binoche",
       "film": "Cache",
       "role": "",
-      "url": "./assets/photos/27f1fa2a2c3e4d376647c1c6.jpg",
+      "url": "./assets/photos/9deb8958c2c3ab5c2ba2c6b9.jpg",
       "source": "https://mubi.com/pt/us/films/hidden",
       "format": "JPEG",
       "size": [
@@ -822,8 +822,8 @@
         1280,
         960
       ],
-      "sha256": "0e00555185124e3db636737cb8cdf8776d69dcf8775278309a91251cbf3d4149",
-      "framing": "portrait-crop-pending-visual-qa",
+      "sha256": "223d8e6deb7f82db564b23237037f81c253e556e31a2df37c0c70308dc34e686",
+      "framing": "portrait-crop-manually-adjusted",
       "faceCount": 0
     },
     {
@@ -849,7 +849,7 @@
       "id": "2005:Romain Duris",
       "film": "The Beat That My Heart Skipped",
       "role": "",
-      "url": "./assets/photos/901e67399abf9cba9b26289f.jpg",
+      "url": "./assets/photos/0938f8499dcdf06b4334b8dd.jpg",
       "source": "https://www.rogerebert.com/reviews/the-beat-that-my-heart-skipped-2005",
       "format": "JPEG",
       "size": [
@@ -860,8 +860,8 @@
         800,
         554
       ],
-      "sha256": "4508c6694d3b31e7ef375db8e787d86c7b02a2bdee5ea9b91a248719dbbe98c4",
-      "framing": "portrait-crop-pending-visual-qa",
+      "sha256": "e2321a3413c28e382f23f6f9025430778ca2a1c9675a069c5afc9dbdafad74cf",
+      "framing": "portrait-crop-manually-adjusted",
       "faceCount": 0
     },
     {
