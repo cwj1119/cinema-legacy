@@ -1,0 +1,1471 @@
+{
+  "year": 2001,
+  "revision": "2001-balance-v3-manual",
+  "basis": "1990–2000 수동 검수 기준과 특히 1999/2000 클래스, 당해 작품의 연기·시장성·특화 가치. 6개 스탯 평균 반올림으로 OVR 산출; 2001년 등급 기준 S 90+, A 85–89, B 80–84, C 74–79, D 이하. 등급 분포 강제 할당 없음.",
+  "statOrder": [
+    "연기력",
+    "티켓파워",
+    "카리스마",
+    "연기 스펙트럼",
+    "신체 연기",
+    "프로페셔널리즘"
+  ],
+  "sources": [
+    "https://www.oscars.org/oscars/ceremonies/2002/T",
+    "https://www.festival-cannes.com/en/retrospective/2001/awards/",
+    "https://www.screendaily.com/shaolin-soccer-scores-at-hong-kong-film-awards/408955.article",
+    "https://file.koreanfilm.org/news12.html"
+  ],
+  "rows": [
+    {
+      "id": "2001:Denzel Washington",
+      "film": "Training Day",
+      "previous": {
+        "tier": "S",
+        "ovr": 93,
+        "stats": [
+          99,
+          92,
+          99,
+          95,
+          82,
+          88
+        ]
+      },
+      "revised": {
+        "tier": "S",
+        "ovr": 94,
+        "stats": [
+          99,
+          93,
+          99,
+          97,
+          85,
+          89
+        ]
+      },
+      "reason": "오스카 남우주연상, 기존 선역 이미지의 파격적 전환과 2001년의 대표 퍼포먼스."
+    },
+    {
+      "id": "2001:Jennifer Connelly",
+      "film": "A Beautiful Mind",
+      "previous": {
+        "tier": "B",
+        "ovr": 82,
+        "stats": [
+          96,
+          68,
+          88,
+          89,
+          65,
+          84
+        ]
+      },
+      "revised": {
+        "tier": "B",
+        "ovr": 83,
+        "stats": [
+          97,
+          70,
+          90,
+          89,
+          65,
+          85
+        ]
+      },
+      "reason": "오스카 여우조연상, 섬세한 감정 연기 상승. 당시 단독 흥행력은 제한적."
+    },
+    {
+      "id": "2001:Halle Berry",
+      "film": "Monster's Ball",
+      "previous": {
+        "tier": "A",
+        "ovr": 85,
+        "stats": [
+          97,
+          78,
+          92,
+          87,
+          69,
+          85
+        ]
+      },
+      "revised": {
+        "tier": "A",
+        "ovr": 86,
+        "stats": [
+          98,
+          81,
+          93,
+          87,
+          69,
+          86
+        ]
+      },
+      "reason": "오스카 여우주연상, 역사적 수상과 그해 작품 활동. 전문 연기력과 종합 등급 구분."
+    },
+    {
+      "id": "2001:Jim Broadbent",
+      "film": "Iris",
+      "previous": {
+        "tier": "B",
+        "ovr": 80,
+        "stats": [
+          97,
+          54,
+          86,
+          91,
+          63,
+          86
+        ]
+      },
+      "revised": {
+        "tier": "B",
+        "ovr": 80,
+        "stats": [
+          98,
+          54,
+          87,
+          92,
+          62,
+          87
+        ]
+      },
+      "reason": "오스카 남우조연상, 연기력 상승. 조연 중심의 흥행력·신체 연기 한계 유지."
+    },
+    {
+      "id": "2001:Nicole Kidman",
+      "film": "Moulin Rouge!",
+      "previous": {
+        "tier": "S",
+        "ovr": 92,
+        "stats": [
+          96,
+          92,
+          96,
+          94,
+          88,
+          87
+        ]
+      },
+      "revised": {
+        "tier": "S",
+        "ovr": 92,
+        "stats": [
+          97,
+          92,
+          96,
+          95,
+          87,
+          87
+        ]
+      },
+      "reason": "물랑 루즈와 디 아더스가 동시에 보여 준 뮤지컬·심리극의 전성기."
+    },
+    {
+      "id": "2001:Audrey Tautou",
+      "film": "Amélie",
+      "previous": {
+        "tier": "B",
+        "ovr": 83,
+        "stats": [
+          93,
+          73,
+          95,
+          82,
+          72,
+          83
+        ]
+      },
+      "revised": {
+        "tier": "B",
+        "ovr": 84,
+        "stats": [
+          94,
+          75,
+          96,
+          82,
+          72,
+          84
+        ]
+      },
+      "reason": "아멜리에의 대표적 캐릭터, 작품 중심의 돌파구. 당시 커리어 및 시장 규모를 감안."
+    },
+    {
+      "id": "2001:Daniel Radcliffe",
+      "film": "Harry Potter and the Sorcerer's Stone",
+      "previous": {
+        "tier": "C",
+        "ovr": 76,
+        "stats": [
+          82,
+          70,
+          86,
+          70,
+          69,
+          78
+        ]
+      },
+      "revised": {
+        "tier": "C",
+        "ovr": 74,
+        "stats": [
+          81,
+          67,
+          85,
+          67,
+          67,
+          78
+        ]
+      },
+      "reason": "첫 해리 포터의 상징성은 높지만 아역의 개인 티켓파워와 스펙트럼 제한."
+    },
+    {
+      "id": "2001:George Clooney",
+      "film": "Ocean's Eleven",
+      "previous": {
+        "tier": "A",
+        "ovr": 85,
+        "stats": [
+          88,
+          92,
+          95,
+          84,
+          69,
+          84
+        ]
+      },
+      "revised": {
+        "tier": "B",
+        "ovr": 84,
+        "stats": [
+          88,
+          92,
+          94,
+          82,
+          67,
+          83
+        ]
+      },
+      "reason": "오션스 일레븐의 스타 파워는 유지하되 앙상블과 퍼포먼스 강도를 반영."
+    },
+    {
+      "id": "2001:Isabelle Huppert",
+      "film": "The Piano Teacher",
+      "previous": {
+        "tier": "A",
+        "ovr": 85,
+        "stats": [
+          99,
+          65,
+          94,
+          96,
+          67,
+          87
+        ]
+      },
+      "revised": {
+        "tier": "A",
+        "ovr": 87,
+        "stats": [
+          99,
+          68,
+          95,
+          98,
+          69,
+          90
+        ]
+      },
+      "reason": "피아니스트의 칸 여우주연상, 최고 수준의 연기력과 표현 폭. 시장 규모는 별도."
+    },
+    {
+      "id": "2001:Naomi Watts",
+      "film": "Mulholland Drive",
+      "previous": {
+        "tier": "B",
+        "ovr": 83,
+        "stats": [
+          98,
+          59,
+          94,
+          96,
+          68,
+          85
+        ]
+      },
+      "revised": {
+        "tier": "A",
+        "ovr": 85,
+        "stats": [
+          99,
+          63,
+          95,
+          97,
+          70,
+          86
+        ]
+      },
+      "reason": "멀홀랜드 드라이브의 변신과 이중적 표현을 상향. 당시 신인에 가까운 티켓파워 제한."
+    },
+    {
+      "id": "2001:Elijah Wood",
+      "film": "The Lord of the Rings: The Fellowship of the Ring",
+      "previous": {
+        "tier": "B",
+        "ovr": 82,
+        "stats": [
+          88,
+          71,
+          86,
+          81,
+          84,
+          83
+        ]
+      },
+      "revised": {
+        "tier": "B",
+        "ovr": 81,
+        "stats": [
+          86,
+          69,
+          86,
+          79,
+          83,
+          82
+        ]
+      },
+      "reason": "프로도 역할의 중요성 인정, 1편 당시의 개별 커리어·경험 반영."
+    },
+    {
+      "id": "2001:Brad Pitt",
+      "film": "Ocean's Eleven",
+      "previous": {
+        "tier": "A",
+        "ovr": 86,
+        "stats": [
+          85,
+          93,
+          96,
+          83,
+          73,
+          85
+        ]
+      },
+      "revised": {
+        "tier": "B",
+        "ovr": 84,
+        "stats": [
+          85,
+          93,
+          95,
+          81,
+          70,
+          82
+        ]
+      },
+      "reason": "오션스 일레븐에서의 매력과 흥행력은 유지, 파이트 클럽 1999년과 차별화."
+    },
+    {
+      "id": "2001:Gene Hackman",
+      "film": "The Royal Tenenbaums",
+      "previous": {
+        "tier": "A",
+        "ovr": 85,
+        "stats": [
+          96,
+          78,
+          92,
+          91,
+          64,
+          86
+        ]
+      },
+      "revised": {
+        "tier": "A",
+        "ovr": 85,
+        "stats": [
+          96,
+          79,
+          92,
+          91,
+          64,
+          87
+        ]
+      },
+      "reason": "로얄 테넌바움의 개성 있는 베테랑 연기와 2001년 활동을 인정."
+    },
+    {
+      "id": "2001:Jun Ji-hyun",
+      "film": "My Sassy Girl",
+      "previous": {
+        "tier": "A",
+        "ovr": 85,
+        "stats": [
+          93,
+          81,
+          96,
+          79,
+          78,
+          82
+        ]
+      },
+      "revised": {
+        "tier": "A",
+        "ovr": 85,
+        "stats": [
+          93,
+          80,
+          96,
+          79,
+          77,
+          83
+        ]
+      },
+      "reason": "엽기적인 그녀의 당시 한국 시장과 캐릭터 영향력 인정, 커리어 폭은 보수적."
+    },
+    {
+      "id": "2001:Ian McKellen",
+      "film": "The Lord of the Rings: The Fellowship of the Ring",
+      "previous": {
+        "tier": "A",
+        "ovr": 87,
+        "stats": [
+          96,
+          75,
+          95,
+          92,
+          74,
+          88
+        ]
+      },
+      "revised": {
+        "tier": "A",
+        "ovr": 86,
+        "stats": [
+          97,
+          75,
+          95,
+          91,
+          71,
+          88
+        ]
+      },
+      "reason": "간달프의 상징성과 아카데미 후보 경력 반영; 액션 수치에 일부 절제."
+    },
+    {
+      "id": "2001:Ethan Hawke",
+      "film": "Training Day",
+      "previous": {
+        "tier": "B",
+        "ovr": 84,
+        "stats": [
+          94,
+          76,
+          88,
+          89,
+          75,
+          84
+        ]
+      },
+      "revised": {
+        "tier": "B",
+        "ovr": 83,
+        "stats": [
+          94,
+          75,
+          88,
+          87,
+          72,
+          83
+        ]
+      },
+      "reason": "트레이닝 데이의 오스카 조연 후보 퍼포먼스를 인정하되 개인 흥행력은 과대평가하지 않음."
+    },
+    {
+      "id": "2001:Ewan McGregor",
+      "film": "Moulin Rouge!",
+      "previous": {
+        "tier": "A",
+        "ovr": 86,
+        "stats": [
+          93,
+          79,
+          91,
+          87,
+          84,
+          83
+        ]
+      },
+      "revised": {
+        "tier": "B",
+        "ovr": 84,
+        "stats": [
+          92,
+          79,
+          90,
+          84,
+          78,
+          83
+        ]
+      },
+      "reason": "물랑 루즈 주연의 노래와 감정 연기 강점 반영, 동시기 커리어와 비교해 B 상단."
+    },
+    {
+      "id": "2001:Ed Harris",
+      "film": "A Beautiful Mind",
+      "previous": {
+        "tier": "B",
+        "ovr": 82,
+        "stats": [
+          93,
+          73,
+          87,
+          88,
+          65,
+          85
+        ]
+      },
+      "revised": {
+        "tier": "B",
+        "ovr": 81,
+        "stats": [
+          93,
+          72,
+          87,
+          85,
+          64,
+          85
+        ]
+      },
+      "reason": "뷰티풀 마인드 조연에서의 안정감, 2000년 폴락보다 낮은 역할 비중."
+    },
+    {
+      "id": "2001:Laura Harring",
+      "film": "Mulholland Drive",
+      "previous": {
+        "tier": "C",
+        "ovr": 77,
+        "stats": [
+          91,
+          51,
+          89,
+          82,
+          66,
+          80
+        ]
+      },
+      "revised": {
+        "tier": "C",
+        "ovr": 75,
+        "stats": [
+          90,
+          49,
+          87,
+          80,
+          64,
+          79
+        ]
+      },
+      "reason": "멀홀랜드 드라이브 주요 역할의 매력 인정, 당시 단독 흥행력과 연기 폭 제한."
+    },
+    {
+      "id": "2001:Viggo Mortensen",
+      "film": "The Lord of the Rings: The Fellowship of the Ring",
+      "previous": {
+        "tier": "A",
+        "ovr": 86,
+        "stats": [
+          91,
+          69,
+          94,
+          86,
+          90,
+          85
+        ]
+      },
+      "revised": {
+        "tier": "B",
+        "ovr": 84,
+        "stats": [
+          91,
+          68,
+          94,
+          84,
+          85,
+          83
+        ]
+      },
+      "reason": "아라곤으로 도약한 해이나 이후 시리즈의 완성된 커리어를 선반영하지 않음."
+    },
+    {
+      "id": "2001:Sean Bean",
+      "film": "The Lord of the Rings: The Fellowship of the Ring",
+      "previous": {
+        "tier": "B",
+        "ovr": 83,
+        "stats": [
+          92,
+          64,
+          89,
+          86,
+          81,
+          83
+        ]
+      },
+      "revised": {
+        "tier": "B",
+        "ovr": 81,
+        "stats": [
+          90,
+          63,
+          88,
+          83,
+          78,
+          82
+        ]
+      },
+      "reason": "보로미르의 강렬한 조연, 캐릭터성과 신체 연기에 집중."
+    },
+    {
+      "id": "2001:Alan Rickman",
+      "film": "Harry Potter and the Sorcerer's Stone",
+      "previous": {
+        "tier": "B",
+        "ovr": 82,
+        "stats": [
+          92,
+          70,
+          94,
+          88,
+          62,
+          85
+        ]
+      },
+      "revised": {
+        "tier": "B",
+        "ovr": 81,
+        "stats": [
+          93,
+          69,
+          93,
+          87,
+          61,
+          85
+        ]
+      },
+      "reason": "스네이프의 강력한 존재감, 첫 편의 조연 분량과 당시 시장 가치 구분."
+    },
+    {
+      "id": "2001:Ben Stiller",
+      "film": "Zoolander",
+      "previous": {
+        "tier": "B",
+        "ovr": 83,
+        "stats": [
+          88,
+          87,
+          91,
+          80,
+          72,
+          81
+        ]
+      },
+      "revised": {
+        "tier": "C",
+        "ovr": 79,
+        "stats": [
+          85,
+          84,
+          87,
+          76,
+          65,
+          78
+        ]
+      },
+      "reason": "쥬랜더의 후대 컬트 위상을 당시 흥행력과 혼동하지 않음."
+    },
+    {
+      "id": "2001:Sissy Spacek",
+      "film": "In the Bedroom",
+      "previous": {
+        "tier": "B",
+        "ovr": 83,
+        "stats": [
+          98,
+          64,
+          91,
+          94,
+          61,
+          87
+        ]
+      },
+      "revised": {
+        "tier": "B",
+        "ovr": 83,
+        "stats": [
+          98,
+          65,
+          91,
+          94,
+          61,
+          88
+        ]
+      },
+      "reason": "인 더 베드룸의 오스카 주연 후보에 걸맞은 연기력, 특화 캐스팅 가치."
+    },
+    {
+      "id": "2001:Tom Wilkinson",
+      "film": "In the Bedroom",
+      "previous": {
+        "tier": "B",
+        "ovr": 80,
+        "stats": [
+          97,
+          57,
+          90,
+          90,
+          62,
+          85
+        ]
+      },
+      "revised": {
+        "tier": "C",
+        "ovr": 79,
+        "stats": [
+          97,
+          55,
+          89,
+          90,
+          61,
+          84
+        ]
+      },
+      "reason": "인 더 베드룸 오스카 주연 후보로 연기력 97 유지, 개인 티켓파워 낮음."
+    },
+    {
+      "id": "2001:Russell Crowe",
+      "film": "A Beautiful Mind",
+      "previous": {
+        "tier": "S",
+        "ovr": 91,
+        "stats": [
+          98,
+          95,
+          96,
+          95,
+          76,
+          86
+        ]
+      },
+      "revised": {
+        "tier": "S",
+        "ovr": 92,
+        "stats": [
+          99,
+          95,
+          96,
+          95,
+          79,
+          87
+        ]
+      },
+      "reason": "뷰티풀 마인드의 변신 연기와 오스카 주연 후보, 2000년 글래디에이터 93과 구분."
+    },
+    {
+      "id": "2001:Sean Penn",
+      "film": "I Am Sam",
+      "previous": {
+        "tier": "A",
+        "ovr": 86,
+        "stats": [
+          96,
+          76,
+          89,
+          93,
+          75,
+          84
+        ]
+      },
+      "revised": {
+        "tier": "A",
+        "ovr": 85,
+        "stats": [
+          97,
+          74,
+          88,
+          93,
+          72,
+          85
+        ]
+      },
+      "reason": "아이 엠 샘의 변신 연기 및 오스카 후보, 종합 능력치 거품 소폭 제거."
+    },
+    {
+      "id": "2001:Michelle Pfeiffer",
+      "film": "I Am Sam",
+      "previous": {
+        "tier": "B",
+        "ovr": 83,
+        "stats": [
+          90,
+          83,
+          87,
+          86,
+          64,
+          85
+        ]
+      },
+      "revised": {
+        "tier": "B",
+        "ovr": 81,
+        "stats": [
+          89,
+          82,
+          86,
+          84,
+          62,
+          84
+        ]
+      },
+      "reason": "아이 엠 샘의 조연 역할에 맞춰 연기·시장 가치는 안정적으로 유지."
+    },
+    {
+      "id": "2001:Billy Bob Thornton",
+      "film": "Monster's Ball",
+      "previous": {
+        "tier": "B",
+        "ovr": 83,
+        "stats": [
+          96,
+          69,
+          91,
+          89,
+          66,
+          84
+        ]
+      },
+      "revised": {
+        "tier": "B",
+        "ovr": 82,
+        "stats": [
+          96,
+          69,
+          90,
+          88,
+          63,
+          84
+        ]
+      },
+      "reason": "몬스터 볼에서의 깊이 있는 연기, 시장 파워와 범용성은 절제."
+    },
+    {
+      "id": "2001:Maggie Smith",
+      "film": "Gosford Park",
+      "previous": {
+        "tier": "B",
+        "ovr": 80,
+        "stats": [
+          94,
+          60,
+          89,
+          91,
+          61,
+          86
+        ]
+      },
+      "revised": {
+        "tier": "C",
+        "ovr": 79,
+        "stats": [
+          94,
+          58,
+          89,
+          90,
+          59,
+          84
+        ]
+      },
+      "reason": "고스포드 파크의 훌륭한 조연과 오스카 후보, 개인 흥행력 및 신체 연기 제한."
+    },
+    {
+      "id": "2001:Helen Mirren",
+      "film": "Gosford Park",
+      "previous": {
+        "tier": "B",
+        "ovr": 82,
+        "stats": [
+          96,
+          66,
+          89,
+          92,
+          64,
+          86
+        ]
+      },
+      "revised": {
+        "tier": "B",
+        "ovr": 81,
+        "stats": [
+          96,
+          65,
+          88,
+          91,
+          61,
+          84
+        ]
+      },
+      "reason": "고스포드 파크 오스카 후보, 연기력 96 유지 및 다른 영역 보수적 평가."
+    },
+    {
+      "id": "2001:Gwyneth Paltrow",
+      "film": "The Royal Tenenbaums",
+      "previous": {
+        "tier": "B",
+        "ovr": 82,
+        "stats": [
+          89,
+          83,
+          88,
+          83,
+          64,
+          82
+        ]
+      },
+      "revised": {
+        "tier": "B",
+        "ovr": 80,
+        "stats": [
+          89,
+          79,
+          87,
+          82,
+          64,
+          81
+        ]
+      },
+      "reason": "로얄 테넌바움의 인상적 조연이지만 1998년 주연 전성기와 구분."
+    },
+    {
+      "id": "2001:Haley Joel Osment",
+      "film": "A.I. Artificial Intelligence",
+      "previous": {
+        "tier": "B",
+        "ovr": 80,
+        "stats": [
+          94,
+          70,
+          88,
+          84,
+          62,
+          82
+        ]
+      },
+      "revised": {
+        "tier": "C",
+        "ovr": 79,
+        "stats": [
+          94,
+          67,
+          87,
+          83,
+          62,
+          81
+        ]
+      },
+      "reason": "A.I.의 섬세한 아역 연기력 94 유지, 어린 배우의 시장 파워와 스펙트럼 제한."
+    },
+    {
+      "id": "2001:Jake Gyllenhaal",
+      "film": "Donnie Darko",
+      "previous": {
+        "tier": "C",
+        "ovr": 77,
+        "stats": [
+          90,
+          56,
+          87,
+          82,
+          65,
+          79
+        ]
+      },
+      "revised": {
+        "tier": "C",
+        "ovr": 76,
+        "stats": [
+          90,
+          54,
+          86,
+          81,
+          65,
+          79
+        ]
+      },
+      "reason": "도니 다코의 잠재력을 인정하되 후대의 명성과 당시 시장을 구분."
+    },
+    {
+      "id": "2001:Brendan Fraser",
+      "film": "The Mummy Returns",
+      "previous": {
+        "tier": "B",
+        "ovr": 83,
+        "stats": [
+          80,
+          88,
+          89,
+          74,
+          86,
+          82
+        ]
+      },
+      "revised": {
+        "tier": "B",
+        "ovr": 82,
+        "stats": [
+          80,
+          86,
+          88,
+          73,
+          86,
+          80
+        ]
+      },
+      "reason": "미이라 2 흥행·액션 강점을 인정, 다른 영역 소폭 조정."
+    },
+    {
+      "id": "2001:Rachel Weisz",
+      "film": "The Mummy Returns",
+      "previous": {
+        "tier": "B",
+        "ovr": 80,
+        "stats": [
+          84,
+          72,
+          87,
+          78,
+          78,
+          81
+        ]
+      },
+      "revised": {
+        "tier": "C",
+        "ovr": 79,
+        "stats": [
+          83,
+          71,
+          85,
+          75,
+          77,
+          80
+        ]
+      },
+      "reason": "미이라 2에서의 매력과 액션 적성, 당시 시장과 연기 폭을 보수적으로 평가."
+    },
+    {
+      "id": "2001:Vin Diesel",
+      "film": "The Fast and the Furious",
+      "previous": {
+        "tier": "B",
+        "ovr": 81,
+        "stats": [
+          78,
+          74,
+          93,
+          69,
+          91,
+          79
+        ]
+      },
+      "revised": {
+        "tier": "C",
+        "ovr": 79,
+        "stats": [
+          77,
+          71,
+          92,
+          67,
+          90,
+          78
+        ]
+      },
+      "reason": "분노의 질주 초창기의 액션·카리스마 특화, 이후 글로벌 전성기 반영 금지."
+    },
+    {
+      "id": "2001:Branko Đurić",
+      "film": "No Man's Land",
+      "previous": {
+        "tier": "C",
+        "ovr": 76,
+        "stats": [
+          91,
+          48,
+          84,
+          81,
+          69,
+          81
+        ]
+      },
+      "revised": {
+        "tier": "C",
+        "ovr": 75,
+        "stats": [
+          91,
+          46,
+          83,
+          81,
+          66,
+          80
+        ]
+      },
+      "reason": "노 맨스 랜드의 강력한 주연 연기, 시장 규모와 낮은 단독 흥행력 반영."
+    },
+    {
+      "id": "2001:Benoît Magimel",
+      "film": "The Piano Teacher",
+      "previous": {
+        "tier": "C",
+        "ovr": 78,
+        "stats": [
+          94,
+          53,
+          86,
+          83,
+          72,
+          80
+        ]
+      },
+      "revised": {
+        "tier": "B",
+        "ovr": 80,
+        "stats": [
+          96,
+          55,
+          88,
+          85,
+          73,
+          82
+        ]
+      },
+      "reason": "피아니스트로 칸 남우주연상. 배우의 연기력 상향, 티켓파워 및 경력은 보수적."
+    },
+    {
+      "id": "2001:Shu Qi",
+      "film": "Millennium Mambo",
+      "previous": {
+        "tier": "B",
+        "ovr": 82,
+        "stats": [
+          95,
+          73,
+          92,
+          85,
+          66,
+          83
+        ]
+      },
+      "revised": {
+        "tier": "B",
+        "ovr": 81,
+        "stats": [
+          95,
+          70,
+          92,
+          83,
+          64,
+          82
+        ]
+      },
+      "reason": "밀레니엄 맘보의 섬세한 연기와 아시아 시장 가치 반영, 범용 점수 절제."
+    },
+    {
+      "id": "2001:Will Smith",
+      "film": "Ali",
+      "previous": {
+        "tier": "S",
+        "ovr": 91,
+        "stats": [
+          94,
+          94,
+          92,
+          86,
+          92,
+          85
+        ]
+      },
+      "revised": {
+        "tier": "A",
+        "ovr": 89,
+        "stats": [
+          94,
+          92,
+          92,
+          84,
+          89,
+          84
+        ]
+      },
+      "reason": "알리의 오스카 후보급 변신 인정, 최전성기 S급과 구분하여 A 상단."
+    },
+    {
+      "id": "2001:Renee Zellweger",
+      "film": "Bridget Jones's Diary",
+      "previous": {
+        "tier": "A",
+        "ovr": 86,
+        "stats": [
+          94,
+          83,
+          91,
+          86,
+          76,
+          83
+        ]
+      },
+      "revised": {
+        "tier": "A",
+        "ovr": 86,
+        "stats": [
+          95,
+          85,
+          92,
+          86,
+          73,
+          85
+        ]
+      },
+      "reason": "브리짓 존스의 일기 오스카 후보 및 캐릭터성과 당시 흥행력 상승."
+    },
+    {
+      "id": "2001:Stephen Chow",
+      "film": "Shaolin Soccer",
+      "previous": {
+        "tier": "A",
+        "ovr": 89,
+        "stats": [
+          91,
+          93,
+          96,
+          83,
+          85,
+          83
+        ]
+      },
+      "revised": {
+        "tier": "S",
+        "ovr": 91,
+        "stats": [
+          94,
+          96,
+          98,
+          85,
+          90,
+          84
+        ]
+      },
+      "reason": "소림축구의 홍콩 흥행 기록과 홍콩금상장 남우주연상·감독상, 대표작으로 S 승격."
+    },
+    {
+      "id": "2001:Tom Cruise",
+      "film": "Vanilla Sky",
+      "previous": {
+        "tier": "A",
+        "ovr": 89,
+        "stats": [
+          90,
+          98,
+          95,
+          88,
+          76,
+          86
+        ]
+      },
+      "revised": {
+        "tier": "A",
+        "ovr": 88,
+        "stats": [
+          88,
+          98,
+          94,
+          86,
+          75,
+          86
+        ]
+      },
+      "reason": "바닐라 스카이의 스타 파워 및 감정 연기, 1996·1999년 S급 퍼포먼스와 구분."
+    },
+    {
+      "id": "2001:Choi Min-sik",
+      "film": "Failan",
+      "previous": {
+        "tier": "A",
+        "ovr": 85,
+        "stats": [
+          98,
+          74,
+          91,
+          91,
+          72,
+          84
+        ]
+      },
+      "revised": {
+        "tier": "A",
+        "ovr": 85,
+        "stats": [
+          99,
+          74,
+          92,
+          91,
+          70,
+          85
+        ]
+      },
+      "reason": "파이란 청룡영화상 남우주연상, 연기력 99 및 캐릭터 가치. 당시 시장 규모는 별도."
+    },
+    {
+      "id": "2001:Jackie Chan",
+      "film": "Rush Hour 2",
+      "previous": {
+        "tier": "A",
+        "ovr": 89,
+        "stats": [
+          80,
+          95,
+          96,
+          76,
+          99,
+          88
+        ]
+      },
+      "revised": {
+        "tier": "A",
+        "ovr": 89,
+        "stats": [
+          80,
+          95,
+          96,
+          75,
+          99,
+          87
+        ]
+      },
+      "reason": "러시 아워 2의 흥행 및 독보적인 액션 신체능력 유지, 연기 스펙트럼 구분."
+    },
+    {
+      "id": "2001:Jude Law",
+      "film": "A.I. Artificial Intelligence",
+      "previous": {
+        "tier": "A",
+        "ovr": 86,
+        "stats": [
+          93,
+          77,
+          92,
+          87,
+          84,
+          82
+        ]
+      },
+      "revised": {
+        "tier": "B",
+        "ovr": 84,
+        "stats": [
+          92,
+          77,
+          91,
+          86,
+          78,
+          81
+        ]
+      },
+      "reason": "A.I.와 에너미 앳 더 게이트의 입지 강화, 경력 및 조연/앙상블 역할에 맞춰 B 상단."
+    },
+    {
+      "id": "2001:Reese Witherspoon",
+      "film": "Legally Blonde",
+      "previous": {
+        "tier": "B",
+        "ovr": 82,
+        "stats": [
+          91,
+          78,
+          91,
+          82,
+          68,
+          82
+        ]
+      },
+      "revised": {
+        "tier": "B",
+        "ovr": 83,
+        "stats": [
+          92,
+          80,
+          92,
+          82,
+          69,
+          83
+        ]
+      },
+      "reason": "금발이 너무해의 캐릭터와 본격적인 주연 스타 도약 반영."
+    },
+    {
+      "id": "2001:Angelina Jolie",
+      "film": "Lara Croft: Tomb Raider",
+      "previous": {
+        "tier": "A",
+        "ovr": 85,
+        "stats": [
+          79,
+          85,
+          95,
+          75,
+          94,
+          82
+        ]
+      },
+      "revised": {
+        "tier": "B",
+        "ovr": 84,
+        "stats": [
+          79,
+          85,
+          95,
+          73,
+          93,
+          80
+        ]
+      },
+      "reason": "툼 레이더의 액션과 스타 파워 높게 유지하되 1999년 오스카 연기와는 구분."
+    },
+    {
+      "id": "2001:Jang Dong-gun",
+      "film": "Friend",
+      "previous": {
+        "tier": "B",
+        "ovr": 84,
+        "stats": [
+          89,
+          84,
+          93,
+          78,
+          78,
+          82
+        ]
+      },
+      "revised": {
+        "tier": "B",
+        "ovr": 83,
+        "stats": [
+          90,
+          83,
+          93,
+          77,
+          75,
+          81
+        ]
+      },
+      "reason": "친구의 흥행·인기와 강한 역할 인정, 당시 범용성과 국제 시장 파워 절제."
+    }
+  ]
+}
