@@ -10,7 +10,7 @@
     800
   ],
   "distinctUrls": 50,
-  "visualReview": "Source stills and crop contact sheets reviewed; live browser verification pending.",
+  "visualReview": "Downloaded/local JPEG contact sheets individually reviewed; Chrome live card layout spot-checked.",
   "rosterAndStats": "Unchanged; photo map only",
   "rows": [
     {
@@ -613,5 +613,26 @@
         800
       ]
     }
-  ]
+  ],
+  "liveBrowser": {
+    "verified": true,
+    "url": "https://cwj1119.github.io/cinema-legacy/?preview=2003&roster=all&v=46b7097-final",
+    "testedCommit": "46b7097efe5d6a83236ef3de4a722a9025b9fb66",
+    "cards": 50,
+    "loaded": 50,
+    "localJpegPaths": 50,
+    "naturalDimensions": [
+      640,
+      800
+    ],
+    "displayDimensions": [
+      204,
+      254
+    ],
+    "distinctPaths": 50,
+    "distinctSHA256": 50,
+    "nonKoreanNames": [],
+    "missing": [],
+    "browser": "Chrome"
+  }
 }
