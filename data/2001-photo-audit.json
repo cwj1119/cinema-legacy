@@ -514,13 +514,13 @@
       "id": "2001:Stephen Chow",
       "local": true,
       "size": [
-        800,
-        450
+        663,
+        405
       ],
       "faceDetected": false,
       "errors": [],
-      "sha256": "01b2cb0a807932e3ae3bf042996a44abc694af05a1455a6a33554527be0d2757",
-      "url": "./assets/photos/1797198692381cce3a5b5ef6.jpg"
+      "sha256": "b0eafcd8273eddeabebc131431e79e1a80312c809b994ab2ec8b17861a12d96a",
+      "url": "./assets/photos/e03d35512abe5285243c6055.jpg"
     },
     {
       "id": "2001:Tom Cruise",
