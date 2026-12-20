@@ -10,7 +10,7 @@ permissions:
   contents: write
 concurrency:
   group: cache-2001
-  cancel-in-progress: false
+  cancel-in-progress: true
 jobs:
   cache:
     runs-on: ubuntu-latest
@@ -19,13 +19,12 @@ jobs:
       - uses: actions/checkout@v4
         with:
           ref: main
-      - run: pip install pillow opencv-python-headless
+      - run: pip install pillow
       - name: Download and decode selected 2001 stills
         run: |
           python - <<'PY'
           import pathlib,json,hashlib,io,urllib.request,concurrent.futures,re
           from PIL import Image,ImageOps
-          import cv2, numpy as np
           p=pathlib.Path('all-card-photos.json')
           j=json.loads(p.read_text())
           manifest=json.loads(pathlib.Path('data/2001-photo-sources.json').read_text())
@@ -35,23 +34,21 @@ jobs:
           for id,v in manifest.items():
               assert v['film']==actual[id]['film'] and v['filmYear']==2001 and re.search('[가-힣]',v['nameKo'])
           def position(im):
-              # Preserve the source image; adjust CSS framing toward the most prominent detected face.
-              gray=cv2.cvtColor(np.asarray(im),cv2.COLOR_RGB2GRAY)
-              cascade=cv2.CascadeClassifier(cv2.data.haarcascades+'haarcascade_frontalface_default.xml')
-              found=cascade.detectMultiScale(gray,scaleFactor=1.1,minNeighbors=5,minSize=(32,32))
-              if len(found)==0: return '50% 25%',False
-              x,y,w,h=max(found,key=lambda box:box[2]*box[3])
-              iw,ih=im.size; cw=min(iw,ih*0.8)
-              pct=50 if iw<=cw+1 else 100*max(0,min(1,(x+w/2-cw/2)/(iw-cw)))
-              ch=min(ih,iw/0.8)
-              yp=25 if ih<=ch+1 else 100*max(0,min(1,(y+h/2-ch*0.40)/(ih-ch)))
-              return f'{pct:.0f}% {yp:.0f}%',True
+              return '50% 25%',False
           def cache(item):
               id,v=item
               errors=[]
               for q in [v,*v.get('alternates',[])]:
                   url=q['url']
                   try:
+                      dest=pathlib.Path('assets/photos')/(hashlib.sha256((id+'|'+url).encode()).hexdigest()[:24]+'.jpg')
+                      if dest.is_file():
+                          with Image.open(dest) as check:
+                              assert check.format=='JPEG'
+                              check.load()
+                              size=list(check.size)
+                          result=dict(v,source=q.get('source',v['source']),url='./'+dest.as_posix(),originalUrl=q.get('originalUrl',url),evidence=q.get('evidence',''),verification='local_jpeg_decoded',reviewRevision='2001-photo-v1',position=v.get('position','50% 25%'))
+                          return id,result,size,False,errors,hashlib.sha256(dest.read_bytes()).hexdigest()
                       if url.startswith('./assets/photos/'):
                           data=pathlib.Path(url).read_bytes()
                       else:
