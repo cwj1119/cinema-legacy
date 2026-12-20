@@ -616,8 +616,8 @@
   ],
   "liveBrowser": {
     "verified": true,
-    "url": "https://cwj1119.github.io/cinema-legacy/?preview=2003&roster=all&v=46b7097-final",
-    "testedCommit": "46b7097efe5d6a83236ef3de4a722a9025b9fb66",
+    "url": "https://cwj1119.github.io/cinema-legacy/?preview=2003&roster=all&v=cf7936c",
+    "testedCommit": "cf7936c5229fb7a507f2a06fb4c1368c07699438",
     "cards": 50,
     "loaded": 50,
     "localJpegPaths": 50,
@@ -640,6 +640,8 @@
     "previousUrl": "./assets/photos/8776c5aa3096f19091c446e1.jpg",
     "newUrl": "./assets/photos/c3064ed1b7c06bbbf0b3e6b8.jpg",
     "source": "https://www.looper.com/339144/the-underrated-tim-burton-classic-you-can-watch-on-amazon-prime/",
-    "liveBrowserVerified": false
+    "liveBrowserVerified": true,
+    "verifiedCommit": "cf7936c5229fb7a507f2a06fb4c1368c07699438",
+    "browser": "Chrome"
   }
 }
