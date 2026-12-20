@@ -1,4 +1,4 @@
-name: Cache 2005 class verified film stills
+name: Repair 2005 Jodie Foster JPEG
 on:
   push:
     paths:
@@ -12,88 +12,65 @@ concurrency:
 jobs:
   cache:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
         with:
           ref: main
       - run: python -m pip install pillow
-      - name: Cache curated character images to local JPEG
+      - name: Encode independent baseline JPEG and resilient local fallback
         run: |
           python - <<'PY'
-          import json, urllib.request, io, pathlib, hashlib, concurrent.futures, re, threading
-          from PIL import Image, ImageOps, ImageFilter
-          rows=json.loads(r'''{"2005:Philip Seymour Hoffman":[["https://img.buzzfeed.com/buzzfeed-static/static/2014-02/enhanced/webdr05/2/15/original-4083-1391371644-21.jpg?fill=1200%3A675","https://www.buzzfeed.com/adambvary/philip-seymour-hoffman-best-performances"]],"2005:George Clooney":[["https://www.slashfilm.com/img/gallery/george-clooney-put-himself-through-the-ringer-to-prepare-for-for-syriana/30-pounds-in-a-month-1649714014.jpg","https://www.slashfilm.com/828998/george-clooney-put-himself-through-the-wringer-to-prepare-for-for-syriana/"]],"2005:Reese Witherspoon":[["https://m.media-amazon.com/images/M/MV5BZmNhZWRlNTItZmZkMC00OTcwLWI0ZDYtZGY3ZWI5ZDc0M2QxXkEyXkFqcGc%40._V1_.jpg","https://www.imdb.com/title/tt0358273/mediaviewer/rm3417574912/"]],"2005:Rachel Weisz":[["https://m.media-amazon.com/images/M/MV5BMTcxNzA1MTM0NV5BMl5BanBnXkFtZTgwNTkwMDcyMTI%40._V1_.jpg","https://www.imdb.com/title/tt0387131/mediaviewer/rm702758656"]],"2005:Joaquin Phoenix":[["https://www.moviesteve.com/wp-content/uploads/2013/09/walk-the-line-joaquin-phoenix.jpg","https://www.moviesteve.com/film-of-the-day-12-september-walk-the-line/"]],"2005:Christian Bale":[["https://i.pinimg.com/474x/38/1d/a9/381da94419b0669fb3dfd03b934280c8.jpg","https://in.pinterest.com/pin/577234877273389763/"]],"2005:Ralph Fiennes":[["https://a1cf74336522e87f135f-2f21ace9a6cf0052456644b80fa06d4f.ssl.cf2.rackcdn.com/images/characters/large/800/Justin-Quayle.The-Constant-Gardener.webp","https://www.charactour.com/hub/characters/view/Justin-Quayle.The-Constant-Gardener"]],"2005:Choi Min-sik":[["https://m.media-amazon.com/images/M/MV5BNDg4MDM3NDA0Ml5BMl5BanBnXkFtZTgwODExMzMyMjE%40._V1_.jpg","https://www.imdb.com/media/rm534090240/nm0158856"]],"2005:Lee Byung-hun":[["https://popseoul.wordpress.com/wp-content/uploads/2010/02/leebyunghun2_100203.jpg","https://www.pinterest.com/pin/847380486172505344/"],["https://img.myvideo.net.tw/images/CAI010/0000/2490/202009081422159344_1024.JPG","https://www.myvideo.net.tw/details/0/316323"]],"2005:Jake Gyllenhaal":[["https://media.outnow.ch/Movies/Bilder/2005/BrokebackMountain/movie.fs/12.jpg","https://outnow.ch/en/Movies/2005/BrokebackMountain/Review/"],["https://resizer.mail.ru/p/be494f8d-272c-5d47-8fdd-b9c8b0c0ddb3/dpr%3A200/AQACzliyzoYHyuOib_Ra9sgbAigRrGiFJYdvB8mjTlWja3R4tzDEMF2tHZeFdDRt4EQDQJMI5s93A0p6xKvGVjeZ5tQ.jpg","https://kino.mail.ru/cinema/movies/334247_gorbataja_gora/"]],"2005:Heath Ledger":[["https://m.media-amazon.com/images/M/MV5BODE5MmNiZjEtOTg5OS00YjExLWE3YTktOWQzOWI0NjNiMmUwXkEyXkFqcGc%40._V1_.jpg","https://www.imdb.com/name/nm0005132/mediaviewer/rm3094075649/"],["https://de.web.img3.acsta.net/r_1280_720/pictures/17/02/03/14/09/149596.jpg","https://www.filmstarts.de/personen/33198/bilder/detail/?cmediafile=21382327"]],"2005:Keira Knightley":[["https://i.pinimg.com/originals/5e/76/10/5e7610e3063afaa39c7c7e5fcab28989.jpg","https://www.pinterest.com/pin/417568196684960282/"],["https://avatars.mds.yandex.net/get-kinopoisk-image/1900788/5c36ab3e-e047-4e52-bf5c-83bb506b32a0/1920x","https://www.kinopoisk.ru/picture/1734404/"]],"2005:Cillian Murphy":[["https://prod.assets.earlygamecdn.com/images/cillian-murphy-batman-begins.jpg?transform=Gallery+Item+Webp","https://earlygame.com/guides/shows-movies/25-actors-who-are-born-to-play-bad-guys"],["https://i.pinimg.com/originals/02/4f/c6/024fc6b6b345f03b705551cb94a5f005.jpg","https://www.pinterest.com/pin/dr-jonathan-crane-scarecrow-batman-begins-2005-in-2025--700098704612882465/"]],"2005:Russell Crowe":[["https://tvgidsassets.nl/v374/upload/c/cinderella-man-661076092.jpg","https://www.tvgids.nl/nieuws/film/cinderella-man-amerikaanse-biografische-dramafilm-russell-crowe-renee-zellweger-paramount-network"],["https://ep00.epimg.net/elpais/imagenes/2017/03/23/album/1490278328_688324_1490279296_album_normal.jpg","https://elpais.com/elpais/2017/03/23/album/1490278328_688324.html"]],"2005:Natalie Portman":[["https://minutemedia-ressh.cloudinary.com/image/upload/v1701978555/shape/cover/sport/22a34ba41fabcf0253ddcf9f4aae9fad2327f826e37d008a485bd947b2998097.jpg","https://dorksideoftheforce.com/2021/02/08/did-padme-die-of-a-broken-heart/"],["https://m.media-amazon.com/images/M/MV5BMmEzMWEwNzMtN2RmYi00ZmJmLWIxNTMtYmEyYzY3YzNiOTExXkEyXkFqcGc%40._V1_.jpg","https://www.imdb.com/title/tt0121766/mediaviewer/rm3908028161"]],"2005:Eric Bana":[["https://amblin.com/wp-content/uploads/2019/03/munich_2005_photo_11.jpg","https://amblin.com/movie/munich/"],["https://m.media-amazon.com/images/M/MV5BOWRjNTg5ODUtNjNlNC00Mzk2LWJjMjItYjgyYjBjMmU1YzFlXkEyXkFqcGc%40._V1_FMjpg_UX1000_.jpg","https://www.imdb.com/title/tt0408306/mediaviewer/rm821920001/"]],"2005:Viggo Mortensen":[["https://www.theringer.com/_next/image?dpl=88e3176616a10bbc8334b8aec1f576dad93d8078&q=75&url=https%3A%2F%2Fwp.theringer.com%2Fwp-content%2Fuploads%2F2024%2F10%2FViggo_HistoryOfViolence_NewLineCinema.jpg&w=3840","https://www.theringer.com/2024/05/31/movies/viggo-mortensen-dead-dont-hurt-facial-hair-lord-of-the-rings"]],"2005:Lee Young-ae":[["./assets/photos/c090bd0c459438edde8c693c.jpg","https://asianmoviepulse.com/2021/04/park-chan-wooks-sympathy-lady-vengeance/"],["https://asianmoviepulse.com/wp-content/uploads/2016/07/feature-3.jpg","https://asianmoviepulse.com/2021/04/park-chan-wooks-sympathy-lady-vengeance/"]],"2005:Tilda Swinton":[["https://static1.1.sqspcdn.com/static/f/709071/28331816/1596410778817/narnia-throne.png?token=2LkolKCaiGfNwxTt7T5SdOrYQ1Q%3D","https://thefilmexperience.net/blog/2020/8/3/2005-when-tilda-swinton-went-full-hollywood.html"]],"2005:Michelle Williams":[["https://i.pinimg.com/originals/09/ff/cc/09ffcc0468fa3b5fa3b94c9fd8383aaf.jpg","https://www.pinterest.com/pin/371617406744757396/"]],"2005:Keanu Reeves":[["https://media.revistagq.com/photos/5fc4b6730725a0bdb22db285/1%3A1/w_931%2Ch_931%2Cc_limit/5547c5c0b3b3e5eea74e86d2f16d64ad.jpg","https://www.revistagq.com/noticias/articulo/constantine-keanu-reeves-pelicula"]],"2005:Will Smith":[["https://themoviemylife.files.wordpress.com/2015/05/screen-shot-2015-05-09-at-16-40-33.png","https://themoviemylife.com/2015/05/09/hitch-2005-the-two-best-scenes/"]],"2005:Catherine Keener":[["https://www.virtual-history.com/movie/photo/pr00l/large/catherine_keener.jpg","https://www.virtual-history.com/movie/film/16649/capote"]],"2005:Daniel Craig":[["https://m.media-amazon.com/images/M/MV5BZGU2ZGMwOGYtMTJmYy00ZTM3LTkwZTMtZDAyMTgwOGIzNThiXkEyXkFqcGc%40._V1_FMjpg_UX1000_.jpg","https://www.imdb.com/fr/title/tt0408306/mediaviewer/rm592718592/"]],"2005:Johnny Depp":[["https://hips.hearstapps.com/digitalspyuk.cdnds.net/18/07/1518524798-johnny-depp-willy-wonka-charlie-and-the-chocolate-factory.jpg","https://www.digitalspy.com/movies/a33442774/dwayne-johnson-tim-burton-willy-wonka-role/"]],"2005:Ewan McGregor":[["https://images.rtl.fr/~c/2000v2000/rtl/www/1219779-obi-wan-kenobi-dans-la-revanche-des-sith.jpg","https://www.rtl.fr/culture/cine-series/star-wars-toutes-les-informations-sur-la-serie-obi-wan-kenobi-attendue-sur-disney-7800939734"]],"2005:Naomi Watts":[["https://www.scifi-movies.com/images/contenu/data/0001346/photo-king-kong-2005-5.jpg","https://www.scifi-movies.com/en/stills/0001346/1/king-kong-2005/"],["https://media.kg-portal.ru/images/kingkong/kingkong_125.jpg","https://kg-portal.ru/movies/kingkong/images/125/"]],"2005:Owen Wilson":[["https://cdn.mos.cms.futurecdn.net/p5aPz8ECxjRzwBU72nte4f.jpg","https://www.cinemablend.com/movies/wedding-crashers-quotes-that-still-make-me-laugh"]],"2005:Hayden Christensen":[["https://akns-images.eonline.com/eol_images/Entire_Site/20201110/rs_1200x1200-201210155257-1200-hayden-christensen-revenge-of-the-sith.jpg?crop=1200%3A1200%3Bcenter%2Ctop&fit=around%7C1200%3A1200&output-quality=90","https://www.eonline.com/news/1217582/hayden-christensen-is-back-as-darth-vader-lando-is-getting-a-series-and-more-star-wars-tv-news"],["https://images.thedirect.com/media/photos/ani1_l8ZneC4.png","https://thedirect.com/article/revenge-of-the-sith-scene-script"]],"2005:Steve Carell":[["https://res.cloudinary.com/ybmedia/image/upload/c_crop%2Ch_1330%2Cw_2000%2Cx_0%2Cy_0/c_scale%2Cf_auto%2Cq_auto%2Cw_700/v1/m/2/3/23c8935a8b649c1ba80558e8287cd1af9d17ebfb/andy-stitzer-40-year-old-virgin-2005.jpg","https://www.yardbarker.com/entertainment/articles/the_best_steve_carell_roles_of_all_time/s1__37693266"]],"2005:Felicity Huffman":[["https://images.squarespace-cdn.com/content/v1/6671db2fe159e6458022347f/018ac7d4-c0e8-4330-ad71-75303937588b/felicity-huffman-transamerica-020624-40df4f139d094dbfa94a22bde6304f5f.jpg","https://www.fromthefrontrow.net/home/revisiting-transamerica"],["https://assets.sbs.com.au/dims4/default/b8dec75/2147483647/strip/true/crop/704x396%2B0%2B0/resize/1280x720%21/quality/90/?url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2Fdrupal%2Ftopics%2Fpublic%2Ftransamerica_704_3.jpg","https://www.sbs.com.au/voices/article/friday-essay-transgenderism-in-film-and-literature/5z1mqmf7p"]],"2005:Charlize Theron":[["https://www.toledoblade.com/image/2005/10/21/600x_q90_a4-3_cTCjpg/Movie-review-North-Country.jpg","https://www.toledoblade.com/Movies/2005/10/21/Movie-review-North-Country.html"],["https://s5.afisha.ru/mediastorage/73/57/0f505c820dd54f0aa203b4615773.jpg","https://www.afisha.ru/movie/severnaya-strana-175610/"]],"2005:Judi Dench":[["https://photos1.blogger.com/blogger/45/1378/1600/mrs19.jpg","https://www.movieforums.com/reviews/1892566-mrs-henderson-presents.html"],["https://www.eyeforfilm.co.uk/images/newsite/hdners_600.webp","https://www.eyeforfilm.co.uk/review/mrs-henderson-presents-film-review-by-anton-bitel"]],"2005:Maria Bello":[["https://www.magazine-hd.com/apps/wp/wp-content/uploads/2024/10/uma-historia-de-violencia-netflix-1.webp","https://www.magazine-hd.com/apps/wp/historia-violencia-chegou-netflix-david-cronenberg-viggo-mortensen/"],["https://m.media-amazon.com/images/M/MV5BMTYzMDI1NTkxOF5BMl5BanBnXkFtZTcwMjgwNjQ0NA%40%40._V1_FMjpg_UX1000_.jpg","https://www.imdb.com/title/tt0399146/mediaviewer/rm2463349248/"]],"2005:William Hurt":[["https://m.media-amazon.com/images/M/MV5BMTY5MTI5NzgyOV5BMl5BanBnXkFtZTcwMTgwNjQ0NA%40%40._V1_.jpg","https://www.imdb.com/title/tt0399146/mediaviewer/rm2513680896/"]],"2005:Terrence Howard":[["https://images.squarespace-cdn.com/content/v1/55539731e4b02a8648ee26c1/1439589995813-9UKFOGIJJ3W0V9QG952P/image-asset.jpeg","https://homegrownpictures.com/film"],["https://xml-epgservice.cdnvideo.ru/EPGService/hs/xmldata/852f4b92-cae5-463e-aad6-cd8844c5a49/pic/3273827?height=422&width=750","https://media-guide.tv/program/sueta-i-dvizhenie-1328499"]],"2005:David Strathairn":[["https://www.moma.org/d/assets/W1siZiIsIjIwMjAvMTIvMDQvMXdram9iaW5neV9Hb29kX05pZ2h0X2JnLmpwZyJdLFsicCIsImNvbnZlcnQiLCItcXVhbGl0eSA5MCAtcmVzaXplIDc3NXg1MjVeIC1ncmF2aXR5IENlbnRlciAtY3JvcCA3NzV4NTI1KzArMCJdXQ/Good%20Night%20bg.jpg?sha=d1d4bd79bcf338fc","https://www.moma.org/calendar/events/6783"],["https://4.bp.blogspot.com/-fu5bMm7UpI0/XDwTvO1p1MI/AAAAAAAAdGA/221pRLkLwloUh2Gnou9cWFdiPQhBz2N_ACLcBGAs/s1600/good-night-good-luck-2005-movie-still-1.jpg","https://www.lololovesfilms.com/2019/02/movie-review-good-night-and-good-luck-2005.html"],["https://www.aceshowbiz.com/images/still/good_luck_good_night03.jpg","https://www.aceshowbiz.com/still/00000763/good_luck_good_night03.html"]],"2005:Jeff Daniels":[["https://melmagazine.com/uploads/2021/09/Jeff_Daniels_The_Squid_And_The_Whale.jpg","https://melmagazine.com/en-us/story/jeff-daniels-movies"],["https://i.guim.co.uk/img/media/f41aff2cc50df4b109107b22280a421e1a9d4e80/0_51_2840_1704/master/2840.jpg?auto=format&fit=crop&height=1200&quality=85&s=60fb408a98201f67fa8724db9627d41f&width=1200","https://www.theguardian.com/culture/2006/apr/07/2"],["https://m.media-amazon.com/images/M/MV5BNjIyMmY4M2UtMmRkOC00YTkxLWIwYTMtMmZjZjM3MmU2ZmQzXkEyXkFqcGc%40._V1_.jpg","https://www.imdb.com/media/rm1351188993/tt0367089"]],"2005:Laura Linney":[["https://media.vanityfair.com/photos/69024e7f3594f1c45743a4e2/master/w_1600%2Cc_limit/vf1025-squid-and-whale-006.jpg","https://www.vanityfair.com/hollywood/story/squid-and-the-whale-oral-history"]],"2005:Mickey Rourke":[["https://www.giantfreakinrobot.com/wp-content/uploads/2023/04/mickey-rourke-sin-city-marv-2-900x506.jpg","https://www.giantfreakinrobot.com/ent/mickey-rourke-best-sin-city.html"],["https://resizer.nationalworld.com/0589e996-bd03-4280-94ad-c422aa78b72f.jpg?tr=w-600","https://www.expressandstar.com/entertainment/2022/06/19/film-talk-looking-back--neo-noir-comic-to-screen-sensation-with-sin-city/"]],"2005:Colin Farrell":[["https://m.media-amazon.com/images/M/MV5BNTI0OTMzMTktNTliNy00ZmMyLTljMGUtNGMxMmY5NzNkYWE2XkEyXkFqcGc%40._V1_.jpg","https://www.imdb.com/title/tt0402399/mediaviewer/rm2431667456/"],["https://cf-img-a-in.tosshub.com/sites/visualstory/wp/2025/10/TheNewWorldITG-1759942628359.jpg?size=%2A%3A900","https://www.indiatoday.in/visualstories/entertainment/7-iconic-films-featuring-colin-farrell-263492-08-10-2025"]],"2005:Jodie Foster":[["https://hips.hearstapps.com/hmg-prod/images/jodie-foster-flightplan-688b449796407.jpg?crop=0.502xw%3A0.757xh%3B0.257xw%2C0.150xh&resize=1200%3A%2A","https://www.digitalspy.com/movies/a65562085/flightplan-netflix-top-10/"],["https://static.kino.de/ef/e8/f2/c36190273f546e595cf26ad429_A2U4YzEyZjY5ZmEy_imago0097925399h.jpg","https://www.kino.de/artikel/im-tv-verpasst--2mvcpfvfcq"],["https://m.media-amazon.com/images/M/MV5BMTYwNjY4MjUzMF5BMl5BanBnXkFtZTYwOTI2NTQ3._V1_.jpg","https://www.imdb.com/title/tt0408790/mediaviewer/rm3854928896/"],["https://m.media-amazon.com/images/M/MV5BMTMwODMyNDU0M15BMl5BanBnXkFtZTcwMTQ1NDYyMw%40%40._V1_FMjpg_UX1000_.jpg","https://www.imdb.com/title/tt0408790/mediaviewer/rm2563083264/"],["https://br.web.img3.acsta.net/pictures/17/01/23/14/41/285612.jpg","https://www.adorocinema.com/personalidades/personalidade-1065/fotos/detalhe/?cmediafile=18857357"],["https://i0.wp.com/www.themoviebuff.net/wp-content/uploads/2022/07/flightplan-scene2.jpg?ssl=1","https://www.themoviebuff.net/2022/07/review-flightplan-an-anxious-thriller-that-manages-to-stay-aloft/"]],"2005:Juliette Binoche":[["https://images.mubicdn.net/images/artworks/518444/cache-518444-1675303286/images-original.png","https://mubi.com/pt/us/films/hidden"]],"2005:Daniel Auteuil":[["https://media.senscritique.com/media/000012610981/0/cache.jpg","https://www.senscritique.com/film/cache/417524"],["https://medias.unifrance.org/medias/220/26/6876/format_hd/cache.jpg","https://www.unifrance.org/film/24033/cache"]],"2005:Romain Duris":[["https://s3.amazonaws.com/static.rogerebert.com/uploads/review/primary_image/reviews/the-beat-that-my-heart-skipped-2005/EB20050714REVIEWS50708003AR.jpg","https://www.rogerebert.com/reviews/the-beat-that-my-heart-skipped-2005"],["https://focus.telerama.fr/2025/10/28/34/53/1806/1204/1600/1067/60/0/1891888_upload-1-6umfb3h64te6-12-debattremoncoeursestarr.jpg","https://www.telerama.fr/cinema/de-battre-mon-c-ur-s-est-arrete-sublime-drame-psychologique-d-audiard-filme-a-la-scorsese-5220_cri-7041281.php"],["https://cms.ntflxthtrs.com/uploads/Beat_My_Heart_Skipped_STILL_1920x1080_63ce1ebb55.jpeg","https://www.paristheaternyc.com/film/the-beat-that-my-heart-skipped-paris"]],"2005:Tom Cruise":[["https://m.media-amazon.com/images/M/MV5BMTQwNDk5MDQyOV5BMl5BanBnXkFtZTcwMjE3NDAzMw%40%40._V1_.jpg","https://www.imdb.com/title/tt0407304/mediaviewer/rm3911748608/"],["https://hips.hearstapps.com/digitalspyuk.cdnds.net/17/18/1493916171-tc-war-of-the-worlds1.jpg?crop=0.665xw%3A1xh%3Bcenter%2Ctop&resize=1200%3A%2A","https://www.digitalspy.com/movies/a869633/steven-spielberg-war-of-the-worlds-criticism-ending/"]],"2005:Adrien Brody":[["https://m.media-amazon.com/images/M/MV5BMDMwMDk4MzQtNTc3Mi00YTcwLTlmMGEtZDA4MDdiZDhmOWE3XkEyXkFqcGc%40._V1_.jpg","https://www.imdb.com/title/tt0360717/characters/nm0004778/"],["https://m.aceshowbiz.com/images/still/kingkong09.jpg","https://www.aceshowbiz.com/still/00000562/kingkong09.html"],["https://m.aceshowbiz.com/images/still/kingkong04.jpg","https://www.aceshowbiz.com/still/00000562/kingkong04.html"]],"2005:Lee Joon-gi":[["https://i.pinimg.com/736x/70/44/5c/70445c48c3b212d18a9980c4e2ebd21b.jpg","https://www.pinterest.com/pin/446630488052631673/"],["https://m.media-amazon.com/images/M/MV5BMTUzNDAwNjIwMF5BMl5BanBnXkFtZTgwNTcwOTE3MjE%40._V1_FMjpg_UX1000_.jpg","https://www.imdb.com/title/tt0492835/mediaviewer/rm2112340992/"],["https://static.wixstatic.com/media/36606c_9fda6a544e68407997acfd86c57c064b~mv2.jpg/v1/fill/w_980%2Ch_551%2Cal_c%2Cq_85%2Cusm_0.66_1.00_0.01%2Cenc_avif%2Cquality_auto/36606c_9fda6a544e68407997acfd86c57c064b~mv2.jpg","https://www.gwenchanoona.com/post/the-weekend-watch-the-king-and-clown"]],"2005:Brad Pitt":[["https://fotografias.antena3.com/clipping/cmsimages01/2025/05/24/CD3CECC6-41AE-4E9E-AFA6-7C9CF5EC68DE/brad-pitt-sra-smith_69.jpg?crop=2240%2C1260%2Cx0%2Cy5&format=jpg&height=720&optimize=low&width=1280","https://www.antena3.com/objetivotv/cine/brad-pitt-revive-iconico-corte-pelo-que-recupera-look-sra-smith_202505246831b71654e3973a6021244b.html"],["https://cdn10.bigcommerce.com/s-o6vy9cv/products/150548/images/146021/269801__88370.1519658647.500.500.jpg?c=2","https://www.moviemarket.com/mr-mrs-smith--269801/"]],"2005:Angelina Jolie":[["https://filmboxplus.eu/app/uploads/2026/06/6-pan-i-pani-smith1920x1080-1024x576.jpg","https://filmboxplus.eu/cz/program/pan-a-pani-smithovi/"],["https://focus.ua/static/storage/originals/1/dd/c9921a78fbb7da95e648d49c93a99dd1.jpg","https://focus.ua/uk/lifestyle/497102-andzhelina-dzholi-priznalas-chto-u-nee-est-pistolet-i-prokommentirovala-incident-s-bolduinom"]]}''')
-          p=pathlib.Path('all-card-photos.json')
-          j=json.loads(p.read_text())
-          html=pathlib.Path('index.html')
-          original=html.read_text()
-          db=json.loads(re.search(r'<script[^>]*id="data"[^>]*>(.*?)</script>',original,re.S).group(1))
-          cards={a['id']:a for a in db['cards'] if a['year']==2005}
-          assert len(cards)==50 and set(cards)==set(rows)
-          lock=threading.Lock()
-          fix={"Ralph Fiennes":(0.75,0.4),"Eric Bana":(0.68,0.4),"David Strathairn":(0.72,0.4),"Romain Duris":(0.37,0.4),"Juliette Binoche":(0.63,0.4)}
-          prior={x['id']:x for x in json.loads(pathlib.Path('data/2005-photo-audit.json').read_text())['rows']}
-          used={x['sha256'] for id,x in prior.items() if id.split(':',1)[1] not in fix}
-          def cache(item):
-              id,a=item
-              if a['name'] not in fix: return id,j['roles'][id],prior[id]
-              for url,source in [(j['roles'][id]['originalUrl'],j['roles'][id]['source'])]:
-                  for referer in ['',source]:
-                      try:
-                          if url.startswith('./assets/photos/'): raw=pathlib.Path(url).read_bytes()
-                          else:
-                              headers={'User-Agent':'Mozilla/5.0','Accept':'image/*,*/*;q=0.8'}
-                              if referer: headers['Referer']=referer
-                              with urllib.request.urlopen(urllib.request.Request(url,headers=headers),timeout=18) as resp: raw=resp.read(18_000_001)
-                          assert len(raw)<=18_000_000
-                          with Image.open(io.BytesIO(raw)) as im:
-                              im=ImageOps.exif_transpose(im).convert('RGB')
-                              assert min(im.size)>=160
-                              original_size=im.size
-                              im.thumbnail((1800,1800))
-                              w,h=im.size
-                              # Portrait crop using upper-center framing; visual QA follows deployment.
-                              focus={'Will Smith':(.36,.38),'Daniel Auteuil':(.50,.40),'George Clooney':(.50,.35),'Tilda Swinton':(.50,.36),'Laura Linney':(.50,.40),'Lee Young-ae':(.50,.40)}
-                              cx,cy=fix[a['name']]
-                              cw=min(w,round(h*.8)); ch=min(h,round(w/.8))
-                              left=max(0,min(w-cw,round(cx*w-cw/2)))
-                              top=max(0,min(h-ch,round(cy*h-ch/2)))
-                              out=im.crop((left,top,left+cw,top+ch)).resize((640,800),Image.Resampling.LANCZOS)
-                              framing='portrait-crop-manually-adjusted'
-                              faces=[]
-                              dest=pathlib.Path('assets/photos')/(hashlib.sha256((id+'|2005-v3|'+url).encode()).hexdigest()[:24]+'.jpg')
-                              out.save(dest,'JPEG',quality=92,optimize=True)
-                          with Image.open(dest) as check:
-                              assert check.format=='JPEG' and check.size==(640,800)
-                              check.verify()
-                          digest=hashlib.sha256(dest.read_bytes()).hexdigest()
-                          with lock:
-                              assert digest not in used
-                              used.add(digest)
-                          result=dict(url='./'+dest.as_posix(),originalUrl=url,source=source,film=a['film'],filmYear=2005,kind='role',artist='',license='외부 작품 사진 · 재사용 권리 미확인',position='50% 50%',zoom=1,fit='cover',verification='local_jpeg_decoded',reviewRevision='2005-v3')
-                          audit=dict(id=id,film=a['film'],role=a.get('roleName',''),url=result['url'],source=source,format='JPEG',size=[640,800],sourceSize=original_size,sha256=digest,framing=framing,faceCount=len(faces))
-                          return id,result,audit
-                      except Exception as e: print('SOURCE FAIL',id,str(e),flush=True)
-              return id,j['roles'][id],prior[id]
-          with concurrent.futures.ThreadPoolExecutor(max_workers=10) as pool:
-              results=list(pool.map(cache,cards.items()))
-          for id,result,audit in results:
-              if result:j['roles'][id]=result
-              print(id,'OK' if result else 'FAILED',flush=True)
-          p.write_text(json.dumps(j,ensure_ascii=False,indent=2)+'\n')
-          updated=re.sub(r'all-card-photos\.json\?v=[^\x27\x22]+','all-card-photos.json?v=2005-photo-v3',original)
-          assert re.search(r'<script[^>]*id="data"[^>]*>(.*?)</script>',updated,re.S).group(1)==re.search(r'<script[^>]*id="data"[^>]*>(.*?)</script>',original,re.S).group(1)
-          html.write_text(updated)
-          report={'year':2005,'total':len(cards),'saved':sum(bool(x[1]) for x in results),'missing':[x[0] for x in results if not x[1]],'dimensions':[640,800],'rosterAndStats':'Unchanged','rows':[x[2] for x in results if x[2]]}
-          pathlib.Path('data/2005-photo-audit.json').write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n')
-          print(report['saved'],report['missing'],flush=True)
+          import pathlib, json, hashlib, re, base64, io
+          from PIL import Image
+          key='2005:Jodie Foster'
+          photoMap=pathlib.Path('all-card-photos.json')
+          auditPath=pathlib.Path('data/2005-photo-audit.json')
+          index=pathlib.Path('index.html')
+          photos=json.loads(photoMap.read_text())
+          audit=json.loads(auditPath.read_text())
+          old=photos['roles'][key]
+          source=pathlib.Path(old['url'])
+          with Image.open(source) as im:
+              im=im.convert('RGB')
+              assert im.size==(640,800)
+              b=io.BytesIO()
+              im.save(b,format='JPEG',quality=85,subsampling=2,progressive=False,optimize=True)
+          raw=b.getvalue()
+          digest=hashlib.sha256(raw).hexdigest()
+          dest=pathlib.Path('assets/photos')/(hashlib.sha256((key+'|jodie-v4|'+digest).encode()).hexdigest()[:24]+'.jpg')
+          dest.write_bytes(raw)
+          with Image.open(dest) as check:
+              assert check.format=='JPEG' and check.size==(640,800)
+              check.load()
+          updated=dict(old,url='./'+dest.as_posix(),reviewRevision='2005-jodie-v4',verification='baseline_jpeg_decoded')
+          photos['roles'][key]=updated
+          for row in audit['rows']:
+              if row['id']==key:
+                  row.update(url=updated['url'],sha256=digest,format='JPEG',size=[640,800],framing='visually-verified-baseline-jpeg')
+          assert len(set(r['sha256'] for r in audit['rows']))==50
+          original=index.read_text()
+          marker="function currentPhoto(el){"
+          assert original.count(marker)==1
+          fallback='data:image/jpeg;base64,'+base64.b64encode(raw).decode()
+          assert len(fallback)<300000
+          rule="if(el.dataset.photoId==='2005:Jodie Foster'){const p="+json.dumps(updated,ensure_ascii=False,separators=(',',':'))+";const embedded="+json.dumps(fallback)+";for(const url of [p.url,embedded]){if(!brokenPhotos.has(url))return {...p,url}}return null;}"
+          # Use known reviewed canonical photo without depending on late JSON loading.
+          changed=original.replace(marker,marker+rule,1)
+          changed=re.sub(r'all-card-photos\.json\?v=[^\x27\x22]+','all-card-photos.json?v=2005-jodie-v4',changed)
+          early="if(img.getAttribute('src')===p.url)continue;"
+          assert early in changed
+          changed=changed.replace(early,"if(img.getAttribute('src')===p.url){if(img.complete&&img.naturalWidth>0){img.hidden=false;fallback.hidden=true}continue;}",1)
+          assert re.search(r'<script[^>]*id="data"[^>]*>(.*?)</script>',changed,re.S).group(1)==re.search(r'<script[^>]*id="data"[^>]*>(.*?)</script>',original,re.S).group(1)
+          index.write_text(changed)
+          photoMap.write_text(json.dumps(photos,ensure_ascii=False,indent=2)+'\n')
+          auditPath.write_text(json.dumps(audit,ensure_ascii=False,indent=2)+'\n')
+          print(dest, len(raw), digest)
           PY
-      - name: Publish cached photos
+      - name: Publish corrected photo
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/photos all-card-photos.json index.html data/2005-photo-audit.json
-          git diff --cached --quiet || git commit -m "Cache 2005 class character stills as JPEGs"
+          git add assets/photos index.html all-card-photos.json data/2005-photo-audit.json
+          git diff --cached --quiet || git commit -m "Repair Jodie Foster Flightplan photo with baseline JPEG and built-in fallback"
           git pull --rebase origin main
           git push origin HEAD:main
