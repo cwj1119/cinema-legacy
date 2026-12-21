@@ -30,13 +30,13 @@ jobs:
               if cascade.empty(): cascade=None
           except Exception as e:
               print('Optional face detector unavailable',e); cascade=None
-          rows=json.loads(r'''{"2007:Russell Crowe":[["https://cdn.theasc.com/Russell-Crowe-310-to-Yuma.jpg","https://theasc.com/articles/cinematic-instincts-phedon-papamichael-asc-gsc"],["https://i.pinimg.com/736x/a0/98/06/a09806d2fd09b201082b5aecd94d4a92--russell-crowe-western-movies.jpg","https://www.pinterest.com/pin/568720259169125065/"],["https://i.pinimg.com/736x/a0/98/06/a09806d2fd09b201082b5aecd94d4a92--russell-crowe-western-movies.jpg","https://www.pinterest.com/pin/568720259169125065/"],["https://de.web.img3.acsta.net/r_1280_720/medias/nmedia/18/64/46/69/18897933.jpg","https://www.filmstarts.de/personen/20966/bilder/detail/?cmediafile=18897933"],["https://i0.wp.com/bamfstyle.com/wp-content/uploads/2023/09/310Ben07-CL1-Hat.jpg?ssl=1","https://bamfstyle.com/2023/09/05/310-to-yuma-2007-crowe/"],["https://i0.wp.com/bamfstyle.com/wp-content/uploads/2023/09/310Ben07-GUN1b-SAA.jpg?ssl=1","https://bamfstyle.com/2023/09/05/310-to-yuma-2007-crowe/"]],"2007:Jeon Do-yeon":[["https://m.media-amazon.com/images/M/MV5BMGFhZTAzNzQtODU3Ni00Zjg2LWEyZjktNDZmYWJlNjFkYjg1XkEyXkFqcGc%40._V1_.jpg","https://www.imdb.com/name/nm0161133/mediaviewer/rm401719553"],["https://www.slantmagazine.com/wp-content/uploads/2011/08/secretsunshinebr-1000x600.jpg","https://www.slantmagazine.com/dvd/secret-sunshine-bd/"],["https://criterion-production.s3.amazonaws.com/IZS3AT6gbTXeu7T1yzTZUekFmuesCo.png","https://www.criterion.com/current/posts/6433-tears-left-to-cry-jeon-do-yeon-in-secret-sunshine"],["https://s3.amazonaws.com/criterion-production/editorial_content_posts/hero/6433-/ePvrPJPoVYVRjJVB5EPWUhq0FJczIY_original.jpg","https://www.criterion.com/current/posts/6433-tears-left-to-cry-jeon-do-yeon-in-secret-sunshine"]]}''')
+          rows=json.loads(r'''{"2007:Russell Crowe":[["https://de.web.img3.acsta.net/r_1280_720/medias/nmedia/18/64/46/69/18897933.jpg","https://www.filmstarts.de/personen/20966/bilder/detail/?cmediafile=18897933"],["https://i.pinimg.com/736x/a0/98/06/a09806d2fd09b201082b5aecd94d4a92--russell-crowe-western-movies.jpg","https://www.pinterest.com/pin/568720259169125065/"],["https://i.pinimg.com/736x/a0/98/06/a09806d2fd09b201082b5aecd94d4a92--russell-crowe-western-movies.jpg","https://www.pinterest.com/pin/568720259169125065/"],["https://cdn.theasc.com/Russell-Crowe-310-to-Yuma.jpg","https://theasc.com/articles/cinematic-instincts-phedon-papamichael-asc-gsc"],["https://i0.wp.com/bamfstyle.com/wp-content/uploads/2023/09/310Ben07-CL1-Hat.jpg?ssl=1","https://bamfstyle.com/2023/09/05/310-to-yuma-2007-crowe/"],["https://i0.wp.com/bamfstyle.com/wp-content/uploads/2023/09/310Ben07-GUN1b-SAA.jpg?ssl=1","https://bamfstyle.com/2023/09/05/310-to-yuma-2007-crowe/"]],"2007:Jeon Do-yeon":[["https://m.media-amazon.com/images/M/MV5BMGFhZTAzNzQtODU3Ni00Zjg2LWEyZjktNDZmYWJlNjFkYjg1XkEyXkFqcGc%40._V1_.jpg","https://www.imdb.com/name/nm0161133/mediaviewer/rm401719553"]]}''')
           path=pathlib.Path('all-card-photos.json'); j=json.loads(path.read_text())
           html=pathlib.Path('index.html'); original=html.read_text()
           db=json.loads(re.search(r'<script[^>]*id="data"[^>]*>(.*?)</script>',original,re.S).group(1))
           cards={a['id']:a for a in db['cards'] if a['year']==2007}
           assert len(cards)==50 and set(rows)<=set(cards)
-          fix={"2007:Russell Crowe":[0.5,0.4,1],"2007:Jeon Do-yeon":[0.5,0.4,1]}
+          fix={"2007:Russell Crowe":[0.5,0.4,1],"2007:Jeon Do-yeon":[0.43,0.4,1.35]}
           prior={x['id']:x for x in json.loads(pathlib.Path('data/2007-photo-audit.json').read_text())['rows']}
           used={r['sha256'] for k,r in prior.items() if k not in fix}
           lock=threading.Lock()
@@ -75,7 +75,7 @@ jobs:
                                   cx=x+fw*.5;cy=y+fh*.95
                               left=max(0,min(w-cw,round(cx-cw/2)));top=max(0,min(h-ch,round(cy-ch/2)))
                               out=im.crop((left,top,left+cw,top+ch)).resize((640,800),Image.Resampling.LANCZOS)
-                              dest=pathlib.Path('assets/photos')/(hashlib.sha256((id+'|2007-v4|'+url).encode()).hexdigest()[:24]+'.jpg')
+                              dest=pathlib.Path('assets/photos')/(hashlib.sha256((id+'|2007-v5|'+url).encode()).hexdigest()[:24]+'.jpg')
                               out.save(dest,'JPEG',quality=88,subsampling=2,progressive=False,optimize=True)
                           with Image.open(dest) as check:
                               assert check.format=='JPEG' and check.size==(640,800)
@@ -84,7 +84,7 @@ jobs:
                           with lock:
                               assert digest not in used
                               used.add(digest)
-                          result=dict(url='./'+dest.as_posix(),originalUrl=url,source=source,film=a['film'],filmYear=2007,kind='role',artist='',license='외부 작품 사진 · 재사용 권리 미확인',position='50% 50%',zoom=1,fit='cover',verification='baseline_jpeg_decoded',reviewRevision='2007-v4')
+                          result=dict(url='./'+dest.as_posix(),originalUrl=url,source=source,film=a['film'],filmYear=2007,kind='role',artist='',license='외부 작품 사진 · 재사용 권리 미확인',position='50% 50%',zoom=1,fit='cover',verification='baseline_jpeg_decoded',reviewRevision='2007-v5')
                           audit=dict(id=id,film=a['film'],role=a.get('roleName',''),url=result['url'],source=source,format='JPEG',size=[640,800],sourceSize=original_size,sha256=digest,faceCount=len(faces),crop=[left,top,cw,ch])
                           return id,result,audit
                       except Exception as e: print('SOURCE FAIL',id,str(e),flush=True)
@@ -95,12 +95,12 @@ jobs:
               if result:j['roles'][id]=result
               print(id,'OK' if result else 'FAILED',flush=True)
           path.write_text(json.dumps(j,ensure_ascii=False,indent=2)+'\n')
-          inline={id:r for id,r,_ in results if r}
+          inline={id:r for id,r,_ in results if r and id in fix}
           marker="function currentPhoto(el){"
           assert original.count(marker)==1
           rule="if(el.dataset.photoId?.startsWith('2007:')){const p=("+json.dumps(inline,ensure_ascii=False,separators=(',',':'))+")[el.dataset.photoId];if(p&&safeImage(p.url)&&!brokenPhotos.has(p.url))return p;}"
-          updated=re.sub(r'function currentPhoto\(el\)\{if\(el\.dataset\.photoId\?\.startsWith\(\x272007:\x27\)\)\{const p=\(.*?\)\[el\.dataset\.photoId\];if\(p&&safeImage\(p\.url\)&&!brokenPhotos\.has\(p\.url\)\)return p;\}',lambda m:marker+rule,original,count=1)
-          updated=re.sub(r'all-card-photos\.json\?v=[^\x27\x22]+','all-card-photos.json?v=2007-photo-v4',updated)
+          updated=original.replace(marker,marker+rule,1)
+          updated=re.sub(r'all-card-photos\.json\?v=[^\x27\x22]+','all-card-photos.json?v=2007-photo-v5',updated)
           assert re.search(r'<script[^>]*id="data"[^>]*>(.*?)</script>',updated,re.S).group(1)==re.search(r'<script[^>]*id="data"[^>]*>(.*?)</script>',original,re.S).group(1)
           html.write_text(updated)
           report={'year':2007,'total':len(cards),'saved':sum(bool(x[1]) for x in results),'missing':[x[0] for x in results if not x[1]],'dimensions':[640,800],'rosterAndStats':'Unchanged','rows':[x[2] for x in results if x[2]]}
