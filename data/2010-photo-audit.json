@@ -94,7 +94,7 @@
       "id": "2010:Melissa Leo",
       "film": "The Fighter",
       "role": "Alice Ward",
-      "url": "./assets/photos/d36cfc8658d15c748f4207e2.jpg",
+      "url": "./assets/photos/dd78e792989031e43d16f3e6.jpg",
       "source": "https://www.oscarchamps.com/2017/09/14/2010-the-fighter/",
       "originalUrl": "https://www.oscarchamps.com/wp-content/uploads/2017/09/2010-Fighter-The-03.jpg",
       "sourceCaption": "Tense Moments at the Award Reception",
@@ -107,13 +107,13 @@
         1575,
         650
       ],
-      "sha256": "6f3962b58ef40470fca1395e60cc3b75abb57b385f7b6cc876e000de87855583",
+      "sha256": "675347e1df4bdbf9c7a8534ab6f576fc4d8664fedde86294a4b1c9d1e1fd1628",
       "rawSha256": "e006868366c062bbb4c6eb97f78a6c6420b7f8ced58e8f3cbd852aceafd00b84",
       "faceCount": 0,
       "crop": [
-        528,
+        325,
         0,
-        1048,
+        845,
         650
       ]
     },
@@ -202,7 +202,7 @@
       "id": "2010:Mark Ruffalo",
       "film": "Shutter Island",
       "role": "Chuck Aule",
-      "url": "./assets/photos/9e51163cb17d2f68efd62bd8.jpg",
+      "url": "./assets/photos/af5148d4d67d940de1fc2d44.jpg",
       "source": "https://www.imdb.com/title/tt1130884/mediaviewer/rm3619327744",
       "originalUrl": "https://m.media-amazon.com/images/M/MV5BMTY4Nzg1MDY2MV5BMl5BanBnXkFtZTcwMjgxNTUxMw%40%40._V1_FMjpg_UY2048_.jpg",
       "sourceCaption": "Mark Ruffalo as Chuck Aule in Shutter Island",
@@ -215,14 +215,14 @@
         1366,
         2048
       ],
-      "sha256": "a6a6d620f5a5da7c558ca861cb4601051d9c42e8a901bfc18583849382311f29",
+      "sha256": "10437143f9db9c73dacb5c797854db366f829c35179535cb5f1d5462588deb34",
       "rawSha256": "8dde38b1a3c3a5fc5ffbc3a015d59db47aa55fc2a80b1966934e33fdd145d9a8",
       "faceCount": 0,
       "crop": [
-        0,
+        267,
         0,
         1067,
-        1600
+        1000
       ]
     },
     {
@@ -256,7 +256,7 @@
       "id": "2010:Jennifer Lawrence",
       "film": "Winter's Bone",
       "role": "Ree Dolly",
-      "url": "./assets/photos/55dfa2b2c3ad0b43080dcd93.jpg",
+      "url": "./assets/photos/21a8240d252a8faaaad361e9.jpg",
       "source": "https://www.vogue.co.uk/article/best-winter-movies",
       "originalUrl": "https://media.vogue.co.uk/photos/653a6ac9d3557a87c3b3c738/16%3A9/w_1280%2Cc_limit/PP4K59.jpg",
       "sourceCaption": "Winter’s Bone Close-Up",
@@ -269,13 +269,13 @@
         1280,
         720
       ],
-      "sha256": "72742ff249bf38bf849282003969c4cd62396d34b7ef1d653a94734d6150e838",
+      "sha256": "f8bcbc12eaa3818d7cb601b0c68474ab2d56553735d86130c03de7dba839aa13",
       "rawSha256": "a9cb93962f2bc766ddbf6b5e0f2fc83697d7462dae945ec332f6e89343369c12",
       "faceCount": 0,
       "crop": [
-        352,
+        698,
         0,
-        928,
+        1274,
         720
       ]
     },
@@ -310,7 +310,7 @@
       "id": "2010:Jesse Eisenberg",
       "film": "The Social Network",
       "role": "Mark Zuckerberg",
-      "url": "./assets/photos/7901974878d4a3f932b05f80.jpg",
+      "url": "./assets/photos/2213d495a448eb5aa71f27ac.jpg",
       "source": "https://www.ecartelera.com/noticias/curiosidades-la-red-social-56587/",
       "originalUrl": "https://www.ecartelera.com/images/sets/46100/46171.jpg",
       "sourceCaption": "Jesse Eisenberg’s Contemplative Profile",
@@ -323,13 +323,13 @@
         1050,
         700
       ],
-      "sha256": "fb1c4366163b51dd224998cd18ca920ab9d3ce16281df86836f1d5d59c03f638",
+      "sha256": "e9964487b5498ce2ba1181bcc5435cb5a94912e006b2056c418ae28965cd3355",
       "rawSha256": "0c8c5d588978cd21c678b831f41d9b89c41745e89ee0f1a9a07c1176170d77a1",
       "faceCount": 0,
       "crop": [
-        245,
+        413,
         0,
-        805,
+        973,
         700
       ]
     },
@@ -445,7 +445,7 @@
       "id": "2010:Joseph Gordon-Levitt",
       "film": "Inception",
       "role": "Arthur",
-      "url": "./assets/photos/a6463b25da0f73df36a7611a.jpg",
+      "url": "./assets/photos/d0f35cd2e457e6670c718cd1.jpg",
       "source": "https://www.forbes.com/sites/joshweiss/2020/07/14/inception-christopher-nolan-oral-history-jeffrey-kurland-costumes/",
       "originalUrl": "https://specials-images.forbesimg.com/imageserve/5f0ce0708f84f000063797d4/960x0.jpg?fit=scale",
       "sourceCaption": "Arthur’s Reflective Moment",
@@ -458,13 +458,13 @@
         958,
         398
       ],
-      "sha256": "e25f031de177d1c6725a46653c5a1dcae16f3eb6ffde376edd0dc5abb52784f0",
+      "sha256": "5d88f7e67525beeb2d121f013c3fa65c3c0903dea0ae266b81aaa6c867cd2298",
       "rawSha256": "99651201a32936b07444a5c967b48a61a74daef6b5e13569e1bfdddee62d102d",
       "faceCount": 0,
       "crop": [
-        320,
+        409,
         0,
-        638,
+        727,
         398
       ]
     },
@@ -715,7 +715,7 @@
       "id": "2010:Edgar Ramírez",
       "film": "Carlos",
       "role": "Carlos",
-      "url": "./assets/photos/f125e3c5227d56daa51ac6df.jpg",
+      "url": "./assets/photos/df2c658371516cdb3aae2a62.jpg",
       "source": "https://www.empireonline.com/movies/reviews/carlos-review/",
       "originalUrl": "https://images.bauerhosting.com/legacy/empire-tmdb/films/43434/images/svWGTnaOPZLk963SdmIyR0NrKtZ.jpg?ar=16%3A9&crop=top&fit=crop",
       "sourceCaption": "Carlos in Contemplation",
@@ -728,13 +728,13 @@
         1920,
         1080
       ],
-      "sha256": "4a7a5fb5aa9df758d10a925d6f7f41c2b784d4cfeaf6f17767ae9e2ce568dc76",
+      "sha256": "ba3c21fa4787a1f9da3e42f5d351c0b49aee6f12f690e72d220d561a8f81ef9d",
       "rawSha256": "6a54b384f1731e41f15a785865427ba435fc6a5d5c43f7846eeb8e76ef045c01",
       "faceCount": 0,
       "crop": [
-        440,
+        649,
         0,
-        1160,
+        1369,
         900
       ]
     },
@@ -850,7 +850,7 @@
       "id": "2010:Helena Bonham Carter",
       "film": "The King's Speech",
       "role": "",
-      "url": "./assets/photos/9fe5eaf6b8f99690a62e91a5.jpg",
+      "url": "./assets/photos/268d1b76eef18742abf27921.jpg",
       "source": "https://wall.alphacoders.com/big.php?i=498325",
       "originalUrl": "https://images8.alphacoders.com/498/thumb-1920-498325.jpg",
       "sourceCaption": "Queen Elizabeth Elegance",
@@ -863,13 +863,13 @@
         1920,
         1200
       ],
-      "sha256": "cdb66f1bea451d826a517d04aca1b91937224b4edb0fd542ff7d4d1021712ee2",
+      "sha256": "fcbce437bab5a891949f619c6437dab936f2278753d9cff03299ae0816b5abf8",
       "rawSha256": "42f01ab8557862f4fd3cebc1acbb8f89acd5d6b492a2d09afe25d3e8548438d1",
       "faceCount": 0,
       "crop": [
-        400,
+        736,
         0,
-        1200,
+        1536,
         1000
       ]
     },
@@ -904,7 +904,7 @@
       "id": "2010:John Hawkes",
       "film": "Winter's Bone",
       "role": "",
-      "url": "./assets/photos/b922952ae51c6367a5934db5.jpg",
+      "url": "./assets/photos/b90f0fb8922804a20bb35239.jpg",
       "source": "https://dailygrindhouse.com/thewire/movie-day-winters-bone-2010/",
       "originalUrl": "https://artofekphrasis.files.wordpress.com/2013/03/uy62hneexedkiixp77su7cav3hc.jpg",
       "sourceCaption": "Teardrop’s Tense Gaze",
@@ -917,13 +917,13 @@
         1920,
         1080
       ],
-      "sha256": "a51c9416b3c6cd33ff433d719ed5be6a144c91323196d6413bd2cd8fbe2dbbf8",
+      "sha256": "f1fa8cc60cbf5067573e587ee21664b1b289c63cf0898d0d2c1abf0cf0e62b1d",
       "rawSha256": "b85d31b6edf434153a534146fc7b09329cedff8bac2635ad5b6b58f08fc7dc8b",
       "faceCount": 0,
       "crop": [
-        440,
+        656,
         0,
-        1160,
+        1376,
         900
       ]
     },
@@ -931,7 +931,7 @@
       "id": "2010:Nicole Kidman",
       "film": "Rabbit Hole",
       "role": "",
-      "url": "./assets/photos/30cfee46c506316e336a14bf.jpg",
+      "url": "./assets/photos/8c7bae4bc9148bf6d883593f.jpg",
       "source": "https://eiga.com/movie/56121/",
       "originalUrl": "https://media.eiga.com/images/movie/56121/photo/1b76c28caa3ef3c7.jpg",
       "sourceCaption": "Rabbit Hole Film Still",
@@ -944,13 +944,13 @@
         800,
         533
       ],
-      "sha256": "a8ac123016dd4fae93ecb4561afafe24a0410da60469e3f312edc594dee88ba7",
+      "sha256": "3a290b454ce298362618aabd1813e555c66f66fc475b32e7281d41deaf6078a8",
       "rawSha256": "0bf96bf4161a0b75498997073678e4211312c908a821463b66834831fc854a2f",
       "faceCount": 0,
       "crop": [
-        187,
+        298,
         0,
-        613,
+        724,
         533
       ]
     },
@@ -958,7 +958,7 @@
       "id": "2010:Aaron Eckhart",
       "film": "Rabbit Hole",
       "role": "",
-      "url": "./assets/photos/d603fd5ea2bfc901ca484f2d.jpg",
+      "url": "./assets/photos/ea2ad4daa076984511350a8d.jpg",
       "source": "https://filmz.ru/photos/films/5844/",
       "originalUrl": "https://media.filmz.ru/photos/full/filmz.ru_f_62494.jpg",
       "sourceCaption": "Aaron Eckhart in \"Rabbit Hole\"",
@@ -971,14 +971,14 @@
         4200,
         2795
       ],
-      "sha256": "8ea1aa0d9c4ba95d1bfabb29822b026503b57da79973503baf5794389f45dac5",
+      "sha256": "db4108499c2834404a91245e13f237c5503a10ec57344552e9fb8a0a91b2ea47",
       "rawSha256": "49c3b8d510c5268845f86c5cde934f3bfe14ecd7628000b39a093a57bdf2294e",
       "faceCount": 0,
       "crop": [
-        374,
-        0,
-        1226,
-        1065
+        609,
+        32,
+        1110,
+        658
       ]
     },
     {
@@ -1066,7 +1066,7 @@
       "id": "2010:Donnie Yen",
       "film": "Ip Man 2",
       "role": "Ip Man",
-      "url": "./assets/photos/9a6bde94c5df1933c2431ae0.jpg",
+      "url": "./assets/photos/9770e2a6779b63159ac12a70.jpg",
       "source": "https://www.fernsehserien.de/donnie-yen/filmografie",
       "originalUrl": "https://bilder.fernsehserien.de/epg/fda/fda5c65bf8959eacfbc91bda8e204c2131e0656c_b.jpg",
       "sourceCaption": "Ip Man II Rooftop Training",
@@ -1079,13 +1079,13 @@
         800,
         533
       ],
-      "sha256": "1803c817de88040e7ef8e0466ec474e6bc58671036cfd15f88bf39e9542ec5f2",
+      "sha256": "6c98e181410298c64be86b671c65780541f983e6939792316bbb7ae8cf05310f",
       "rawSha256": "7337357115b20840fb40308a89a1e20e4ec14e165df95a9d9316460f0a06fe49",
       "faceCount": 0,
       "crop": [
-        187,
+        332,
         0,
-        613,
+        758,
         533
       ]
     },
@@ -1174,7 +1174,7 @@
       "id": "2010:Ben Affleck",
       "film": "The Town",
       "role": "Doug MacRay",
-      "url": "./assets/photos/df3306ddb52819921c4760f2.jpg",
+      "url": "./assets/photos/f31e5dea3b56664d657c118e.jpg",
       "source": "https://www.ecartelera.com/noticias/mejores-papeles-ben-affleck-55810/",
       "originalUrl": "https://www.ecartelera.com/images/sets/44900/44980.jpg",
       "sourceCaption": "Ben Affleck as Doug MacRay in 'The Town'",
@@ -1187,13 +1187,13 @@
         1050,
         700
       ],
-      "sha256": "3b0a40e3ad5a835f0fdb48da013834f8e5e0f237751419a96fcd519914033968",
+      "sha256": "935c2998477cec43bd1fc57238805f67a56f32e79817e443f1874793ccf0a136",
       "rawSha256": "d954d4e441d24969ebafb379fea2dfb1aa3bc1ea0d4b7f1d331f043455f5561e",
       "faceCount": 0,
       "crop": [
-        245,
+        413,
         0,
-        805,
+        973,
         700
       ]
     },
@@ -1282,7 +1282,7 @@
       "id": "2010:Ha Jung-woo",
       "film": "The Yellow Sea",
       "role": "",
-      "url": "./assets/photos/4b0a86d4fcd4884806857ffd.jpg",
+      "url": "./assets/photos/604d0fc5b06a89844549b6d5.jpg",
       "source": "https://asianwiki.com/The_Yellow_Sea",
       "originalUrl": "https://asianwiki.com/images/1/13/The_Yellow_Sea-024.jpg",
       "sourceCaption": "Desperate Deal in a Korean Eatery",
@@ -1295,14 +1295,14 @@
         678,
         451
       ],
-      "sha256": "4e7c3210490e6daff50894459bed71cf5425010c990c3af60a5a7a33d059424a",
+      "sha256": "2b88e131a4cfc36c393b9b05f6ef62f3683ad41f59ba420cd6a0a4b49ee104bc",
       "rawSha256": "22fae99d4ccbd07d92f15de4ec258bb933d8fe63304623b914cbb2e0be3279a8",
       "faceCount": 0,
       "crop": [
-        158,
+        326,
         0,
-        519,
-        451
+        640,
+        392
       ]
     },
     {
