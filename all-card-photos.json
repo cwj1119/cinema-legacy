@@ -866,9 +866,9 @@
       "reviewRevision": "2009-v2"
     },
     "2009:Anthony Mackie": {
-      "url": "./assets/photos/c79b67de8b78149cae186c1c.jpg",
-      "originalUrl": "./assets/photos/242eb10b406a2a158796f540.jpg",
-      "source": "https://www.imdb.com/title/tt0887912/mediaviewer/rm571575296/",
+      "url": "./assets/photos/dc17fba2ed3e2d9765c2fbf0.jpg",
+      "originalUrl": "https://www.looper.com/img/gallery/marvel-actors-you-forgot-were-in-the-hurt-locker/the-hurt-locker-opened-doors-for-anthony-mackie-1629388452.jpg",
+      "source": "https://www.looper.com/492120/marvel-actors-you-forgot-were-in-the-hurt-locker/",
       "film": "The Hurt Locker",
       "filmYear": 2009,
       "kind": "role",
@@ -878,7 +878,7 @@
       "zoom": 1,
       "fit": "cover",
       "verification": "source_matched_jpeg_decoded",
-      "reviewRevision": "2009-v1"
+      "reviewRevision": "2009-v4"
     },
     "2009:Mo'Nique": {
       "url": "./assets/photos/8426286fe34bd1f84a3a04d5.jpg",

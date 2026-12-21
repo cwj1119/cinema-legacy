@@ -607,27 +607,27 @@
       "id": "2009:Anthony Mackie",
       "film": "The Hurt Locker",
       "role": "J. T. Sanborn",
-      "url": "./assets/photos/c79b67de8b78149cae186c1c.jpg",
-      "source": "https://www.imdb.com/title/tt0887912/mediaviewer/rm571575296/",
-      "originalUrl": "./assets/photos/242eb10b406a2a158796f540.jpg",
-      "sourceCaption": "Existing matching role JPEG",
+      "url": "./assets/photos/dc17fba2ed3e2d9765c2fbf0.jpg",
+      "source": "https://www.looper.com/492120/marvel-actors-you-forgot-were-in-the-hurt-locker/",
+      "originalUrl": "https://www.looper.com/img/gallery/marvel-actors-you-forgot-were-in-the-hurt-locker/the-hurt-locker-opened-doors-for-anthony-mackie-1629388452.jpg",
+      "sourceCaption": "Anthony Mackie as Sergeant JT Sanborn",
       "format": "JPEG",
       "size": [
         640,
         800
       ],
       "sourceSize": [
-        1000,
-        667
+        780,
+        438
       ],
-      "sha256": "b98e7e4651a5d0dc35af374d05b72490ac4db97dd0664e8074139a29fda420a2",
-      "rawSha256": "ec7c6c5773d37ca592dd7da5495f5810dc10191e85e533cbfd34bd508d4734a8",
+      "sha256": "03bdeab0c0dcd0b31a992bd38571d99738b161db004e1d6a296b2af012b3b664",
+      "rawSha256": "138f9a63de644a24d92c79605523ca8ed39bce919d9605d73d02cba3e3fafdd4",
       "faceCount": 0,
       "crop": [
-        233,
+        215,
         0,
-        767,
-        667
+        565,
+        438
       ]
     },
     {
