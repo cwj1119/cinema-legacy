@@ -541,7 +541,7 @@
       "id": "2008:Marisa Tomei",
       "film": "The Wrestler",
       "role": "Cassidy",
-      "url": "./assets/photos/5b527e5f9ae6f05b444f78c0.jpg",
+      "url": "./assets/photos/62d4c1375ec98a6b74234521.jpg",
       "source": "https://www.imdb.com/title/tt1125849/characters/nm0000673/",
       "format": "JPEG",
       "size": [
@@ -552,11 +552,11 @@
         1099,
         1630
       ],
-      "sha256": "61a7d16a563d312f8c76c6cec5da5e78e571b6f33fe93ca05b0d941794112996",
+      "sha256": "6b0087082fec994708635288376fd1a929cbe7fca3ff59c914593d2dbb2be1dd",
       "faceCount": 0,
       "crop": [
-        206,
-        11,
+        118,
+        27,
         687,
         859
       ]
@@ -709,24 +709,24 @@
       "id": "2008:Michelle Williams",
       "film": "Wendy and Lucy",
       "role": "Wendy Carroll",
-      "url": "./assets/photos/601b7cbe79ad11dc1f0140fb.jpg",
-      "source": "https://www.acmi.net.au/stories-and-ideas/kelly-reichardts-outsiders/",
+      "url": "./assets/photos/bfeb7aa57d56ab1922275743.jpg",
+      "source": "https://www.nziff.co.nz/2009/archive/wendy-and-lucy/",
       "format": "JPEG",
       "size": [
         640,
         800
       ],
       "sourceSize": [
-        1366,
-        768
+        1400,
+        931
       ],
-      "sha256": "a08ca420e7b868e812b6fcc75fe67cdaf26751b29ca6a400d6b8d794b181c2b3",
+      "sha256": "a240be70ab9e99250cda20666e931980cd5c3597802471ab9f6ba34088fde2ff",
       "faceCount": 0,
       "crop": [
-        376,
+        328,
         0,
-        614,
-        768
+        745,
+        931
       ]
     },
     {
@@ -1069,7 +1069,7 @@
       "id": "2008:Toni Servillo",
       "film": "Gomorrah",
       "role": "",
-      "url": "./assets/photos/af4abc45152e89ea59b7272d.jpg",
+      "url": "./assets/photos/cb774d9b8f46cb8f952a7f6f.jpg",
       "source": "https://kritikanstvo.ru/movies/gomorrah/",
       "format": "JPEG",
       "size": [
@@ -1080,13 +1080,13 @@
         1280,
         853
       ],
-      "sha256": "25eb1f1ff1d38457a3e09339240256cd72991baa47b4ea92093b67210eb5c6c8",
+      "sha256": "d15b657cb30ecdf43c24b338e58f336fc85a1c90784846e675b5cd4fa5fca9ab",
       "faceCount": 0,
       "crop": [
-        299,
+        88,
         0,
-        682,
-        853
+        593,
+        742
       ]
     },
     {
@@ -1189,24 +1189,24 @@
       "id": "2008:Jason Statham",
       "film": "Death Race",
       "role": "Jensen Ames",
-      "url": "./assets/photos/7410381128f6cdbbe5ddd4ed.jpg",
-      "source": "https://www.philo.com/player/show/U2hvdzo2MDg1NDg4OTk2NDg0NTQxODI",
+      "url": "./assets/photos/f95148dad792cac74d4e157e.jpg",
+      "source": "https://www.rottentomatoes.com/m/death_race/videos",
       "format": "JPEG",
       "size": [
         640,
         800
       ],
       "sourceSize": [
-        420,
-        630
+        1280,
+        720
       ],
-      "sha256": "23ed7d557a16ce675c088131e9f478e701f95b9ff487c8598644f45bfc7ecef9",
+      "sha256": "51e25c14b0852045693036fda3d78243273f316494817dfab00cb76c1dbea743",
       "faceCount": 0,
       "crop": [
-        48,
+        352,
         0,
-        323,
-        404
+        576,
+        720
       ]
     }
   ]
