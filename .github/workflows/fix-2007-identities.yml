@@ -1,0 +1,128 @@
+name: Correct 2007 actor identity photos
+on:
+  push:
+    paths:
+      - '.github/workflows/fix-2007-identities.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: cache-2007
+  cancel-in-progress: false
+jobs:
+  cache:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - run: python -m pip install pillow
+      - name: Cache verified sources as baseline JPEG
+        run: |
+          python - <<'PY'
+          import json, urllib.request, io, pathlib, hashlib, concurrent.futures, re, threading
+          from PIL import Image, ImageOps
+          try:
+              import cv2, numpy as np
+              cascade_path=str(pathlib.Path(cv2.data.haarcascades)/'haarcascade_frontalface_default.xml')
+              cascade=cv2.CascadeClassifier(cascade_path)
+              if cascade.empty(): cascade=None
+          except Exception as e:
+              print('Optional face detector unavailable',e); cascade=None
+          rows=json.loads(r'''{"2007:Russell Crowe":[["https://cdn.theasc.com/Russell-Crowe-310-to-Yuma.jpg","https://theasc.com/articles/cinematic-instincts-phedon-papamichael-asc-gsc"],["https://i.pinimg.com/736x/a0/98/06/a09806d2fd09b201082b5aecd94d4a92--russell-crowe-western-movies.jpg","https://www.pinterest.com/pin/568720259169125065/"],["https://i.pinimg.com/736x/a0/98/06/a09806d2fd09b201082b5aecd94d4a92--russell-crowe-western-movies.jpg","https://www.pinterest.com/pin/568720259169125065/"],["https://de.web.img3.acsta.net/r_1280_720/medias/nmedia/18/64/46/69/18897933.jpg","https://www.filmstarts.de/personen/20966/bilder/detail/?cmediafile=18897933"],["https://i0.wp.com/bamfstyle.com/wp-content/uploads/2023/09/310Ben07-CL1-Hat.jpg?ssl=1","https://bamfstyle.com/2023/09/05/310-to-yuma-2007-crowe/"],["https://i0.wp.com/bamfstyle.com/wp-content/uploads/2023/09/310Ben07-GUN1b-SAA.jpg?ssl=1","https://bamfstyle.com/2023/09/05/310-to-yuma-2007-crowe/"]],"2007:Jeon Do-yeon":[["https://m.media-amazon.com/images/M/MV5BMGFhZTAzNzQtODU3Ni00Zjg2LWEyZjktNDZmYWJlNjFkYjg1XkEyXkFqcGc%40._V1_.jpg","https://www.imdb.com/name/nm0161133/mediaviewer/rm401719553"],["https://www.slantmagazine.com/wp-content/uploads/2011/08/secretsunshinebr-1000x600.jpg","https://www.slantmagazine.com/dvd/secret-sunshine-bd/"],["https://criterion-production.s3.amazonaws.com/IZS3AT6gbTXeu7T1yzTZUekFmuesCo.png","https://www.criterion.com/current/posts/6433-tears-left-to-cry-jeon-do-yeon-in-secret-sunshine"],["https://s3.amazonaws.com/criterion-production/editorial_content_posts/hero/6433-/ePvrPJPoVYVRjJVB5EPWUhq0FJczIY_original.jpg","https://www.criterion.com/current/posts/6433-tears-left-to-cry-jeon-do-yeon-in-secret-sunshine"]]}''')
+          path=pathlib.Path('all-card-photos.json'); j=json.loads(path.read_text())
+          html=pathlib.Path('index.html'); original=html.read_text()
+          db=json.loads(re.search(r'<script[^>]*id="data"[^>]*>(.*?)</script>',original,re.S).group(1))
+          cards={a['id']:a for a in db['cards'] if a['year']==2007}
+          assert len(cards)==50 and set(rows)<=set(cards)
+          fix={"2007:Russell Crowe":[0.5,0.4,1],"2007:Jeon Do-yeon":[0.5,0.4,1]}
+          prior={x['id']:x for x in json.loads(pathlib.Path('data/2007-photo-audit.json').read_text())['rows']}
+          used={r['sha256'] for k,r in prior.items() if k not in fix}
+          lock=threading.Lock()
+          def cache(item):
+              id,a=item
+              if id not in fix: return id,j['roles'][id],prior[id]
+              for url,source in rows[id]:
+                  for referer in ['',source]:
+                      try:
+                          if url.startswith('./assets/photos/'): raw=pathlib.Path(url).read_bytes()
+                          else:
+                              headers={'User-Agent':'Mozilla/5.0','Accept':'image/*,*/*;q=0.8'}
+                              if referer: headers['Referer']=referer
+                              with urllib.request.urlopen(urllib.request.Request(url,headers=headers),timeout=15) as resp: raw=resp.read(18_000_001)
+                          assert len(raw)<=18_000_000
+                          with Image.open(io.BytesIO(raw)) as im:
+                              im=ImageOps.exif_transpose(im).convert('RGB')
+                              assert min(im.size)>=180
+                              original_size=im.size
+                              im.thumbnail((1800,1800))
+                              w,h=im.size
+                              cw=min(w,round(h*.8)); ch=min(h,round(w/.8))
+                              cx,cy=w*fix[id][0],h*fix[id][1]
+                              cw=round(cw/fix[id][2]);ch=round(ch/fix[id][2])
+                              faces=[]
+                              try:
+                                  if cascade is not None and not url.startswith('./assets/photos/'):
+                                      gray=cv2.cvtColor(np.asarray(im),cv2.COLOR_RGB2GRAY)
+                                      with lock: faces=list(cascade.detectMultiScale(gray,scaleFactor=1.08,minNeighbors=5,minSize=(max(30,w//25),max(30,h//25))))
+                              except Exception as e: print('face detection skipped',id,str(e))
+                              if faces:
+                                  x,y,fw,fh=map(int,max(faces,key=lambda f:f[2]*f[3]))
+                                  # Frame head and shoulders, keeping margins around the detected face.
+                                  size=min(ch,max(fh*3.05,fw*3.0, min(h,w)*.58))
+                                  ch=round(size);cw=round(size*.8)
+                                  cx=x+fw*.5;cy=y+fh*.95
+                              left=max(0,min(w-cw,round(cx-cw/2)));top=max(0,min(h-ch,round(cy-ch/2)))
+                              out=im.crop((left,top,left+cw,top+ch)).resize((640,800),Image.Resampling.LANCZOS)
+                              dest=pathlib.Path('assets/photos')/(hashlib.sha256((id+'|2007-v4|'+url).encode()).hexdigest()[:24]+'.jpg')
+                              out.save(dest,'JPEG',quality=88,subsampling=2,progressive=False,optimize=True)
+                          with Image.open(dest) as check:
+                              assert check.format=='JPEG' and check.size==(640,800)
+                              check.load()
+                          digest=hashlib.sha256(dest.read_bytes()).hexdigest()
+                          with lock:
+                              assert digest not in used
+                              used.add(digest)
+                          result=dict(url='./'+dest.as_posix(),originalUrl=url,source=source,film=a['film'],filmYear=2007,kind='role',artist='',license='외부 작품 사진 · 재사용 권리 미확인',position='50% 50%',zoom=1,fit='cover',verification='baseline_jpeg_decoded',reviewRevision='2007-v4')
+                          audit=dict(id=id,film=a['film'],role=a.get('roleName',''),url=result['url'],source=source,format='JPEG',size=[640,800],sourceSize=original_size,sha256=digest,faceCount=len(faces),crop=[left,top,cw,ch])
+                          return id,result,audit
+                      except Exception as e: print('SOURCE FAIL',id,str(e),flush=True)
+              return (id,j['roles'][id],prior[id]) if id in prior else (id,None,None)
+          with concurrent.futures.ThreadPoolExecutor(max_workers=10) as pool:
+              results=list(pool.map(cache,cards.items()))
+          for id,result,audit in results:
+              if result:j['roles'][id]=result
+              print(id,'OK' if result else 'FAILED',flush=True)
+          path.write_text(json.dumps(j,ensure_ascii=False,indent=2)+'\n')
+          inline={id:r for id,r,_ in results if r}
+          marker="function currentPhoto(el){"
+          assert original.count(marker)==1
+          rule="if(el.dataset.photoId?.startsWith('2007:')){const p=("+json.dumps(inline,ensure_ascii=False,separators=(',',':'))+")[el.dataset.photoId];if(p&&safeImage(p.url)&&!brokenPhotos.has(p.url))return p;}"
+          updated=re.sub(r'function currentPhoto\(el\)\{if\(el\.dataset\.photoId\?\.startsWith\(\x272007:\x27\)\)\{const p=\(.*?\)\[el\.dataset\.photoId\];if\(p&&safeImage\(p\.url\)&&!brokenPhotos\.has\(p\.url\)\)return p;\}',lambda m:marker+rule,original,count=1)
+          updated=re.sub(r'all-card-photos\.json\?v=[^\x27\x22]+','all-card-photos.json?v=2007-photo-v4',updated)
+          assert re.search(r'<script[^>]*id="data"[^>]*>(.*?)</script>',updated,re.S).group(1)==re.search(r'<script[^>]*id="data"[^>]*>(.*?)</script>',original,re.S).group(1)
+          html.write_text(updated)
+          report={'year':2007,'total':len(cards),'saved':sum(bool(x[1]) for x in results),'missing':[x[0] for x in results if not x[1]],'dimensions':[640,800],'rosterAndStats':'Unchanged','rows':[x[2] for x in results if x[2]]}
+          pathlib.Path('data/2007-photo-audit.json').write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n')
+          print(report['saved'],report['missing'],flush=True)
+          from PIL import ImageDraw
+          for start in (0,25):
+              sheet=Image.new('RGB',(800,1000),'#171b24')
+              d=ImageDraw.Draw(sheet)
+              for n,(id,result,_) in enumerate(results[start:start+25]):
+                  if not result:continue
+                  x=(n%5)*160;y=(n//5)*200
+                  with Image.open(result['url']) as im:
+                      sheet.paste(im.resize((144,180)),(x+8,y))
+                  d.text((x+8,y+180),str(start+n+1)+' '+id.split(':',1)[1][:20],fill='white')
+              sheet.save('data/2007-photo-contact-'+str(start+1)+'.jpg',quality=90)
+          PY
+      - name: Publish JPEGs
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/photos all-card-photos.json index.html data/2007-photo-audit.json data/2007-photo-contact-*.jpg
+          git diff --cached --quiet || git commit -m "Cache 2007 class character stills as JPEGs"
+          git pull --rebase origin main
+          git push origin HEAD:main
