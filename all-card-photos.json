@@ -485,7 +485,7 @@
       "reviewRevision": "2010-v1"
     },
     "2011:Brad Pitt": {
-      "url": "./assets/photos/a4985462ac4fdf9c9e2b1ce0.jpg",
+      "url": "./assets/photos/11a616ba95e71f6199d2cf5e.jpg",
       "originalUrl": "https://www.nbc.com/sites/nbcblog/files/2025/04/moneyball-2011-brad-pitt.jpg",
       "source": "https://www.nbc.com/nbc-insider/moneyball-changed-the-way-we-think-about-baseball",
       "film": "Moneyball",
@@ -497,7 +497,7 @@
       "zoom": 1,
       "fit": "cover",
       "verification": "source_matched_jpeg_decoded",
-      "reviewRevision": "2011-v1"
+      "reviewRevision": "2011-v2"
     },
     "2012:Leonardo DiCaprio": {
       "url": "./assets/photos/eae061693c13cfe9a37aeabf.jpg",
@@ -2509,7 +2509,7 @@
       "reviewRevision": "2010-v1"
     },
     "2011:Viggo Mortensen": {
-      "url": "./assets/photos/07c4127982a0d9854d168037.jpg",
+      "url": "./assets/photos/ccf11a7b14b24e5b28093022.jpg",
       "originalUrl": "https://m.media-amazon.com/images/M/MV5BMTY2NTYxODM4Ml5BMl5BanBnXkFtZTcwOTM2MTU4Ng%40%40._V1_.jpg",
       "source": "https://www.imdb.com/title/tt1571222/mediaviewer/rm1434434816/",
       "film": "A Dangerous Method",
@@ -2521,10 +2521,10 @@
       "zoom": 1,
       "fit": "cover",
       "verification": "source_matched_jpeg_decoded",
-      "reviewRevision": "2011-v1"
+      "reviewRevision": "2011-v2"
     },
     "2011:Jake Gyllenhaal": {
-      "url": "./assets/photos/7309a28b1b69dcc050f67ecd.jpg",
+      "url": "./assets/photos/b9e50cbd03c0f55c21a0b349.jpg",
       "originalUrl": "https://m.media-amazon.com/images/M/MV5BMTY5ZWNlNTktZTU5Mi00MTIyLTg5MjEtZGJlZjg1NjU4N2RhXkEyXkFqcGc%40._V1_.jpg",
       "source": "https://www.imdb.com/title/tt0945513/mediaviewer/rm847480065/",
       "film": "Source Code",
@@ -2536,10 +2536,10 @@
       "zoom": 1,
       "fit": "cover",
       "verification": "source_matched_jpeg_decoded",
-      "reviewRevision": "2011-v1"
+      "reviewRevision": "2011-v2"
     },
     "2011:Tilda Swinton": {
-      "url": "./assets/photos/5760ca15bf07084f905b58fb.jpg",
+      "url": "./assets/photos/25709da7790dc69e080100a2.jpg",
       "originalUrl": "https://ichef.bbci.co.uk/images/ic/1200x675/p0hvkclh.jpg",
       "source": "https://www.bbc.co.uk/programmes/b01p241z",
       "film": "We Need to Talk About Kevin",
@@ -2551,7 +2551,7 @@
       "zoom": 1,
       "fit": "cover",
       "verification": "source_matched_jpeg_decoded",
-      "reviewRevision": "2011-v1"
+      "reviewRevision": "2011-v2"
     },
     "2012:Naomi Watts": {
       "url": "https://hips.hearstapps.com/hmg-prod/images/naomi-watts-the-impossible-1605194173.png",
@@ -16717,7 +16717,7 @@
       "reviewRevision": "2010-v1"
     },
     "2011:Jean Dujardin": {
-      "url": "./assets/photos/9a86da4eef665d1ca22e690c.jpg",
+      "url": "./assets/photos/9098e03db1b2c97999924364.jpg",
       "originalUrl": "https://www.virtual-history.com/movie/photo/pr12a/large/jean_dujardin4.jpg",
       "source": "https://www.virtual-history.com/movie/person/22039/jean-dujardin",
       "film": "The Artist",
@@ -16729,7 +16729,7 @@
       "zoom": 1,
       "fit": "cover",
       "verification": "source_matched_jpeg_decoded",
-      "reviewRevision": "2011-v1"
+      "reviewRevision": "2011-v2"
     },
     "2011:Octavia Spencer": {
       "url": "./assets/photos/bacf62904dd758f9fe9c4927.jpg",
@@ -16747,7 +16747,7 @@
       "reviewRevision": "2011-v1"
     },
     "2011:Christopher Plummer": {
-      "url": "./assets/photos/1e2e8af489ce8782743a4447.jpg",
+      "url": "./assets/photos/62d7eb3db33d328e73d86167.jpg",
       "originalUrl": "https://m.media-amazon.com/images/M/MV5BMTc5MTk1MTQ1MV5BMl5BanBnXkFtZTcwMDg3MzM3NA%40%40._V1_.jpg",
       "source": "https://www.imdb.com/title/tt1532503/mediaviewer/rm1801894656/",
       "film": "Beginners",
@@ -16759,7 +16759,7 @@
       "zoom": 1,
       "fit": "cover",
       "verification": "source_matched_jpeg_decoded",
-      "reviewRevision": "2011-v1"
+      "reviewRevision": "2011-v2"
     },
     "2011:Meryl Streep": {
       "url": "./assets/photos/6e68b8e84a74faa1b002d3ad.jpg",
@@ -16792,7 +16792,7 @@
       "reviewRevision": "2011-v1"
     },
     "2011:Michael Fassbender": {
-      "url": "./assets/photos/1bae619d3690bf00fe7f8e08.jpg",
+      "url": "./assets/photos/5587502bc92a4fa16731f40f.jpg",
       "originalUrl": "https://movieplayer.net-cdn.it/t/images/2011/12/09/michael-fassbender-ammicca-con-lo-sguardo-in-una-scena-tratta-dal-film-drammatico-shame-225361_jpg_1200x0_crop_q85.jpg",
       "source": "https://movieplayer.it/articoli/michael-fassbender-i-10-migliori-ruoli_15418/",
       "film": "Shame",
@@ -16804,7 +16804,7 @@
       "zoom": 1,
       "fit": "cover",
       "verification": "source_matched_jpeg_decoded",
-      "reviewRevision": "2011-v1"
+      "reviewRevision": "2011-v2"
     },
     "2011:Ryan Gosling": {
       "url": "./assets/photos/23c95fb3589667b6623d7eb5.jpg",
@@ -16837,7 +16837,7 @@
       "reviewRevision": "2011-v1"
     },
     "2011:George Clooney": {
-      "url": "./assets/photos/b0a0adc2e9d3d3d81913a164.jpg",
+      "url": "./assets/photos/c146a0b83ef4b12e28ec863f.jpg",
       "originalUrl": "https://wallpapercat.com/w/full/4/0/e/1405296-1920x1080-desktop-1080p-the-descendants-2011-movie-wallpaper-photo.jpg",
       "source": "https://wallpapercat.com/the-descendants-2011-movie-wallpapers",
       "film": "The Descendants",
@@ -16849,7 +16849,7 @@
       "zoom": 1,
       "fit": "cover",
       "verification": "source_matched_jpeg_decoded",
-      "reviewRevision": "2011-v1"
+      "reviewRevision": "2011-v2"
     },
     "2011:Daniel Craig": {
       "url": "./assets/photos/6ae15f02d3438fab2df571f0.jpg",
@@ -16927,7 +16927,7 @@
       "reviewRevision": "2011-v1"
     },
     "2011:Carey Mulligan": {
-      "url": "./assets/photos/19d4e6fd71f43ae88128970f.jpg",
+      "url": "./assets/photos/006afa6984d7035cd764aa01.jpg",
       "originalUrl": "https://media.vogue.es/photos/607d3bd6bf4b3a040b8072ef/master/w_1600%2Cc_limit/004-Drive-Carey-Mulligan-movies-vogue-credit-Shutterstock-6.jpg",
       "source": "https://www.vogue.es/living/articulos/mejores-peliculas-de-carey-mulligan",
       "film": "Drive",
@@ -16939,7 +16939,7 @@
       "zoom": 1,
       "fit": "cover",
       "verification": "source_matched_jpeg_decoded",
-      "reviewRevision": "2011-v1"
+      "reviewRevision": "2011-v2"
     },
     "2011:Bérénice Bejo": {
       "url": "./assets/photos/c12e88e7abdcd54348cc64cb.jpg",
@@ -17032,7 +17032,7 @@
       "reviewRevision": "2011-v1"
     },
     "2011:Demián Bichir": {
-      "url": "./assets/photos/c10a02fc215c8579e977eed4.jpg",
+      "url": "./assets/photos/acaae12f2fb02e9eff301bd5.jpg",
       "originalUrl": "https://gcp-na-images.contentstack.com/v3/assets/bltea6093859af6183b/blt66dd864dceb88ad3/698a905fb21a9c601350fde6/demian-bichir.jpg?auto=webp&branch=production&crop=3%3A2&quality=75&width=3840",
       "source": "https://time.com/archive/7124190/who-the-hell-is-surprise-oscar-nominee-demian-bichir/",
       "film": "A Better Life",
@@ -17044,7 +17044,7 @@
       "zoom": 1,
       "fit": "cover",
       "verification": "source_matched_jpeg_decoded",
-      "reviewRevision": "2011-v1"
+      "reviewRevision": "2011-v2"
     },
     "2011:Tom Hardy": {
       "url": "./assets/photos/f9928ea5f807142ef36e641f.jpg",
@@ -17062,7 +17062,7 @@
       "reviewRevision": "2011-v1"
     },
     "2011:Nick Nolte": {
-      "url": "./assets/photos/9566c448a474f759f2c95df3.jpg",
+      "url": "./assets/photos/4e347de3a1b6734d009c3dfe.jpg",
       "originalUrl": "https://m.media-amazon.com/images/M/MV5BMTgyMzI2MDQ3Nl5BMl5BanBnXkFtZTcwMDU1NDMyNw%40%40._V1_FMjpg_UX1000_.jpg",
       "source": "https://www.imdb.com/title/tt1291584/mediaviewer/rm209235968/",
       "film": "Warrior",
@@ -17074,7 +17074,7 @@
       "zoom": 1,
       "fit": "cover",
       "verification": "source_matched_jpeg_decoded",
-      "reviewRevision": "2011-v1"
+      "reviewRevision": "2011-v2"
     },
     "2011:Gary Oldman": {
       "url": "./assets/photos/8b7d486e23d3063f8ea932fe.jpg",
@@ -17107,7 +17107,7 @@
       "reviewRevision": "2011-v1"
     },
     "2011:Kirsten Dunst": {
-      "url": "./assets/photos/a7a928e6edf7e0737b38462c.jpg",
+      "url": "./assets/photos/cf21ecb8effe0fb5dbaae8b0.jpg",
       "originalUrl": "https://www.filmtopp.se/media/2025/12/Melancholia_2011_SVT_Visningsbild_01.jpg",
       "source": "https://www.filmtopp.se/nyhet/svtplay-popular-thriller-med-liam-neeson-slapps-nu-pa-svt-play-helt-enkelt-for-bra",
       "film": "Melancholia",
@@ -17119,10 +17119,10 @@
       "zoom": 1,
       "fit": "cover",
       "verification": "source_matched_jpeg_decoded",
-      "reviewRevision": "2011-v1"
+      "reviewRevision": "2011-v2"
     },
     "2011:Charlotte Gainsbourg": {
-      "url": "./assets/photos/62f06e617030c890f80fa731.jpg",
+      "url": "./assets/photos/18e9347b06057b65cf6c5b3b.jpg",
       "originalUrl": "https://screenmusings.org/movie/blu-ray/Melancholia/images/Melancholia-129.jpg",
       "source": "https://screenmusings.org/movie/blu-ray/Melancholia/pages/Melancholia-129.htm",
       "film": "Melancholia",
@@ -17134,10 +17134,10 @@
       "zoom": 1,
       "fit": "cover",
       "verification": "source_matched_jpeg_decoded",
-      "reviewRevision": "2011-v1"
+      "reviewRevision": "2011-v2"
     },
     "2011:Peyman Moaadi": {
-      "url": "./assets/photos/9f1cc175c3ca7a1cdaff5d28.jpg",
+      "url": "./assets/photos/48292014f2ad2e02ea069ae1.jpg",
       "originalUrl": "https://trigon-film.s3.amazonaws.com/production/media/films/a-separation/pictures/separation_09.jpeg",
       "source": "https://trigon-film.org/en/films/a-separation/",
       "film": "A Separation",
@@ -17149,7 +17149,7 @@
       "zoom": 1,
       "fit": "cover",
       "verification": "source_matched_jpeg_decoded",
-      "reviewRevision": "2011-v1"
+      "reviewRevision": "2011-v2"
     },
     "2011:Sareh Bayat": {
       "url": "./assets/photos/4262bfbe0976f3c7c03dd4e4.jpg",
@@ -17167,7 +17167,7 @@
       "reviewRevision": "2011-v1"
     },
     "2011:Cécile de France": {
-      "url": "./assets/photos/8715f1dc01b188b99971b8c9.jpg",
+      "url": "./assets/photos/20d289173946b988765b8c13.jpg",
       "originalUrl": "https://es.web.img2.acsta.net/medias/nmedia/18/83/75/75/19716679.jpg",
       "source": "https://www.sensacine.com/peliculas/pelicula-179072/fotos/detalle/?cmediafile=19716679",
       "film": "The Kid with a Bike",
@@ -17179,7 +17179,7 @@
       "zoom": 1,
       "fit": "cover",
       "verification": "source_matched_jpeg_decoded",
-      "reviewRevision": "2011-v1"
+      "reviewRevision": "2011-v2"
     },
     "2011:Antonio Banderas": {
       "url": "./assets/photos/54e71cb4bb8a57564029c996.jpg",
@@ -17257,7 +17257,7 @@
       "reviewRevision": "2011-v1"
     },
     "2011:Tom Cruise": {
-      "url": "./assets/photos/4ed2a8b0d743023c395bce36.jpg",
+      "url": "./assets/photos/66b740352405f321850750e4.jpg",
       "originalUrl": "https://m.media-amazon.com/images/M/MV5BMTAzMzU4MTYzNDleQTJeQWpwZ15BbWU3MDU1MjE5MDc%40._V1_.jpg",
       "source": "https://www.imdb.com/title/tt1229238/mediaviewer/rm578859776/",
       "film": "Mission: Impossible – Ghost Protocol",
@@ -17269,7 +17269,7 @@
       "zoom": 1,
       "fit": "cover",
       "verification": "source_matched_jpeg_decoded",
-      "reviewRevision": "2011-v1"
+      "reviewRevision": "2011-v2"
     },
     "2011:Kristen Wiig": {
       "url": "./assets/photos/607126b32d6a3d198d080f6b.jpg",
@@ -17317,7 +17317,7 @@
       "reviewRevision": "2011-v1"
     },
     "2011:Andy Serkis": {
-      "url": "./assets/photos/c7c93d3000220736a5614081.jpg",
+      "url": "./assets/photos/3f0e444f68e65b3b8c13c422.jpg",
       "originalUrl": "https://m.media-amazon.com/images/M/MV5BNzNmZTBmYWQtNTYyZC00OTQxLTk1ZmQtNjVlODI2NTIzODNhXkEyXkFqcGc%40._V1_.jpg",
       "source": "https://m.imdb.com/title/tt1318514/mediaviewer/rm2081962240/",
       "film": "Rise of the Planet of the Apes",
@@ -17329,7 +17329,7 @@
       "zoom": 1,
       "fit": "cover",
       "verification": "source_matched_jpeg_decoded",
-      "reviewRevision": "2011-v1"
+      "reviewRevision": "2011-v2"
     },
     "2011:Charlize Theron": {
       "url": "./assets/photos/6c62ef425a914ef0cab748d7.jpg",
