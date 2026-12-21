@@ -253,7 +253,7 @@
       "id": "2007:Russell Crowe",
       "film": "3:10 to Yuma",
       "role": "Ben Wade",
-      "url": "./assets/photos/1504e00fadb0dc05ef0ed8b9.jpg",
+      "url": "./assets/photos/e5d9b2f020e0863a09cd9700.jpg",
       "source": "https://www.filmstarts.de/personen/20966/bilder/detail/?cmediafile=18897933",
       "format": "JPEG",
       "size": [
@@ -264,13 +264,13 @@
         600,
         400
       ],
-      "sha256": "168fad5a527a6e988a51cc0a4c94dd186f6129013ea85a781f4491d73cfecc2e",
+      "sha256": "7147c36186d698835620c3ab81287b6fa12e76ebac3b4b1cc75e43e0d6ccc044",
       "faceCount": 0,
       "crop": [
-        140,
+        23,
         0,
-        320,
-        400
+        291,
+        364
       ]
     },
     {
