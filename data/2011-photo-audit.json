@@ -1,0 +1,1363 @@
+{
+  "year": 2011,
+  "total": 50,
+  "saved": 50,
+  "missing": [],
+  "dimensions": [
+    640,
+    800
+  ],
+  "rosterAndStats": "Unchanged (embedded roster byte-for-byte identical)",
+  "rows": [
+    {
+      "id": "2011:Jean Dujardin",
+      "film": "The Artist",
+      "role": "George Valentin",
+      "url": "./assets/photos/9a86da4eef665d1ca22e690c.jpg",
+      "source": "https://www.virtual-history.com/movie/person/22039/jean-dujardin",
+      "originalUrl": "https://www.virtual-history.com/movie/photo/pr12a/large/jean_dujardin4.jpg",
+      "sourceCaption": "Jean Dujardin in \"The Artist\"",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        1000,
+        667
+      ],
+      "sha256": "4b89e52a3756280fec6b3422c2986e983631701b662dbaa34a953364f1deffb4",
+      "rawSha256": "047a99e7e3aa3d26024445590d5a90ad071f601f29641140a97a66a56cdec955",
+      "faceCount": 0,
+      "crop": [
+        233,
+        0,
+        767,
+        667
+      ]
+    },
+    {
+      "id": "2011:Octavia Spencer",
+      "film": "The Help",
+      "role": "Minny Jackson",
+      "url": "./assets/photos/bacf62904dd758f9fe9c4927.jpg",
+      "source": "https://www.cinemablend.com/new/Octavia-Spencer-Playing-Role-Written-Her-Help-18641.html",
+      "originalUrl": "https://cdn.mos.cms.futurecdn.net/v2/t%3A0%2Cl%3A160%2Ccw%3A960%2Cch%3A720%2Cq%3A80%2Cw%3A960/BC8PJaD8BFZbJproAjy3cf.jpg",
+      "sourceCaption": "Octavia Spencer as Minny Jackson in The Help",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        960,
+        720
+      ],
+      "sha256": "bc031728a871564d40aad07a7de21c66000da18b29ff9976cc583c10e281ee72",
+      "rawSha256": "d97722021232047c0223c4a8b0d459df42d84cf48ac324786391a1b575c82b68",
+      "faceCount": 0,
+      "crop": [
+        192,
+        0,
+        768,
+        720
+      ]
+    },
+    {
+      "id": "2011:Christopher Plummer",
+      "film": "Beginners",
+      "role": "Hal Fields",
+      "url": "./assets/photos/1e2e8af489ce8782743a4447.jpg",
+      "source": "https://www.imdb.com/title/tt1532503/mediaviewer/rm1801894656/",
+      "originalUrl": "https://m.media-amazon.com/images/M/MV5BMTc5MTk1MTQ1MV5BMl5BanBnXkFtZTcwMDg3MzM3NA%40%40._V1_.jpg",
+      "sourceCaption": "Christopher Plummer in Beginners",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        2048,
+        1357
+      ],
+      "sha256": "a7ecf18bade1ee149ed9d74dc5a09e057018255ce00016e850b84a01f5093db4",
+      "rawSha256": "9cc4ed68d965f387d8df940d98eec64791322a021604e2d4b1a7cf90dab955da",
+      "faceCount": 0,
+      "crop": [
+        376,
+        0,
+        1224,
+        1060
+      ]
+    },
+    {
+      "id": "2011:Meryl Streep",
+      "film": "The Iron Lady",
+      "role": "Margaret Thatcher",
+      "url": "./assets/photos/6e68b8e84a74faa1b002d3ad.jpg",
+      "source": "https://www.keranews.org/2012-02-09/fresh-air-weekend-meryl-streep-yoga",
+      "originalUrl": "https://npr.brightspotcdn.com/dims4/default/cc36a62/2147483647/strip/true/crop/665x410%2B0%2B45/resize/880x542%21/quality/90/?url=https%3A%2F%2Fmedia.npr.org%2Fassets%2Fimg%2F2012%2F02%2F09%2Fapproved_released_image_1-6f43e008c8d131a83ad976687aad51b8816d1c1b.jpg",
+      "sourceCaption": "Meryl Streep as Margaret Thatcher",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        880,
+        542
+      ],
+      "sha256": "e1ce8c222c8455620f552df3c6c9c3ef6808d24562a90b8297e4650878de9077",
+      "rawSha256": "50124096fa1d0326ec77953aace3f3d27b7b16317435d314ace5774d5b8ae091",
+      "faceCount": 0,
+      "crop": [
+        223,
+        0,
+        657,
+        542
+      ]
+    },
+    {
+      "id": "2011:Viola Davis",
+      "film": "The Help",
+      "role": "Aibileen",
+      "url": "./assets/photos/191417b1a06025da8b17f69b.jpg",
+      "source": "https://www.cbsnews.com/pictures/oscars-2012-the-help/",
+      "originalUrl": "https://assets2.cbsnewsstatic.com/hub/i/r/2012/02/23/25d2b245-a644-11e2-a3f0-029118418759/thumbnail/1240x1332/28de24c3e51e2e9a29a0d853c6bcd810/Help_Davis.jpg",
+      "sourceCaption": "Viola Davis as Aibileen Clark",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        447,
+        480
+      ],
+      "sha256": "e84e65b9a8b80a0e28905b747fccd458b6d51fc31df098569bb03aafdea6c558",
+      "rawSha256": "a6876bd86fc81246422c07a66d9790528266b0ebde64c0704e29010a4be0a85a",
+      "faceCount": 0,
+      "crop": [
+        32,
+        0,
+        416,
+        480
+      ]
+    },
+    {
+      "id": "2011:Michael Fassbender",
+      "film": "Shame",
+      "role": "Brandon Sullivan",
+      "url": "./assets/photos/1bae619d3690bf00fe7f8e08.jpg",
+      "source": "https://movieplayer.it/articoli/michael-fassbender-i-10-migliori-ruoli_15418/",
+      "originalUrl": "https://movieplayer.net-cdn.it/t/images/2011/12/09/michael-fassbender-ammicca-con-lo-sguardo-in-una-scena-tratta-dal-film-drammatico-shame-225361_jpg_1200x0_crop_q85.jpg",
+      "sourceCaption": "Michael Fassbender in Shame",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        800,
+        520
+      ],
+      "sha256": "5d1d7fd9f3d05c458cc32312204eade92806132cf668f71b6a602732bdbe02d5",
+      "rawSha256": "c10449c79e624dd6066bb1ba70db47a9030bec698382e610fdf35d4b081690b2",
+      "faceCount": 0,
+      "crop": [
+        192,
+        0,
+        608,
+        520
+      ]
+    },
+    {
+      "id": "2011:Ryan Gosling",
+      "film": "Drive",
+      "role": "Driver",
+      "url": "./assets/photos/23c95fb3589667b6623d7eb5.jpg",
+      "source": "https://www.vogue.it/news/article/ryan-gosling-40-anni-film-rivedere",
+      "originalUrl": "https://compass-media.vogue.it/photos/5fabfc90150ba6e043049ca3/2%3A3/w_2560%2Cc_limit/drive_.jpg",
+      "sourceCaption": "Ryan Gosling as the Driver in Drive",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        479,
+        719
+      ],
+      "sha256": "100d676ee48c5ba551658be95c8232ec23b7a3be3765f88ece0508f5e3384dbb",
+      "rawSha256": "bf96b06b455b1489d60f5c715fd04bba82f96b903dcfae1054142db16a5a2298",
+      "faceCount": 0,
+      "crop": [
+        0,
+        0,
+        479,
+        599
+      ]
+    },
+    {
+      "id": "2011:Rooney Mara",
+      "film": "The Girl with the Dragon Tattoo",
+      "role": "Lisbeth Salander",
+      "url": "./assets/photos/a1fc4426bc8ab8cf13bac9ff.jpg",
+      "source": "https://nofilmschool.com/2016/03/capturing-david-fincher-nightmarish-reality-video-tribute-dp-jeff-cronenweth",
+      "originalUrl": "https://nofilmschool.com/media-library/294039.jpg?coordinates=251%2C0%2C335%2C0&height=1500&id=34083540&width=2000",
+      "sourceCaption": "Lisbeth Salander’s Intense Close-Up",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        2000,
+        1499
+      ],
+      "sha256": "41427cfa96725b2d8e255f0d2a23f4e297c0819e1bc5301d666a3b3c0adbe5b9",
+      "rawSha256": "bc34d0ac0449c58eafb0c933e6ccdd20903408103572ad5c15979906d63cdeef",
+      "faceCount": 0,
+      "crop": [
+        320,
+        0,
+        1279,
+        1199
+      ]
+    },
+    {
+      "id": "2011:Brad Pitt",
+      "film": "Moneyball",
+      "role": "Billy Beane",
+      "url": "./assets/photos/a4985462ac4fdf9c9e2b1ce0.jpg",
+      "source": "https://www.nbc.com/nbc-insider/moneyball-changed-the-way-we-think-about-baseball",
+      "originalUrl": "https://www.nbc.com/sites/nbcblog/files/2025/04/moneyball-2011-brad-pitt.jpg",
+      "sourceCaption": "Billy Beane’s Contemplation",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        1825,
+        1217
+      ],
+      "sha256": "50145cc28d4bcce1d0b011fa9d64be80734ce02200ca0a04fa21416f230e6979",
+      "rawSha256": "48d552e2bcc6bb3a01b92b2346fda02844a9ff66909b8badf32da112eaca5903",
+      "faceCount": 0,
+      "crop": [
+        373,
+        0,
+        1227,
+        1067
+      ]
+    },
+    {
+      "id": "2011:George Clooney",
+      "film": "The Descendants",
+      "role": "Matt King",
+      "url": "./assets/photos/b0a0adc2e9d3d3d81913a164.jpg",
+      "source": "https://wallpapercat.com/the-descendants-2011-movie-wallpapers",
+      "originalUrl": "https://wallpapercat.com/w/full/4/0/e/1405296-1920x1080-desktop-1080p-the-descendants-2011-movie-wallpaper-photo.jpg",
+      "sourceCaption": "The Descendants Movie Wallpaper",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        1920,
+        1080
+      ],
+      "sha256": "c43bdd7e1838a8fa83276c5227cbf76b4d32c9141c27cf73a1d8a67e4eeadd25",
+      "rawSha256": "dbca7bb0e0f3fa4e746a08bb9c4f8bbc2829bba6d5b61dcf6ccf7c00bb9010a9",
+      "faceCount": 0,
+      "crop": [
+        440,
+        0,
+        1160,
+        900
+      ]
+    },
+    {
+      "id": "2011:Daniel Craig",
+      "film": "The Girl with the Dragon Tattoo",
+      "role": "Mikael Blomkvist",
+      "url": "./assets/photos/6ae15f02d3438fab2df571f0.jpg",
+      "source": "https://www.imdb.com/title/tt1568346/mediaviewer/rm3761829633/",
+      "originalUrl": "https://m.media-amazon.com/images/M/MV5BN2I3MGNmN2ItZGE1My00Yjg3LWI0M2UtNDViYmRlODhhZDNjXkEyXkFqcGc%40._V1_.jpg",
+      "sourceCaption": "Daniel Craig as Mikael Blomkvist",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        500,
+        481
+      ],
+      "sha256": "518cc76172d3a51578fab89e0a3fe63bd0aa8aa0dfd57da87d07519d5fe11799",
+      "rawSha256": "d7103a235e75b8509363e016ac0e39065872802430ed89424fbd637248b4f7a7",
+      "faceCount": 0,
+      "crop": [
+        58,
+        0,
+        443,
+        481
+      ]
+    },
+    {
+      "id": "2011:Asa Butterfield",
+      "film": "Hugo",
+      "role": "Hugo Cabret",
+      "url": "./assets/photos/5054fbf4630167c5f9d3ab0d.jpg",
+      "source": "https://www.pinterest.com/pin/179369997637558582/",
+      "originalUrl": "https://i.pinimg.com/564x/21/70/cd/2170cd89a5242d36e1255bf30c9f6161.jpg",
+      "sourceCaption": "Hugo Cabret Close-Up",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        500,
+        600
+      ],
+      "sha256": "1e195943526f90b2bd3bd9795ce707ba0ec09a1ff7d9c3326a46912144d3c5e2",
+      "rawSha256": "3c60c7c8cef52f4691faa3824c0b189eb247c033f3bd65bd63842f831217c305",
+      "faceCount": 0,
+      "crop": [
+        10,
+        0,
+        490,
+        600
+      ]
+    },
+    {
+      "id": "2011:Daniel Radcliffe",
+      "film": "Harry Potter and the Deathly Hallows: Part 2",
+      "role": "Harry Potter",
+      "url": "./assets/photos/4a44f9395e97c2fe48aea3d9.jpg",
+      "source": "https://www.beliefnet.com/entertainment/movies/harry-potter/the-10-most-inspiring-harry-potter-moments.aspx",
+      "originalUrl": "https://media.beliefnet.com/~/media/photos/entertainment/movies/a-f/harry-potter/deathly-hallows-part-2/harry_potter.jpg?as=1",
+      "sourceCaption": "Harry Potter’s Resolute Stand",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        798,
+        600
+      ],
+      "sha256": "fadc2c698b93002faa0645c148421ed67f110daa86121240e5c2fd39e71a7eca",
+      "rawSha256": "77ed2bfb5a0710c5014d9c807a6528ea11d0100c42dcbe2035496a515af4d2dc",
+      "faceCount": 0,
+      "crop": [
+        159,
+        0,
+        639,
+        600
+      ]
+    },
+    {
+      "id": "2011:Leila Hatami",
+      "film": "A Separation",
+      "role": "Simin",
+      "url": "./assets/photos/ad33b33ac7712892921b9d9e.jpg",
+      "source": "https://www.vogue.com/article/hard-sells-in-the-land-of-blood-and-honey-pariah-and-a-separation",
+      "originalUrl": "https://assets.vogue.com/photos/5891f885f1b0e7f31c92c733/master/w_1600%2Cc_limit/img-a-separation_16143319371.jpg",
+      "sourceCaption": "Leila Hatami in A Separation",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        1600,
+        1116
+      ],
+      "sha256": "1e0eadf4d2f403a56d035b1dc17048f5043afbeb90ca9da630690ad304321aac",
+      "rawSha256": "61189907676dcde2a55b4702a433c2b5cd78b90f0ae9d44abcb1b7854961dff7",
+      "faceCount": 0,
+      "crop": [
+        354,
+        0,
+        1247,
+        1116
+      ]
+    },
+    {
+      "id": "2011:Ralph Fiennes",
+      "film": "Harry Potter and the Deathly Hallows: Part 2",
+      "role": "Voldemort",
+      "url": "./assets/photos/aaec00804732bb2cf4251bbe.jpg",
+      "source": "https://www.gq-magazine.co.uk/article/ralph-fiennes-movies",
+      "originalUrl": "https://media.gq-magazine.co.uk/photos/685186cba8ec24c5e5bc260b/master/w_1600%2Cc_limit/1706-ralph-F-MCDHAP2_EC335.jpg",
+      "sourceCaption": "Ralph Fiennes as Lord Voldemort",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        1600,
+        1200
+      ],
+      "sha256": "f3db04351f77e68e6011edf85299eced605d016c15db85483f063f982f910732",
+      "rawSha256": "2a61b7552e42f7ca9bbd9331353900d0a732582c96b43eb60abd8604fbf303f6",
+      "faceCount": 0,
+      "crop": [
+        320,
+        0,
+        1280,
+        1200
+      ]
+    },
+    {
+      "id": "2011:Carey Mulligan",
+      "film": "Drive",
+      "role": "Irene",
+      "url": "./assets/photos/19d4e6fd71f43ae88128970f.jpg",
+      "source": "https://www.vogue.es/living/articulos/mejores-peliculas-de-carey-mulligan",
+      "originalUrl": "https://media.vogue.es/photos/607d3bd6bf4b3a040b8072ef/master/w_1600%2Cc_limit/004-Drive-Carey-Mulligan-movies-vogue-credit-Shutterstock-6.jpg",
+      "sourceCaption": "Carey Mulligan in Drive",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        1600,
+        1063
+      ],
+      "sha256": "c45c85177a661ccdc5b163797930ecb8ecfcd92c6dd2290e727188fa8b8797e5",
+      "rawSha256": "4ce3f5d7fbedd6434d2a693664dd8a2b3f08779003e84c650a1554b9a7019c46",
+      "faceCount": 0,
+      "crop": [
+        375,
+        0,
+        1225,
+        1063
+      ]
+    },
+    {
+      "id": "2011:Bérénice Bejo",
+      "film": "The Artist",
+      "role": "Peppy Miller",
+      "url": "./assets/photos/c12e88e7abdcd54348cc64cb.jpg",
+      "source": "https://audreygraceshop.blogspot.com/2012/01/style-icon-berenice-bejo-as-peppy.html",
+      "originalUrl": "https://1.bp.blogspot.com/-OxsMSlOnqf8/Tx9tgJMlJ_I/AAAAAAAAA3I/Foj8VYuKXMo/s1600/the-artist-2011-21224-721386457.jpg",
+      "sourceCaption": "Berenice Bejo as Peppy Miller",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        650,
+        975
+      ],
+      "sha256": "d9df0c9d4bcda167aa14975e4cf42d4f2fb88208b17e6c26466cbde2bb5aec55",
+      "rawSha256": "c05e9c39f4882cb0256929b988a95cd035adf5376caa71128dfca58685d6e8eb",
+      "faceCount": 0,
+      "crop": [
+        0,
+        0,
+        650,
+        812
+      ]
+    },
+    {
+      "id": "2011:Ben Kingsley",
+      "film": "Hugo",
+      "role": "Georges Méliès",
+      "url": "./assets/photos/c18fd8fa393704457ef1c4b7.jpg",
+      "source": "https://www.theringer.com/2023/10/17/movies/martin-scorsese-best-characters-ranked-killers-of-the-flower-moon",
+      "originalUrl": "https://www.theringer.com/_next/image?dpl=d9dae13354b606b620b817be434cba7a056e5e25&q=75&url=https%3A%2F%2Fwp.theringer.com%2Fwp-content%2Fuploads%2F2024%2F11%2FGeorgesMelies_Hugo_ParamountPictures.jpg&w=3840",
+      "sourceCaption": "Georges Méliès in Hugo",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        1200,
+        678
+      ],
+      "sha256": "9ddcffb0c610343087f599d95c731448ea4d93b1fd56de8cbac4e06ce303588c",
+      "rawSha256": "604b35b2955c43288a088a62b464e1a1e37db130d8c5893bee7ff887aeba2b4e",
+      "faceCount": 0,
+      "crop": [
+        329,
+        0,
+        871,
+        678
+      ]
+    },
+    {
+      "id": "2011:Jonah Hill",
+      "film": "Moneyball",
+      "role": "Peter Brand",
+      "url": "./assets/photos/8f758c514d4357a8378eeadf.jpg",
+      "source": "https://www.looper.com/1791346/moneyball-what-happened-peter-brand-paul-depodesta/",
+      "originalUrl": "https://www.looper.com/img/gallery/moneyball-what-happened-to-peter-brand-aka-paul-depodesta-in-real-life/l-intro-1739993549.jpg",
+      "sourceCaption": "Peter Brand on the Phone",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        1600,
+        900
+      ],
+      "sha256": "cae50cb1bae987946dc3f750d680f3acb85f49b41b3200a991d23b3066846a56",
+      "rawSha256": "393f9d380162c2c4f8644ea662613f0a28c6c046fa79b056e786a3645d0a78af",
+      "faceCount": 0,
+      "crop": [
+        440,
+        0,
+        1160,
+        900
+      ]
+    },
+    {
+      "id": "2011:Shailene Woodley",
+      "film": "The Descendants",
+      "role": "Alexandra",
+      "url": "./assets/photos/b3fe968c80e4fd42defb06e8.jpg",
+      "source": "https://www.virtual-history.com/movie/film/35101/the-descendants",
+      "originalUrl": "https://www.virtual-history.com/movie/photo/pr12a/large/shailene_woodley.jpg",
+      "sourceCaption": "Alexandra King in The Descendants",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        667,
+        1000
+      ],
+      "sha256": "e368ef5304610b68f4f65eadc2f8521b805da065b80b4b181e04dd21ba1aa8d1",
+      "rawSha256": "eb19c2b15791303d2e747231f65aecfbfd1566c708e936604534e4179cea4d15",
+      "faceCount": 0,
+      "crop": [
+        0,
+        0,
+        667,
+        834
+      ]
+    },
+    {
+      "id": "2011:Albert Brooks",
+      "film": "Drive",
+      "role": "Bernie Rose",
+      "url": "./assets/photos/4c2494221f32a5744775a3c1.jpg",
+      "source": "https://www.backstage.com/magazine/article/auteur-albert-brooks-feels-drive-55894/",
+      "originalUrl": "https://d26oc3sg82pgk3.cloudfront.net/files/media/edit/image/23114/large_thumb%403x.jpg",
+      "sourceCaption": "Albert Brooks as Bernie Rose in Drive",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        2025,
+        1140
+      ],
+      "sha256": "d894ffdcf8564dba5ba29b89cf45cb3418a35dc12ee2d02a3fa100301adef95a",
+      "rawSha256": "d23b4bd2b221cf5c57f89928f95931e2f3be3b847437eeb7a1ae823e865a644c",
+      "faceCount": 0,
+      "crop": [
+        440,
+        0,
+        1161,
+        901
+      ]
+    },
+    {
+      "id": "2011:Viggo Mortensen",
+      "film": "A Dangerous Method",
+      "role": "Sigmund Freud",
+      "url": "./assets/photos/07c4127982a0d9854d168037.jpg",
+      "source": "https://www.imdb.com/title/tt1571222/mediaviewer/rm1434434816/",
+      "originalUrl": "https://m.media-amazon.com/images/M/MV5BMTY2NTYxODM4Ml5BMl5BanBnXkFtZTcwOTM2MTU4Ng%40%40._V1_.jpg",
+      "sourceCaption": "A Dangerous Method Film Still",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        2048,
+        1284
+      ],
+      "sha256": "d4f07ed474f1391d7422a0ec2b1ad32c55ee26049f0dcc975917b6991de3fc92",
+      "rawSha256": "80e729404625db0a64f0eebec2d33e0ba8f810cad6d3e3ea00ba30ad5ac7f36a",
+      "faceCount": 0,
+      "crop": [
+        399,
+        0,
+        1201,
+        1003
+      ]
+    },
+    {
+      "id": "2011:Jake Gyllenhaal",
+      "film": "Source Code",
+      "role": "Colter Stevens",
+      "url": "./assets/photos/7309a28b1b69dcc050f67ecd.jpg",
+      "source": "https://www.imdb.com/title/tt0945513/mediaviewer/rm847480065/",
+      "originalUrl": "https://m.media-amazon.com/images/M/MV5BMTY5ZWNlNTktZTU5Mi00MTIyLTg5MjEtZGJlZjg1NjU4N2RhXkEyXkFqcGc%40._V1_.jpg",
+      "sourceCaption": "Jake Gyllenhaal in Source Code",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        1023,
+        553
+      ],
+      "sha256": "27d86e03dcb7c377abc9bde0ae7a30860ace8f8b4bede6e7ae2f89c4512eebf8",
+      "rawSha256": "5cf276b1e64b4bdeda094b642d53998e3d32a05672c8fbf94293a50e8ce7cdf0",
+      "faceCount": 0,
+      "crop": [
+        290,
+        0,
+        732,
+        553
+      ]
+    },
+    {
+      "id": "2011:Tilda Swinton",
+      "film": "We Need to Talk About Kevin",
+      "role": "Eva Khatchadourian",
+      "url": "./assets/photos/5760ca15bf07084f905b58fb.jpg",
+      "source": "https://www.bbc.co.uk/programmes/b01p241z",
+      "originalUrl": "https://ichef.bbci.co.uk/images/ic/1200x675/p0hvkclh.jpg",
+      "sourceCaption": "We Need to Talk About Kevin",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        1200,
+        675
+      ],
+      "sha256": "e63431cf72601617a9ecdbbc7230774f1962289ba3ea185cdd51d8a44cf0d6d8",
+      "rawSha256": "3f9e218b2a592b345cbf3719c76c0c3ea5239b9261021d0611506a9329003b26",
+      "faceCount": 0,
+      "crop": [
+        330,
+        0,
+        870,
+        675
+      ]
+    },
+    {
+      "id": "2011:Jessica Chastain",
+      "film": "The Help",
+      "role": "",
+      "url": "./assets/photos/4c94239c7618733f0bce1b14.jpg",
+      "source": "https://movieplayer.it/news/jessica-chastain-idea-sequel-the-help_131043/",
+      "originalUrl": "https://movieplayer.net-cdn.it/t/images/2023/08/15/jessica_chastain_the_help_jpg_1280x720_crop_q85.jpg",
+      "sourceCaption": "Jessica Chastain as Celia Foote",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        1280,
+        720
+      ],
+      "sha256": "2aef4bd9ba46d657d570c020ea553c2529e9d90a8ec97704399cf39b208bd85a",
+      "rawSha256": "824ba559cc0763c239a6081670a622436587afbee927f47f414e87b5880a6c8e",
+      "faceCount": 0,
+      "crop": [
+        352,
+        0,
+        928,
+        720
+      ]
+    },
+    {
+      "id": "2011:Demián Bichir",
+      "film": "A Better Life",
+      "role": "",
+      "url": "./assets/photos/c10a02fc215c8579e977eed4.jpg",
+      "source": "https://time.com/archive/7124190/who-the-hell-is-surprise-oscar-nominee-demian-bichir/",
+      "originalUrl": "https://gcp-na-images.contentstack.com/v3/assets/bltea6093859af6183b/blt66dd864dceb88ad3/698a905fb21a9c601350fde6/demian-bichir.jpg?auto=webp&branch=production&crop=3%3A2&quality=75&width=3840",
+      "sourceCaption": "Demián Bichir in A Better Life",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        3840,
+        2560
+      ],
+      "sha256": "ef2ee8a7fa2d58054313dd6e2f91641490d1dda542e1cb850876f43ebfec4307",
+      "rawSha256": "3ec8304a5a0a3080bde9fb508efdfa6ef03d4ae6426a99dfcd8628c8df5e1e8c",
+      "faceCount": 0,
+      "crop": [
+        373,
+        0,
+        1227,
+        1067
+      ]
+    },
+    {
+      "id": "2011:Tom Hardy",
+      "film": "Warrior",
+      "role": "",
+      "url": "./assets/photos/f9928ea5f807142ef36e641f.jpg",
+      "source": "https://cinemacao.com/2012/05/31/critica-warrior-guerreiro/",
+      "originalUrl": "https://cinemacao.files.wordpress.com/2012/05/tom-hardy-warrior-1.jpg",
+      "sourceCaption": "Pre-Fight Reflection",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        470,
+        602
+      ],
+      "sha256": "3800b0b01169ecba33390db016ff68b0b8a76d8ee3679e0072d67b6ed62d5816",
+      "rawSha256": "ad07a30089f23c6ab0e58dc38610620499afdd4468825afe772b1a1fa0dc5ae7",
+      "faceCount": 0,
+      "crop": [
+        0,
+        0,
+        470,
+        588
+      ]
+    },
+    {
+      "id": "2011:Nick Nolte",
+      "film": "Warrior",
+      "role": "",
+      "url": "./assets/photos/9566c448a474f759f2c95df3.jpg",
+      "source": "https://www.imdb.com/title/tt1291584/mediaviewer/rm209235968/",
+      "originalUrl": "https://m.media-amazon.com/images/M/MV5BMTgyMzI2MDQ3Nl5BMl5BanBnXkFtZTcwMDU1NDMyNw%40%40._V1_FMjpg_UX1000_.jpg",
+      "sourceCaption": "Paddy Conlon’s Quiet Moment",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        1000,
+        1267
+      ],
+      "sha256": "0d1beaf21fb2a61ef7d7b6db7cd27774adec42d8eb818c1e842b83b2f3ddf95d",
+      "rawSha256": "5e7e474521d0c51606982acc111f93cf41157d2294583c0bf1307d90b4ba203d",
+      "faceCount": 0,
+      "crop": [
+        0,
+        0,
+        1000,
+        1250
+      ]
+    },
+    {
+      "id": "2011:Gary Oldman",
+      "film": "Tinker Tailor Soldier Spy",
+      "role": "",
+      "url": "./assets/photos/8b7d486e23d3063f8ea932fe.jpg",
+      "source": "https://www.ecartelera.com/noticias/gary-oldman-mejores-papeles-44934/",
+      "originalUrl": "https://www.ecartelera.com/images/sets/29400/29463.jpg",
+      "sourceCaption": "Gary Oldman as George Smiley",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        1050,
+        1000
+      ],
+      "sha256": "1cb06d3788087d1261c0f37d70a6f710ca61ce5f5ce60914aa311c25aa347ca3",
+      "rawSha256": "a9683b2d46e97f7a00d9ffa2d3a9a06f8336159fe83363904377c6997131d465",
+      "faceCount": 0,
+      "crop": [
+        125,
+        0,
+        925,
+        1000
+      ]
+    },
+    {
+      "id": "2011:Ezra Miller",
+      "film": "We Need to Talk About Kevin",
+      "role": "",
+      "url": "./assets/photos/eef3ebadd2a58dd3d1f33b35.jpg",
+      "source": "https://kinorotterdam.nl/films/we-need-to-talk-about-kevin-2011/",
+      "originalUrl": "https://kinorotterdam.nl/content/uploads/2025/09/We-Need-to-Talk-About-Kevin-02.jpg",
+      "sourceCaption": "We Need to Talk About Kevin – Kevin’s Brooding Gaze",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        1920,
+        1080
+      ],
+      "sha256": "0f35b9344b7ac76534f8f58df43177ec3a215f676d4ceedf21158217379a13a1",
+      "rawSha256": "3bb3e136e9f0f124f009593169250f49b342fbc217f49ac043b74d6f3dc5e901",
+      "faceCount": 0,
+      "crop": [
+        440,
+        0,
+        1160,
+        900
+      ]
+    },
+    {
+      "id": "2011:Kirsten Dunst",
+      "film": "Melancholia",
+      "role": "",
+      "url": "./assets/photos/a7a928e6edf7e0737b38462c.jpg",
+      "source": "https://www.filmtopp.se/nyhet/svtplay-popular-thriller-med-liam-neeson-slapps-nu-pa-svt-play-helt-enkelt-for-bra",
+      "originalUrl": "https://www.filmtopp.se/media/2025/12/Melancholia_2011_SVT_Visningsbild_01.jpg",
+      "sourceCaption": "Melancholia’s Justine in Solitude",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        1250,
+        800
+      ],
+      "sha256": "08d71810e9f5344b7aab8edb56f7a118174a100dfc7bcf12a7c179c15c008f72",
+      "rawSha256": "7e993d2c31c3b1950bdc4508dc5a49e12a66b6d94809db66e26e5df7723eb928",
+      "faceCount": 0,
+      "crop": [
+        305,
+        0,
+        945,
+        800
+      ]
+    },
+    {
+      "id": "2011:Charlotte Gainsbourg",
+      "film": "Melancholia",
+      "role": "",
+      "url": "./assets/photos/62f06e617030c890f80fa731.jpg",
+      "source": "https://screenmusings.org/movie/blu-ray/Melancholia/pages/Melancholia-129.htm",
+      "originalUrl": "https://screenmusings.org/movie/blu-ray/Melancholia/images/Melancholia-129.jpg",
+      "sourceCaption": "Quiet Contemplation in Melancholia",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        1920,
+        816
+      ],
+      "sha256": "f3df793f568b1aa3a60b4bf4498453d24ca766e2356bc62654d09ce0d6f7d23e",
+      "rawSha256": "4433b15878fd002aadcfd96e1e8bc2dc96e522eea3f3f6ba4f4911ad741e00be",
+      "faceCount": 0,
+      "crop": [
+        528,
+        0,
+        1072,
+        680
+      ]
+    },
+    {
+      "id": "2011:Peyman Moaadi",
+      "film": "A Separation",
+      "role": "",
+      "url": "./assets/photos/9f1cc175c3ca7a1cdaff5d28.jpg",
+      "source": "https://trigon-film.org/en/films/a-separation/",
+      "originalUrl": "https://trigon-film.s3.amazonaws.com/production/media/films/a-separation/pictures/separation_09.jpeg",
+      "sourceCaption": "Introspective Reflection",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        3562,
+        2384
+      ],
+      "sha256": "c7c7819afdcb7c939a1423041d8bfcd6f14154164e88ed3117c88f8f5c7ef5b7",
+      "rawSha256": "3aabf13b56c4d813b12927afbb839fa97e24dda50b06cd012a4989bf040c1e38",
+      "faceCount": 0,
+      "crop": [
+        372,
+        0,
+        1229,
+        1071
+      ]
+    },
+    {
+      "id": "2011:Sareh Bayat",
+      "film": "A Separation",
+      "role": "",
+      "url": "./assets/photos/4262bfbe0976f3c7c03dd4e4.jpg",
+      "source": "https://www.cleverghost.net/filmspice/a-separation",
+      "originalUrl": "https://images.squarespace-cdn.com/content/v1/6657277c35d79556a7079211/c81de8d2-c509-4bb8-8b24-8b52b98ee781/%2Ba%2Bseparation%2B2025-05-20%2Bat%2B12.31.37%E2%80%AFAM.png",
+      "sourceCaption": "Emotional Confrontation in A Separation",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        2500,
+        1348
+      ],
+      "sha256": "94c7eeaf968cbc62b0c8e7868607435a2d09563ff0faf01e5913015920aa03e8",
+      "rawSha256": "71106f3839801cfe7f25dbe08207a39112dfc60aa77e1a31e26a50efe84ad968",
+      "faceCount": 0,
+      "crop": [
+        455,
+        0,
+        1145,
+        863
+      ]
+    },
+    {
+      "id": "2011:Cécile de France",
+      "film": "The Kid with a Bike",
+      "role": "",
+      "url": "./assets/photos/8715f1dc01b188b99971b8c9.jpg",
+      "source": "https://www.sensacine.com/peliculas/pelicula-179072/fotos/detalle/?cmediafile=19716679",
+      "originalUrl": "https://es.web.img2.acsta.net/medias/nmedia/18/83/75/75/19716679.jpg",
+      "sourceCaption": "Tender Moment at the Fair",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        1200,
+        800
+      ],
+      "sha256": "257035f88c975ec686a48e3c5638527d874d471a21fe78122cf4dda0fc9ac412",
+      "rawSha256": "47161762ef6a38147c8f16b51a58e83011c325bafd9bd200720d426283e318fa",
+      "faceCount": 0,
+      "crop": [
+        280,
+        0,
+        920,
+        800
+      ]
+    },
+    {
+      "id": "2011:Antonio Banderas",
+      "film": "The Skin I Live In",
+      "role": "",
+      "url": "./assets/photos/54e71cb4bb8a57564029c996.jpg",
+      "source": "https://www.rtve.es/fotogalerias/quien-es-quien-en-la-piel-que-habito/79495/",
+      "originalUrl": "https://img2.rtve.es/i/?crop=yes&i=1312536464214.jpg&w=800",
+      "sourceCaption": "Antonio Banderas as Dr. Robert Ledgard",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        800,
+        551
+      ],
+      "sha256": "1f28dd5182cfc132f85d25426b1258a653992c7325f695cf0ff8f31d062cdab5",
+      "rawSha256": "43a3db3318ac701972919a881d951e06fc666ae826c5c93b3c50d3be9ded326d",
+      "faceCount": 0,
+      "crop": [
+        180,
+        0,
+        621,
+        551
+      ]
+    },
+    {
+      "id": "2011:Elena Anaya",
+      "film": "The Skin I Live In",
+      "role": "",
+      "url": "./assets/photos/d66d6106159de69d746750f5.jpg",
+      "source": "https://cinecrickmar.wordpress.com/2015/05/16/skin-i-live-in-the-2011-the-vaults-review/",
+      "originalUrl": "https://apercucinephilia.files.wordpress.com/2012/07/the-skin-i-live-in-movie-image-elena-anaya-01.jpg",
+      "sourceCaption": "Vera’s Unsettling Gaze",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        1600,
+        1064
+      ],
+      "sha256": "07454bb691c8dec072bfbce436bd06d83ce8a03d32ab08941969dde647060ad7",
+      "rawSha256": "d90b17c9a7419b30ae10726b44b3f071a3368a92c1462d0747554d985aa5e1e6",
+      "faceCount": 0,
+      "crop": [
+        374,
+        0,
+        1225,
+        1064
+      ]
+    },
+    {
+      "id": "2011:Omar Sy",
+      "film": "The Intouchables",
+      "role": "",
+      "url": "./assets/photos/232bf731f86fb56f81c26f46.jpg",
+      "source": "https://www.pensarcontemporaneo.com/intocaveis/",
+      "originalUrl": "https://www.pensarcontemporaneo.com/content/uploads/2023/04/intocaveis-md-750x430-1.webp",
+      "sourceCaption": "Omar Sy’s Warm Smile from The Intouchables",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        1200,
+        688
+      ],
+      "sha256": "f981ddc550e308efeee7cc658786ed2eddf6cb7ed21f67f46bf8fce5affe0cfc",
+      "rawSha256": "77101b75153ebc820cfbf206bfd65f17ca40e42b8dcc21e22441bed7f3768427",
+      "faceCount": 0,
+      "crop": [
+        325,
+        0,
+        875,
+        688
+      ]
+    },
+    {
+      "id": "2011:François Cluzet",
+      "film": "The Intouchables",
+      "role": "",
+      "url": "./assets/photos/f1a04ca0612b2f7bc18e5a59.jpg",
+      "source": "https://www.primevideo.com/-/fr/detail/Untouchable-French-Audio/0KIU92YW6BG3H3UGG2CWSP7CU0",
+      "originalUrl": "https://m.media-amazon.com/images/S/pv-target-images/691195ac8e88a51eabdabc536ddc34f48f32de63c95ce0c0cd271e9bc218b47b.jpg",
+      "sourceCaption": "Promotional Still from \"Untouchable\"",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        1600,
+        900
+      ],
+      "sha256": "e107d3d195fe283d3d418683943cd865fd670e9b3b77f191a6728262df3abfbd",
+      "rawSha256": "691195ac8e88a51eabdabc536ddc34f48f32de63c95ce0c0cd271e9bc218b47b",
+      "faceCount": 0,
+      "crop": [
+        440,
+        0,
+        1160,
+        900
+      ]
+    },
+    {
+      "id": "2011:Gong Yoo",
+      "film": "Silenced",
+      "role": "",
+      "url": "./assets/photos/294df2ea81a5b718f12d0bb1.jpg",
+      "source": "https://www.fact.co.uk/film/silenced",
+      "originalUrl": "https://cdn.fact.co.uk/uploads/images/_800x800_crop_center-center_82_none/Silenced-Stillcut.jpeg?v=1721747189",
+      "sourceCaption": "Silenced Film Scene",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        800,
+        800
+      ],
+      "sha256": "f5e3f86d6a70b205a3f667f2e1ea3e6e9094e1a46bf3edf63fa2242e254ab120",
+      "rawSha256": "2c6a1920b740c6b13ea1e00fe1917d8dfe928772cc2b87f8eda41b39f2cd2442",
+      "faceCount": 0,
+      "crop": [
+        80,
+        0,
+        720,
+        800
+      ]
+    },
+    {
+      "id": "2011:Tom Cruise",
+      "film": "Mission: Impossible – Ghost Protocol",
+      "role": "",
+      "url": "./assets/photos/4ed2a8b0d743023c395bce36.jpg",
+      "source": "https://www.imdb.com/title/tt1229238/mediaviewer/rm578859776/",
+      "originalUrl": "https://m.media-amazon.com/images/M/MV5BMTAzMzU4MTYzNDleQTJeQWpwZ15BbWU3MDU1MjE5MDc%40._V1_.jpg",
+      "sourceCaption": "Mission: Impossible – Ghost Protocol Gala Scene",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        1365,
+        2048
+      ],
+      "sha256": "6c8fc4cc7266068b3ac2b78117d322d23b3e45fd7c641a7a406af27ba1806c47",
+      "rawSha256": "da0010651e8262353421f1f845c0fd96d09a765bb689ac313bc0bb787c8e847a",
+      "faceCount": 0,
+      "crop": [
+        0,
+        0,
+        1066,
+        1332
+      ]
+    },
+    {
+      "id": "2011:Kristen Wiig",
+      "film": "Bridesmaids",
+      "role": "",
+      "url": "./assets/photos/607126b32d6a3d198d080f6b.jpg",
+      "source": "https://www.looper.com/1155308/the-iconic-paul-feig-movie-that-almost-never-happened/",
+      "originalUrl": "https://www.looper.com/img/gallery/the-iconic-paul-feig-movie-that-almost-never-happened/intro-1672781411.jpg",
+      "sourceCaption": "Bridesmaids’ Poised Moment",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        780,
+        438
+      ],
+      "sha256": "f7350198db34619b2c3273a0fd2f5a982065bc6bf9e2bce21cd473d84ce9e055",
+      "rawSha256": "41cd8bea39b46f2ecf631269989b023a3dfbfc64b7177f6e2412c31c0142c65e",
+      "faceCount": 0,
+      "crop": [
+        215,
+        0,
+        565,
+        438
+      ]
+    },
+    {
+      "id": "2011:Michael Shannon",
+      "film": "Take Shelter",
+      "role": "Curtis LaForche",
+      "url": "./assets/photos/3ceca1b2e7a1bea920eaaee4.jpg",
+      "source": "https://www.cinemablend.com/new/Interview-Jeff-Nichols-Michael-Shannon-Reunite-Family-Men-Haunting-Take-Shelter-27023.html",
+      "originalUrl": "https://cdn.mos.cms.futurecdn.net/v2/t%3A0%2Cl%3A280%2Ccw%3A720%2Cch%3A720%2Cq%3A80%2Cw%3A720/XDCqJTLpmqNeb5f4evpKPQ.jpg",
+      "sourceCaption": "Michael Shannon’s Haunting Vigil",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        720,
+        720
+      ],
+      "sha256": "287fa5ced068c85a707d64907dd99511511cbd70a55e5db8ebe31bda92ac44ec",
+      "rawSha256": "5d95ce78f5037158ef528352d84eea1ccc938c64e286ac32722894883f347ff3",
+      "faceCount": 0,
+      "crop": [
+        72,
+        0,
+        648,
+        720
+      ]
+    },
+    {
+      "id": "2011:Michelle Williams",
+      "film": "My Week with Marilyn",
+      "role": "Marilyn Monroe",
+      "url": "./assets/photos/5d99f2f2bcef6d2cc5245f4d.jpg",
+      "source": "https://www.finaldraft.com/blog/from-snapshot-to-screenplay-what-waltzing-with-brando-teaches-about-writing-biopics",
+      "originalUrl": "https://www.finaldraft.com/media/wysiwyg/Michelle_Williams_in_My_Week_With_Marilyn_1.jpg",
+      "sourceCaption": "Michelle Williams as Marilyn Monroe",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        840,
+        473
+      ],
+      "sha256": "65e83be52a31edf5e54482c929c343abf8c62aabecde4c519b6ddded9a5480d9",
+      "rawSha256": "c14630ac675524fc80fc59e635a5a929cb512bad4ef730b1ae84927d62317585",
+      "faceCount": 0,
+      "crop": [
+        231,
+        0,
+        609,
+        473
+      ]
+    },
+    {
+      "id": "2011:Andy Serkis",
+      "film": "Rise of the Planet of the Apes",
+      "role": "Caesar",
+      "url": "./assets/photos/c7c93d3000220736a5614081.jpg",
+      "source": "https://m.imdb.com/title/tt1318514/mediaviewer/rm2081962240/",
+      "originalUrl": "https://m.media-amazon.com/images/M/MV5BNzNmZTBmYWQtNTYyZC00OTQxLTk1ZmQtNjVlODI2NTIzODNhXkEyXkFqcGc%40._V1_.jpg",
+      "sourceCaption": "Caesar’s Intense Gaze",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        940,
+        525
+      ],
+      "sha256": "746e03406de465cd273e82871777d8deedeb159dd38b458a1417544f96308a7e",
+      "rawSha256": "2c4a78021b6c4fb834bb45134150777d275dd046a63b49ab247efc2cea1a2031",
+      "faceCount": 0,
+      "crop": [
+        260,
+        0,
+        680,
+        525
+      ]
+    },
+    {
+      "id": "2011:Charlize Theron",
+      "film": "Young Adult",
+      "role": "Mavis Gary",
+      "url": "./assets/photos/6c62ef425a914ef0cab748d7.jpg",
+      "source": "https://www.inquirer.com/philly/entertainment/20111204_On_Movies__Theron_is_one_grand_wretch_in__Young_Adult_.html",
+      "originalUrl": "https://www.inquirer.com/resizer/v2/EJFYGQRK7VB6VDMNNL5BHTFL54.jpg?auth=72888082e643de1dd680c26e2d485a0457ca12256146cee3ec4828f9d7f5c559&height=507&smart=true&width=760",
+      "sourceCaption": "Charlize Theron as Mavis Gary in Young Adult",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        760,
+        507
+      ],
+      "sha256": "c2f2829d5faad342cc68ea2f6d5f7fdb7268c100c53a8cc6c1ced48002f0c167",
+      "rawSha256": "17e1f425d88ea08c0fe37e7f8e413e59d72cd0a5a03a2fe829612bbd9bd115dd",
+      "faceCount": 0,
+      "crop": [
+        177,
+        0,
+        583,
+        507
+      ]
+    },
+    {
+      "id": "2011:Elizabeth Olsen",
+      "film": "Martha Marcy May Marlene",
+      "role": "Martha",
+      "url": "./assets/photos/b1b66f76f8c0383dee4af080.jpg",
+      "source": "https://www.looper.com/300707/the-best-thriller-movies-you-can-watch-on-hbo-max/",
+      "originalUrl": "https://www.looper.com/img/gallery/the-best-thriller-movies-you-can-watch-on-hbo-max/intro-1608755896.jpg",
+      "sourceCaption": "Elizabeth Olsen as Martha Marcy May Marlene",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        1000,
+        562
+      ],
+      "sha256": "01eccfd3adb833452be186339818fc9a0a7936c10782dc3eba8f6c4641028678",
+      "rawSha256": "ba163ee8ea94c06cfefeed18032d1cf0a59452dfe4717122f80dc64bd3932813",
+      "faceCount": 0,
+      "crop": [
+        275,
+        0,
+        725,
+        562
+      ]
+    },
+    {
+      "id": "2011:Melissa McCarthy",
+      "film": "Bridesmaids",
+      "role": "Megan",
+      "url": "./assets/photos/63cdcfc64158f142a0472ed4.jpg",
+      "source": "https://www.cinemablend.com/movies/features/funniest-lines-by-melissa-mccarthy",
+      "originalUrl": "https://cdn.mos.cms.futurecdn.net/v2/t%3A0%2Cl%3A280%2Ccw%3A720%2Cch%3A720%2Cq%3A80%2Cw%3A720/ans4WMgFT8ypy3Sj9QAHTD.jpg",
+      "sourceCaption": "Bridesmaids’ Bridal Shower Outburst",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        720,
+        720
+      ],
+      "sha256": "0d3a0fe6b4804a212a0a670bdb3610efa11ce31412ec89c59c42e5ce9750434d",
+      "rawSha256": "b2317e6df9790225b21a0021cbc8a73669bc09afee7f2ac6bc943cb52431032e",
+      "faceCount": 0,
+      "crop": [
+        72,
+        0,
+        648,
+        720
+      ]
+    },
+    {
+      "id": "2011:Joseph Gordon-Levitt",
+      "film": "50/50",
+      "role": "Adam Lerner",
+      "url": "./assets/photos/f447f7a078a52d8331862cc1.jpg",
+      "source": "https://www.allocine.fr/personne/fichepersonne-24351/photos/detail/?cmediafile=19753639",
+      "originalUrl": "https://fr.web.img5.acsta.net/r_1280_720/medias/nmedia/18/84/69/18/19753639.jpg",
+      "sourceCaption": "Shaving Scene from \"50/50\"",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        740,
+        504
+      ],
+      "sha256": "e34a23feb573c1dbf383c9955b4db8426744f99bd3b0acff2dccb84dd5375340",
+      "rawSha256": "878ca1c10ded04872de692b8b11333f975c5312a2455608479c71ddbcaec7183",
+      "faceCount": 0,
+      "crop": [
+        168,
+        0,
+        571,
+        504
+      ]
+    },
+    {
+      "id": "2011:Brendan Gleeson",
+      "film": "The Guard",
+      "role": "Gerry Boyle",
+      "url": "./assets/photos/810ed81f1c868435543469f4.jpg",
+      "source": "https://www.rte.ie/entertainment/2011/0331/428504-theguard/",
+      "originalUrl": "https://www.rte.ie/images/00041506-1600.jpg",
+      "sourceCaption": "The Guard Irish Release Promotion",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        1600,
+        900
+      ],
+      "sha256": "c999d71ad15f1344606e06c4ea162e38b44f8bb7abc5e10f44e5ee643244cb7c",
+      "rawSha256": "292232d671aab8b71829968bc839c95aea3297f0e67815488ba81bd014aecbc5",
+      "faceCount": 0,
+      "crop": [
+        440,
+        0,
+        1160,
+        900
+      ]
+    }
+  ]
+}
