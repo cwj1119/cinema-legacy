@@ -1,10 +1,8 @@
 {
   "year": 2008,
   "total": 50,
-  "saved": 49,
-  "missing": [
-    "2008:Anne Hathaway"
-  ],
+  "saved": 50,
+  "missing": [],
   "dimensions": [
     640,
     800
@@ -15,7 +13,7 @@
       "id": "2008:Sean Penn",
       "film": "Milk",
       "role": "Harvey Milk",
-      "url": "./assets/photos/131d6005c0d108024f111695.jpg",
+      "url": "./assets/photos/7c12a79685e6af8ee7e8fcda.jpg",
       "source": "https://www.lavanguardia.com/peliculas-series/peliculas/mi-nombre-es-harvey-milk-10139",
       "format": "JPEG",
       "size": [
@@ -26,10 +24,10 @@
         1280,
         720
       ],
-      "sha256": "03621af07e2c73b0b270f4add12e6cd8081c94a17391b43f19a9a4928ae2b409",
+      "sha256": "606b0806479a6ccc7acbf789d887c95114add76a7679d82fe4c346d26fe73b8d",
       "faceCount": 0,
       "crop": [
-        352,
+        122,
         0,
         576,
         720
@@ -207,24 +205,24 @@
       "id": "2008:Mickey Rourke",
       "film": "The Wrestler",
       "role": "Randy Robinson",
-      "url": "./assets/photos/ae0e485084e1c3bd670f4a0d.jpg",
-      "source": "https://www.welt.de/kultur/article3276553/Mickey-Rourke-The-Wrestler-Aufgepumpt-fast-taub-verzweifelt.html",
+      "url": "./assets/photos/9bb2b1612fb845b1280bbbb6.jpg",
+      "source": "https://www.imdb.com/title/tt1125849/mediaviewer/rm2195559680/",
       "format": "JPEG",
       "size": [
         640,
         800
       ],
       "sourceSize": [
-        748,
-        421
+        750,
+        500
       ],
-      "sha256": "b95b5413b760b5e4771f0663437508655a4a0afcf1bd043f85584b9e1ac56155",
+      "sha256": "6de282e2d73d8ca54b213c0af6c243d4145a849c2439df89601899936607f278",
       "faceCount": 0,
       "crop": [
-        206,
+        175,
         0,
-        337,
-        421
+        400,
+        500
       ]
     },
     {
@@ -327,7 +325,7 @@
       "id": "2008:Colin Farrell",
       "film": "In Bruges",
       "role": "Ray",
-      "url": "./assets/photos/c38f254fb7466ce48179ba5c.jpg",
+      "url": "./assets/photos/6d194399de117714afde69eb.jpg",
       "source": "https://bamfstyle.com/2023/01/24/in-bruges-farrell/",
       "format": "JPEG",
       "size": [
@@ -338,13 +336,13 @@
         1530,
         1989
       ],
-      "sha256": "ff4719708594fdba776feb31c062e5373a99ef870796818e2e69e74a3bf0f40d",
+      "sha256": "3ad1e5d030f7b2a5bf8d4536903b75a6a157212b92ab11280b12b2588991fff0",
       "faceCount": 0,
       "crop": [
+        215,
         0,
-        0,
-        1385,
-        1731
+        955,
+        1194
       ]
     },
     {
@@ -423,7 +421,7 @@
       "id": "2008:Kim Yoon-seok",
       "film": "The Chaser",
       "role": "엄중호",
-      "url": "./assets/photos/26c09532f1b251293455577e.jpg",
+      "url": "./assets/photos/6d4c3357c44e8034498711a4.jpg",
       "source": "https://www.filmtotaal.nl/film/15531",
       "format": "JPEG",
       "size": [
@@ -434,10 +432,10 @@
         1280,
         720
       ],
-      "sha256": "420aec1931dfc9d12fa4be0bec86041c1b5178b140ecdbe578301c6e1fb2cf1d",
+      "sha256": "0e6ea971394c9671afdb5fc885db3d4d1fcd01d0ae031e190135f85135853312",
       "faceCount": 0,
       "crop": [
-        352,
+        582,
         0,
         576,
         720
@@ -471,7 +469,7 @@
       "id": "2008:Russell Crowe",
       "film": "Body of Lies",
       "role": "Ed Hoffman",
-      "url": "./assets/photos/7a213649d8615dc0fd7e3b34.jpg",
+      "url": "./assets/photos/fe2a7354ca9e6138b2677eec.jpg",
       "source": "https://www.gazetadopovo.com.br/caderno-g/leonardo-dicaprio-e-russell-crowe-sao-agentes-da-cia-em-rede-de-mentiras-ba0ie9ac6e703ppg29rhj5v0u/",
       "format": "JPEG",
       "size": [
@@ -482,13 +480,13 @@
         660,
         440
       ],
-      "sha256": "ad7edd686b0622298c4d85ca27cf78fae3a6db052eaab7121c0165049f10e4df",
+      "sha256": "9941e498fd6cf1ca5af9c5ce035862f7d931838c6a93dd158327725a47a36795",
       "faceCount": 0,
       "crop": [
-        154,
+        208,
         0,
-        352,
-        440
+        243,
+        303
       ]
     },
     {
@@ -543,7 +541,7 @@
       "id": "2008:Marisa Tomei",
       "film": "The Wrestler",
       "role": "Cassidy",
-      "url": "./assets/photos/4a6f4f25fd0be815d42e232c.jpg",
+      "url": "./assets/photos/5b527e5f9ae6f05b444f78c0.jpg",
       "source": "https://www.imdb.com/title/tt1125849/characters/nm0000673/",
       "format": "JPEG",
       "size": [
@@ -554,13 +552,13 @@
         1099,
         1630
       ],
-      "sha256": "ee47b282793351861cda20f1877c0c127e17eaf1616bc7d3630f945df3f2bac0",
+      "sha256": "61a7d16a563d312f8c76c6cec5da5e78e571b6f33fe93ca05b0d941794112996",
       "faceCount": 0,
       "crop": [
-        0,
-        0,
-        1099,
-        1374
+        206,
+        11,
+        687,
+        859
       ]
     },
     {
@@ -615,7 +613,7 @@
       "id": "2008:Donnie Yen",
       "film": "Ip Man",
       "role": "Ip Man",
-      "url": "./assets/photos/aab25da0055ceedd77592744.jpg",
+      "url": "./assets/photos/d85691812e1b56b7503d1ba7.jpg",
       "source": "https://www.silenzioinsala.com/blog/post/75667/ip-man",
       "format": "JPEG",
       "size": [
@@ -626,10 +624,10 @@
         1080,
         720
       ],
-      "sha256": "d129cb885e64b3ddf7356b2f79ffffb7665c26718308c6dae4a27ec6cb03e2e0",
+      "sha256": "b1c636c172728195fcc4f03ceb6b38da727af185da9110aa9103ee2a802dda55",
       "faceCount": 0,
       "crop": [
-        252,
+        403,
         0,
         576,
         720
@@ -639,7 +637,7 @@
       "id": "2008:Irrfan Khan",
       "film": "Slumdog Millionaire",
       "role": "Police Inspector",
-      "url": "./assets/photos/99ec901e43d92bd4a68989d1.jpg",
+      "url": "./assets/photos/e46315b4766382420934c194.jpg",
       "source": "https://nicksfilmjottings.blogspot.com/2020/06/slumdog-millionaire-2008-danny-boyle.html",
       "format": "JPEG",
       "size": [
@@ -650,10 +648,10 @@
         1200,
         630
       ],
-      "sha256": "9f61fdec20918b563f39e5cd023a89029495027134059bacb4f1bb75d7ec017e",
+      "sha256": "cb956b688ef8e3b835f73440462bde24f2adb2ec99eb51193f2ced1499c9a8b8",
       "faceCount": 0,
       "crop": [
-        348,
+        120,
         0,
         504,
         630
@@ -663,7 +661,7 @@
       "id": "2008:Will Smith",
       "film": "Seven Pounds",
       "role": "Ben Thomas",
-      "url": "./assets/photos/298916a3373ec61ded7c8651.jpg",
+      "url": "./assets/photos/8dd1c6f30e2509cf4505bb5a.jpg",
       "source": "https://zloteprzeboje.pl/rozrywka/polacy-nie-oderwa-sie-od-telewizorow-hit-z-netflixa-zarobil-az-169-tys",
       "format": "JPEG",
       "size": [
@@ -674,10 +672,10 @@
         1920,
         1080
       ],
-      "sha256": "df34c37511aca068070154c8ec2bc051eb0ceb798ad10338ae5a0ecfe83f6bec",
+      "sha256": "c8cbd14c3f04f8c86be8b736ce5dc9ea69acfd2191d569c0222958508016b81d",
       "faceCount": 0,
       "crop": [
-        495,
+        747,
         0,
         810,
         1013
@@ -711,31 +709,31 @@
       "id": "2008:Michelle Williams",
       "film": "Wendy and Lucy",
       "role": "Wendy Carroll",
-      "url": "./assets/photos/f637c0055c279d2658c726cb.jpg",
-      "source": "https://www.moma.org/calendar/events/3468",
+      "url": "./assets/photos/601b7cbe79ad11dc1f0140fb.jpg",
+      "source": "https://www.acmi.net.au/stories-and-ideas/kelly-reichardts-outsiders/",
       "format": "JPEG",
       "size": [
         640,
         800
       ],
       "sourceSize": [
-        2000,
-        1119
+        1366,
+        768
       ],
-      "sha256": "1bedb569dc58c15b5d85616f2040de7e32af84ba97fb7df74b15c9564d04b77c",
+      "sha256": "a08ca420e7b868e812b6fcc75fe67cdaf26751b29ca6a400d6b8d794b181c2b3",
       "faceCount": 0,
       "crop": [
-        497,
+        376,
         0,
-        806,
-        1007
+        614,
+        768
       ]
     },
     {
       "id": "2008:Frank Langella",
       "film": "Frost/Nixon",
       "role": "",
-      "url": "./assets/photos/864d78ebc62d11e3e672cc86.jpg",
+      "url": "./assets/photos/693da54cfccb4c81c16c5bad.jpg",
       "source": "https://filmfed.com/movies/7ffu6l0f0of-frostnixon",
       "format": "JPEG",
       "size": [
@@ -746,10 +744,10 @@
         1920,
         1080
       ],
-      "sha256": "fef0704beca624f4dadb60ca9b066df820183ab88c94028e5f4f26a1fe36708d",
+      "sha256": "fb3cec80fa1901d8c33fb9f29c3013f952513a64355306ddab5207090829f7b2",
       "faceCount": 0,
       "crop": [
-        495,
+        855,
         0,
         810,
         1013
@@ -759,31 +757,31 @@
       "id": "2008:Robert Pattinson",
       "film": "Twilight",
       "role": "Edward Cullen",
-      "url": "./assets/photos/0f38f80d6a016a40f449c644.jpg",
-      "source": "https://wegotthiscovered.com/celebrities/oh-wow-some-joker-thought-robert-pattinson-quit-acting-after-twilight-and-things-quickly-got-airport-awkward/",
+      "url": "./assets/photos/f80ed3b87040ac77fa10d302.jpg",
+      "source": "https://gizmodo.com/robert-pattinson-reflects-on-twilight-hate-and-the-plight-of-the-blockbuster-2000554707",
       "format": "JPEG",
       "size": [
         640,
         800
       ],
       "sourceSize": [
-        1200,
-        675
+        1280,
+        853
       ],
-      "sha256": "ab79d74a65af49bb155750cd502685a65baf019f9a1f67a301bf19cfd01cbdc6",
+      "sha256": "a965dc79b876495b4684793792292668cca75d06fbbd62f4de313d44903cc2db",
       "faceCount": 0,
       "crop": [
-        330,
+        299,
         0,
-        540,
-        675
+        682,
+        853
       ]
     },
     {
       "id": "2008:Josh Brolin",
       "film": "Milk",
       "role": "",
-      "url": "./assets/photos/711d2ddb8e3ef2d7ecf5fed1.jpg",
+      "url": "./assets/photos/b0d86cbf097a8901aaf7933c.jpg",
       "source": "https://www.gamereactor.eu/josh-brolins-top-five-performances-1430853/",
       "format": "JPEG",
       "size": [
@@ -794,20 +792,20 @@
         1468,
         1074
       ],
-      "sha256": "6d332104085e356caaaa6999d3da218a4a1c0fdf9befa858186b075692003295",
+      "sha256": "b4fbc4590d90eb44e5ee51c62f983c3e828767cdbcde1d396f912b3573c39c31",
       "faceCount": 0,
       "crop": [
-        304,
+        404,
         0,
-        859,
-        1074
+        661,
+        826
       ]
     },
     {
       "id": "2008:Richard Jenkins",
       "film": "The Visitor",
       "role": "",
-      "url": "./assets/photos/9613de13cd29c043d329ae68.jpg",
+      "url": "./assets/photos/732f764db12ebfb5d24d7057.jpg",
       "source": "https://www.imdb.com/title/tt0857191/mediaviewer/rm3404157952/",
       "format": "JPEG",
       "size": [
@@ -818,10 +816,10 @@
         1000,
         669
       ],
-      "sha256": "6aa0b9a5ca1f0bf5a12836eccef70dabc897ee207f17b4d39aa3c38959de4062",
+      "sha256": "6d587acb4c5310d6c7587fbc4f26ab7a64cfb5eb19a8750a74b846836a881bb7",
       "faceCount": 0,
       "crop": [
-        232,
+        92,
         0,
         535,
         669
@@ -831,7 +829,7 @@
       "id": "2008:Melissa Leo",
       "film": "Frozen River",
       "role": "",
-      "url": "./assets/photos/6f4282b2a9fa2a3c3907933d.jpg",
+      "url": "./assets/photos/b6ce4d8423fe0035e190d8a0.jpg",
       "source": "https://www.sfgate.com/movies/article/Movie-review-Frozen-River-3273203.php",
       "format": "JPEG",
       "size": [
@@ -842,13 +840,37 @@
         525,
         432
       ],
-      "sha256": "867dfa4f9ba563cc1fa45f043c15ddbe6efac5f820f900e51e258a0f4a7486be",
+      "sha256": "6b96cc9b52673e593a494041e40e640d5e9d9f3a907ccc5142759383ee6269fb",
       "faceCount": 0,
       "crop": [
-        90,
+        175,
         0,
-        346,
-        432
+        301,
+        376
+      ]
+    },
+    {
+      "id": "2008:Anne Hathaway",
+      "film": "Rachel Getting Married",
+      "role": "",
+      "url": "./assets/photos/17b6cbd4ad1f2fb4899735f7.jpg",
+      "source": "https://www.netflix.com/us-es/title/70105368",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        2400,
+        1350
+      ],
+      "sha256": "50d2a3a9990d47434e5f4197de17812225e53e2ee1b7ca4f611edef821cbd0f6",
+      "faceCount": 0,
+      "crop": [
+        495,
+        0,
+        810,
+        1013
       ]
     },
     {
@@ -927,7 +949,7 @@
       "id": "2008:Brendan Gleeson",
       "film": "In Bruges",
       "role": "",
-      "url": "./assets/photos/778146b93d713073e270518c.jpg",
+      "url": "./assets/photos/abfb467496867b46e937ab37.jpg",
       "source": "https://almostginger.com/in-bruges-filming-locations/",
       "format": "JPEG",
       "size": [
@@ -938,10 +960,10 @@
         1536,
         647
       ],
-      "sha256": "8b3315a28c69484fc26dc676efc53a0d5d4690778db8aaf7ba1bb9d218b26ef0",
+      "sha256": "10475255dda14d71448e05f510e56a62413a4dc1dfa13cf49810f32353431ea5",
       "faceCount": 0,
       "crop": [
-        509,
+        801,
         0,
         518,
         647
@@ -1047,8 +1069,8 @@
       "id": "2008:Toni Servillo",
       "film": "Gomorrah",
       "role": "",
-      "url": "./assets/photos/244c495dc2f22b13e9607510.jpg",
-      "source": "https://www.mymovies.it/film/2008/gomorra/foto/255003/",
+      "url": "./assets/photos/af4abc45152e89ea59b7272d.jpg",
+      "source": "https://kritikanstvo.ru/movies/gomorrah/",
       "format": "JPEG",
       "size": [
         640,
@@ -1056,22 +1078,22 @@
       ],
       "sourceSize": [
         1280,
-        720
+        853
       ],
-      "sha256": "d95dc933fd30f27f80fcff484d08662b21eb754fad98b429802ec5f17fcf0f0a",
+      "sha256": "25eb1f1ff1d38457a3e09339240256cd72991baa47b4ea92093b67210eb5c6c8",
       "faceCount": 0,
       "crop": [
-        352,
+        299,
         0,
-        576,
-        720
+        682,
+        853
       ]
     },
     {
       "id": "2008:Ha Jung-woo",
       "film": "The Chaser",
       "role": "",
-      "url": "./assets/photos/0cd3e3e32d7683bdfe623db2.jpg",
+      "url": "./assets/photos/405cfc94be090b1ab405333d.jpg",
       "source": "https://www.vogue.com.tw/movie/content-38073",
       "format": "JPEG",
       "size": [
@@ -1082,10 +1104,10 @@
         1024,
         683
       ],
-      "sha256": "7a584b972afd601c94d7f28c02963183f23dc0323eaef9dff83d7a78b70de4cb",
+      "sha256": "5228b93d85c1001e8b041882115316549c8fbfd92e3074be34d1a29bb2a16dc5",
       "faceCount": 0,
       "crop": [
-        239,
+        362,
         0,
         546,
         683
@@ -1167,7 +1189,7 @@
       "id": "2008:Jason Statham",
       "film": "Death Race",
       "role": "Jensen Ames",
-      "url": "./assets/photos/f65fe89ea46994b955083483.jpg",
+      "url": "./assets/photos/7410381128f6cdbbe5ddd4ed.jpg",
       "source": "https://www.philo.com/player/show/U2hvdzo2MDg1NDg4OTk2NDg0NTQxODI",
       "format": "JPEG",
       "size": [
@@ -1178,13 +1200,13 @@
         420,
         630
       ],
-      "sha256": "f5de8509a784a217999fdd57e404fb724e509a444f710732134fb669b2b3e7a9",
+      "sha256": "23ed7d557a16ce675c088131e9f478e701f95b9ff487c8598644f45bfc7ecef9",
       "faceCount": 0,
       "crop": [
+        48,
         0,
-        0,
-        420,
-        525
+        323,
+        404
       ]
     }
   ]
