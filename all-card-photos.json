@@ -851,9 +851,9 @@
       "reviewRevision": "2005-identity-v6"
     },
     "2009:Gabourey Sidibe": {
-      "url": "./assets/photos/443aa82f03c8b447c6997a85.jpg",
-      "originalUrl": "./assets/photos/b7fa927e5a5514f3856bffc8.jpg",
-      "source": "https://www.fotogramas.es/peliculas-criticas/a346148/precious/",
+      "url": "./assets/photos/628ef0821608e56cf54fe08f.jpg",
+      "originalUrl": "https://img.cinemablend.com/filter%3Ascale/quill/0/7/4/b/f/5/074bf5b6763b0abe4a3a009cf623a8e4d40c8dbf.jpg?mw=600",
+      "source": "https://www.cinemablend.com/news/2550486/quintessential-black-movies-of-the-2000s",
       "film": "Precious",
       "filmYear": 2009,
       "kind": "role",
@@ -863,7 +863,7 @@
       "zoom": 1,
       "fit": "cover",
       "verification": "source_matched_jpeg_decoded",
-      "reviewRevision": "2009-v1"
+      "reviewRevision": "2009-v2"
     },
     "2009:Anthony Mackie": {
       "url": "./assets/photos/c79b67de8b78149cae186c1c.jpg",
@@ -881,7 +881,7 @@
       "reviewRevision": "2009-v1"
     },
     "2009:Mo'Nique": {
-      "url": "./assets/photos/fc0b66de11d4fb6a6409efd9.jpg",
+      "url": "./assets/photos/8426286fe34bd1f84a3a04d5.jpg",
       "originalUrl": "./assets/photos/41c879ceb186f020551e2eab.jpg",
       "source": "https://www.tribecafilm.com/news/five-undesirable-new-york-mothers-in-movies",
       "film": "Precious",
@@ -893,7 +893,7 @@
       "zoom": 1,
       "fit": "cover",
       "verification": "source_matched_jpeg_decoded",
-      "reviewRevision": "2009-v1"
+      "reviewRevision": "2009-v2"
     },
     "2020:David Strathairn": {
       "url": "./assets/photos/ce112b65e5b2123141ab33a0.jpg",
@@ -15357,7 +15357,7 @@
       "reviewRevision": "2008-v2"
     },
     "2009:Jeff Bridges": {
-      "url": "./assets/photos/03526b4f4e3162e029742fab.jpg",
+      "url": "./assets/photos/e49b532e7a946c24edb5fd1d.jpg",
       "originalUrl": "https://www.virtual-history.com/movie/photo/pr07/large/jeff_bridges13.jpg",
       "source": "https://www.virtual-history.com/movie/person/1395/jeff-bridges",
       "film": "Crazy Heart",
@@ -15369,10 +15369,10 @@
       "zoom": 1,
       "fit": "cover",
       "verification": "source_matched_jpeg_decoded",
-      "reviewRevision": "2009-v1"
+      "reviewRevision": "2009-v2"
     },
     "2009:Christoph Waltz": {
-      "url": "./assets/photos/0600886ade9e7fc97ad00602.jpg",
+      "url": "./assets/photos/4bd9a58dc5c005532b172ff0.jpg",
       "originalUrl": "https://br.web.img3.acsta.net/img/0d/a8/0da8a4839791d47796a641d5cdb0730b.jpg",
       "source": "https://www.adorocinema.com/noticias/filmes/noticia-1000087632/",
       "film": "Inglourious Basterds",
@@ -15384,10 +15384,10 @@
       "zoom": 1,
       "fit": "cover",
       "verification": "source_matched_jpeg_decoded",
-      "reviewRevision": "2009-v1"
+      "reviewRevision": "2009-v2"
     },
     "2009:Sandra Bullock": {
-      "url": "./assets/photos/6f397848d44f049aaaf73725.jpg",
+      "url": "./assets/photos/cb535e7ef5f78912194374c1.jpg",
       "originalUrl": "https://24sedam.rs/data/images/2023-08-19/468554_profimedia-0227112485_f.jpg?t=1692456703%3Ft%3D1692456717541",
       "source": "https://24sedam.rs/kultura/24-sata-kulture/237887/film-mrtav-ugao-cista-laz-sandri-bulok-oduzeti-oskara/vest",
       "film": "The Blind Side",
@@ -15399,10 +15399,10 @@
       "zoom": 1,
       "fit": "cover",
       "verification": "source_matched_jpeg_decoded",
-      "reviewRevision": "2009-v1"
+      "reviewRevision": "2009-v2"
     },
     "2009:Song Kang-ho": {
-      "url": "./assets/photos/8234aec41bb4c5b50a2e78aa.jpg",
+      "url": "./assets/photos/288b8524ff60fbe6d75a1405.jpg",
       "originalUrl": "https://web2-cf-image.cjenm.com/resize/1344x756/public/share/metamng/programs/thirst-movie-009-31.jpg?v=1715823570",
       "source": "https://www.cjenm.com/ko/featured-contents/%EB%B0%95%EC%A5%90/",
       "film": "Thirst",
@@ -15414,12 +15414,12 @@
       "zoom": 1,
       "fit": "cover",
       "verification": "source_matched_jpeg_decoded",
-      "reviewRevision": "2009-v1"
+      "reviewRevision": "2009-v2"
     },
     "2009:Julianne Moore": {
-      "url": "./assets/photos/2c00aacb07e483c3d0413e23.jpg",
-      "originalUrl": "https://popculturenerd.files.wordpress.com/2009/11/juliannemoore.jpg",
-      "source": "https://popculturenerd.com/2009/11/20/movie-review-colin-firth-as-a-single-man",
+      "url": "./assets/photos/7823966bd628f5db29242703.jpg",
+      "originalUrl": "https://images-prod.dazeddigital.com/981/240-0-981-654/azure/dazed-prod/1330/6/1336750.jpg",
+      "source": "https://www.dazeddigital.com/beauty/article/57950/1/julianne-moore-breaks-down-her-beauty-secrets-and-cult-looks",
       "film": "A Single Man",
       "filmYear": 2009,
       "kind": "role",
@@ -15429,7 +15429,7 @@
       "zoom": 1,
       "fit": "cover",
       "verification": "source_matched_jpeg_decoded",
-      "reviewRevision": "2009-v1"
+      "reviewRevision": "2009-v2"
     },
     "2009:George Clooney": {
       "url": "./assets/photos/087f4ec7c7162ae091129634.jpg",
@@ -15492,9 +15492,9 @@
       "reviewRevision": "2009-v1"
     },
     "2009:Sharlto Copley": {
-      "url": "./assets/photos/5f5703c793df61e2515818e3.jpg",
-      "originalUrl": "https://i.blogs.es/23706d/bc19eab092515c08965419ad4e8e4a4d7dfdd518_s2_n2_y2/1200_900.jpeg",
-      "source": "https://www.xataka.com.mx/cine-y-tv/para-ver-gratis-internet-mejores-peliculas-ciencia-ficcion-ultimos-20-anos",
+      "url": "./assets/photos/74442f453cc6731e1739bc39.jpg",
+      "originalUrl": "https://ilarge.lisimg.com/image/1227644/740full-sharlto-copley.jpg",
+      "source": "https://www.listal.com/viewimage/1227644",
       "film": "District 9",
       "filmYear": 2009,
       "kind": "role",
@@ -15504,7 +15504,7 @@
       "zoom": 1,
       "fit": "cover",
       "verification": "source_matched_jpeg_decoded",
-      "reviewRevision": "2009-v1"
+      "reviewRevision": "2009-v2"
     },
     "2009:Michael Stuhlbarg": {
       "url": "./assets/photos/0398c73bc064d38eda8a45e3.jpg",
@@ -15522,9 +15522,9 @@
       "reviewRevision": "2009-v1"
     },
     "2009:Jeremy Renner": {
-      "url": "./assets/photos/e31af1fd18d5e84692080b21.jpg",
-      "originalUrl": "https://m.media-amazon.com/images/M/MV5BMTgxMTgxMjc1MV5BMl5BanBnXkFtZTcwMDg2MzIzMw%40%40._V1_.jpg",
-      "source": "https://www.imdb.com/title/tt0887912/mediaviewer/rm588352512/",
+      "url": "./assets/photos/76b34d681f87b43d2e7eb2f8.jpg",
+      "originalUrl": "https://static.independent.co.uk/s3fs-public/thumbnails/image/2017/09/06/15/renner-hurt-locker.jpg",
+      "source": "https://www.independent.co.uk/arts-entertainment/films/features/wind-river-jeremy-renner-the-hurt-locker-hawkeye-the-avengers-arrival-oscar-elizabeth-olsen-a7932721.html",
       "film": "The Hurt Locker",
       "filmYear": 2009,
       "kind": "role",
@@ -15534,7 +15534,7 @@
       "zoom": 1,
       "fit": "cover",
       "verification": "source_matched_jpeg_decoded",
-      "reviewRevision": "2009-v1"
+      "reviewRevision": "2009-v2"
     },
     "2009:Kim Hye-ja": {
       "url": "./assets/photos/f018c11f839d806e413dac1d.jpg",
@@ -15597,9 +15597,9 @@
       "reviewRevision": "2009-v1"
     },
     "2009:Sam Rockwell": {
-      "url": "./assets/photos/695d68b80455c7d20f55fc54.jpg",
-      "originalUrl": "https://www.virtual-history.com/movie/photo/pr09/large/sam_rockwell15.jpg",
-      "source": "https://www.virtual-history.com/movie/film/29818/moon/photographs",
+      "url": "./assets/photos/a1c0beef29d11dc31fc82e4e.jpg",
+      "originalUrl": "https://www.looper.com/img/gallery/sam-rockwells-sci-fi-masterpiece-moon-got-a-bizarre-sequel-streaming-on-netflix/l-intro-1765816306.jpg",
+      "source": "https://www.looper.com/2052389/sam-rockwell-sci-fi-masterpiece-moon-sequel-mute-netflix/",
       "film": "Moon",
       "filmYear": 2009,
       "kind": "role",
@@ -15609,7 +15609,7 @@
       "zoom": 1,
       "fit": "cover",
       "verification": "source_matched_jpeg_decoded",
-      "reviewRevision": "2009-v1"
+      "reviewRevision": "2009-v2"
     },
     "2009:Vera Farmiga": {
       "url": "./assets/photos/5c9e5894ac8bc8546910f774.jpg",
@@ -15702,9 +15702,9 @@
       "reviewRevision": "2009-v1"
     },
     "2009:Michael Caine": {
-      "url": "./assets/photos/f577d7daf196f9a981801df0.jpg",
-      "originalUrl": "https://m.media-amazon.com/images/M/MV5BMTYyNTk1NjQ0NV5BMl5BanBnXkFtZTcwMTgxNDgyMw%40%40._V1_.jpg",
-      "source": "https://www.imdb.com/title/tt1289406/mediaviewer/rm498568192",
+      "url": "./assets/photos/51d33176bdf5935a5afd6272.jpg",
+      "originalUrl": "https://cdn.mos.cms.futurecdn.net/bMf5duVWMSXsW757YPR85G-1280-80.jpg",
+      "source": "https://www.cinemablend.com/movies/one-michael-caine-co-stars-spit-in-his-face-amid-filming-reaction-jack-oconnell",
       "film": "Harry Brown",
       "filmYear": 2009,
       "kind": "role",
@@ -15714,7 +15714,7 @@
       "zoom": 1,
       "fit": "cover",
       "verification": "source_matched_jpeg_decoded",
-      "reviewRevision": "2009-v1"
+      "reviewRevision": "2009-v2"
     },
     "2009:Helen Mirren": {
       "url": "./assets/photos/7a6869c29a3256c77c154a5c.jpg",
@@ -15732,7 +15732,7 @@
       "reviewRevision": "2009-v1"
     },
     "2009:Christopher Plummer": {
-      "url": "./assets/photos/dca0687e174485fc0e9f553d.jpg",
+      "url": "./assets/photos/1f4cfc3c633c0207545bbd36.jpg",
       "originalUrl": "https://m.media-amazon.com/images/M/MV5BMjU1YjE2ZDItY2JkYi00MDhjLWIwNmEtYjU0NDViZTlhZjMwXkEyXkFqcGc%40._V1_.jpg",
       "source": "https://m.imdb.com/title/tt0824758/mediaviewer/rm46277120/",
       "film": "The Last Station",
@@ -15744,7 +15744,7 @@
       "zoom": 1,
       "fit": "cover",
       "verification": "source_matched_jpeg_decoded",
-      "reviewRevision": "2009-v1"
+      "reviewRevision": "2009-v2"
     },
     "2009:Woody Harrelson": {
       "url": "./assets/photos/4019e8e4a3fce4e4b1ac1d6f.jpg",
@@ -15777,9 +15777,9 @@
       "reviewRevision": "2009-v1"
     },
     "2009:Morgan Freeman": {
-      "url": "./assets/photos/484926d30764b24467fc3ff6.jpg",
-      "originalUrl": "https://awsimages.detik.net.id/community/media/visual/2021/09/15/invictus-2_43.jpeg?w=1200",
-      "source": "https://hot.detik.com/movie/d-5725391/invictus-kisah-nelson-mandela-menumpas-apartheid-lewat-rugby",
+      "url": "./assets/photos/008bfd5a63c8fb093d719aad.jpg",
+      "originalUrl": "https://static.independent.co.uk/s3fs-public/thumbnails/image/2013/08/08/18/Morgan-Freeman-Invictus.jpg?fit=crop&height=1200&width=1200",
+      "source": "https://www.independent.co.uk/arts-entertainment/films/features/nelson-mandela-death-what-the-actors-thought-of-the-icon-they-portrayed-8754742.html",
       "film": "Invictus",
       "filmYear": 2009,
       "kind": "role",
@@ -15789,7 +15789,7 @@
       "zoom": 1,
       "fit": "cover",
       "verification": "source_matched_jpeg_decoded",
-      "reviewRevision": "2009-v1"
+      "reviewRevision": "2009-v2"
     },
     "2009:Aamir Khan": {
       "url": "./assets/photos/b15aa5f6339266651414e79e.jpg",
@@ -15807,7 +15807,7 @@
       "reviewRevision": "2009-v1"
     },
     "2009:Stanley Tucci": {
-      "url": "./assets/photos/4c0867e4b78e16185de2741b.jpg",
+      "url": "./assets/photos/c54f2825c97e4500e6e6fcdf.jpg",
       "originalUrl": "https://m.media-amazon.com/images/M/MV5BOWJjZjA0YzMtYTdiMi00ZDMyLTlkMzItZjUwZjk0MDk2NjY1XkEyXkFqcGc%40._V1_.jpg",
       "source": "https://www.imdb.com/title/tt0380510/characters/nm0001804/",
       "film": "The Lovely Bones",
@@ -15819,7 +15819,7 @@
       "zoom": 1,
       "fit": "cover",
       "verification": "source_matched_jpeg_decoded",
-      "reviewRevision": "2009-v1"
+      "reviewRevision": "2009-v2"
     },
     "2009:Zach Galifianakis": {
       "url": "./assets/photos/889d1ca69866604f33e1d477.jpg",
@@ -15852,9 +15852,9 @@
       "reviewRevision": "2009-v1"
     },
     "2009:Tahar Rahim": {
-      "url": "./assets/photos/c4a7fb289eae77a6b0a342d3.jpg",
-      "originalUrl": "https://www.europeanfilmawards.eu/wp-content/uploads/2024/09/pic_1491917783_2df156a554667b000317b73cefa318ce-scaled.webp",
-      "source": "https://www.europeanfilmawards.eu/efa-movie/a-prophet/",
+      "url": "./assets/photos/891f00318037981ddd064408.jpg",
+      "originalUrl": "https://culturekit-assets.imgix.net/1/assets/92576241-2bf8-4653-8d5e-33008102e5f0.jpg?auto=format&fit=max&q=100&w=3840",
+      "source": "https://cineville.nl/nl-NL/films/un-proph%C3%A8te",
       "film": "A Prophet",
       "filmYear": 2009,
       "kind": "role",
@@ -15864,7 +15864,7 @@
       "zoom": 1,
       "fit": "cover",
       "verification": "source_matched_jpeg_decoded",
-      "reviewRevision": "2009-v1"
+      "reviewRevision": "2009-v2"
     },
     "2009:Zachary Quinto": {
       "url": "./assets/photos/c52d4babb8a1eb38fb6b3dea.jpg",
@@ -15882,9 +15882,9 @@
       "reviewRevision": "2009-v1"
     },
     "2009:Zooey Deschanel": {
-      "url": "./assets/photos/1299dc6377b1affc44c89385.jpg",
-      "originalUrl": "https://i.pinimg.com/originals/ad/cd/45/adcd45dafc67b8bc7eae07be72080c7d.jpg",
-      "source": "https://www.pinterest.com/pin/513973376219056829/",
+      "url": "./assets/photos/16330255ec35236175113cea.jpg",
+      "originalUrl": "https://nofilmschool.com/media-library/zooey-deschanel-as-summer-in-500-days-of-summer.jpg?coordinates=88%2C0%2C89%2C0&height=700&id=65454398&quality=50&width=1245",
+      "source": "https://nofilmschool.com/most-misunderstood-movie-characters",
       "film": "(500) Days of Summer",
       "filmYear": 2009,
       "kind": "role",
@@ -15894,7 +15894,7 @@
       "zoom": 1,
       "fit": "cover",
       "verification": "source_matched_jpeg_decoded",
-      "reviewRevision": "2009-v1"
+      "reviewRevision": "2009-v2"
     },
     "2009:Ricardo Darín": {
       "url": "./assets/photos/b0e8eb7922df4baf0dc79072.jpg",
@@ -15912,7 +15912,7 @@
       "reviewRevision": "2009-v1"
     },
     "2009:Nicolas Cage": {
-      "url": "./assets/photos/e1c2e0ee533afafe0ad28906.jpg",
+      "url": "./assets/photos/4834db4a5ab876f7e05fe381.jpg",
       "originalUrl": "https://statcdn.fandango.com/MPX/image/NBCU_Fandango/267/931/42685.png",
       "source": "https://www.rottentomatoes.com/m/knowing/videos/2PhoO2HAwmRd",
       "film": "Knowing",
@@ -15924,7 +15924,7 @@
       "zoom": 1,
       "fit": "cover",
       "verification": "source_matched_jpeg_decoded",
-      "reviewRevision": "2009-v1"
+      "reviewRevision": "2009-v2"
     },
     "2009:Won Bin": {
       "url": "./assets/photos/a09afa0a629cc8d07380fe39.jpg",
@@ -15942,7 +15942,7 @@
       "reviewRevision": "2009-v1"
     },
     "2009:Kim Ok-vin": {
-      "url": "./assets/photos/bcb15ecc7fd88f03990429fc.jpg",
+      "url": "./assets/photos/f6ea9edee6edee50200a4088.jpg",
       "originalUrl": "https://m.media-amazon.com/images/M/MV5BMmUwZWZlNmQtODZmMy00ZDMxLWEyNmUtNDM5MGY4NTlkNGQyXkEyXkFqcGc%40._V1_.jpg",
       "source": "https://www.imdb.com/title/tt0762073/mediaviewer/rm1233266944/",
       "film": "Thirst",
@@ -15954,7 +15954,7 @@
       "zoom": 1,
       "fit": "cover",
       "verification": "source_matched_jpeg_decoded",
-      "reviewRevision": "2009-v1"
+      "reviewRevision": "2009-v2"
     },
     "2009:Viggo Mortensen": {
       "url": "./assets/photos/8243755a5deb3d5ba4c71ea6.jpg",
