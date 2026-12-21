@@ -109,24 +109,24 @@
       "id": "2007:Jeon Do-yeon",
       "film": "Secret Sunshine",
       "role": "이신애",
-      "url": "./assets/photos/d20fb0df66d3d1ca137e6274.jpg",
-      "source": "https://cine21.com/news/view/?mag_id=86883",
+      "url": "./assets/photos/7d3367ded63a2937349d194b.jpg",
+      "source": "https://www.imdb.com/name/nm0161133/mediaviewer/rm401719553",
       "format": "JPEG",
       "size": [
         640,
         800
       ],
       "sourceSize": [
-        1200,
-        800
+        1920,
+        824
       ],
-      "sha256": "2b9da27d2da74951c2e3facd737d0d8d848414970ee4c861309042694f740a1b",
+      "sha256": "fc3fd9cbe9e1421fb60ee427f3649f31ee43f0e04fdc320801c36d1fb0b0d817",
       "faceCount": 0,
       "crop": [
-        280,
+        591,
         0,
-        640,
-        800
+        618,
+        773
       ]
     },
     {
@@ -253,24 +253,24 @@
       "id": "2007:Russell Crowe",
       "film": "3:10 to Yuma",
       "role": "Ben Wade",
-      "url": "./assets/photos/262a83a171177bbf5a63fcc1.jpg",
-      "source": "https://www.looper.com/1337842/ending-310-to-yuma-explained/",
+      "url": "./assets/photos/8e86f039014f8484dd286302.jpg",
+      "source": "https://theasc.com/articles/cinematic-instincts-phedon-papamichael-asc-gsc",
       "format": "JPEG",
       "size": [
         640,
         800
       ],
       "sourceSize": [
-        780,
-        438
+        3492,
+        1452
       ],
-      "sha256": "f0658a90b2be0994a9883e1aa584b4ffe0f66e085dca00a89ea4e017bd3d5214",
+      "sha256": "bfdc405a30a6d849a4d843f9fe20ce625979d01e1c381940163523b88734166b",
       "faceCount": 0,
       "crop": [
-        215,
+        601,
         0,
-        350,
-        438
+        598,
+        748
       ]
     },
     {
