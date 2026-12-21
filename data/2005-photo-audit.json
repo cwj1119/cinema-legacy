@@ -260,24 +260,24 @@
       "id": "2005:Russell Crowe",
       "film": "Cinderella Man",
       "role": "James J. Braddock",
-      "url": "./assets/photos/ee7b89cf5b64c36ff52fabfe.jpg",
-      "source": "https://www.cinemablend.com/new/Russell-Crowe-Star-Trek-Villain-6024.html",
+      "url": "./assets/photos/a3e62fd39376f22dfa7108b3.jpg",
+      "source": "https://www.afisha.ru/movie/nokdaun-174411/",
       "format": "JPEG",
       "size": [
         640,
         800
       ],
       "sourceSize": [
-        1280,
-        720
+        1920,
+        1080
       ],
-      "sha256": "9049d20b1b153afb1ee76d2f32910c3e7ee492fd4dc8507bd9a479b50093840f",
+      "sha256": "826007870741240feb37e0258c983f9dbac3f0c44effac758ad2c1e694ba5a72",
       "faceCount": 0,
       "crop": [
-        352,
+        495,
         0,
-        576,
-        720
+        810,
+        1013
       ]
     },
     {
@@ -341,24 +341,24 @@
       "id": "2005:Lee Young-ae",
       "film": "Sympathy for Lady Vengeance",
       "role": "이금자",
-      "url": "./assets/photos/8937eb91cc4e47cd386783a5.jpg",
-      "source": "https://www.yorck.de/en/films/lady-vengeance",
+      "url": "./assets/photos/3969dd2c8ec9cd2237b835fe.jpg",
+      "source": "https://www.imdb.com/title/tt0451094/characters/nm0498472/",
       "format": "JPEG",
       "size": [
         640,
         800
       ],
       "sourceSize": [
-        1920,
-        1080
+        2336,
+        3504
       ],
-      "sha256": "39a4eb7020c11e34cd5a218f6aebca83c5bebbd70c74894217d84242af18dc23",
+      "sha256": "7568319cee0c41107a442216c7f6b0d238c076038dfa11a123aa1b19cc893c9c",
       "faceCount": 0,
       "crop": [
-        495,
         0,
-        810,
-        1013
+        0,
+        1200,
+        1500
       ]
     },
     {
