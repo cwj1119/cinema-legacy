@@ -30,7 +30,7 @@ jobs:
               if cascade.empty(): cascade=None
           except Exception as e:
               print('Optional face detector unavailable',e); cascade=None
-          rows=json.loads(r'''{"2005:Lee Young-ae":[["https://images.ctfassets.net/4mws6uyas4ta/attutQnxQOl8ONKxh/718206a8be319f4184a6214f338c33f2/Sympathy_for_Lady_Vengeance_0.jpg","https://www.yorck.de/en/films/lady-vengeance"],["https://careerup.hankookilbo.com/v/2024080201/img/004-Sympathy-for-Lady-Vengeance-2005.jpg","https://careerup.hankookilbo.com/v/2024080201/"],["https://media.suara.com/pictures/970x544/2024/07/18/68637-film-lady-vengeance-asianwiki.jpg","https://yoursay.suara.com/ulasan/2024/07/18/153000/lebih-dari-sekadar-balas-dendam-menggali-makna-tersembunyi-di-film-sympathy-for-lady-vengeance"],["https://2.bp.blogspot.com/-OcKn1tOQfv0/UeTuE4KdBuI/AAAAAAAALRg/pC2MaBNfQtk/s1600/lady%2Bve.jpg","https://www.modernkoreancinema.com/2013/07/revenge-week-readers-top-10-korean.html"]],"2005:Russell Crowe":[["https://cdn.mos.cms.futurecdn.net/M6v8YS2PSaaMNfi4SaocDY.jpg","https://www.cinemablend.com/new/Russell-Crowe-Star-Trek-Villain-6024.html"],["https://s4.afisha.ru/mediastorage/f4/de/94478fcc0cad43d38ba21ccddef4.jpg","https://www.afisha.ru/movie/nokdaun-174411/"],["https://nova-ott-images-avod.ssl.cdn.cra.cz/r959xn/q80/29e8d2d1-59d6-451f-a841-a708c59ffa1a?default=a98e1d43-6160-4ef5-af4e-4bd9479900e2","https://tv.nova.cz/porad/tv/clanek/639896-z-chudoby-na-vrchol-sveta-tezka-vaha-je-film-plny-nadeje"],["https://ep00.epimg.net/elpais/imagenes/2017/03/23/album/1490278328_688324_1490279296_album_normal.jpg","https://elpais.com/elpais/2017/03/23/album/1490278328_688324.html"],["https://bp0.blogger.com/_gTka0I9Xl-8/SFVHhu03jsI/AAAAAAAAAXY/1cbLZHAF_UU/w1200-h630-p-k-no-nu/cind.jpg","https://www.thefilmdoctor.international/2008/06/old-man-from-hooverville-cinderella-man.html"],["https://media.gqitalia.it/photos/66545d3512899bfb03378992/master/w_1600%2Cc_limit/Cinderella%2520Man.jpg","https://www.gqitalia.it/sport/article/migliori-film-boxe-pugilato"]]}''')
+          rows=json.loads(r'''{"2005:Lee Young-ae":[["https://m.media-amazon.com/images/M/MV5BNmZmMmM2YTItZjYyZC00OWY1LWE0OGItZDg5OTM5MmY0YzcxXkEyXkFqcGc%40._V1_.jpg","https://www.imdb.com/title/tt0451094/characters/nm0498472/"],["https://ojsfile.ohmynews.com/CRI_T_IMG/2022/0921/A0002866711_T.jpg","https://star.ohmynews.com/NWS_Web/OhmyStar/at_pg.aspx?CNTN_CD=A0002866711"],["https://i.pinimg.com/originals/7d/76/ee/7d76ee47a5b12ece1c3d8de432d66837.jpg","https://in.pinterest.com/pin/lee-youngae-in-sympathy-for-lady-vengeance-director-park-chanwook--446137906810119213/"],["https://image.tmdb.org/t/p/original/oWpU6CEAvh8Yh9nw40WNftGmp70.jpg","https://www.moviemeter.nl/film/28947/media"],["https://careerup.hankookilbo.com/v/2024080201/img/004-Sympathy-for-Lady-Vengeance-2005.jpg","https://careerup.hankookilbo.com/v/2024080201/"],["https://media.suara.com/pictures/970x544/2024/07/18/68637-film-lady-vengeance-asianwiki.jpg","https://yoursay.suara.com/ulasan/2024/07/18/153000/lebih-dari-sekadar-balas-dendam-menggali-makna-tersembunyi-di-film-sympathy-for-lady-vengeance"]],"2005:Russell Crowe":[["https://s4.afisha.ru/mediastorage/f4/de/94478fcc0cad43d38ba21ccddef4.jpg","https://www.afisha.ru/movie/nokdaun-174411/"],["https://nova-ott-images-avod.ssl.cdn.cra.cz/r959xn/q80/29e8d2d1-59d6-451f-a841-a708c59ffa1a?default=a98e1d43-6160-4ef5-af4e-4bd9479900e2","https://tv.nova.cz/porad/tv/clanek/639896-z-chudoby-na-vrchol-sveta-tezka-vaha-je-film-plny-nadeje"],["https://cdn.mos.cms.futurecdn.net/M6v8YS2PSaaMNfi4SaocDY.jpg","https://www.cinemablend.com/new/Russell-Crowe-Star-Trek-Villain-6024.html"]]}''')
           path=pathlib.Path('all-card-photos.json'); j=json.loads(path.read_text())
           html=pathlib.Path('index.html'); original=html.read_text()
           db=json.loads(re.search(r'<script[^>]*id="data"[^>]*>(.*?)</script>',original,re.S).group(1))
@@ -75,7 +75,7 @@ jobs:
                                   cx=x+fw*.5;cy=y+fh*.95
                               left=max(0,min(w-cw,round(cx-cw/2)));top=max(0,min(h-ch,round(cy-ch/2)))
                               out=im.crop((left,top,left+cw,top+ch)).resize((640,800),Image.Resampling.LANCZOS)
-                              dest=pathlib.Path('assets/photos')/(hashlib.sha256((id+'|2005-identity-v5|'+url).encode()).hexdigest()[:24]+'.jpg')
+                              dest=pathlib.Path('assets/photos')/(hashlib.sha256((id+'|2005-identity-v6|'+url).encode()).hexdigest()[:24]+'.jpg')
                               out.save(dest,'JPEG',quality=88,subsampling=2,progressive=False,optimize=True)
                           with Image.open(dest) as check:
                               assert check.format=='JPEG' and check.size==(640,800)
@@ -84,7 +84,7 @@ jobs:
                           with lock:
                               assert digest not in used
                               used.add(digest)
-                          result=dict(url='./'+dest.as_posix(),originalUrl=url,source=source,film=a['film'],filmYear=2005,kind='role',artist='',license='외부 작품 사진 · 재사용 권리 미확인',position='50% 50%',zoom=1,fit='cover',verification='baseline_jpeg_decoded',reviewRevision='2005-identity-v5')
+                          result=dict(url='./'+dest.as_posix(),originalUrl=url,source=source,film=a['film'],filmYear=2005,kind='role',artist='',license='외부 작품 사진 · 재사용 권리 미확인',position='50% 50%',zoom=1,fit='cover',verification='baseline_jpeg_decoded',reviewRevision='2005-identity-v6')
                           audit=dict(id=id,film=a['film'],role=a.get('roleName',''),url=result['url'],source=source,format='JPEG',size=[640,800],sourceSize=original_size,sha256=digest,faceCount=len(faces),crop=[left,top,cw,ch])
                           return id,result,audit
                       except Exception as e: print('SOURCE FAIL',id,str(e),flush=True)
@@ -100,7 +100,7 @@ jobs:
           assert original.count(marker)==1
           rule="if(el.dataset.photoId?.startsWith('2005:')){const p=("+json.dumps(inline,ensure_ascii=False,separators=(',',':'))+")[el.dataset.photoId];if(p&&safeImage(p.url)&&!brokenPhotos.has(p.url))return p;}"
           updated=original.replace(marker,marker+rule,1)
-          updated=re.sub(r'all-card-photos\.json\?v=[^\x27\x22]+','all-card-photos.json?v=2005-identity-v5',updated)
+          updated=re.sub(r'all-card-photos\.json\?v=[^\x27\x22]+','all-card-photos.json?v=2005-identity-v6',updated)
           assert re.search(r'<script[^>]*id="data"[^>]*>(.*?)</script>',updated,re.S).group(1)==re.search(r'<script[^>]*id="data"[^>]*>(.*?)</script>',original,re.S).group(1)
           html.write_text(updated)
           report={'year':2005,'total':len(cards),'saved':sum(bool(x[1]) for x in results),'missing':[x[0] for x in results if not x[1]],'dimensions':[640,800],'rosterAndStats':'Unchanged','rows':[x[2] for x in results if x[2]]}
