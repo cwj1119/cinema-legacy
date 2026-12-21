@@ -24,7 +24,7 @@ jobs:
           import concurrent.futures, hashlib, io, json, pathlib, re, threading, urllib.request
           from PIL import Image, ImageOps, ImageDraw
           import cv2, numpy as np
-          rows=json.loads(r'''{"2009:Morgan Freeman":[["https://br.web.img3.acsta.net/newsv7/21/05/17/18/20/5792511.jpg","https://www.adorocinema.com/noticias/filmes/noticia-158843/","Morgan Freeman as Nelson Mandela in Invictus",0,1],["https://fr.web.img5.acsta.net/newsv7/17/02/03/11/10/1897500.jpg","https://www.allocine.fr/diaporamas/cinema/diaporama-18660071/","Morgan Freeman as Nelson Mandela in Invictus",0,1],["https://fr.web.img2.acsta.net/medias/nmedia/18/72/82/16/19195282.jpg","https://www.allocine.fr/personne/fichepersonne-12630/photos/detail/?cmediafile=19195282","Morgan Freeman in Invictus",0,1],["https://m.media-amazon.com/images/M/MV5BNzY3NTE5NDA4MF5BMl5BanBnXkFtZTcwNzUwMDMwMw%40%40._V1_FMjpg_UX1000_.jpg","https://www.imdb.com/title/tt1057500/mediaviewer/rm2456522240/","Mandela’s Call",0,1]],"2009:Zooey Deschanel":[["https://nofilmschool.com/media-library/zooey-deschanel-as-summer-in-500-days-of-summer.jpg?coordinates=88%2C0%2C89%2C0&height=700&id=65454398&quality=50&width=1245","https://nofilmschool.com/most-misunderstood-movie-characters","Summer Finn’s Honest Moment",0.23,1]]}''')
+          rows=json.loads(r'''{"2009:Anthony Mackie":[["https://www.looper.com/img/gallery/marvel-actors-you-forgot-were-in-the-hurt-locker/the-hurt-locker-opened-doors-for-anthony-mackie-1629388452.jpg","https://www.looper.com/492120/marvel-actors-you-forgot-were-in-the-hurt-locker/","Anthony Mackie as Sergeant JT Sanborn",0,1],["https://images.squarespace-cdn.com/content/v1/5ddbea8fe7b0381e7563251a/1594223400827-3S8XYUZ9HRAYIKNVSVTS/anthony-mackie-the-hurt-locker-key-art-jonathan-olley-unit-film-movie-still-special-photographer-photography-zero-dark-thirty-kathryn-bigelow-director09.jpg?format=1500w","https://www.jonathanolley.co.uk/the-hurt-locker","The Hurt Locker production still",0,1],["https://hips.hearstapps.com/hmg-prod/images/mackie-hurt-locker-1561408830.jpg?crop=0.845xw%3A1.00xh%3B0.128xw%2C0","https://www.menshealth.com/entertainment/g28172817/anthony-mackie-movies/","Anthony Mackie in The Hurt Locker",0,1]]}''')
           path=pathlib.Path('all-card-photos.json')
           j=json.loads(path.read_text())
           html=pathlib.Path('index.html')
@@ -82,7 +82,7 @@ jobs:
                               out=Image.new('RGB',(640,800),(20,25,33))
                               resized=ImageOps.contain(focused,(640,800),Image.Resampling.LANCZOS)
                               out.paste(resized,((640-resized.width)//2,(800-resized.height)//2))
-                              dest=pathlib.Path('assets/photos')/(hashlib.sha256((id+'|2009-v3|'+url).encode()).hexdigest()[:24]+'.jpg')
+                              dest=pathlib.Path('assets/photos')/(hashlib.sha256((id+'|2009-v4|'+url).encode()).hexdigest()[:24]+'.jpg')
                               out.save(dest,'JPEG',quality=90,subsampling=2,progressive=False,optimize=True)
                           with Image.open(dest) as check:
                               assert check.format=='JPEG' and check.size==(640,800)
@@ -91,7 +91,7 @@ jobs:
                           with lock:
                               assert rawhash not in used and digest not in used
                               used.update([rawhash,digest])
-                          result=dict(url='./'+dest.as_posix(),originalUrl=url,source=source,film=a['film'],filmYear=2009,kind='role',artist='',license='외부 작품 사진 · 재사용 권리 미확인',position='50% 50%',zoom=1,fit='cover',verification='source_matched_jpeg_decoded',reviewRevision='2009-v3')
+                          result=dict(url='./'+dest.as_posix(),originalUrl=url,source=source,film=a['film'],filmYear=2009,kind='role',artist='',license='외부 작품 사진 · 재사용 권리 미확인',position='50% 50%',zoom=1,fit='cover',verification='source_matched_jpeg_decoded',reviewRevision='2009-v4')
                           audit=dict(id=id,film=a['film'],role=a.get('roleName',''),url=result['url'],source=source,originalUrl=url,sourceCaption=caption,format='JPEG',size=[640,800],sourceSize=original_size,sha256=digest,rawSha256=rawhash,faceCount=len(faces),crop=crop)
                           return id,result,audit
                       except Exception as e: print('SOURCE FAIL',id,str(e),flush=True)
@@ -111,7 +111,7 @@ jobs:
           existing=r"if\(el\.dataset\.photoId\?\.startsWith\(\x272009:\x27\)\)\{const p=\(.*?\)\[el\.dataset\.photoId\];if\(p&&safeImage\(p\.url\)&&!brokenPhotos\.has\(p\.url\)\)return p;\}"
           updated,count=re.subn(existing,lambda m:rule,original,count=1)
           assert count==1
-          updated=re.sub(r'all-card-photos\.json\?v=[^\x27\x22]+','all-card-photos.json?v=2009-photo-v3',updated)
+          updated=re.sub(r'all-card-photos\.json\?v=[^\x27\x22]+','all-card-photos.json?v=2009-photo-v4',updated)
           assert re.search(r'<script[^>]*id="data"[^>]*>(.*?)</script>',updated,re.S).group(1)==dbtext
           html.write_text(updated)
           report={'year':2009,'total':len(cards),'saved':50,'missing':[],'dimensions':[640,800],'rosterAndStats':'Unchanged (embedded roster byte-for-byte identical)','rows':[x[2] for x in results]}
