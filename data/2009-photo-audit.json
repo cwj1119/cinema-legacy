@@ -1,0 +1,1363 @@
+{
+  "year": 2009,
+  "total": 50,
+  "saved": 50,
+  "missing": [],
+  "dimensions": [
+    640,
+    800
+  ],
+  "rosterAndStats": "Unchanged (embedded roster byte-for-byte identical)",
+  "rows": [
+    {
+      "id": "2009:Jeff Bridges",
+      "film": "Crazy Heart",
+      "role": "Bad Blake",
+      "url": "./assets/photos/03526b4f4e3162e029742fab.jpg",
+      "source": "https://www.virtual-history.com/movie/person/1395/jeff-bridges",
+      "originalUrl": "https://www.virtual-history.com/movie/photo/pr07/large/jeff_bridges13.jpg",
+      "sourceCaption": "Jeff Bridges in Crazy Heart",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        1000,
+        667
+      ],
+      "sha256": "617157124b3aec4fd9a4894bf7a5886c2ab2f0bee61942d4f92def7f5066a4fd",
+      "rawSha256": "f88dfbbf1722996082d30e81899b0002e09b35b1c47ce0a82b2334f6ac89b556",
+      "faceCount": 0,
+      "crop": [
+        233,
+        0,
+        767,
+        667
+      ]
+    },
+    {
+      "id": "2009:Christoph Waltz",
+      "film": "Inglourious Basterds",
+      "role": "Hans Landa",
+      "url": "./assets/photos/0600886ade9e7fc97ad00602.jpg",
+      "source": "https://www.adorocinema.com/noticias/filmes/noticia-1000087632/",
+      "originalUrl": "https://br.web.img3.acsta.net/img/0d/a8/0da8a4839791d47796a641d5cdb0730b.jpg",
+      "sourceCaption": "Colonel Hans Landa’s Chilling Composure",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        1280,
+        720
+      ],
+      "sha256": "f4bc4688270f214c9821451c7c369e445ae2e0fafcb505224bdbcfc7785bf7b8",
+      "rawSha256": "307936f0cb22d4dfa76e72c3c800d28ee936440cf99c764ffa9afa27967c6f5f",
+      "faceCount": 0,
+      "crop": [
+        352,
+        0,
+        928,
+        720
+      ]
+    },
+    {
+      "id": "2009:Mo'Nique",
+      "film": "Precious",
+      "role": "Mary",
+      "url": "./assets/photos/fc0b66de11d4fb6a6409efd9.jpg",
+      "source": "https://www.tribecafilm.com/news/five-undesirable-new-york-mothers-in-movies",
+      "originalUrl": "./assets/photos/41c879ceb186f020551e2eab.jpg",
+      "sourceCaption": "Existing matching role JPEG",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        650,
+        406
+      ],
+      "sha256": "64a0c7625fc39b91c069ec6442f410c7e4f649632758b81bf3772c33c4b24763",
+      "rawSha256": "4e6fab4469bd5515876fae83ba2bcb5de0e532f6b3458771337db8271a4f124a",
+      "faceCount": 0,
+      "crop": [
+        162,
+        0,
+        487,
+        406
+      ]
+    },
+    {
+      "id": "2009:Sandra Bullock",
+      "film": "The Blind Side",
+      "role": "Leigh Anne Tuohy",
+      "url": "./assets/photos/6f397848d44f049aaaf73725.jpg",
+      "source": "https://24sedam.rs/kultura/24-sata-kulture/237887/film-mrtav-ugao-cista-laz-sandri-bulok-oduzeti-oskara/vest",
+      "originalUrl": "https://24sedam.rs/data/images/2023-08-19/468554_profimedia-0227112485_f.jpg?t=1692456703%3Ft%3D1692456717541",
+      "sourceCaption": "Sandra Bullock Coaching on the Field",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        816,
+        544
+      ],
+      "sha256": "76183f48a2a0abc419e210f8eb235f33f35fa8dd53c95d54e970a3fab7cdbdef",
+      "rawSha256": "dcfca5f39d05dd9669391c6739cb7c2ff79efb53a07c29c66b0a0e9d4a8ac8de",
+      "faceCount": 0,
+      "crop": [
+        190,
+        0,
+        625,
+        544
+      ]
+    },
+    {
+      "id": "2009:Song Kang-ho",
+      "film": "Thirst",
+      "role": "상현",
+      "url": "./assets/photos/8234aec41bb4c5b50a2e78aa.jpg",
+      "source": "https://www.cjenm.com/ko/featured-contents/%EB%B0%95%EC%A5%90/",
+      "originalUrl": "https://web2-cf-image.cjenm.com/resize/1344x756/public/share/metamng/programs/thirst-movie-009-31.jpg?v=1715823570",
+      "sourceCaption": "Thirst (2009) – Father Sang-hyun's Torment",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        1344,
+        756
+      ],
+      "sha256": "27e1808bb85577c105d398ebfdc8b2fd0d30d510b27e89f8486ce84196aceda4",
+      "rawSha256": "17aaa459786222e56584304cba3c21d629363fecac2b74a56e39af51f58104c7",
+      "faceCount": 0,
+      "crop": [
+        369,
+        0,
+        974,
+        756
+      ]
+    },
+    {
+      "id": "2009:Brad Pitt",
+      "film": "Inglourious Basterds",
+      "role": "Aldo Raine",
+      "url": "./assets/photos/52d93dca6b76098761891690.jpg",
+      "source": "https://as.com/meristation/cine/feliz-cumpleanos-malditos-bastardos-la-sexta-pelicula-de-quentin-tarantino-festeja-15-anos-desde-su-estreno-n/",
+      "originalUrl": "./assets/photos/738ca4402b57155bf06361a3.jpg",
+      "sourceCaption": "Existing matching role JPEG",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        1000,
+        1000
+      ],
+      "sha256": "67505589d928f43cd901713c40cf76b1d94d74f6319ec27df7dc4f4aed22c216",
+      "rawSha256": "949506630bf7e55c4a04da87e5c5c5ce41b3bc4118c82b6279eee4c84c9b6d47",
+      "faceCount": 0,
+      "crop": [
+        100,
+        0,
+        900,
+        1000
+      ]
+    },
+    {
+      "id": "2009:Julianne Moore",
+      "film": "A Single Man",
+      "role": "Charley",
+      "url": "./assets/photos/2c00aacb07e483c3d0413e23.jpg",
+      "source": "https://popculturenerd.com/2009/11/20/movie-review-colin-firth-as-a-single-man",
+      "originalUrl": "https://popculturenerd.files.wordpress.com/2009/11/juliannemoore.jpg",
+      "sourceCaption": "Charly’s Reflection in A Single Man",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        604,
+        416
+      ],
+      "sha256": "a43bff97236074f6a2c1a61616ebf1a18952742f9e6acfb39d34fa1bd593365e",
+      "rawSha256": "d0837da23a645bc3b0d67a1bf3657ed14f73397665560f96347b733aedaae7ef",
+      "faceCount": 0,
+      "crop": [
+        135,
+        0,
+        468,
+        416
+      ]
+    },
+    {
+      "id": "2009:George Clooney",
+      "film": "Up in the Air",
+      "role": "Ryan Bingham",
+      "url": "./assets/photos/087f4ec7c7162ae091129634.jpg",
+      "source": "https://www.fernsehserien.de/filme/up-in-the-air",
+      "originalUrl": "https://bilder.fernsehserien.de/epg/495/495934709aace9db8f12f669f190ba981bed920e_b-w-970.jpg.jpg",
+      "sourceCaption": "Ryan Bingham’s Constant Journey",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        800,
+        450
+      ],
+      "sha256": "5a53f9aa31fe2b41ce0479eadf3357f59e0cd038955a9a374851999e484a78d4",
+      "rawSha256": "64694aba2bc1d031b72a1ca4f0ae28d8090f757628c6a9922bf7f2d4b7ad330f",
+      "faceCount": 0,
+      "crop": [
+        220,
+        0,
+        580,
+        450
+      ]
+    },
+    {
+      "id": "2009:Colin Firth",
+      "film": "A Single Man",
+      "role": "George Falconer",
+      "url": "./assets/photos/255bdfe4d9ffbdaccf7fd3a9.jpg",
+      "source": "https://www.virtual-history.com/movie/film/32035/a-single-man/photographs",
+      "originalUrl": "https://www.virtual-history.com/movie/photo/pr07/large/colin_firth5.jpg",
+      "sourceCaption": "Colin Firth in A Single Man",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        1000,
+        667
+      ],
+      "sha256": "d6324364bbb8cb37e51b3848ad5359b972fb4e0ab8d0f9ed1ac61dc07f7af50a",
+      "rawSha256": "b9be3ab872fadfefc394db89353ae4784a3d760560971609061fb1498e0a6765",
+      "faceCount": 0,
+      "crop": [
+        233,
+        0,
+        767,
+        667
+      ]
+    },
+    {
+      "id": "2009:Carey Mulligan",
+      "film": "An Education",
+      "role": "Jenny Mellor",
+      "url": "./assets/photos/9e4080e04bd89bc5b58e4ef2.jpg",
+      "source": "https://www.imdb.com/title/tt1174732/mediaviewer/rm924944896/",
+      "originalUrl": "https://m.media-amazon.com/images/M/MV5BMTQzMzAyMTQxOV5BMl5BanBnXkFtZTcwMDQyODcyMg%40%40._V1_.jpg",
+      "sourceCaption": "Carey Mulligan in An Education",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        640,
+        425
+      ],
+      "sha256": "6c1c58380ef97387f1862bd7ff9eee90055343eda7e642dd9ca984854e686749",
+      "rawSha256": "49b4d8d195139dc70ca6377c08bf371885928dfe7a72803e52d10c1008327896",
+      "faceCount": 0,
+      "crop": [
+        150,
+        0,
+        490,
+        425
+      ]
+    },
+    {
+      "id": "2009:Sam Worthington",
+      "film": "Avatar",
+      "role": "Jake Sully",
+      "url": "./assets/photos/3326bcc21234da0ba28f1164.jpg",
+      "source": "https://www.imdb.com/title/tt0499549/mediaviewer/rm311854336",
+      "originalUrl": "https://m.media-amazon.com/images/M/MV5BMTgwNzIwOTc1NV5BMl5BanBnXkFtZTcwMTE3MTUzNA%40%40._V1_.jpg",
+      "sourceCaption": "Sam Worthington in Avatar",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        2048,
+        1365
+      ],
+      "sha256": "25052dfe7f74da731fd5010a87642fe5dbb6621915b1db9c012b07274dd17c68",
+      "rawSha256": "e24ce4e9b945f8507930236069e20b5d5f74401d5759ec2e80c3ae3590c604c3",
+      "faceCount": 0,
+      "crop": [
+        373,
+        0,
+        1226,
+        1066
+      ]
+    },
+    {
+      "id": "2009:Sharlto Copley",
+      "film": "District 9",
+      "role": "Wikus van de Merwe",
+      "url": "./assets/photos/5f5703c793df61e2515818e3.jpg",
+      "source": "https://www.xataka.com.mx/cine-y-tv/para-ver-gratis-internet-mejores-peliculas-ciencia-ficcion-ultimos-20-anos",
+      "originalUrl": "https://i.blogs.es/23706d/bc19eab092515c08965419ad4e8e4a4d7dfdd518_s2_n2_y2/1200_900.jpeg",
+      "sourceCaption": "District 9: Wikus’s Desperate Call",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        1200,
+        900
+      ],
+      "sha256": "e4de73f7c42dfaca654093e45709ce0fae85ef38dc30dfee7f7322e76821e263",
+      "rawSha256": "57e36e92746c986c1bdab1141496ddde166718431b385ce3f42438d8bb9fef5a",
+      "faceCount": 0,
+      "crop": [
+        240,
+        0,
+        960,
+        900
+      ]
+    },
+    {
+      "id": "2009:Michael Stuhlbarg",
+      "film": "A Serious Man",
+      "role": "Larry Gopnik",
+      "url": "./assets/photos/0398c73bc064d38eda8a45e3.jpg",
+      "source": "https://www.imdb.com/title/tt1019452/characters/nm0836121/",
+      "originalUrl": "https://m.media-amazon.com/images/M/MV5BMTQwMTM2ODAzM15BMl5BanBnXkFtZTcwMzc4MDU4Mg%40%40._V1_.jpg",
+      "sourceCaption": "Larry Gopnik Examines an Envelope",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        2048,
+        1358
+      ],
+      "sha256": "f19d6bfb33e62413c8dfb775a1000ba31aa8760e97b4dda7dff4c824df9ec31f",
+      "rawSha256": "d7c4b686c797aa17f86f87dca8f9026ef4c3a91b69641ba095b17d56e1fb83e9",
+      "faceCount": 0,
+      "crop": [
+        375,
+        0,
+        1224,
+        1061
+      ]
+    },
+    {
+      "id": "2009:Jeremy Renner",
+      "film": "The Hurt Locker",
+      "role": "William James",
+      "url": "./assets/photos/e31af1fd18d5e84692080b21.jpg",
+      "source": "https://www.imdb.com/title/tt0887912/mediaviewer/rm588352512/",
+      "originalUrl": "https://m.media-amazon.com/images/M/MV5BMTgxMTgxMjc1MV5BMl5BanBnXkFtZTcwMDg2MzIzMw%40%40._V1_.jpg",
+      "sourceCaption": "The Hurt Locker Close-Up",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        2048,
+        1152
+      ],
+      "sha256": "d4c4a94a521d11ab326fc19bcb9e7bcdb7d393a146d59e2d4fc320ca1e3c0d29",
+      "rawSha256": "f6990de7cc954283ef76ea7f51db55412c2f57733c9f1a61fd062fd4b43a96b0",
+      "faceCount": 0,
+      "crop": [
+        440,
+        0,
+        1160,
+        900
+      ]
+    },
+    {
+      "id": "2009:Gabourey Sidibe",
+      "film": "Precious",
+      "role": "Precious",
+      "url": "./assets/photos/443aa82f03c8b447c6997a85.jpg",
+      "source": "https://www.fotogramas.es/peliculas-criticas/a346148/precious/",
+      "originalUrl": "./assets/photos/b7fa927e5a5514f3856bffc8.jpg",
+      "sourceCaption": "Existing matching role JPEG",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        502,
+        502
+      ],
+      "sha256": "9217d9a439e39e95ac574c5592d6f30e2bcd04dfd7d784ba5a855dc11b711619",
+      "rawSha256": "e442f059040515d0a379062c6a876309e951602ad2bbcf79b705f7bb5c002298",
+      "faceCount": 0,
+      "crop": [
+        50,
+        0,
+        452,
+        502
+      ]
+    },
+    {
+      "id": "2009:Kim Hye-ja",
+      "film": "Mother",
+      "role": "엄마",
+      "url": "./assets/photos/f018c11f839d806e413dac1d.jpg",
+      "source": "https://www.imdb.com/media/rm2341113600/tt1216496",
+      "originalUrl": "https://m.media-amazon.com/images/M/MV5BMTQ3NTUyNjU4OV5BMl5BanBnXkFtZTcwNjI0MzYxMw%40%40._V1_.jpg",
+      "sourceCaption": "Kim Hye-ja in Mother (2009)",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        2048,
+        1365
+      ],
+      "sha256": "e1b8e3903ef5d9cc2d803899217e2f6d54e3782e0dc98bf70e1fbc78213e19a5",
+      "rawSha256": "c50d86de84e37937a4f7878585ee0d6b80aff598d446196c889f16a99509dd03",
+      "faceCount": 0,
+      "crop": [
+        373,
+        0,
+        1226,
+        1066
+      ]
+    },
+    {
+      "id": "2009:Zoe Saldana",
+      "film": "Avatar",
+      "role": "Neytiri",
+      "url": "./assets/photos/b6c544ff95648bcb8f6905bb.jpg",
+      "source": "https://www.imdb.com/title/tt0499549/mediaviewer/rm1282313728",
+      "originalUrl": "https://m.media-amazon.com/images/M/MV5BMjIxOTM0ODUwNV5BMl5BanBnXkFtZTcwNzM2MzMwMw%40%40._V1_FMjpg_UX1024_.jpg",
+      "sourceCaption": "Neytiri’s Portrait",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        1024,
+        788
+      ],
+      "sha256": "afdd705be296793a40d06b5db148bf0c4bfd3798fa6048120636b8f89d87e490",
+      "rawSha256": "72382699fb63e689b8abc2aab0a76e3fdc1a1dc7b6f72058ebb7391b4511bdee",
+      "faceCount": 0,
+      "crop": [
+        197,
+        0,
+        827,
+        788
+      ]
+    },
+    {
+      "id": "2009:Johnny Depp",
+      "film": "Public Enemies",
+      "role": "John Dillinger",
+      "url": "./assets/photos/6a717c784e471454105ca573.jpg",
+      "source": "https://www.independent.co.uk/arts-entertainment/films/news/michael-mann-public-enemies-johnny-depp-john-dillinger-christian-bale-a7205411.html",
+      "originalUrl": "https://static.independent.co.uk/s3fs-public/thumbnails/image/2016/08/23/16/public-enemies-johnny-depp-1.jpg?fit=crop&height=1200&width=1200",
+      "sourceCaption": "Johnny Depp as John Dillinger in Public Enemies",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        1200,
+        1200
+      ],
+      "sha256": "c1b977b413eebc8c0262e31a601fba1be0fcfbd2e108bf58209cce074cc43e56",
+      "rawSha256": "01b4d771ba22c09ce6baf47f25915d1ee2aedbc838610d25b8cfaf7a7d828433",
+      "faceCount": 0,
+      "crop": [
+        120,
+        0,
+        1080,
+        1200
+      ]
+    },
+    {
+      "id": "2009:Michael Fassbender",
+      "film": "Inglourious Basterds",
+      "role": "Archie Hicox",
+      "url": "./assets/photos/020dfb568372cda65fe8ee9b.jpg",
+      "source": "https://www.yahoo.com/entertainment/michael-fassbender-convinced-blew-surreal-183434634.html",
+      "originalUrl": "https://s.yimg.com/ny/api/res/1.2/QHCliCbly9f9JDj6j_vNng--/YXBwaWQ9aGlnaGxhbmRlcjt3PTI0MDA7aD0xODAwO2NmPXdlYnA-/https%3A/media.zenfs.com/en/business_insider_articles_888/fd9cae3fe1367c32b97b93b3636b120f",
+      "sourceCaption": "Michael Fassbender as Lt. Archie Hicox",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        1965,
+        1474
+      ],
+      "sha256": "f2a8ed456403956bd370a378ea8ca304ae94952cc9f70c78b8bcdcf532ff4a08",
+      "rawSha256": "82cc68a5e6604adf1a6c82f96b691c00fc8a14537649ddf036674e85b90877c5",
+      "faceCount": 0,
+      "crop": [
+        320,
+        0,
+        1280,
+        1200
+      ]
+    },
+    {
+      "id": "2009:Sam Rockwell",
+      "film": "Moon",
+      "role": "Sam Bell",
+      "url": "./assets/photos/695d68b80455c7d20f55fc54.jpg",
+      "source": "https://www.virtual-history.com/movie/film/29818/moon/photographs",
+      "originalUrl": "https://www.virtual-history.com/movie/photo/pr09/large/sam_rockwell15.jpg",
+      "sourceCaption": "Sam Rockwell’s Lunar Vigil",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        1000,
+        667
+      ],
+      "sha256": "490ee1da9442132db7cac119ef60f496fadccf8038b100bfc0367473e831abcf",
+      "rawSha256": "6b2b2cbc60bf7e2f7c82c9acc370c43340d50552e18ac8930c3a4baaa4451ac6",
+      "faceCount": 0,
+      "crop": [
+        233,
+        0,
+        767,
+        667
+      ]
+    },
+    {
+      "id": "2009:Vera Farmiga",
+      "film": "Up in the Air",
+      "role": "Alex Goran",
+      "url": "./assets/photos/5c9e5894ac8bc8546910f774.jpg",
+      "source": "https://www.charactour.com/hub/characters/view/Alex-Goran.Up-in-the-Air",
+      "originalUrl": "https://a1cf74336522e87f135f-2f21ace9a6cf0052456644b80fa06d4f.ssl.cf2.rackcdn.com/images/characters/large/800/Alex-Goran.Up-in-the-Air.webp",
+      "sourceCaption": "Alex Goran on the Phone",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        800,
+        439
+      ],
+      "sha256": "2c7f35791bdccd942b71e36fcbd8dfd3682aa263182109f431d19763d9eb4055",
+      "rawSha256": "04b9ee9bdc769ddef70ee9f613a8e704dc59f338cdff68b4b414bfe714dbf2c2",
+      "faceCount": 0,
+      "crop": [
+        224,
+        0,
+        575,
+        439
+      ]
+    },
+    {
+      "id": "2009:Gerard Butler",
+      "film": "Law Abiding Citizen",
+      "role": "Clyde Shelton",
+      "url": "./assets/photos/b4f3fe2a7a52a0e0232b28ab.jpg",
+      "source": "https://wegotthiscovered.com/movies/gerard-butler-producing-law-abiding-citizen-sequel-which-we-assume-he-isnt-starring-in/",
+      "originalUrl": "https://wegotthiscovered.com/wp-content/uploads/2022/05/law-abiding-citizen.jpg",
+      "sourceCaption": "Law Abiding Citizen: Clyde Shelton’s Unbroken Resolve",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        1600,
+        900
+      ],
+      "sha256": "e7999ff2ba300c72527d063ffb7ffb875e6951cb56c0717596a12e5042dab364",
+      "rawSha256": "ceaf6da66bbb424f7bc2410a6fd371f145ff46fc9b3791a11a12f4f67a4b85ba",
+      "faceCount": 0,
+      "crop": [
+        440,
+        0,
+        1160,
+        900
+      ]
+    },
+    {
+      "id": "2009:Anthony Mackie",
+      "film": "The Hurt Locker",
+      "role": "J. T. Sanborn",
+      "url": "./assets/photos/c79b67de8b78149cae186c1c.jpg",
+      "source": "https://www.imdb.com/title/tt0887912/mediaviewer/rm571575296/",
+      "originalUrl": "./assets/photos/242eb10b406a2a158796f540.jpg",
+      "sourceCaption": "Existing matching role JPEG",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        1000,
+        667
+      ],
+      "sha256": "b98e7e4651a5d0dc35af374d05b72490ac4db97dd0664e8074139a29fda420a2",
+      "rawSha256": "ec7c6c5773d37ca592dd7da5495f5810dc10191e85e533cbfd34bd508d4734a8",
+      "faceCount": 0,
+      "crop": [
+        233,
+        0,
+        767,
+        667
+      ]
+    },
+    {
+      "id": "2009:Mélanie Laurent",
+      "film": "Inglourious Basterds",
+      "role": "Shosanna",
+      "url": "./assets/photos/433a2e627441959cd9adf754.jpg",
+      "source": "https://nofilmschool.com/when-revenge-becomes-art-in-film",
+      "originalUrl": "https://nofilmschool.com/media-library/shoshanna-dreyfus.jpg?id=62299701&quality=50&width=800",
+      "sourceCaption": "Shosanna Dreyfus in Inglourious Basterds",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        800,
+        450
+      ],
+      "sha256": "03c2d3131aaede51e18b58790da67c49cc1e32115b3627580e20c0c18a11ce24",
+      "rawSha256": "de36a5849a2c2b840931ef2d458bf1a69223ca359a47d714f6afea791a63113f",
+      "faceCount": 0,
+      "crop": [
+        220,
+        0,
+        580,
+        450
+      ]
+    },
+    {
+      "id": "2009:Rachel McAdams",
+      "film": "The Time Traveler's Wife",
+      "role": "Clare Abshire",
+      "url": "./assets/photos/693fd9aab5a95e0f4ea4bf8b.jpg",
+      "source": "https://www.lahiguera.net/cinemania/actores/rachel_mcadams/fotos/11210/",
+      "originalUrl": "https://www.lahiguera.net/cinemania/actores/rachel_mcadams/fotos/11210/rachel_mcadams.jpg",
+      "sourceCaption": "Rachel McAdams in The Time Traveler's Wife",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        400,
+        600
+      ],
+      "sha256": "32196c860f8af5ede5fabb7bf716c6e740eaba958cdd65944ab4fa9ca657b5d8",
+      "rawSha256": "8ff321d0b65ef5282557c984ead5c2f46b43a251029dbb3f5f1471ead231678c",
+      "faceCount": 0,
+      "crop": [
+        0,
+        0,
+        400,
+        600
+      ]
+    },
+    {
+      "id": "2009:Joseph Gordon-Levitt",
+      "film": "(500) Days of Summer",
+      "role": "Tom Hansen",
+      "url": "./assets/photos/ea9960248032e764a9e2f8cb.jpg",
+      "source": "https://www.ranker.com/list/emo-characters-in-movies/david-de-la-riva",
+      "originalUrl": "https://imgix.ranker.com/user_node_img/3139/62779607/original/62779607-photo-u843136623?auto=format&dpr=2&fit=crop&fm=pjpg&q=60&w=650",
+      "sourceCaption": "Tom Hansen’s Quiet Reflection",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        1300,
+        1300
+      ],
+      "sha256": "f9121d746f1680fe4dcfb65fdadb754dcd97eb9f236ac7680d5fa7918575533d",
+      "rawSha256": "ad767d2cb1fc17376f74fb8664087c52184b4c38bb8e82146d308a91e5b0b930",
+      "faceCount": 0,
+      "crop": [
+        130,
+        0,
+        1170,
+        1300
+      ]
+    },
+    {
+      "id": "2009:Stephen Lang",
+      "film": "Avatar",
+      "role": "Miles Quaritch",
+      "url": "./assets/photos/4060aa5774df4289c52cb77a.jpg",
+      "source": "https://za.pinterest.com/pin/599963981632691988/",
+      "originalUrl": "https://i.pinimg.com/originals/f5/e8/92/f5e892941286611d5f0e5d5166370ea2.png",
+      "sourceCaption": "Colonel Miles Quaritch in Avatar",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        768,
+        768
+      ],
+      "sha256": "de127effc213b756195411ad637d6cfe547ff33e3b9a0e1249959fbdd22f5d50",
+      "rawSha256": "42211d3d6d71e82d5467ef8b752524d749f93a9d644cab8b97367b1a3ca197de",
+      "faceCount": 0,
+      "crop": [
+        77,
+        0,
+        691,
+        768
+      ]
+    },
+    {
+      "id": "2009:Chris Pine",
+      "film": "Star Trek",
+      "role": "James T. Kirk",
+      "url": "./assets/photos/746166d6ec151d09f11324c0.jpg",
+      "source": "https://www.pinterest.com/pin/114912227965582974/",
+      "originalUrl": "https://i.pinimg.com/originals/91/d7/4e/91d74ec107abc1430d5dd652891a4190.jpg",
+      "sourceCaption": "Captain Kirk at the Helm",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        1114,
+        810
+      ],
+      "sha256": "5ece52b004a696ac205961684b08285d7dbf162bfddf8519b89551a2a3552bc5",
+      "rawSha256": "ed48236eb5ba25380047b959f061d9cd53f371c72c426da27557356171a8a26b",
+      "faceCount": 0,
+      "crop": [
+        233,
+        0,
+        881,
+        810
+      ]
+    },
+    {
+      "id": "2009:Michael Caine",
+      "film": "Harry Brown",
+      "role": "Harry Brown",
+      "url": "./assets/photos/f577d7daf196f9a981801df0.jpg",
+      "source": "https://www.imdb.com/title/tt1289406/mediaviewer/rm498568192",
+      "originalUrl": "https://m.media-amazon.com/images/M/MV5BMTYyNTk1NjQ0NV5BMl5BanBnXkFtZTcwMTgxNDgyMw%40%40._V1_.jpg",
+      "sourceCaption": "Harry Brown Bar Scene",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        2048,
+        1261
+      ],
+      "sha256": "e254e8d32f0ae5f081d287d6230db5c0da184dd0fe51dc7f8743509f56d099f7",
+      "rawSha256": "bf138e3ffff74a1a312bbfef15cb6042beafe70db94ae3f704339c2793393df4",
+      "faceCount": 0,
+      "crop": [
+        406,
+        0,
+        1194,
+        985
+      ]
+    },
+    {
+      "id": "2009:Matt Damon",
+      "film": "Invictus",
+      "role": "François Pienaar",
+      "url": "./assets/photos/53c5978e51cdfa36c33fa435.jpg",
+      "source": "https://www.adorocinema.com/personalidades/personalidade-1192/fotos/detalhe/?cmediafile=19210174",
+      "originalUrl": "https://br.web.img3.acsta.net/r_1280_720/medias/nmedia/18/72/82/16/19210174.jpg",
+      "sourceCaption": "Matt Damon as Francois Pienaar in Invictus",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        960,
+        720
+      ],
+      "sha256": "31a1815e88f7db539d9904926fe2c3c4f1c055a88ae82b74fa339cc0d59bd358",
+      "rawSha256": "1895ee6f04a8b67ee8ddcad951cde90d3607fcfe7d3e39655384c85f2e4f628a",
+      "faceCount": 0,
+      "crop": [
+        192,
+        0,
+        768,
+        720
+      ]
+    },
+    {
+      "id": "2009:Helen Mirren",
+      "film": "The Last Station",
+      "role": "",
+      "url": "./assets/photos/7a6869c29a3256c77c154a5c.jpg",
+      "source": "https://www.thepioneerwoman.com/news-entertainment/g60617088/best-helen-mirren-movies-tv-shows/",
+      "originalUrl": "https://hips.hearstapps.com/hmg-prod/images/helen-mirren-movies-and-tv-shows-the-last-station-662bd55989ad4.jpeg?crop=0.532xw%3A1.00xh%3B0.156xw%2C0",
+      "sourceCaption": "Helen Mirren as Sofya Tolstoy",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        851,
+        1062
+      ],
+      "sha256": "1b6dba954a123fdf5a87101bab23a0278582985748f3f0ff06e318c3abede71d",
+      "rawSha256": "2343bad84837054c612b0aa46fee8b6d7c8ba2a959748e885795d4fbe5b79814",
+      "faceCount": 0,
+      "crop": [
+        0,
+        0,
+        850,
+        1062
+      ]
+    },
+    {
+      "id": "2009:Christopher Plummer",
+      "film": "The Last Station",
+      "role": "",
+      "url": "./assets/photos/dca0687e174485fc0e9f553d.jpg",
+      "source": "https://m.imdb.com/title/tt0824758/mediaviewer/rm46277120/",
+      "originalUrl": "https://m.media-amazon.com/images/M/MV5BMjU1YjE2ZDItY2JkYi00MDhjLWIwNmEtYjU0NDViZTlhZjMwXkEyXkFqcGc%40._V1_.jpg",
+      "sourceCaption": "Christopher Plummer as Leo Tolstoy",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        995,
+        424
+      ],
+      "sha256": "a0e016e9ccbc087e73d30b6d354ebca924f94204f7bdcaa26717de33e3267346",
+      "rawSha256": "226494ac23cb7d2c555d3163982bcb28793539c7e305c10804cd5999788da344",
+      "faceCount": 0,
+      "crop": [
+        328,
+        0,
+        667,
+        424
+      ]
+    },
+    {
+      "id": "2009:Woody Harrelson",
+      "film": "The Messenger",
+      "role": "",
+      "url": "./assets/photos/4019e8e4a3fce4e4b1ac1d6f.jpg",
+      "source": "https://www.imdb.com/title/tt0790712/mediaviewer/rm1851541504/",
+      "originalUrl": "https://m.media-amazon.com/images/M/MV5BMDFmOTgyZGMtZTIxMi00MTI2LWIyYzYtMTYzYWMwZjM0MjZiXkEyXkFqcGc%40._V1_.jpg",
+      "sourceCaption": "Woody Harrelson as Captain Tony Stone",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        1000,
+        826
+      ],
+      "sha256": "e5ea49285522a2e6a25c2a6706d75022b9a0b0b145366e9a7fb1bbf1ffc11ab1",
+      "rawSha256": "1c0a82aa9c325e8b69265db8d01c631210d81d3ada97b9b5c4de0a0e6db0b052",
+      "faceCount": 0,
+      "crop": [
+        169,
+        0,
+        830,
+        826
+      ]
+    },
+    {
+      "id": "2009:Ben Foster",
+      "film": "The Messenger",
+      "role": "",
+      "url": "./assets/photos/110f2c06f5bf1e3da2f3dca4.jpg",
+      "source": "https://www.ranker.com/list/best-movies-about-soldiers-coming-home/ranker-film",
+      "originalUrl": "https://imgix.ranker.com/user_node_img/598/11953584/original/11953584-photo-u17?auto=format&dpr=2&fit=crop&fm=pjpg&q=60&w=650",
+      "sourceCaption": "The Messenger Film Still",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        1300,
+        1300
+      ],
+      "sha256": "e51a5934f23146aa759e4d4f903b652b65460587f9fae3687f1dc817e4b03fcf",
+      "rawSha256": "759ec7d1b5d3f13e54fe04f07ead0b565b41007cafbb5fd82def17f74088d4f3",
+      "faceCount": 0,
+      "crop": [
+        130,
+        0,
+        1170,
+        1300
+      ]
+    },
+    {
+      "id": "2009:Morgan Freeman",
+      "film": "Invictus",
+      "role": "",
+      "url": "./assets/photos/484926d30764b24467fc3ff6.jpg",
+      "source": "https://hot.detik.com/movie/d-5725391/invictus-kisah-nelson-mandela-menumpas-apartheid-lewat-rugby",
+      "originalUrl": "https://awsimages.detik.net.id/community/media/visual/2021/09/15/invictus-2_43.jpeg?w=1200",
+      "sourceCaption": "Mandela’s Rugby Greeting",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        1200,
+        900
+      ],
+      "sha256": "88465a5471704d94cf6e1af5583ed89bfb637c584944b8b7186c0fb06a5723f9",
+      "rawSha256": "0026ebeec697432f93be552ad36071cf09bf96e449d4dec040a99047631b41c1",
+      "faceCount": 0,
+      "crop": [
+        240,
+        0,
+        960,
+        900
+      ]
+    },
+    {
+      "id": "2009:Aamir Khan",
+      "film": "3 Idiots",
+      "role": "Rancho",
+      "url": "./assets/photos/b15aa5f6339266651414e79e.jpg",
+      "source": "https://www.idiva.com/entertainment/bollywood/bollywood-trivia-quiz-to-match-aamir-khans-movies-to-his-on-screen-professions/quiz/18045924",
+      "originalUrl": "https://idiva-media.ilnmedia.com/content/2022/Nov/1---2022-11-23T155034900_637df45de12f2.png?cc=1&h=900&w=1200",
+      "sourceCaption": "Aamir Khan in Classroom Contemplation",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        1200,
+        900
+      ],
+      "sha256": "b3087d134d8d4b746fd7f3bb1eeb8580dd83f5cf8c5394bce2a49c366db635e6",
+      "rawSha256": "a22f68da8df69677b654ec46578bb26586a7066f810e69f6024c5172d7d1b54d",
+      "faceCount": 0,
+      "crop": [
+        240,
+        0,
+        960,
+        900
+      ]
+    },
+    {
+      "id": "2009:Stanley Tucci",
+      "film": "The Lovely Bones",
+      "role": "",
+      "url": "./assets/photos/4c0867e4b78e16185de2741b.jpg",
+      "source": "https://www.imdb.com/title/tt0380510/characters/nm0001804/",
+      "originalUrl": "https://m.media-amazon.com/images/M/MV5BOWJjZjA0YzMtYTdiMi00ZDMyLTlkMzItZjUwZjk0MDk2NjY1XkEyXkFqcGc%40._V1_.jpg",
+      "sourceCaption": "Stanley Tucci as George Harvey",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        3840,
+        2160
+      ],
+      "sha256": "1f29118288f57635920dccbd84dcd770bbea3d8c8fecd1c1a5f34c794cdecf86",
+      "rawSha256": "60f9765d10ce86b4941360ba908950ea35672bd43bd7ab41e3fda91f98b8855b",
+      "faceCount": 0,
+      "crop": [
+        440,
+        0,
+        1160,
+        900
+      ]
+    },
+    {
+      "id": "2009:Zach Galifianakis",
+      "film": "The Hangover",
+      "role": "Alan Garner",
+      "url": "./assets/photos/889d1ca69866604f33e1d477.jpg",
+      "source": "https://www.cinemablend.com/movies/alans-most-outrageous-and-funniest-lines-in-the-hangover",
+      "originalUrl": "https://cdn.mos.cms.futurecdn.net/v2/t%3A0%2Cl%3A160%2Ccw%3A960%2Cch%3A720%2Cq%3A80%2Cw%3A960/ySHLSpEd7fHaXiULDXh4Rb.jpg",
+      "sourceCaption": "Alan Garner’s Pager Moment",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        960,
+        720
+      ],
+      "sha256": "dddcfd11d523b1e53e87dcecd4890aae0998edaa3d8a1cfdfd63e9b5efa2dd6d",
+      "rawSha256": "e4689504e5f32ec87efc583ba791fe55b4c76c0bd2fabcd31e4400fbd3009509",
+      "faceCount": 0,
+      "crop": [
+        192,
+        0,
+        768,
+        720
+      ]
+    },
+    {
+      "id": "2009:Meryl Streep",
+      "film": "Julie & Julia",
+      "role": "Julia Child",
+      "url": "./assets/photos/8c036e532994f2e87c48e6e1.jpg",
+      "source": "https://www.npr.org/transcripts/111655373",
+      "originalUrl": "https://media.npr.org/assets/artslife/movies/2009/08/juliejulia/cooking-0891681df69ab1ef6eb6dc61ae728e0776c98e54.jpg",
+      "sourceCaption": "Julia Child’s Kitchen Moment",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        1000,
+        750
+      ],
+      "sha256": "d50e8f42d272ecb1863fd18accb21481b75dd0323b70f4500bcbefb3ebe0a5c1",
+      "rawSha256": "3db3525b5240c8575cd28ed81405d32c90866f6a2475b719ebf5baece7e8c397",
+      "faceCount": 0,
+      "crop": [
+        200,
+        0,
+        800,
+        750
+      ]
+    },
+    {
+      "id": "2009:Tahar Rahim",
+      "film": "A Prophet",
+      "role": "",
+      "url": "./assets/photos/c4a7fb289eae77a6b0a342d3.jpg",
+      "source": "https://www.europeanfilmawards.eu/efa-movie/a-prophet/",
+      "originalUrl": "https://www.europeanfilmawards.eu/wp-content/uploads/2024/09/pic_1491917783_2df156a554667b000317b73cefa318ce-scaled.webp",
+      "sourceCaption": "A Prophet’s Determined Gaze",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        2560,
+        1707
+      ],
+      "sha256": "2540cc1015e10289bfa08e1c7d7f99d392d536fc639565d9664fc860aa9c4c64",
+      "rawSha256": "1f6945fd8bb8a8247c14f6804258ffc0f19f6b5f9d3427f16b4b8a7b66f4462b",
+      "faceCount": 0,
+      "crop": [
+        373,
+        0,
+        1227,
+        1067
+      ]
+    },
+    {
+      "id": "2009:Zachary Quinto",
+      "film": "Star Trek",
+      "role": "Spock",
+      "url": "./assets/photos/c52d4babb8a1eb38fb6b3dea.jpg",
+      "source": "https://canaltech.com.br/entretenimento/star-trek-zachary-quinto-revela-que-gostaria-de-retornar-para-novo-filme-172405/",
+      "originalUrl": "https://t.ctcdn.com.br/a29oSuQdArtMvnYozYtGXEE1KZ8%3D/600x600/smart/i8932.png",
+      "sourceCaption": "Zachary Quinto’s Spock on the USS Enterprise",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        600,
+        600
+      ],
+      "sha256": "ac02e0e889782614f5b3cd9850bd49ae7cf8a750966f2bede581c9afc1da2f7e",
+      "rawSha256": "01721f8e57a00cd2adcf1fb4fd10b6043abea61cb8c912e4f91016cf6bf2db66",
+      "faceCount": 0,
+      "crop": [
+        60,
+        0,
+        540,
+        600
+      ]
+    },
+    {
+      "id": "2009:Zooey Deschanel",
+      "film": "(500) Days of Summer",
+      "role": "Summer Finn",
+      "url": "./assets/photos/1299dc6377b1affc44c89385.jpg",
+      "source": "https://www.pinterest.com/pin/513973376219056829/",
+      "originalUrl": "https://i.pinimg.com/originals/ad/cd/45/adcd45dafc67b8bc7eae07be72080c7d.jpg",
+      "sourceCaption": "Summer Finn on a Park Bench",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        1920,
+        1280
+      ],
+      "sha256": "d4b98a2bceab27c6e0f53d2295a7b1224514b0925d49f65109c2b5732b89f788",
+      "rawSha256": "9970a7944b1c85eda35f5493ee6b4fdec85cad62a05a7f003f2a7459be205ae2",
+      "faceCount": 0,
+      "crop": [
+        373,
+        0,
+        1227,
+        1067
+      ]
+    },
+    {
+      "id": "2009:Ricardo Darín",
+      "film": "The Secret in Their Eyes",
+      "role": "",
+      "url": "./assets/photos/b0e8eb7922df4baf0dc79072.jpg",
+      "source": "https://www.imdb.com/es/title/tt1305806/mediaviewer/rm3156589569/",
+      "originalUrl": "https://m.media-amazon.com/images/M/MV5BNGI3NTExOGQtMDQ3MC00OWQ3LThiNGQtNDY3ZmVjM2M1ZjdmXkEyXkFqcGc%40._V1_.jpg",
+      "sourceCaption": "Ricardo Darín in El secreto de sus ojos",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        3872,
+        2592
+      ],
+      "sha256": "435bcbc2b0eb5cfa93a01c716ee91328dadd4285e0aa8d32ba1fcb54531e7fb9",
+      "rawSha256": "0829d5398d561732d84b91c03826a7fc9534ca76279774eb31570e43896f829c",
+      "faceCount": 0,
+      "crop": [
+        371,
+        0,
+        1228,
+        1071
+      ]
+    },
+    {
+      "id": "2009:Nicolas Cage",
+      "film": "Knowing",
+      "role": "John Koestler",
+      "url": "./assets/photos/e1c2e0ee533afafe0ad28906.jpg",
+      "source": "https://www.rottentomatoes.com/m/knowing/videos/2PhoO2HAwmRd",
+      "originalUrl": "https://statcdn.fandango.com/MPX/image/NBCU_Fandango/267/931/42685.png",
+      "sourceCaption": "Tense Night Drive",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        1280,
+        720
+      ],
+      "sha256": "0b7fe78bfd757a99a71a7cf46ed914da3fceab3479de5286cf63a04d751e049d",
+      "rawSha256": "74376de2c841012acbef11d6d47dc7ebf2ec015f0faa19755deeea9ecf29e803",
+      "faceCount": 0,
+      "crop": [
+        352,
+        0,
+        928,
+        720
+      ]
+    },
+    {
+      "id": "2009:Won Bin",
+      "film": "Mother",
+      "role": "",
+      "url": "./assets/photos/a09afa0a629cc8d07380fe39.jpg",
+      "source": "https://www.primevideo.com/person/Won-Bin/amzn1.dv.gti.e04ec528-f59b-45cc-af1d-c52651c7a628/",
+      "originalUrl": "https://m.media-amazon.com/images/S/pv-target-images/d405c55bbce28dd1c99d969fc16d820e2e0ece7f805a8088ce75218f2c2404dc.jpg",
+      "sourceCaption": "Won Bin’s Reflective Gaze",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        2048,
+        1365
+      ],
+      "sha256": "d9ecb92c2d1891c628b8d488f8ffffc9785d375d944719b026e5446c1f264e4b",
+      "rawSha256": "d405c55bbce28dd1c99d969fc16d820e2e0ece7f805a8088ce75218f2c2404dc",
+      "faceCount": 0,
+      "crop": [
+        373,
+        0,
+        1226,
+        1066
+      ]
+    },
+    {
+      "id": "2009:Kim Ok-vin",
+      "film": "Thirst",
+      "role": "",
+      "url": "./assets/photos/bcb15ecc7fd88f03990429fc.jpg",
+      "source": "https://www.imdb.com/title/tt0762073/mediaviewer/rm1233266944/",
+      "originalUrl": "https://m.media-amazon.com/images/M/MV5BMmUwZWZlNmQtODZmMy00ZDMxLWEyNmUtNDM5MGY4NTlkNGQyXkEyXkFqcGc%40._V1_.jpg",
+      "sourceCaption": "Kim Ok-bin in Thirst (2009)",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        1200,
+        800
+      ],
+      "sha256": "bd8644b519c2d2b4f4308f017fd49e1eb7b177cf8ad13c37ed1525932fbfb83d",
+      "rawSha256": "0dbdb06e6a7b6400b60301ba39bcdda9f6af056102ae841298bfb2d6bb91790c",
+      "faceCount": 0,
+      "crop": [
+        280,
+        0,
+        920,
+        800
+      ]
+    },
+    {
+      "id": "2009:Viggo Mortensen",
+      "film": "The Road",
+      "role": "",
+      "url": "./assets/photos/8243755a5deb3d5ba4c71ea6.jpg",
+      "source": "https://www.ranker.com/list/movies-like-28-days-later/henry-adams",
+      "originalUrl": "https://imgix.ranker.com/user_node_img/8/143769/original/143769-photo-u-1462625606?auto=format&dpr=2&fit=crop&fm=pjpg&q=60&w=500",
+      "sourceCaption": "The Road: A Portrait of Survival",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        1000,
+        1000
+      ],
+      "sha256": "d2d4f7217dca06f2914ffc4ba72481f0373164bee2416653deffebe36c6c8813",
+      "rawSha256": "ce59a03f23932e78d3552385f553162ca1fda986f88e6b8bd6c3fef3538b0009",
+      "faceCount": 0,
+      "crop": [
+        100,
+        0,
+        900,
+        1000
+      ]
+    },
+    {
+      "id": "2009:Robert Downey Jr.",
+      "film": "Sherlock Holmes",
+      "role": "",
+      "url": "./assets/photos/35e1adf047ebcb6037896c7a.jpg",
+      "source": "https://www.menshealth.com/entertainment/g34124365/sherlock-holmes-actors/",
+      "originalUrl": "https://hips.hearstapps.com/hmg-prod/images/robert-downey-jr-sherlock-holmes-1600872986.jpeg?crop=0.502xw%3A1.00xh%3B0%2C0",
+      "sourceCaption": "Robert Downey Jr. as Sherlock Holmes",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        552,
+        550
+      ],
+      "sha256": "6df0beb910e308ce42750f1fd339fb6dc6caedae5a8f9b8bf4be9b2451a1a587",
+      "rawSha256": "7e278675c8e0f3a013c234fc2d74035cbea6a672ce1208f71d7350bea56c4e82",
+      "faceCount": 0,
+      "crop": [
+        56,
+        0,
+        496,
+        550
+      ]
+    },
+    {
+      "id": "2009:Jude Law",
+      "film": "Sherlock Holmes",
+      "role": "",
+      "url": "./assets/photos/4315ac91eca1ed931e118871.jpg",
+      "source": "https://www.sitioandino.com.ar/muchoshow/sherlock-holmes-asi-luce-hoy-jude-law-actor-que-interpreto-al-doctor-watson-n5690245",
+      "originalUrl": "https://media.sitioandino.com.ar/p/1c660039489704081a62ef7e7d12f413/adjuntos/335/imagenes/000/743/0000743614/790x0/smart/sherlock-holmesjpg.jpg",
+      "sourceCaption": "Jude Law as Dr. Watson",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        790,
+        527
+      ],
+      "sha256": "25274e50b329c66a7ac38f792eae355fd53b66432b33f74299dce79f86863ed5",
+      "rawSha256": "82ed4f06157153387cd5ac04f238d81e6921f7cb856275627e434dce5b647291",
+      "faceCount": 0,
+      "crop": [
+        184,
+        0,
+        606,
+        527
+      ]
+    },
+    {
+      "id": "2009:Bradley Cooper",
+      "film": "The Hangover",
+      "role": "",
+      "url": "./assets/photos/c95b4f16f4682779313643c0.jpg",
+      "source": "https://www.businessinsider.com/the-hangover-cast-actors-then-and-now",
+      "originalUrl": "https://i.insider.com/5d804fc56f24eb138a53beb2?auto=webp&format=jpeg&width=700",
+      "sourceCaption": "Bradley Cooper as Phil Wenneck",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        700,
+        525
+      ],
+      "sha256": "b5054e22344922ce85aec695b8a1d8a8a446074e2fcff720dba9996960d37afc",
+      "rawSha256": "c7819feb3f0cb541212f21a975722f65f37be6978d7e9a3c729b7c5ba752fbb2",
+      "faceCount": 0,
+      "crop": [
+        140,
+        0,
+        560,
+        525
+      ]
+    }
+  ]
+}
