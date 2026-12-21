@@ -94,7 +94,7 @@
       "id": "2012:Anne Hathaway",
       "film": "Les Misérables",
       "role": "Fantine",
-      "url": "./assets/photos/a1be4bda351fb0ac8dfd3a63.jpg",
+      "url": "./assets/photos/4bb2dd68a5b52b62579b0de4.jpg",
       "source": "https://www.gamesradar.com/entertainment/movies/the-32-greatest-anne-hathaway-movies/",
       "originalUrl": "https://cdn.mos.cms.futurecdn.net/o3zEn6K5j6sNc3Wx3FAufJ.jpg",
       "sourceCaption": "Anne Hathaway as Fantine in Les Misérables",
@@ -107,13 +107,13 @@
         1200,
         675
       ],
-      "sha256": "39c6b8b2c54d7ab736933b0ba4a3b477e27e424593442f4a91764b4cc11c4ab9",
+      "sha256": "5fe004014c02664dba212607bc34b58d0565cc1a2da8d51fe6b704a77782f1fb",
       "rawSha256": "79a610ba22ed72013cfc292cb523653f47bfb8854c96e828b3092c43f9217d01",
       "faceCount": 0,
       "crop": [
-        330,
+        438,
         0,
-        870,
+        978,
         675
       ]
     },
@@ -121,7 +121,7 @@
       "id": "2012:Joaquin Phoenix",
       "film": "The Master",
       "role": "Freddie Quell",
-      "url": "./assets/photos/5f812f44a48dd5538e7107df.jpg",
+      "url": "./assets/photos/e8958f2a65ae6739e1f5f401.jpg",
       "source": "https://cinemag-eiga.com/entry/the-master/",
       "originalUrl": "https://cdn-ak.f.st-hatena.com/images/fotolife/c/cinemag/20200712/20200712194147.png",
       "sourceCaption": "Freddie Quell’s Haunting Gaze",
@@ -134,13 +134,13 @@
         818,
         533
       ],
-      "sha256": "923a3c108f4b94fa2d01061f9784333d7d4a1b39c44c5a3c90ec6987457591ed",
+      "sha256": "5dda46a0242b7f934b7f610c6ad30852eb8cc4036d82657970e51a8eb667face",
       "rawSha256": "a49230607e758c1de744631ed0161e4118fb5669c5e66278e6ff624d3993c028",
       "faceCount": 0,
       "crop": [
-        196,
+        153,
         0,
-        622,
+        579,
         533
       ]
     },
@@ -175,7 +175,7 @@
       "id": "2012:Christian Bale",
       "film": "The Dark Knight Rises",
       "role": "Bruce Wayne",
-      "url": "./assets/photos/66767b71c3ce18264d750f08.jpg",
+      "url": "./assets/photos/f991bcf79f4f093f9436e5f3.jpg",
       "source": "https://mx.pinterest.com/pin/80361174595625832/",
       "originalUrl": "https://i.pinimg.com/736x/1f/99/e1/1f99e12018318043640a5cd2ca1fbd37.jpg",
       "sourceCaption": "Christian Bale as Bruce Wayne",
@@ -188,14 +188,14 @@
         735,
         905
       ],
-      "sha256": "4ab0c015abcf038ed1cadc56beb8ad14c0767b40347f73cc618a32156ec49be0",
+      "sha256": "3e46694f55d8e65410047da441266008ad349bdc7db8f6d0bb661b0f55e768ff",
       "rawSha256": "3011db334cee374a06f8ba6a864aa2db9ae0754e6732fb3d068b66c72aa9e017",
       "faceCount": 0,
       "crop": [
-        6,
+        52,
         0,
-        730,
-        905
+        682,
+        787
       ]
     },
     {
@@ -256,27 +256,27 @@
       "id": "2012:Philip Seymour Hoffman",
       "film": "The Master",
       "role": "Lancaster Dodd",
-      "url": "./assets/photos/b4418c8ee4640493a4d31d5f.jpg",
-      "source": "https://www.timeout.com/movies/the-master",
-      "originalUrl": "https://media.timeout.com/images/136443/1920/1080/image.jpg",
-      "sourceCaption": "Lancaster Dodd’s Intensity",
+      "url": "./assets/photos/e35163f1503a40252c1c791f.jpg",
+      "source": "https://www.looper.com/1028740/best-movies-like-the-master-to-watch-next/",
+      "originalUrl": "https://www.looper.com/img/gallery/12-best-movies-like-the-master-to-watch-next/intro-1664354709.jpg",
+      "sourceCaption": "Philip Seymour Hoffman as Lancaster Dodd",
       "format": "JPEG",
       "size": [
         640,
         800
       ],
       "sourceSize": [
-        1920,
-        1080
+        780,
+        438
       ],
-      "sha256": "007b69616fb71c063b67afc0b77663f2c5e3660b2a6670c465d8414b9ca49924",
-      "rawSha256": "82dddb2908bfb2d1b37c8945a6cf8ffb174ea2e0a2bd8a324796a05b940e617a",
+      "sha256": "e1e3a162a17d015ac6ebf0b7affcef9797ec1e9370d810f6cf35723f84c4c9f0",
+      "rawSha256": "dd1f7233aa654aa25af4e5c9fa372cb021da63259db3ce9e431273f831275ae2",
       "faceCount": 0,
       "crop": [
-        440,
+        215,
         0,
-        1160,
-        900
+        565,
+        438
       ]
     },
     {
@@ -310,27 +310,27 @@
       "id": "2012:Robert Downey Jr.",
       "film": "The Avengers",
       "role": "Tony Stark",
-      "url": "./assets/photos/c15d22b321083188ecbed433.jpg",
-      "source": "https://screencrush.com/avengers-extended-clip/",
-      "originalUrl": "https://townsquare.media/site/442/files/2012/04/Avengers19.jpg?format=natural&q=75&w=1200",
-      "sourceCaption": "Tony Stark’s Confrontation",
+      "url": "./assets/photos/700eb844182093e07f4db872.jpg",
+      "source": "https://www.pinterest.com/pin/hot-stuff--563018675458514/",
+      "originalUrl": "https://i.pinimg.com/736x/41/c5/43/41c54361d595aa4adbd3f8ecaa496ed1.jpg",
+      "sourceCaption": "Tony Stark Close-Up",
       "format": "JPEG",
       "size": [
         640,
         800
       ],
       "sourceSize": [
-        1200,
-        800
+        500,
+        610
       ],
-      "sha256": "fb5e488a98fa69bdc590b861b3972d1ce4717c6b1a8202c18d882a6874c57106",
-      "rawSha256": "c6b10e5beed9d40d382afcca9a6d6d23e0df2c2f900040742417e870b9320712",
+      "sha256": "1c9f5f9ac43c80827e0eb8c7e6f140a9961d5bc6019323f1725bee368dc2be38",
+      "rawSha256": "5df856ca99c600a3083a2a218576380ad4c5eec440bf01e91dd0e3f1581822ea",
       "faceCount": 0,
       "crop": [
-        280,
+        6,
         0,
-        920,
-        800
+        494,
+        610
       ]
     },
     {
@@ -445,7 +445,7 @@
       "id": "2012:Sally Field",
       "film": "Lincoln",
       "role": "Mary Todd Lincoln",
-      "url": "./assets/photos/3f9527f0e7f9c527ab97e3f8.jpg",
+      "url": "./assets/photos/7749839913e442ad25041a70.jpg",
       "source": "https://www.imdb.com/title/tt0443272/mediaviewer/rm572370688/",
       "originalUrl": "https://m.media-amazon.com/images/M/MV5BMTkwNDg4MTUxNV5BMl5BanBnXkFtZTcwODE1MTc0OA%40%40._V1_.jpg",
       "sourceCaption": "Mary Todd Lincoln in Contemplation",
@@ -458,14 +458,14 @@
         2048,
         1367
       ],
-      "sha256": "cbae67b79dec382cc52337fec3d6396b2383ee134ef015499ad3a38708040779",
+      "sha256": "a67506647c4bd6fe98160c3913e22df9301b9c291f0ca25142c99cdf87143a81",
       "rawSha256": "bafc7fe51f6900e176fe4573e8d075ea0726694304ff4c9943ca5ba193d4b0fa",
       "faceCount": 0,
       "crop": [
-        373,
+        484,
         0,
-        1227,
-        1068
+        1117,
+        791
       ]
     },
     {
@@ -526,7 +526,7 @@
       "id": "2012:Tommy Lee Jones",
       "film": "Lincoln",
       "role": "Thaddeus Stevens",
-      "url": "./assets/photos/d24549b4d6f21384e112af9d.jpg",
+      "url": "./assets/photos/f7d70448a9bee09e051b1233.jpg",
       "source": "https://www.mysanantonio.com/entertainment/entertainment_columnists/jeanne_jakle/article/The-faces-of-Tommy-Lee-Jones-4298509.php",
       "originalUrl": "https://s.hdnux.com/photos/20/11/05/4231534/6/1920x0.jpg",
       "sourceCaption": "Tommy Lee Jones as Thaddeus Stevens",
@@ -539,14 +539,14 @@
         1920,
         1281
       ],
-      "sha256": "c227b4ba4c3605c5f1f18b7f7481a00af3117add4423d2d499a642ce5e5870cc",
+      "sha256": "37ed644945362a05bf5d1f5e1fcd725a056444ec3b46975e31da6efdc7875c79",
       "rawSha256": "6b88e5979c435a6447fc7780f0aa33406ac18eeab71a89157e4a65e24e04f00a",
       "faceCount": 0,
       "crop": [
-        373,
-        0,
-        1227,
-        1068
+        661,
+        64,
+        1212,
+        753
       ]
     },
     {
@@ -607,7 +607,7 @@
       "id": "2012:Naomi Watts",
       "film": "The Impossible",
       "role": "Maria Bennett",
-      "url": "./assets/photos/df58335b0eec90e806648690.jpg",
+      "url": "./assets/photos/8bf03e12d63a0c48d4610e02.jpg",
       "source": "https://tv.apple.com/ca/movie/the-impossible/umc.cmc.59377163m39259wbiw9vw8zdn",
       "originalUrl": "https://is1-ssl.mzstatic.com/image/thumb/Video49/v4/d5/fd/43/d5fd4313-25ab-4821-ea1e-feb25c57db9d/pr_source.lsr/1200x675CA.TVA23C01.jpg",
       "sourceCaption": "The Impossible: Maria’s Desperate Moment",
@@ -620,13 +620,13 @@
         1200,
         675
       ],
-      "sha256": "cd8332aa8f5e293b7eb9ce19f9ee5fc81ae7095a9871117cfac384de471f0437",
+      "sha256": "dd817a2e20670204959ee1df0ff741efe782b879553291b126a966e032826fd6",
       "rawSha256": "68d547645041c1e9fdc034d93e3601d51b3d902c44615d135f090f4610fef033",
       "faceCount": 0,
       "crop": [
-        330,
+        60,
         0,
-        870,
+        600,
         675
       ]
     },
@@ -634,7 +634,7 @@
       "id": "2012:Tom Cruise",
       "film": "Jack Reacher",
       "role": "Jack Reacher",
-      "url": "./assets/photos/1414704ff873bb28021041c9.jpg",
+      "url": "./assets/photos/86da33c230449a8785ce7fd8.jpg",
       "source": "https://www.avforums.com/reviews/jack-reacher-movie-review.4971/",
       "originalUrl": "https://www.avforums.com/styles/avf/editorial/block/66706fa5de9b093041cb08173fc16498_3x3.jpg",
       "sourceCaption": "Jack Reacher’s Determined Gaze",
@@ -647,13 +647,13 @@
         960,
         520
       ],
-      "sha256": "51b13e0eb0e693475e2321fa95471e965eb04950ecf5cc7516853416c3c7c392",
-      "rawSha256": "4e7b49e811813cc27de58844a150b7392a3b7e5d4cadda9de6ba2552d51955cf",
+      "sha256": "196bc7709cedeee7b150e490aa783a85eb9b82c118c43852406ac219a57dc261",
+      "rawSha256": "0330a91a5a6cef5aa3874337aa398da91da0330b4c2df2b0dfc89b1dadbaa9c4",
       "faceCount": 0,
       "crop": [
-        272,
+        64,
         0,
-        688,
+        480,
         520
       ]
     },
@@ -661,7 +661,7 @@
       "id": "2012:Ben Affleck",
       "film": "Argo",
       "role": "Tony Mendez",
-      "url": "./assets/photos/1ce5069509df5a4439e72271.jpg",
+      "url": "./assets/photos/a75dfd9d68918a1492021a80.jpg",
       "source": "https://www.bostonglobe.com/arts/2011/12/28/warner-bros-releases-still-ben-affleck-argo/YBrxolGuLmsY4mnhp6ZIYJ/story.html",
       "originalUrl": "https://arc-anglerfish-arc2-prod-bostonglobe.s3.amazonaws.com/public/IVKVF2BQTEI6DP3VU42GPR66PE.jpg",
       "sourceCaption": "Argo Production Still",
@@ -674,14 +674,14 @@
         6144,
         4096
       ],
-      "sha256": "f0cfe7cb70c633961027625c7c60447ef9ab2c5a15b83fd7d00caa55e3858098",
+      "sha256": "6765ab086744c0eefa888140ce5e2631d16800aa15d246fdb1049f5a9a7e0a7d",
       "rawSha256": "7da64cd17f3ad3b2cf3f5fcff02fe18538873c4c5b2fabefee7ea9c1838e50b1",
       "faceCount": 0,
       "crop": [
-        373,
+        715,
         0,
-        1227,
-        1067
+        1398,
+        854
       ]
     },
     {
@@ -742,7 +742,7 @@
       "id": "2012:Denzel Washington",
       "film": "Flight",
       "role": "",
-      "url": "./assets/photos/f76db4820e46d42cd46722a6.jpg",
+      "url": "./assets/photos/65d293d1de5b4ba0a138a3bb.jpg",
       "source": "https://www.rottentomatoes.com/m/flight_2012/videos/EMMFu1M26LkU",
       "originalUrl": "https://statcdn.fandango.com/MPX/image/NBCU_Fandango/767/915/thumb_CBFBED5F-2233-4E0E-B119-37A1B7308D41.jpg",
       "sourceCaption": "Denzel Washington’s Intense Close-Up in Flight",
@@ -755,13 +755,13 @@
         1920,
         1080
       ],
-      "sha256": "8c72d8c999c20fc21e7b0a56e21852a71a94a000715fcf3404b435e3cd188304",
+      "sha256": "0caa9c8409a966521d07a2dbdfdb0da9f2929637053ecbc42a3384fa3af5d7fa",
       "rawSha256": "dae4f0fecb5ada189139fac8b3fbba19eb47f09a3182f925a3a7327d9a264803",
       "faceCount": 0,
       "crop": [
-        440,
+        555,
         0,
-        1160,
+        1275,
         900
       ]
     },
@@ -769,7 +769,7 @@
       "id": "2012:Bradley Cooper",
       "film": "Silver Linings Playbook",
       "role": "",
-      "url": "./assets/photos/ab023d24f33e97582fc7bd63.jpg",
+      "url": "./assets/photos/91edb5121b9a509e3b2f77e5.jpg",
       "source": "https://www.pinterest.com/pin/silver-linings-playbook-movie-still-2012-bradley-cooper-as-patrick-pat-solitano-jr--199847302201637058/",
       "originalUrl": "https://i.pinimg.com/originals/68/61/8d/68618dc10a1763d993e4c704c144a995.jpg",
       "sourceCaption": "Bradley Cooper as Pat Solitano Jr.",
@@ -782,21 +782,21 @@
         4256,
         2832
       ],
-      "sha256": "b75d49b5962717b8458c35f6aca3ce15a7b0eff75076c9318297c805fbc03c0b",
+      "sha256": "441aa282bc85f23de9bed59fe08e7c278c2cbff2a4beadf869b5de366c7bbbdb",
       "rawSha256": "0b22bec6678b7a8e77347b5051539e66f5fc647bc0afe1dc0bbbfde535ce364f",
       "faceCount": 0,
       "crop": [
-        374,
+        129,
         0,
-        1226,
-        1065
+        738,
+        761
       ]
     },
     {
       "id": "2012:Robert De Niro",
       "film": "Silver Linings Playbook",
       "role": "",
-      "url": "./assets/photos/181da2c7c747a03b69a54676.jpg",
+      "url": "./assets/photos/f387fe3772687ff598f52363.jpg",
       "source": "https://www.imdb.com/title/tt1045658/mediaviewer/rm1855558145/",
       "originalUrl": "https://m.media-amazon.com/images/M/MV5BMjg0NjYwZmQtNDdiYy00MzMwLWJiZTgtYzk0MDI1ZmY0M2E1XkEyXkFqcGc%40._V1_.jpg",
       "sourceCaption": "Robert De Niro in Silver Linings Playbook",
@@ -809,13 +809,13 @@
         1920,
         800
       ],
-      "sha256": "c7242a76e406e9fc0456dbd0f54666267a6bcfdbc67e9f6b7f1cab0db856c3f3",
+      "sha256": "7730eaa17a711a7118217ec3405c20f0fe224c7b95e44637a4d0d3f392058788",
       "rawSha256": "238086999ac63bd2204231e886fa1295bedcba8953eb5ef8f04f7f869cb7c157",
       "faceCount": 0,
       "crop": [
-        533,
+        704,
         0,
-        1067,
+        1238,
         667
       ]
     },
@@ -823,7 +823,7 @@
       "id": "2012:Quvenzhané Wallis",
       "film": "Beasts of the Southern Wild",
       "role": "",
-      "url": "./assets/photos/34a83ee623791eae921a9020.jpg",
+      "url": "./assets/photos/8c21816850343ca97e19f5a7.jpg",
       "source": "https://www.heyuguys.com/exclusive-image-gallery-beasts-of-the-southern-wild/",
       "originalUrl": "https://i0.wp.com/www.heyuguys.com/images/2012/10/Beasts-of-the-Southern-Wild-1.jpg?fit=1024%2C683&ssl=1",
       "sourceCaption": "Hushpuppy at the Helm",
@@ -836,21 +836,21 @@
         1024,
         683
       ],
-      "sha256": "2d837c900a115a8a93bcb49462409987e14ee24ebbc7046e7763e64d3852de86",
+      "sha256": "c234a2fa7f1e5814eefa2ca02d5585863a1497b71302e6a337a13f38da4b08ee",
       "rawSha256": "7070b0ccc5c5c530770687b6c4a0ea0a1f5b1fdac5e31c39faba63a5a0907ed6",
       "faceCount": 0,
       "crop": [
-        239,
-        0,
-        785,
-        683
+        168,
+        20,
+        605,
+        566
       ]
     },
     {
       "id": "2012:Emmanuelle Riva",
       "film": "Amour",
       "role": "",
-      "url": "./assets/photos/25fd24282786407f5fd70946.jpg",
+      "url": "./assets/photos/dbeaf8d7d1b55a9d138697cb.jpg",
       "source": "https://www.faz.net/aktuell/feuilleton/medien-und-film/kino/franzoesische-schauspielerin-emmanuelle-riva-gestorben-14778920.html",
       "originalUrl": "https://media0.faz.net/image/b2d77ef83729/w1687h1687x817y0/201205/1.4778909/emmanuelle-mon-amour-riva-2013.webp",
       "sourceCaption": "Tender Embrace",
@@ -863,13 +863,13 @@
         1687,
         1687
       ],
-      "sha256": "11a2d43d18afe87d4c99420ae3aec31eccbe54a017c0b04446d7bb4034d23013",
+      "sha256": "609f96ec88c06fdaa38e085bfc3ac7f5406b493a4845219bb74b586c0bce4ba5",
       "rawSha256": "01af944ee399b58065243eaecea5825545691b61674d2785dbaaee995cbcac4d",
       "faceCount": 0,
       "crop": [
-        160,
+        320,
         0,
-        1440,
+        1600,
         1600
       ]
     },
@@ -877,27 +877,27 @@
       "id": "2012:Jessica Chastain",
       "film": "Zero Dark Thirty",
       "role": "",
-      "url": "./assets/photos/daf054cd317ba3ca6ab033ab.jpg",
-      "source": "https://btchflcks.com/2013/02/2013-oscar-week-maya-from-zero-dark-thirty-is-an-emotional-character.html",
-      "originalUrl": "https://2.bp.blogspot.com/-3Dvaay9WZto/USIzL5YSSkI/AAAAAAAACE8/G2xhT_eR_xk/s1600/Zero%2BDark%2BThirty%2BMaya.jpg",
-      "sourceCaption": "Maya’s Moment of Tension",
+      "url": "./assets/photos/b557ebe3d18be6476a02df3b.jpg",
+      "source": "https://www.washingtonpost.com/world/national-security/zero-dark-thirty-waterboarding-depictions-not-accurate-senators-say/2012/12/19/fb31c596-4a43-11e2-ad54-580638ede391_story.html",
+      "originalUrl": "https://www.washingtonpost.com/wp-apps/imrs.php?h=600&src=https%3A%2F%2Farc-anglerfish-washpost-prod-washpost.s3.amazonaws.com%2Fpublic%2FN2OT3YCEOEI6FFSIULBSHKMR2Y&w=800",
+      "sourceCaption": "Zero Dark Thirty’s Desert Operative",
       "format": "JPEG",
       "size": [
         640,
         800
       ],
       "sourceSize": [
-        615,
-        400
+        800,
+        600
       ],
-      "sha256": "d6f23fcb94963881ac01e8f644ade0a815ae708e7a701785c55a5918ba1f11c8",
-      "rawSha256": "9b7d873cc3b36ed6298ed833690cc4848c3e7ccc42c07120682102480dad2f51",
+      "sha256": "656aae2ded6cf120c9b5e8358e8bd4dfad02fdcce17a7905d72adfd1bc9a4e0f",
+      "rawSha256": "8cfe251afd120a64d8d1a05454c0164e5e10502e214ddaf9f8fac2fdda30b421",
       "faceCount": 0,
       "crop": [
-        148,
+        160,
         0,
-        468,
-        400
+        640,
+        600
       ]
     },
     {
@@ -985,7 +985,7 @@
       "id": "2012:Denis Lavant",
       "film": "Holy Motors",
       "role": "",
-      "url": "./assets/photos/f75b78778688dc35e39a6649.jpg",
+      "url": "./assets/photos/7d5a2a4e9ae2f001688b3e46.jpg",
       "source": "https://www.mongrelmedia.com/index.php/filmlink?id=542aa1cc-c9d1-4fbe-b766-b19cca021abe",
       "originalUrl": "https://s3.amazonaws.com/cdn.filmtrackonline.com/mongrelmedia/starcm_vault_root/images/files/14/14c37535-3aab-43ae-9431-79ff0179f5de.jpg",
       "sourceCaption": "Holy Motors Car Scene",
@@ -998,21 +998,21 @@
         4097,
         2304
       ],
-      "sha256": "6ce65bf57fe44775ea9752e568223f59c3149aee03f630ba0674afa38aa2b95c",
+      "sha256": "52d79247f54f39f94237c64e08bf3eef237199864319a0122c4a0083fe0e0de0",
       "rawSha256": "9f568b9c887582596eb43c9a85781489716d13c3229f6cd7551e2de92b62d9c6",
       "faceCount": 0,
       "crop": [
-        440,
+        321,
         0,
-        1160,
-        900
+        818,
+        621
       ]
     },
     {
       "id": "2012:Jo Min-su",
       "film": "Pieta",
       "role": "",
-      "url": "./assets/photos/e6c656f88eb214a100bb3537.jpg",
+      "url": "./assets/photos/27cdbd86250d95eed38d9ba4.jpg",
       "source": "https://johannes-esculpiendoeltiempo.blogspot.com/2013/02/pieta-idem-2012-de-kim-ki-duk.html",
       "originalUrl": "https://1.bp.blogspot.com/-MuK6PValmQg/UQ7cDwY8YgI/AAAAAAAAJo4/jhJAT555dPs/s1600/f641ecc75bc94b709c94f3eee3f0fd24.JPG",
       "sourceCaption": "Contemplative Portrait from Pietà (2012)",
@@ -1025,13 +1025,13 @@
         1600,
         1280
       ],
-      "sha256": "9792fef3c561e883bbcae52dddc60742139772d762186161709a2491cfbf277c",
+      "sha256": "0335b26cf8d52cdff709f68f4050ecc328903baec29ab464c1e56b153e9f2332",
       "rawSha256": "2fa7929cf84b23ff5af69e240bffe9e1e748d651583d28a98e1fb525f7828454",
       "faceCount": 0,
       "crop": [
-        288,
+        442,
         0,
-        1312,
+        1466,
         1280
       ]
     },
@@ -1066,7 +1066,7 @@
       "id": "2012:Ha Jung-woo",
       "film": "Nameless Gangster: Rules of the Time",
       "role": "",
-      "url": "./assets/photos/65c76d3de9769096c93782ab.jpg",
+      "url": "./assets/photos/735ef5017a7753682cc5012a.jpg",
       "source": "https://asianwiki.com/Nameless_Gangster%3A_Rules_of_The_Time",
       "originalUrl": "https://asianwiki.com/images/4/42/Nameless_Gangster-015.jpg",
       "sourceCaption": "Nameless Gangster Film Still",
@@ -1079,13 +1079,13 @@
         678,
         452
       ],
-      "sha256": "afcbe8548132288fcd16f84e74e0d25a38f19c04c5468262a33ff0e2a4e141ec",
-      "rawSha256": "6f1ea82e1faa04723f2b041fd295096076dc5bbfb3dcd0d4e2f6d7d9631087dd",
+      "sha256": "d1e4dfdfbcd6c1d208d19c9cfbaa6eb462a3b2d1f215716cae35a393738d1a82",
+      "rawSha256": "fc76425923b0f86fed6623d3beb18f651624b3be0f1e4291fd1b2e096603bff9",
       "faceCount": 0,
       "crop": [
-        158,
+        316,
         0,
-        520,
+        678,
         452
       ]
     },
@@ -1282,7 +1282,7 @@
       "id": "2012:Emily Blunt",
       "film": "Looper",
       "role": "Sara",
-      "url": "./assets/photos/372b75efb038c008481f98bc.jpg",
+      "url": "./assets/photos/35c747d51ff2bd0e317f0c9d.jpg",
       "source": "https://www.imdb.com/title/tt1276104/mediaviewer/rm1521133824/",
       "originalUrl": "https://m.media-amazon.com/images/M/MV5BMTc3NTM4ODAwNF5BMl5BanBnXkFtZTcwMDUzMjQ0OA%40%40._V1_.jpg",
       "sourceCaption": "Emily Blunt as Sara in Looper",
@@ -1295,21 +1295,21 @@
         2048,
         1365
       ],
-      "sha256": "d6de2e2f47d38ade4dfb199381f1b738dc98bc06b4f0eddb720f4b02ea5359bf",
+      "sha256": "a04cff6060e226491020e7dd3e11c6b318512748ec21d36b0666c334512cf89e",
       "rawSha256": "252341e0f10f2b785104057a8926f491a5c594a4ee3b1f578fafbad0d489e2a6",
       "faceCount": 0,
       "crop": [
-        374,
+        344,
         0,
-        1227,
-        1066
+        932,
+        735
       ]
     },
     {
       "id": "2012:Mark Ruffalo",
       "film": "The Avengers",
       "role": "Bruce Banner",
-      "url": "./assets/photos/0e8377a1dea2fcda338360bf.jpg",
+      "url": "./assets/photos/029a855a46b0bac23bc044bc.jpg",
       "source": "https://thewolfmancometh.com/2012/05/09/the-avengers-2012-review/",
       "originalUrl": "https://thewolfmancometh.files.wordpress.com/2012/05/the-avengers-mark-ruffalo-bruce-banner-the-incredible-hulk.jpg",
       "sourceCaption": "Bruce Banner Aboard the Helicarrier",
@@ -1322,13 +1322,13 @@
         1920,
         1056
       ],
-      "sha256": "e475fa76452ab1be4266a12657eb10ffd36f700a8a4404343fc82d2ece5030f9",
+      "sha256": "7f3cdf27b42a21b0f1cf5a2b410a2bb55603a43a572eb4211f895210bdb5fe2c",
       "rawSha256": "80976c756dee27dfc2e7178acf9331cfbabdf9beb6dafee8b21ee7c8172dcb85",
       "faceCount": 0,
       "crop": [
-        448,
+        582,
         0,
-        1152,
+        1286,
         880
       ]
     },
