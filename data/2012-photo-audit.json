@@ -1,0 +1,1363 @@
+{
+  "year": 2012,
+  "total": 50,
+  "saved": 50,
+  "missing": [],
+  "dimensions": [
+    640,
+    800
+  ],
+  "rosterAndStats": "Unchanged (embedded roster byte-for-byte identical)",
+  "rows": [
+    {
+      "id": "2012:Daniel Day-Lewis",
+      "film": "Lincoln",
+      "role": "Abraham Lincoln",
+      "url": "./assets/photos/385ad680c2d79d268d194ad9.jpg",
+      "source": "https://nofilmschool.com/best-onscreen-us-presidents",
+      "originalUrl": "https://nofilmschool.com/media-library/daniel-day-lewis-as-abraham-lincoln-in-lincoln.jpg?coordinates=241%2C0%2C241%2C0&height=1200&id=61240954&width=1200",
+      "sourceCaption": "Daniel Day-Lewis as Abraham Lincoln",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        1200,
+        1200
+      ],
+      "sha256": "4149be37c0c8a3a33c1507ac6b4b08e3c35a3acce03fd70455d0816d23511722",
+      "rawSha256": "ee21b432f65fc0f61452ab0732bd08941de2c8f1899874163990d36e6e864b83",
+      "faceCount": 0,
+      "crop": [
+        120,
+        0,
+        1080,
+        1200
+      ]
+    },
+    {
+      "id": "2012:Jennifer Lawrence",
+      "film": "Silver Linings Playbook",
+      "role": "Tiffany Maxwell",
+      "url": "./assets/photos/b906aa20e6d6c095d8767bbf.jpg",
+      "source": "https://www.cinemablend.com/movies/bizarre-story-jennifer-lawrence--spider-shows-how-she-convinced-david-o-russell-perfect-silver-linings-playbook",
+      "originalUrl": "https://cdn.mos.cms.futurecdn.net/HNroXjgoGqRQCZaaUVctUV.jpg",
+      "sourceCaption": "Jennifer Lawrence as Tiffany Maxwell in Silver Linings Playbook",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        1280,
+        720
+      ],
+      "sha256": "655384eb138c8c58276793532ef8e2960f6153e1b56e545ee887a833bf9177e3",
+      "rawSha256": "4f10f685bd071e6a99e2febf271ed7bd5cc373e812b13d108c5b7b86fee762ce",
+      "faceCount": 0,
+      "crop": [
+        352,
+        0,
+        928,
+        720
+      ]
+    },
+    {
+      "id": "2012:Christoph Waltz",
+      "film": "Django Unchained",
+      "role": "Dr. King Schultz",
+      "url": "./assets/photos/6fade8e0f030f5aed4146442.jpg",
+      "source": "https://dk.pinterest.com/pin/296252481759907600/",
+      "originalUrl": "https://i.pinimg.com/736x/28/03/53/280353a18ad01c6f1050dc491c14a715.jpg",
+      "sourceCaption": "Dr. King Schultz Portrait",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        500,
+        750
+      ],
+      "sha256": "6c2b5e1a9b4184ca7c568f9650ee53e27115ca926b9388f4686988ddb2e711fb",
+      "rawSha256": "31f7ca5c16abeab36525a409ff56179b6c16443f763ff25d9d5d8124b38a0560",
+      "faceCount": 0,
+      "crop": [
+        0,
+        0,
+        500,
+        625
+      ]
+    },
+    {
+      "id": "2012:Anne Hathaway",
+      "film": "Les Misérables",
+      "role": "Fantine",
+      "url": "./assets/photos/a1be4bda351fb0ac8dfd3a63.jpg",
+      "source": "https://www.gamesradar.com/entertainment/movies/the-32-greatest-anne-hathaway-movies/",
+      "originalUrl": "https://cdn.mos.cms.futurecdn.net/o3zEn6K5j6sNc3Wx3FAufJ.jpg",
+      "sourceCaption": "Anne Hathaway as Fantine in Les Misérables",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        1200,
+        675
+      ],
+      "sha256": "39c6b8b2c54d7ab736933b0ba4a3b477e27e424593442f4a91764b4cc11c4ab9",
+      "rawSha256": "79a610ba22ed72013cfc292cb523653f47bfb8854c96e828b3092c43f9217d01",
+      "faceCount": 0,
+      "crop": [
+        330,
+        0,
+        870,
+        675
+      ]
+    },
+    {
+      "id": "2012:Joaquin Phoenix",
+      "film": "The Master",
+      "role": "Freddie Quell",
+      "url": "./assets/photos/5f812f44a48dd5538e7107df.jpg",
+      "source": "https://cinemag-eiga.com/entry/the-master/",
+      "originalUrl": "https://cdn-ak.f.st-hatena.com/images/fotolife/c/cinemag/20200712/20200712194147.png",
+      "sourceCaption": "Freddie Quell’s Haunting Gaze",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        818,
+        533
+      ],
+      "sha256": "923a3c108f4b94fa2d01061f9784333d7d4a1b39c44c5a3c90ec6987457591ed",
+      "rawSha256": "a49230607e758c1de744631ed0161e4118fb5669c5e66278e6ff624d3993c028",
+      "faceCount": 0,
+      "crop": [
+        196,
+        0,
+        622,
+        533
+      ]
+    },
+    {
+      "id": "2012:Mads Mikkelsen",
+      "film": "The Hunt",
+      "role": "Lucas",
+      "url": "./assets/photos/35161bc60f1f393df23ee612.jpg",
+      "source": "https://se.pinterest.com/pin/811351689154857813/",
+      "originalUrl": "https://i.pinimg.com/736x/d5/99/57/d59957a35b4aef2a69736d9113b7534c.jpg",
+      "sourceCaption": "Mads Mikkelsen as Lucas in The Hunt",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        590,
+        434
+      ],
+      "sha256": "49661c633202c4a6864d9e7440aed54a2116cf94fb7e1bd77eb7b1ccb91bbbe3",
+      "rawSha256": "28da1345bb41b0b298e9a66f58002320113ffff2f49b818d929f15afa8b1746e",
+      "faceCount": 0,
+      "crop": [
+        122,
+        0,
+        469,
+        434
+      ]
+    },
+    {
+      "id": "2012:Christian Bale",
+      "film": "The Dark Knight Rises",
+      "role": "Bruce Wayne",
+      "url": "./assets/photos/66767b71c3ce18264d750f08.jpg",
+      "source": "https://mx.pinterest.com/pin/80361174595625832/",
+      "originalUrl": "https://i.pinimg.com/736x/1f/99/e1/1f99e12018318043640a5cd2ca1fbd37.jpg",
+      "sourceCaption": "Christian Bale as Bruce Wayne",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        735,
+        905
+      ],
+      "sha256": "4ab0c015abcf038ed1cadc56beb8ad14c0767b40347f73cc618a32156ec49be0",
+      "rawSha256": "3011db334cee374a06f8ba6a864aa2db9ae0754e6732fb3d068b66c72aa9e017",
+      "faceCount": 0,
+      "crop": [
+        6,
+        0,
+        730,
+        905
+      ]
+    },
+    {
+      "id": "2012:Javier Bardem",
+      "film": "Skyfall",
+      "role": "Raoul Silva",
+      "url": "./assets/photos/af52d9a564062d7e9f98eab7.jpg",
+      "source": "https://lovecda.hatenablog.com/entry/raoulsilva",
+      "originalUrl": "https://cdn-ak.f.st-hatena.com/images/fotolife/L/LoveCDA/20190823/20190823214112.png",
+      "sourceCaption": "Raoul Silva’s Confrontation in Skyfall",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        400,
+        400
+      ],
+      "sha256": "a4cbe99358fba4d17f88479c64ca66d52db5f8c963699c82579f003b1425ac5a",
+      "rawSha256": "df7ecfc58a5ddf08ea98ca7dcfc384162527e14d2ceb20b1bc7343e298b8b8c7",
+      "faceCount": 0,
+      "crop": [
+        40,
+        0,
+        360,
+        400
+      ]
+    },
+    {
+      "id": "2012:Daniel Craig",
+      "film": "Skyfall",
+      "role": "James Bond",
+      "url": "./assets/photos/1c129bd5f09156717a4bb958.jpg",
+      "source": "https://in.pinterest.com/pin/james-bond--40180621669169827/",
+      "originalUrl": "https://i.pinimg.com/736x/91/07/0e/91070e165203f5a0b0bb5535ce18cf1f.jpg",
+      "sourceCaption": "Daniel Craig as James Bond",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        736,
+        736
+      ],
+      "sha256": "073bd2c2ff888a0f6c6cf4ab9678d77412e66fb83ff0bec180bda4c67ed7fece",
+      "rawSha256": "823fe12219d051e45789af003afb1077a4db81d432f859cd6bd980fc732fa460",
+      "faceCount": 0,
+      "crop": [
+        74,
+        0,
+        663,
+        736
+      ]
+    },
+    {
+      "id": "2012:Philip Seymour Hoffman",
+      "film": "The Master",
+      "role": "Lancaster Dodd",
+      "url": "./assets/photos/b4418c8ee4640493a4d31d5f.jpg",
+      "source": "https://www.timeout.com/movies/the-master",
+      "originalUrl": "https://media.timeout.com/images/136443/1920/1080/image.jpg",
+      "sourceCaption": "Lancaster Dodd’s Intensity",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        1920,
+        1080
+      ],
+      "sha256": "007b69616fb71c063b67afc0b77663f2c5e3660b2a6670c465d8414b9ca49924",
+      "rawSha256": "82dddb2908bfb2d1b37c8945a6cf8ffb174ea2e0a2bd8a324796a05b940e617a",
+      "faceCount": 0,
+      "crop": [
+        440,
+        0,
+        1160,
+        900
+      ]
+    },
+    {
+      "id": "2012:Hugh Jackman",
+      "film": "Les Misérables",
+      "role": "Jean Valjean",
+      "url": "./assets/photos/0f434c330517957430999c35.jpg",
+      "source": "https://www.pinterest.com/pin/329114685238951048/",
+      "originalUrl": "https://i.pinimg.com/736x/15/6d/13/156d136a8696ee489bfa44443b6a2ddb--jean-valjean-les-mis%C3%A9rables.jpg",
+      "sourceCaption": "Jean Valjean’s Resolve",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        736,
+        908
+      ],
+      "sha256": "41c0228e4acca264f6c264c8a36a43f772573cd2442d09a2e97f44635c7f1ad9",
+      "rawSha256": "875559230849bab40387bd82d512a76a8ab937f901c5d7603b8d08a46ae3135f",
+      "faceCount": 0,
+      "crop": [
+        5,
+        0,
+        731,
+        908
+      ]
+    },
+    {
+      "id": "2012:Robert Downey Jr.",
+      "film": "The Avengers",
+      "role": "Tony Stark",
+      "url": "./assets/photos/c15d22b321083188ecbed433.jpg",
+      "source": "https://screencrush.com/avengers-extended-clip/",
+      "originalUrl": "https://townsquare.media/site/442/files/2012/04/Avengers19.jpg?format=natural&q=75&w=1200",
+      "sourceCaption": "Tony Stark’s Confrontation",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        1200,
+        800
+      ],
+      "sha256": "fb5e488a98fa69bdc590b861b3972d1ce4717c6b1a8202c18d882a6874c57106",
+      "rawSha256": "c6b10e5beed9d40d382afcca9a6d6d23e0df2c2f900040742417e870b9320712",
+      "faceCount": 0,
+      "crop": [
+        280,
+        0,
+        920,
+        800
+      ]
+    },
+    {
+      "id": "2012:Leonardo DiCaprio",
+      "film": "Django Unchained",
+      "role": "캘빈 캔디",
+      "url": "./assets/photos/95f0536e2ff883775f85eeeb.jpg",
+      "source": "https://www.fotogramas.es/noticias-cine/a60933540/leonardo-dicaprio-django-desencadenado-escena-mano-accidente-quentin-tarantino/",
+      "originalUrl": "https://hips.hearstapps.com/hmg-prod/images/leonardo-dicaprio-quentin-tarantino-django-desencadenado-665ef45358404.jpg?crop=0.497xw%3A0.884xh%3B0%2C0.0145xh&resize=1200%3A%2A",
+      "sourceCaption": "Leonardo DiCaprio’s Unscripted Moment in Django Unchained",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        994,
+        995
+      ],
+      "sha256": "fd876f02c300c891a95476063eb9682496e9cd1e9b401fa4bc20102ef58257b2",
+      "rawSha256": "eb6b9b0563ad53090cab35acdd75e5ba257005ded92d8dcb413198d5ea7311d4",
+      "faceCount": 0,
+      "crop": [
+        99,
+        0,
+        895,
+        995
+      ]
+    },
+    {
+      "id": "2012:Amy Adams",
+      "film": "The Master",
+      "role": "Peggy Dodd",
+      "url": "./assets/photos/e8a683a9e2ac6ee48150073f.jpg",
+      "source": "https://www.imdb.com/title/tt1560747/characters/nm0010736/",
+      "originalUrl": "https://m.media-amazon.com/images/M/MV5BNjk0ZGFhNGMtYzY4MC00MzhkLWIzZmUtYWY3ODMzZjkwNTI3XkEyXkFqcGc%40._V1_.jpg",
+      "sourceCaption": "Peggy Dodd’s Intense Gaze",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        1280,
+        688
+      ],
+      "sha256": "031a9d3a152a24bef9942e65ffab815143835db78a94989da16d2bb9d9aa7d89",
+      "rawSha256": "b17bded745f4f145ee022d17d1b4978ef0335578d17772a8d8bfb6b604c88780",
+      "faceCount": 0,
+      "crop": [
+        365,
+        0,
+        915,
+        688
+      ]
+    },
+    {
+      "id": "2012:Jamie Foxx",
+      "film": "Django Unchained",
+      "role": "Django",
+      "url": "./assets/photos/a591519e1c0340c35466f888.jpg",
+      "source": "https://www.newyorker.com/podcast/politics-and-more/hollywoods-fraught-history-with-black-audiences",
+      "originalUrl": "https://media.newyorker.com/photos/621d42b219b986c0160ebae1/3%3A2/w_2160%2Ch_1440%2Cc_limit/Politics-and-more-Hollywood-Black-Audiences-1.jpg",
+      "sourceCaption": "Jamie Foxx as Django",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        2160,
+        1440
+      ],
+      "sha256": "0db5cea212af78df499dfbb10fe24ddf0d95a9f3bc304582ee740f30f266e034",
+      "rawSha256": "11ae4c9c0cd4a82fdcba09041137d52a98567e56611f11555eb01201bb8f9ffe",
+      "faceCount": 0,
+      "crop": [
+        373,
+        0,
+        1227,
+        1067
+      ]
+    },
+    {
+      "id": "2012:Jean-Louis Trintignant",
+      "film": "Amour",
+      "role": "Georges",
+      "url": "./assets/photos/ed5fe7a61a1824425d575ee9.jpg",
+      "source": "https://www.imdb.com/title/tt1602620/mediaviewer/rm2755112704",
+      "originalUrl": "https://m.media-amazon.com/images/M/MV5BMzY4NDA4MDQ0Nl5BMl5BanBnXkFtZTcwNDYwMzM3OA%40%40._V1_FMjpg_UX1000_.jpg",
+      "sourceCaption": "Jean-Louis Trintignant in Amour",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        1000,
+        540
+      ],
+      "sha256": "956c3aa402f8c4a4f28f504bb24755d84c81081e7f81c0642c685b043cd22548",
+      "rawSha256": "26a3d2e689ca215c00b46f88800b52b0f75ebfb1dbec10442ba04e6914f073b0",
+      "faceCount": 0,
+      "crop": [
+        284,
+        0,
+        716,
+        540
+      ]
+    },
+    {
+      "id": "2012:Sally Field",
+      "film": "Lincoln",
+      "role": "Mary Todd Lincoln",
+      "url": "./assets/photos/3f9527f0e7f9c527ab97e3f8.jpg",
+      "source": "https://www.imdb.com/title/tt0443272/mediaviewer/rm572370688/",
+      "originalUrl": "https://m.media-amazon.com/images/M/MV5BMTkwNDg4MTUxNV5BMl5BanBnXkFtZTcwODE1MTc0OA%40%40._V1_.jpg",
+      "sourceCaption": "Mary Todd Lincoln in Contemplation",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        2048,
+        1367
+      ],
+      "sha256": "cbae67b79dec382cc52337fec3d6396b2383ee134ef015499ad3a38708040779",
+      "rawSha256": "bafc7fe51f6900e176fe4573e8d075ea0726694304ff4c9943ca5ba193d4b0fa",
+      "faceCount": 0,
+      "crop": [
+        373,
+        0,
+        1227,
+        1068
+      ]
+    },
+    {
+      "id": "2012:Scarlett Johansson",
+      "film": "The Avengers",
+      "role": "Natasha Romanoff",
+      "url": "./assets/photos/1a92149bd357fa55dee054e5.jpg",
+      "source": "https://www.slashfilm.com/730698/without-scarlett-johansson-the-avengers-plot-would-have-looked-very-different/",
+      "originalUrl": "https://www.slashfilm.com/img/gallery/without-scarlett-johansson-the-avengers-plot-would-have-looked-very-different/intro-1641926415.jpg",
+      "sourceCaption": "Black Widow’s Crucial Role in The Avengers",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        780,
+        438
+      ],
+      "sha256": "6faf7978562be2965fdab7dcf1e593ce7cea0d6d8f409d652244ece1ebe5fadb",
+      "rawSha256": "5be6d74a3add2c33345cdd6ffe9cf80af44103f62cf1cdfda56df85f44c1a4d6",
+      "faceCount": 0,
+      "crop": [
+        215,
+        0,
+        565,
+        438
+      ]
+    },
+    {
+      "id": "2012:Samuel L Jackson",
+      "film": "Django Unchained",
+      "role": "Stephen",
+      "url": "./assets/photos/475b5e4b2a060d0713e2a1b0.jpg",
+      "source": "https://www.pinterest.com/pin/django-unchained-steven--586734657683992962/",
+      "originalUrl": "https://i.pinimg.com/originals/8a/c0/af/8ac0af3ab52bd8df3d3c4a6800b62190.jpg",
+      "sourceCaption": "Stephen in Django Unchained",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        1385,
+        1795
+      ],
+      "sha256": "9d00e1ab330beb95cb51682ccd2f5bd0cc4b207ecf2ece763973d5703a93da4f",
+      "rawSha256": "4c1a5607dcfb4adaed9a436051269eeee903173548035262569330e8220fad8a",
+      "faceCount": 0,
+      "crop": [
+        0,
+        0,
+        1235,
+        1544
+      ]
+    },
+    {
+      "id": "2012:Tommy Lee Jones",
+      "film": "Lincoln",
+      "role": "Thaddeus Stevens",
+      "url": "./assets/photos/d24549b4d6f21384e112af9d.jpg",
+      "source": "https://www.mysanantonio.com/entertainment/entertainment_columnists/jeanne_jakle/article/The-faces-of-Tommy-Lee-Jones-4298509.php",
+      "originalUrl": "https://s.hdnux.com/photos/20/11/05/4231534/6/1920x0.jpg",
+      "sourceCaption": "Tommy Lee Jones as Thaddeus Stevens",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        1920,
+        1281
+      ],
+      "sha256": "c227b4ba4c3605c5f1f18b7f7481a00af3117add4423d2d499a642ce5e5870cc",
+      "rawSha256": "6b88e5979c435a6447fc7780f0aa33406ac18eeab71a89157e4a65e24e04f00a",
+      "faceCount": 0,
+      "crop": [
+        373,
+        0,
+        1227,
+        1068
+      ]
+    },
+    {
+      "id": "2012:Judi Dench",
+      "film": "Skyfall",
+      "role": "M",
+      "url": "./assets/photos/55566201983b70d74684611d.jpg",
+      "source": "https://www.digitalspy.com/movies/a41931376/quantum-of-solace-m-originally-died/",
+      "originalUrl": "https://hips.hearstapps.com/digitalspyuk.cdnds.net/17/36/1504726251-dench.jpg?crop=0.406xw%3A1.00xh%3B0.274xw%2C0&resize=1200%3A%2A",
+      "sourceCaption": "Judi Dench’s Final Moments as M",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        1160,
+        1160
+      ],
+      "sha256": "3230ae5f11ddf8f89ef81d7314ad8ced1eeb23d5146c60b635ca9a325b729695",
+      "rawSha256": "2fdefb1adc084b7d7ba1bcc83c386125314bf202777e5163cd1da26fb7c72a0f",
+      "faceCount": 0,
+      "crop": [
+        116,
+        0,
+        1044,
+        1160
+      ]
+    },
+    {
+      "id": "2012:Joseph Gordon-Levitt",
+      "film": "Looper",
+      "role": "Young Joe",
+      "url": "./assets/photos/96b11e1007f18de2afb2ac96.jpg",
+      "source": "https://www.cinemablend.com/movies/every-joseph-gordon-levitt-character-in-a-rian-johnson-project-from-brick-to-knives-out-to-poker-face",
+      "originalUrl": "https://cdn.mos.cms.futurecdn.net/v2/t%3A0%2Cl%3A280%2Ccw%3A720%2Cch%3A720%2Cq%3A80%2Cw%3A720/ixCktoejAMs3coQgyXeDmV.jpeg",
+      "sourceCaption": "Joseph Gordon-Levitt in Looper",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        720,
+        720
+      ],
+      "sha256": "f7b8c7fd1698631b39b6adbd982f256334476edefee2e6655f0a31b4b2990edd",
+      "rawSha256": "b3f1a1ab2c8635e433157d9b74a105bcf41e6031dd5c35e2cc697dfa9fae9571",
+      "faceCount": 0,
+      "crop": [
+        72,
+        0,
+        648,
+        720
+      ]
+    },
+    {
+      "id": "2012:Naomi Watts",
+      "film": "The Impossible",
+      "role": "Maria Bennett",
+      "url": "./assets/photos/df58335b0eec90e806648690.jpg",
+      "source": "https://tv.apple.com/ca/movie/the-impossible/umc.cmc.59377163m39259wbiw9vw8zdn",
+      "originalUrl": "https://is1-ssl.mzstatic.com/image/thumb/Video49/v4/d5/fd/43/d5fd4313-25ab-4821-ea1e-feb25c57db9d/pr_source.lsr/1200x675CA.TVA23C01.jpg",
+      "sourceCaption": "The Impossible: Maria’s Desperate Moment",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        1200,
+        675
+      ],
+      "sha256": "cd8332aa8f5e293b7eb9ce19f9ee5fc81ae7095a9871117cfac384de471f0437",
+      "rawSha256": "68d547645041c1e9fdc034d93e3601d51b3d902c44615d135f090f4610fef033",
+      "faceCount": 0,
+      "crop": [
+        330,
+        0,
+        870,
+        675
+      ]
+    },
+    {
+      "id": "2012:Tom Cruise",
+      "film": "Jack Reacher",
+      "role": "Jack Reacher",
+      "url": "./assets/photos/1414704ff873bb28021041c9.jpg",
+      "source": "https://www.avforums.com/reviews/jack-reacher-movie-review.4971/",
+      "originalUrl": "https://www.avforums.com/styles/avf/editorial/block/66706fa5de9b093041cb08173fc16498_3x3.jpg",
+      "sourceCaption": "Jack Reacher’s Determined Gaze",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        960,
+        520
+      ],
+      "sha256": "51b13e0eb0e693475e2321fa95471e965eb04950ecf5cc7516853416c3c7c392",
+      "rawSha256": "4e7b49e811813cc27de58844a150b7392a3b7e5d4cadda9de6ba2552d51955cf",
+      "faceCount": 0,
+      "crop": [
+        272,
+        0,
+        688,
+        520
+      ]
+    },
+    {
+      "id": "2012:Ben Affleck",
+      "film": "Argo",
+      "role": "Tony Mendez",
+      "url": "./assets/photos/1ce5069509df5a4439e72271.jpg",
+      "source": "https://www.bostonglobe.com/arts/2011/12/28/warner-bros-releases-still-ben-affleck-argo/YBrxolGuLmsY4mnhp6ZIYJ/story.html",
+      "originalUrl": "https://arc-anglerfish-arc2-prod-bostonglobe.s3.amazonaws.com/public/IVKVF2BQTEI6DP3VU42GPR66PE.jpg",
+      "sourceCaption": "Argo Production Still",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        6144,
+        4096
+      ],
+      "sha256": "f0cfe7cb70c633961027625c7c60447ef9ab2c5a15b83fd7d00caa55e3858098",
+      "rawSha256": "7da64cd17f3ad3b2cf3f5fcff02fe18538873c4c5b2fabefee7ea9c1838e50b1",
+      "faceCount": 0,
+      "crop": [
+        373,
+        0,
+        1227,
+        1067
+      ]
+    },
+    {
+      "id": "2012:John Hawkes",
+      "film": "The Sessions",
+      "role": "",
+      "url": "./assets/photos/b84faf3576491a9d61de07cc.jpg",
+      "source": "https://www.npr.org/2012/10/15/162563161/in-the-sessions-john-hawkes-looks-at-the-world-differently",
+      "originalUrl": "https://media.npr.org/assets/img/2012/10/10/hawkes_wide-de6ac168561c3c0b78433218054bd7de55f71189.jpg",
+      "sourceCaption": "John Hawkes as Mark O’Brien in The Sessions",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        2495,
+        1404
+      ],
+      "sha256": "0027bd4f3c80a35b738a0b9b2848f72650f627cfe2c19f6a19d050deee4096fb",
+      "rawSha256": "dc2870fb5db3975d410e9fb2a0424e4a71880c885dfd046c68024bdf1c8c7e40",
+      "faceCount": 0,
+      "crop": [
+        440,
+        0,
+        1160,
+        900
+      ]
+    },
+    {
+      "id": "2012:Helen Hunt",
+      "film": "The Sessions",
+      "role": "",
+      "url": "./assets/photos/9bb57928aec081fae4079ccb.jpg",
+      "source": "https://www.imdb.com/media/rm883666432/tt1866249",
+      "originalUrl": "https://m.media-amazon.com/images/M/MV5BMjE1MTM4MTc1OF5BMl5BanBnXkFtZTcwMzk2MTY1OA%40%40._V1_.jpg",
+      "sourceCaption": "Helen Hunt in The Sessions",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        1236,
+        1566
+      ],
+      "sha256": "6c33ba3d2547e67a7a4fe3d166aac18351f6740f8bde1081b047d0054b699cac",
+      "rawSha256": "3d2f86ef7dca2070c8ac530bd8f4d84de150813e2a5d6f1e8b9d97d012456a03",
+      "faceCount": 0,
+      "crop": [
+        0,
+        0,
+        1236,
+        1545
+      ]
+    },
+    {
+      "id": "2012:Denzel Washington",
+      "film": "Flight",
+      "role": "",
+      "url": "./assets/photos/f76db4820e46d42cd46722a6.jpg",
+      "source": "https://www.rottentomatoes.com/m/flight_2012/videos/EMMFu1M26LkU",
+      "originalUrl": "https://statcdn.fandango.com/MPX/image/NBCU_Fandango/767/915/thumb_CBFBED5F-2233-4E0E-B119-37A1B7308D41.jpg",
+      "sourceCaption": "Denzel Washington’s Intense Close-Up in Flight",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        1920,
+        1080
+      ],
+      "sha256": "8c72d8c999c20fc21e7b0a56e21852a71a94a000715fcf3404b435e3cd188304",
+      "rawSha256": "dae4f0fecb5ada189139fac8b3fbba19eb47f09a3182f925a3a7327d9a264803",
+      "faceCount": 0,
+      "crop": [
+        440,
+        0,
+        1160,
+        900
+      ]
+    },
+    {
+      "id": "2012:Bradley Cooper",
+      "film": "Silver Linings Playbook",
+      "role": "",
+      "url": "./assets/photos/ab023d24f33e97582fc7bd63.jpg",
+      "source": "https://www.pinterest.com/pin/silver-linings-playbook-movie-still-2012-bradley-cooper-as-patrick-pat-solitano-jr--199847302201637058/",
+      "originalUrl": "https://i.pinimg.com/originals/68/61/8d/68618dc10a1763d993e4c704c144a995.jpg",
+      "sourceCaption": "Bradley Cooper as Pat Solitano Jr.",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        4256,
+        2832
+      ],
+      "sha256": "b75d49b5962717b8458c35f6aca3ce15a7b0eff75076c9318297c805fbc03c0b",
+      "rawSha256": "0b22bec6678b7a8e77347b5051539e66f5fc647bc0afe1dc0bbbfde535ce364f",
+      "faceCount": 0,
+      "crop": [
+        374,
+        0,
+        1226,
+        1065
+      ]
+    },
+    {
+      "id": "2012:Robert De Niro",
+      "film": "Silver Linings Playbook",
+      "role": "",
+      "url": "./assets/photos/181da2c7c747a03b69a54676.jpg",
+      "source": "https://www.imdb.com/title/tt1045658/mediaviewer/rm1855558145/",
+      "originalUrl": "https://m.media-amazon.com/images/M/MV5BMjg0NjYwZmQtNDdiYy00MzMwLWJiZTgtYzk0MDI1ZmY0M2E1XkEyXkFqcGc%40._V1_.jpg",
+      "sourceCaption": "Robert De Niro in Silver Linings Playbook",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        1920,
+        800
+      ],
+      "sha256": "c7242a76e406e9fc0456dbd0f54666267a6bcfdbc67e9f6b7f1cab0db856c3f3",
+      "rawSha256": "238086999ac63bd2204231e886fa1295bedcba8953eb5ef8f04f7f869cb7c157",
+      "faceCount": 0,
+      "crop": [
+        533,
+        0,
+        1067,
+        667
+      ]
+    },
+    {
+      "id": "2012:Quvenzhané Wallis",
+      "film": "Beasts of the Southern Wild",
+      "role": "",
+      "url": "./assets/photos/34a83ee623791eae921a9020.jpg",
+      "source": "https://www.heyuguys.com/exclusive-image-gallery-beasts-of-the-southern-wild/",
+      "originalUrl": "https://i0.wp.com/www.heyuguys.com/images/2012/10/Beasts-of-the-Southern-Wild-1.jpg?fit=1024%2C683&ssl=1",
+      "sourceCaption": "Hushpuppy at the Helm",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        1024,
+        683
+      ],
+      "sha256": "2d837c900a115a8a93bcb49462409987e14ee24ebbc7046e7763e64d3852de86",
+      "rawSha256": "7070b0ccc5c5c530770687b6c4a0ea0a1f5b1fdac5e31c39faba63a5a0907ed6",
+      "faceCount": 0,
+      "crop": [
+        239,
+        0,
+        785,
+        683
+      ]
+    },
+    {
+      "id": "2012:Emmanuelle Riva",
+      "film": "Amour",
+      "role": "",
+      "url": "./assets/photos/25fd24282786407f5fd70946.jpg",
+      "source": "https://www.faz.net/aktuell/feuilleton/medien-und-film/kino/franzoesische-schauspielerin-emmanuelle-riva-gestorben-14778920.html",
+      "originalUrl": "https://media0.faz.net/image/b2d77ef83729/w1687h1687x817y0/201205/1.4778909/emmanuelle-mon-amour-riva-2013.webp",
+      "sourceCaption": "Tender Embrace",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        1687,
+        1687
+      ],
+      "sha256": "11a2d43d18afe87d4c99420ae3aec31eccbe54a017c0b04446d7bb4034d23013",
+      "rawSha256": "01af944ee399b58065243eaecea5825545691b61674d2785dbaaee995cbcac4d",
+      "faceCount": 0,
+      "crop": [
+        160,
+        0,
+        1440,
+        1600
+      ]
+    },
+    {
+      "id": "2012:Jessica Chastain",
+      "film": "Zero Dark Thirty",
+      "role": "",
+      "url": "./assets/photos/daf054cd317ba3ca6ab033ab.jpg",
+      "source": "https://btchflcks.com/2013/02/2013-oscar-week-maya-from-zero-dark-thirty-is-an-emotional-character.html",
+      "originalUrl": "https://2.bp.blogspot.com/-3Dvaay9WZto/USIzL5YSSkI/AAAAAAAACE8/G2xhT_eR_xk/s1600/Zero%2BDark%2BThirty%2BMaya.jpg",
+      "sourceCaption": "Maya’s Moment of Tension",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        615,
+        400
+      ],
+      "sha256": "d6f23fcb94963881ac01e8f644ade0a815ae708e7a701785c55a5918ba1f11c8",
+      "rawSha256": "9b7d873cc3b36ed6298ed833690cc4848c3e7ccc42c07120682102480dad2f51",
+      "faceCount": 0,
+      "crop": [
+        148,
+        0,
+        468,
+        400
+      ]
+    },
+    {
+      "id": "2012:Keira Knightley",
+      "film": "Anna Karenina",
+      "role": "",
+      "url": "./assets/photos/7b0b7dcc58298bfd70c7a7fa.jpg",
+      "source": "https://scorpiolikeyou.com/news/15-timeless-period-dramas-that-never-get-old-just-like-bridgerton_a133",
+      "originalUrl": "https://scorpiolikeyou.com/upload/editor/globAnnaKarenina.jpg",
+      "sourceCaption": "Anna Karenina (2012) Close-Up",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        1600,
+        900
+      ],
+      "sha256": "95a3545a48be3e6c4bec710a656b451a71e67434d2c0fe79c337a523369b7206",
+      "rawSha256": "486ca2a518f9a0c4f0fb80ed9838df8b1137a5696eaf46e637d1c63c146cfb46",
+      "faceCount": 0,
+      "crop": [
+        440,
+        0,
+        1160,
+        900
+      ]
+    },
+    {
+      "id": "2012:Marion Cotillard",
+      "film": "Rust and Bone",
+      "role": "",
+      "url": "./assets/photos/c92164cc9cc6a20ef07625c6.jpg",
+      "source": "https://www.allocine.fr/film/fichefilm-172976/photos/detail/?cmediafile=20330361",
+      "originalUrl": "https://fr.web.img4.acsta.net/r_1280_720/medias/nmedia/18/90/68/49/20330361.jpg",
+      "sourceCaption": "Pensive Moment by the Water",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        1080,
+        720
+      ],
+      "sha256": "8bd4e3f2e69d85ef27865f35e23fc17ed2ef44b2c4d15586e7c9c058f1e57453",
+      "rawSha256": "08b12452a25a10d5086f5a2f3ec52fd6217b0a24c9f2597a85932aaa0873754f",
+      "faceCount": 0,
+      "crop": [
+        252,
+        0,
+        828,
+        720
+      ]
+    },
+    {
+      "id": "2012:Matthias Schoenaerts",
+      "film": "Rust and Bone",
+      "role": "",
+      "url": "./assets/photos/18db515bedb2f7b269c1133a.jpg",
+      "source": "https://www.imdb.com/title/tt2053425/mediaviewer/rm3370629377",
+      "originalUrl": "https://m.media-amazon.com/images/M/MV5BNzlhY2ZmMTItMGY4NS00YTc4LWJmYjktZmM0MzA2NGJkNmU5XkEyXkFqcGc%40._V1_FMjpg_UX1000_.jpg",
+      "sourceCaption": "Matthias Schoenaerts in Rust and Bone",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        1000,
+        621
+      ],
+      "sha256": "2e713fbe00d718c19760d911e0a04a12c5afcd75535f55387acf5d5c9205e620",
+      "rawSha256": "59d02f5926574b796884368fa1592cc9871b3198981be813641f8f1a93b93dd6",
+      "faceCount": 0,
+      "crop": [
+        252,
+        0,
+        749,
+        621
+      ]
+    },
+    {
+      "id": "2012:Denis Lavant",
+      "film": "Holy Motors",
+      "role": "",
+      "url": "./assets/photos/f75b78778688dc35e39a6649.jpg",
+      "source": "https://www.mongrelmedia.com/index.php/filmlink?id=542aa1cc-c9d1-4fbe-b766-b19cca021abe",
+      "originalUrl": "https://s3.amazonaws.com/cdn.filmtrackonline.com/mongrelmedia/starcm_vault_root/images/files/14/14c37535-3aab-43ae-9431-79ff0179f5de.jpg",
+      "sourceCaption": "Holy Motors Car Scene",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        4097,
+        2304
+      ],
+      "sha256": "6ce65bf57fe44775ea9752e568223f59c3149aee03f630ba0674afa38aa2b95c",
+      "rawSha256": "9f568b9c887582596eb43c9a85781489716d13c3229f6cd7551e2de92b62d9c6",
+      "faceCount": 0,
+      "crop": [
+        440,
+        0,
+        1160,
+        900
+      ]
+    },
+    {
+      "id": "2012:Jo Min-su",
+      "film": "Pieta",
+      "role": "",
+      "url": "./assets/photos/e6c656f88eb214a100bb3537.jpg",
+      "source": "https://johannes-esculpiendoeltiempo.blogspot.com/2013/02/pieta-idem-2012-de-kim-ki-duk.html",
+      "originalUrl": "https://1.bp.blogspot.com/-MuK6PValmQg/UQ7cDwY8YgI/AAAAAAAAJo4/jhJAT555dPs/s1600/f641ecc75bc94b709c94f3eee3f0fd24.JPG",
+      "sourceCaption": "Contemplative Portrait from Pietà (2012)",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        1600,
+        1280
+      ],
+      "sha256": "9792fef3c561e883bbcae52dddc60742139772d762186161709a2491cfbf277c",
+      "rawSha256": "2fa7929cf84b23ff5af69e240bffe9e1e748d651583d28a98e1fb525f7828454",
+      "faceCount": 0,
+      "crop": [
+        288,
+        0,
+        1312,
+        1280
+      ]
+    },
+    {
+      "id": "2012:Choi Min-sik",
+      "film": "Nameless Gangster: Rules of the Time",
+      "role": "",
+      "url": "./assets/photos/f3fecace39e39b858c76f391.jpg",
+      "source": "https://m.imdb.com/title/tt2082221/mediaviewer/rm1739361794/",
+      "originalUrl": "https://m.media-amazon.com/images/M/MV5BZDA1MzJjY2EtZTQ0ZS00ZGNlLTkwNDctNjAzYzY4MDhlYzE4XkEyXkFqcGc%40._V1_.jpg",
+      "sourceCaption": "Nameless Gangster: Rules of the Time Still",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        2808,
+        1872
+      ],
+      "sha256": "a830b5a927092e8770dd3486d989cfc977e9a72682d63b9ccfe8950b726acb97",
+      "rawSha256": "da5a32e3f06a4a2e14b17f69cfa2d8fd20c4fbd4890f5b3046c11e3f9ef00cb7",
+      "faceCount": 0,
+      "crop": [
+        373,
+        0,
+        1227,
+        1067
+      ]
+    },
+    {
+      "id": "2012:Ha Jung-woo",
+      "film": "Nameless Gangster: Rules of the Time",
+      "role": "",
+      "url": "./assets/photos/65c76d3de9769096c93782ab.jpg",
+      "source": "https://asianwiki.com/Nameless_Gangster%3A_Rules_of_The_Time",
+      "originalUrl": "https://asianwiki.com/images/4/42/Nameless_Gangster-015.jpg",
+      "sourceCaption": "Nameless Gangster Film Still",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        678,
+        452
+      ],
+      "sha256": "afcbe8548132288fcd16f84e74e0d25a38f19c04c5468262a33ff0e2a4e141ec",
+      "rawSha256": "6f1ea82e1faa04723f2b041fd295096076dc5bbfb3dcd0d4e2f6d7d9631087dd",
+      "faceCount": 0,
+      "crop": [
+        158,
+        0,
+        520,
+        452
+      ]
+    },
+    {
+      "id": "2012:Tom Hardy",
+      "film": "The Dark Knight Rises",
+      "role": "Bane",
+      "url": "./assets/photos/fa20b7c5288732afa23414ec.jpg",
+      "source": "https://www.pinterest.com/pin/635570566142822121/",
+      "originalUrl": "https://i.pinimg.com/originals/b9/ee/af/b9eeafd7055798b1d75f4056823ba787.jpg",
+      "sourceCaption": "Bane’s Iconic Mask",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        822,
+        659
+      ],
+      "sha256": "2edb5fa0601d462f7f31e9dfa314ec0733cd594316eac1dc0e0fca7f6df60571",
+      "rawSha256": "cef38caa02d1b5f62833f30b8d764201668e75ab96bd8c04b59bde289f05d722",
+      "faceCount": 0,
+      "crop": [
+        148,
+        0,
+        675,
+        659
+      ]
+    },
+    {
+      "id": "2012:Michael Fassbender",
+      "film": "Prometheus",
+      "role": "David",
+      "url": "./assets/photos/4b3171022e3acd0ed9d74375.jpg",
+      "source": "https://www.20minutos.es/cinemania/noticias/prometheus-conoce-a-david-el-androide-de-michael-fassbender-7077/",
+      "originalUrl": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2012/04/17/1a413008cf34.jpg",
+      "sourceCaption": "David, the Android of Prometheus",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        1920,
+        1080
+      ],
+      "sha256": "b3b6b2122f44fed14dac22086652e06a939482c82f56d29aad3a8352f79f1726",
+      "rawSha256": "944c0b1d7a56a62d2681fe3fafd108e3ec38f56c330e7284ea68838c4a5a438c",
+      "faceCount": 0,
+      "crop": [
+        440,
+        0,
+        1160,
+        900
+      ]
+    },
+    {
+      "id": "2012:Matthew McConaughey",
+      "film": "Magic Mike",
+      "role": "Dallas",
+      "url": "./assets/photos/a7bee2d337fc9fa6ba947f5a.jpg",
+      "source": "https://www.looper.com/413993/best-matthew-mcconaughey-movies-ranked/",
+      "originalUrl": "https://www.looper.com/img/gallery/16-best-matthew-mcconaughey-movies-ranked/10-magic-mike-1621303535.jpg",
+      "sourceCaption": "Matthew McConaughey as Dallas in Magic Mike",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        780,
+        438
+      ],
+      "sha256": "85508bd5477bca4db4dfc1ec4880a9934c36d01d615e85dc2fd81c5915e7ce49",
+      "rawSha256": "50969db7fb70b80b8f746ea26017cdb0919c8c54ef192c67d4f1889aa6274840",
+      "faceCount": 0,
+      "crop": [
+        215,
+        0,
+        565,
+        438
+      ]
+    },
+    {
+      "id": "2012:Martin Freeman",
+      "film": "The Hobbit: An Unexpected Journey",
+      "role": "Bilbo Baggins",
+      "url": "./assets/photos/f4d9b00cb341ed574408fd31.jpg",
+      "source": "https://ragingfluff.wordpress.com/2014/09/15/the-little-things-on-a-big-budget-the-hobbit-an-unexpected-journey-the-hobbit-the-desolation-of-smaug/",
+      "originalUrl": "https://ragingfluff.wordpress.com/wp-content/uploads/2014/09/martin-freeman-bilbo-baggins-the-hobbit-pic3_zps66cbea16.jpg?w=640",
+      "sourceCaption": "Bilbo’s Quiet Moment in Bag End",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        640,
+        568
+      ],
+      "sha256": "e4799156c85b759cb298c8d22d947c5eb02760185dc479d67d6caf46849e1280",
+      "rawSha256": "83254e4838e885ae25f904c5844e04bfae4837d3a6e494e64ce65e7065274f50",
+      "faceCount": 0,
+      "crop": [
+        93,
+        0,
+        547,
+        568
+      ]
+    },
+    {
+      "id": "2012:Suraj Sharma",
+      "film": "Life of Pi",
+      "role": "Pi Patel",
+      "url": "./assets/photos/e0c2e5bbf61be56c1258c2cb.jpg",
+      "source": "https://www.eonline.com/news/364868/life-of-life-of-pi-5-reasons-the-movie-was-deemed-unfilmable",
+      "originalUrl": "https://akns-images.eonline.com/eol_images/Entire_Site/20121020/600.lifeofpi.mh.112012.jpg?crop=1080%3A1080%3Bcenter%2Ctop&fit=around%7C1080%3A1080&output-quality=90",
+      "sourceCaption": "Life of Pi: Pi’s First Glimpse",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        600,
+        600
+      ],
+      "sha256": "5ee377f136d0ed0d00728ddf580f947240436d5ac48280a5c66fdae0e408b073",
+      "rawSha256": "dbece25569beee922343bed8655935e63bb666e54d6c55d8da811719dbadb330",
+      "faceCount": 0,
+      "crop": [
+        60,
+        0,
+        540,
+        600
+      ]
+    },
+    {
+      "id": "2012:Bruce Willis",
+      "film": "Looper",
+      "role": "Old Joe",
+      "url": "./assets/photos/92c02e3d9ad6e7a7cf59e8f4.jpg",
+      "source": "https://www.cinemablend.com/interviews/rian-johnson-reflects-on-bruce-williss-legacy-now-that-the-looper-actor-has-retired",
+      "originalUrl": "https://cdn.mos.cms.futurecdn.net/J23xsgtbiqqK6inYpq53KR-1280-80.jpg",
+      "sourceCaption": "Bruce Willis in Looper",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        1280,
+        720
+      ],
+      "sha256": "01d53187315ea51eb833dcb0f84a0f016943398d23b596491a4a46aefeddab97",
+      "rawSha256": "0f9fd0e0a6a643c73a34e858f6b88bd7dae3732c5e3b020d3c18313cdc454fb8",
+      "faceCount": 0,
+      "crop": [
+        352,
+        0,
+        928,
+        720
+      ]
+    },
+    {
+      "id": "2012:Logan Lerman",
+      "film": "The Perks of Being a Wallflower",
+      "role": "Charlie",
+      "url": "./assets/photos/97f173ea0f846aebdd3dc141.jpg",
+      "source": "https://www.businessinsider.com/the-perks-of-being-a-wallflower-cast-then-and-now-photos-2019-9",
+      "originalUrl": "https://i.insider.com/5d7fb7956f24eb3f5e790bf8?auto=webp&format=jpeg&width=800",
+      "sourceCaption": "Logan Lerman as Charlie in \"The Perks of Being a Wallflower\"",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        800,
+        600
+      ],
+      "sha256": "0f9e1f778c5af0e7783e8a145ef6021801ad26a8a8d38beba78277713d25e02e",
+      "rawSha256": "b6a1bc9e9212b14ac56959dec536fc86afaea70ab662dde05d849c856fc6bd0d",
+      "faceCount": 0,
+      "crop": [
+        160,
+        0,
+        640,
+        600
+      ]
+    },
+    {
+      "id": "2012:Emily Blunt",
+      "film": "Looper",
+      "role": "Sara",
+      "url": "./assets/photos/372b75efb038c008481f98bc.jpg",
+      "source": "https://www.imdb.com/title/tt1276104/mediaviewer/rm1521133824/",
+      "originalUrl": "https://m.media-amazon.com/images/M/MV5BMTc3NTM4ODAwNF5BMl5BanBnXkFtZTcwMDUzMjQ0OA%40%40._V1_.jpg",
+      "sourceCaption": "Emily Blunt as Sara in Looper",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        2048,
+        1365
+      ],
+      "sha256": "d6de2e2f47d38ade4dfb199381f1b738dc98bc06b4f0eddb720f4b02ea5359bf",
+      "rawSha256": "252341e0f10f2b785104057a8926f491a5c594a4ee3b1f578fafbad0d489e2a6",
+      "faceCount": 0,
+      "crop": [
+        374,
+        0,
+        1227,
+        1066
+      ]
+    },
+    {
+      "id": "2012:Mark Ruffalo",
+      "film": "The Avengers",
+      "role": "Bruce Banner",
+      "url": "./assets/photos/0e8377a1dea2fcda338360bf.jpg",
+      "source": "https://thewolfmancometh.com/2012/05/09/the-avengers-2012-review/",
+      "originalUrl": "https://thewolfmancometh.files.wordpress.com/2012/05/the-avengers-mark-ruffalo-bruce-banner-the-incredible-hulk.jpg",
+      "sourceCaption": "Bruce Banner Aboard the Helicarrier",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        1920,
+        1056
+      ],
+      "sha256": "e475fa76452ab1be4266a12657eb10ffd36f700a8a4404343fc82d2ece5030f9",
+      "rawSha256": "80976c756dee27dfc2e7178acf9331cfbabdf9beb6dafee8b21ee7c8172dcb85",
+      "faceCount": 0,
+      "crop": [
+        448,
+        0,
+        1152,
+        880
+      ]
+    },
+    {
+      "id": "2012:Emma Watson",
+      "film": "The Perks of Being a Wallflower",
+      "role": "Sam",
+      "url": "./assets/photos/068b9b22275d91b3776a4f88.jpg",
+      "source": "https://ca.pinterest.com/pin/the-perks-of-being-a-wallflower-2012-in-2025--1900024838868080/",
+      "originalUrl": "https://i.pinimg.com/736x/04/6b/8e/046b8e3eff2e97ed417cf092556d7f4c.jpg",
+      "sourceCaption": "Emma Watson’s Reflective Moment",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        736,
+        736
+      ],
+      "sha256": "dfc79002d3841376ea288f26835adc56e62f9c4698337da12eead242c685a0c7",
+      "rawSha256": "5543988b1febdcb63c8c56ff5c3279b2d572d4df4a7f9f1f56e6a9785d11a0dd",
+      "faceCount": 0,
+      "crop": [
+        74,
+        0,
+        663,
+        736
+      ]
+    }
+  ]
+}
