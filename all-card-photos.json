@@ -12745,9 +12745,9 @@
       "reviewRevision": "2005-v2"
     },
     "2005:Russell Crowe": {
-      "url": "./assets/photos/a3e62fd39376f22dfa7108b3.jpg",
-      "originalUrl": "https://s4.afisha.ru/mediastorage/f4/de/94478fcc0cad43d38ba21ccddef4.jpg",
-      "source": "https://www.afisha.ru/movie/nokdaun-174411/",
+      "url": "./assets/photos/94f85a8c4127a19ddaa02178.jpg",
+      "originalUrl": "./assets/photos/ee7b89cf5b64c36ff52fabfe.jpg",
+      "source": "https://www.cinemablend.com/new/Russell-Crowe-Star-Trek-Villain-6024.html",
       "film": "Cinderella Man",
       "filmYear": 2005,
       "kind": "role",
@@ -12757,7 +12757,7 @@
       "zoom": 1,
       "fit": "cover",
       "verification": "baseline_jpeg_decoded",
-      "reviewRevision": "2005-identity-v6"
+      "reviewRevision": "2005-identity-v7"
     },
     "2005:Natalie Portman": {
       "url": "./assets/photos/54dd57412dc593b4b5e4a3da.jpg",

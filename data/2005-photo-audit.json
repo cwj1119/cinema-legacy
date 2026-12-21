@@ -260,24 +260,24 @@
       "id": "2005:Russell Crowe",
       "film": "Cinderella Man",
       "role": "James J. Braddock",
-      "url": "./assets/photos/a3e62fd39376f22dfa7108b3.jpg",
-      "source": "https://www.afisha.ru/movie/nokdaun-174411/",
+      "url": "./assets/photos/94f85a8c4127a19ddaa02178.jpg",
+      "source": "https://www.cinemablend.com/new/Russell-Crowe-Star-Trek-Villain-6024.html",
       "format": "JPEG",
       "size": [
         640,
         800
       ],
       "sourceSize": [
-        1920,
-        1080
+        640,
+        800
       ],
-      "sha256": "826007870741240feb37e0258c983f9dbac3f0c44effac758ad2c1e694ba5a72",
+      "sha256": "51a87d9dd03ca8706b27f14524730e5671428005b7e06b354e085b4685892f4d",
       "faceCount": 0,
       "crop": [
-        495,
         0,
-        810,
-        1013
+        0,
+        640,
+        800
       ]
     },
     {
