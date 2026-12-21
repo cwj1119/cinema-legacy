@@ -931,27 +931,27 @@
       "id": "2009:Morgan Freeman",
       "film": "Invictus",
       "role": "",
-      "url": "./assets/photos/008bfd5a63c8fb093d719aad.jpg",
-      "source": "https://www.independent.co.uk/arts-entertainment/films/features/nelson-mandela-death-what-the-actors-thought-of-the-icon-they-portrayed-8754742.html",
-      "originalUrl": "https://static.independent.co.uk/s3fs-public/thumbnails/image/2013/08/08/18/Morgan-Freeman-Invictus.jpg?fit=crop&height=1200&width=1200",
-      "sourceCaption": "Morgan Freeman as Nelson Mandela in \"Invictus\"",
+      "url": "./assets/photos/4e1e07ebe5d08a1e038754eb.jpg",
+      "source": "https://www.adorocinema.com/noticias/filmes/noticia-158843/",
+      "originalUrl": "https://br.web.img3.acsta.net/newsv7/21/05/17/18/20/5792511.jpg",
+      "sourceCaption": "Morgan Freeman as Nelson Mandela in Invictus",
       "format": "JPEG",
       "size": [
         640,
         800
       ],
       "sourceSize": [
-        1200,
-        1200
+        1280,
+        720
       ],
-      "sha256": "5b2df1e8dacd4c08f0b1e642be85820c810c08abf2bfadbf67ee6084bf942087",
-      "rawSha256": "d641007223594fccabdd3863d78b6d548006a71ab89d9789f0869dcfc5c519c5",
+      "sha256": "7cbbdb34af513d0fbcddff0252aa79eb59bc55fb68caaac7d2721ba79322e76a",
+      "rawSha256": "7dc93fcc32669f9908ef0a09caa60a7a633e3f2b6dfc0e5eb90ceb01292d4e6d",
       "faceCount": 0,
       "crop": [
-        120,
+        352,
         0,
-        1080,
-        1200
+        928,
+        720
       ]
     },
     {
@@ -1120,7 +1120,7 @@
       "id": "2009:Zooey Deschanel",
       "film": "(500) Days of Summer",
       "role": "Summer Finn",
-      "url": "./assets/photos/16330255ec35236175113cea.jpg",
+      "url": "./assets/photos/7aad90636f615970204b3567.jpg",
       "source": "https://nofilmschool.com/most-misunderstood-movie-characters",
       "originalUrl": "https://nofilmschool.com/media-library/zooey-deschanel-as-summer-in-500-days-of-summer.jpg?coordinates=88%2C0%2C89%2C0&height=700&id=65454398&quality=50&width=1245",
       "sourceCaption": "Summer Finn’s Honest Moment",
@@ -1133,13 +1133,13 @@
         1245,
         700
       ],
-      "sha256": "afd34e189857be00b12f513dfda0f902b5067518f4a4332d7708a11e422148e9",
+      "sha256": "a0e56ac962fb70c737ff1c630d97f9f9f15cbf4e2f9797c1d5928a8f4b0789c4",
       "rawSha256": "6d4dd5f455af9a1b526953680d2bf89cc10ec173e66d41e3126057fa8dd5c343",
       "faceCount": 0,
       "crop": [
-        342,
+        471,
         0,
-        902,
+        1031,
         700
       ]
     },
