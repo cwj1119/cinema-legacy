@@ -260,20 +260,25 @@
       "id": "2005:Russell Crowe",
       "film": "Cinderella Man",
       "role": "James J. Braddock",
-      "url": "./assets/photos/1b9c09c0e893c8cce6829b45.jpg",
-      "source": "https://www.tvgids.nl/nieuws/film/cinderella-man-amerikaanse-biografische-dramafilm-russell-crowe-renee-zellweger-paramount-network",
+      "url": "./assets/photos/ee7b89cf5b64c36ff52fabfe.jpg",
+      "source": "https://www.cinemablend.com/new/Russell-Crowe-Star-Trek-Villain-6024.html",
       "format": "JPEG",
       "size": [
         640,
         800
       ],
       "sourceSize": [
-        615,
-        400
+        1280,
+        720
       ],
-      "sha256": "502f939df671fd3ac4e48d43712f6307a411b7e589bc57d2e7223e9cc915290a",
-      "framing": "portrait-crop-pending-visual-qa",
-      "faceCount": 0
+      "sha256": "9049d20b1b153afb1ee76d2f32910c3e7ee492fd4dc8507bd9a479b50093840f",
+      "faceCount": 0,
+      "crop": [
+        352,
+        0,
+        576,
+        720
+      ]
     },
     {
       "id": "2005:Natalie Portman",
@@ -336,20 +341,25 @@
       "id": "2005:Lee Young-ae",
       "film": "Sympathy for Lady Vengeance",
       "role": "이금자",
-      "url": "./assets/photos/ddd8384880419a1a5caab0e8.jpg",
-      "source": "https://asianmoviepulse.com/2021/04/park-chan-wooks-sympathy-lady-vengeance/",
+      "url": "./assets/photos/8937eb91cc4e47cd386783a5.jpg",
+      "source": "https://www.yorck.de/en/films/lady-vengeance",
       "format": "JPEG",
       "size": [
         640,
         800
       ],
       "sourceSize": [
-        924,
-        589
+        1920,
+        1080
       ],
-      "sha256": "45daa99c5bc128e45e2e1299d7260b40b3d2bc0fa1c7127662dd84b79b312c85",
-      "framing": "portrait-crop-pending-visual-qa",
-      "faceCount": 0
+      "sha256": "39a4eb7020c11e34cd5a218f6aebca83c5bebbd70c74894217d84242af18dc23",
+      "faceCount": 0,
+      "crop": [
+        495,
+        0,
+        810,
+        1013
+      ]
     },
     {
       "id": "2005:Tilda Swinton",
