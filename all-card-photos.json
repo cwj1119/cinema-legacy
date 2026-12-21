@@ -500,9 +500,9 @@
       "reviewRevision": "2011-v2"
     },
     "2012:Leonardo DiCaprio": {
-      "url": "./assets/photos/95f0536e2ff883775f85eeeb.jpg",
-      "originalUrl": "https://hips.hearstapps.com/hmg-prod/images/leonardo-dicaprio-quentin-tarantino-django-desencadenado-665ef45358404.jpg?crop=0.497xw%3A0.884xh%3B0%2C0.0145xh&resize=1200%3A%2A",
-      "source": "https://www.fotogramas.es/noticias-cine/a60933540/leonardo-dicaprio-django-desencadenado-escena-mano-accidente-quentin-tarantino/",
+      "url": "./assets/photos/c88fe2fa0f0edb1bd136caf8.jpg",
+      "originalUrl": "https://i.pinimg.com/originals/95/f0/35/95f035ba9f34c478d54952a3391a40a5.jpg",
+      "source": "https://in.pinterest.com/pin/popcorn-movies--373306256614021345/",
       "film": "Django Unchained",
       "filmYear": 2012,
       "kind": "role",
@@ -512,7 +512,7 @@
       "zoom": 1,
       "fit": "cover",
       "verification": "source_matched_jpeg_decoded",
-      "reviewRevision": "2012-v1"
+      "reviewRevision": "2012-original-restored"
     },
     "2013:Leonardo DiCaprio": {
       "url": "./assets/photos/d11216a716b7a77646bec186.jpg",

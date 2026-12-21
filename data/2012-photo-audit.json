@@ -337,27 +337,27 @@
       "id": "2012:Leonardo DiCaprio",
       "film": "Django Unchained",
       "role": "캘빈 캔디",
-      "url": "./assets/photos/95f0536e2ff883775f85eeeb.jpg",
-      "source": "https://www.fotogramas.es/noticias-cine/a60933540/leonardo-dicaprio-django-desencadenado-escena-mano-accidente-quentin-tarantino/",
-      "originalUrl": "https://hips.hearstapps.com/hmg-prod/images/leonardo-dicaprio-quentin-tarantino-django-desencadenado-665ef45358404.jpg?crop=0.497xw%3A0.884xh%3B0%2C0.0145xh&resize=1200%3A%2A",
-      "sourceCaption": "Leonardo DiCaprio’s Unscripted Moment in Django Unchained",
+      "url": "./assets/photos/c88fe2fa0f0edb1bd136caf8.jpg",
+      "source": "https://in.pinterest.com/pin/popcorn-movies--373306256614021345/",
+      "originalUrl": "https://i.pinimg.com/originals/95/f0/35/95f035ba9f34c478d54952a3391a40a5.jpg",
+      "sourceCaption": "Calvin Candie with cigarette holder – restored from original 2012 role photo",
       "format": "JPEG",
       "size": [
         640,
         800
       ],
       "sourceSize": [
-        994,
-        995
+        1500,
+        1000
       ],
-      "sha256": "fd876f02c300c891a95476063eb9682496e9cd1e9b401fa4bc20102ef58257b2",
-      "rawSha256": "eb6b9b0563ad53090cab35acdd75e5ba257005ded92d8dcb413198d5ea7311d4",
-      "faceCount": 0,
+      "sha256": "c88fe2fa0f0edb1bd136caf83cbd9ddda6b63f57a112391f0e729d5910d3b246",
+      "rawSha256": "3f79441c9527a7dbdec2e0cefa1269b74455552f13a61ab4d9e0188ea5dbe08c",
+      "faceCount": 1,
       "crop": [
-        99,
+        425,
         0,
-        895,
-        995
+        1225,
+        1000
       ]
     },
     {
