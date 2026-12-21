@@ -109,7 +109,7 @@
       "id": "2007:Jeon Do-yeon",
       "film": "Secret Sunshine",
       "role": "이신애",
-      "url": "./assets/photos/7d3367ded63a2937349d194b.jpg",
+      "url": "./assets/photos/1b96b3b993ab413ed8363edd.jpg",
       "source": "https://www.imdb.com/name/nm0161133/mediaviewer/rm401719553",
       "format": "JPEG",
       "size": [
@@ -120,13 +120,13 @@
         1920,
         824
       ],
-      "sha256": "fc3fd9cbe9e1421fb60ee427f3649f31ee43f0e04fdc320801c36d1fb0b0d817",
+      "sha256": "4531a0168d3280cc610f17f6f0ad4b38ce00bedd7d836c977970c4bcea01ac7a",
       "faceCount": 0,
       "crop": [
-        591,
-        0,
-        618,
-        773
+        545,
+        23,
+        458,
+        573
       ]
     },
     {
@@ -253,24 +253,24 @@
       "id": "2007:Russell Crowe",
       "film": "3:10 to Yuma",
       "role": "Ben Wade",
-      "url": "./assets/photos/8e86f039014f8484dd286302.jpg",
-      "source": "https://theasc.com/articles/cinematic-instincts-phedon-papamichael-asc-gsc",
+      "url": "./assets/photos/1504e00fadb0dc05ef0ed8b9.jpg",
+      "source": "https://www.filmstarts.de/personen/20966/bilder/detail/?cmediafile=18897933",
       "format": "JPEG",
       "size": [
         640,
         800
       ],
       "sourceSize": [
-        3492,
-        1452
+        600,
+        400
       ],
-      "sha256": "bfdc405a30a6d849a4d843f9fe20ce625979d01e1c381940163523b88734166b",
+      "sha256": "168fad5a527a6e988a51cc0a4c94dd186f6129013ea85a781f4491d73cfecc2e",
       "faceCount": 0,
       "crop": [
-        601,
+        140,
         0,
-        598,
-        748
+        320,
+        400
       ]
     },
     {
