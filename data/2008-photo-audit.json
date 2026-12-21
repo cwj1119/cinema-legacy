@@ -1,0 +1,1191 @@
+{
+  "year": 2008,
+  "total": 50,
+  "saved": 49,
+  "missing": [
+    "2008:Anne Hathaway"
+  ],
+  "dimensions": [
+    640,
+    800
+  ],
+  "rosterAndStats": "Unchanged",
+  "rows": [
+    {
+      "id": "2008:Sean Penn",
+      "film": "Milk",
+      "role": "Harvey Milk",
+      "url": "./assets/photos/131d6005c0d108024f111695.jpg",
+      "source": "https://www.lavanguardia.com/peliculas-series/peliculas/mi-nombre-es-harvey-milk-10139",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        1280,
+        720
+      ],
+      "sha256": "03621af07e2c73b0b270f4add12e6cd8081c94a17391b43f19a9a4928ae2b409",
+      "faceCount": 0,
+      "crop": [
+        352,
+        0,
+        576,
+        720
+      ]
+    },
+    {
+      "id": "2008:Kate Winslet",
+      "film": "The Reader",
+      "role": "Hanna Schmitz",
+      "url": "./assets/photos/812aa84d5e2a0be5c6786d02.jpg",
+      "source": "https://www.virtual-history.com/movie/film/28996/the-reader/photographs",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        1000,
+        667
+      ],
+      "sha256": "6ee2018b5d392f1ffec1a43c32a1010863d3cadeb5471378afa00d01ff715140",
+      "faceCount": 0,
+      "crop": [
+        233,
+        0,
+        534,
+        667
+      ]
+    },
+    {
+      "id": "2008:Heath Ledger",
+      "film": "The Dark Knight",
+      "role": "Joker",
+      "url": "./assets/photos/18d232390d1e52deadd3deea.jpg",
+      "source": "https://www.film.at/stream/heath-ledger-beste-filme/402300443",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        1232,
+        1232
+      ],
+      "sha256": "ec9d4281b61efa663c8b2327f4a463f791e137f0f2d4486815c18a8ff838384b",
+      "faceCount": 0,
+      "crop": [
+        123,
+        0,
+        986,
+        1232
+      ]
+    },
+    {
+      "id": "2008:Penelope Cruz",
+      "film": "Vicky Cristina Barcelona",
+      "role": "María Elena",
+      "url": "./assets/photos/5714ae4d4aaa20d32fdbf375.jpg",
+      "source": "https://www.lahiguera.net/cinemania/actores/penelope_cruz/fotos/7387/",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        414,
+        600
+      ],
+      "sha256": "74bcbfc4b60c92492287ad6195ce5a54db0e495d1cfe402026933cb448757d1b",
+      "faceCount": 0,
+      "crop": [
+        0,
+        0,
+        414,
+        518
+      ]
+    },
+    {
+      "id": "2008:Robert Downey Jr.",
+      "film": "Iron Man",
+      "role": "Tony Stark",
+      "url": "./assets/photos/c279f10fcc01ed9a58b5e50b.jpg",
+      "source": "https://www.kino.de/film/avengers-the-kang-dynasty-2026/news/irres-mcu-comeback-iron-man-star-robert-downey-jr.-kehrt-in-neuer-marvel-rolle-zurueck/",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        1080,
+        1080
+      ],
+      "sha256": "8eb4d7ccea2ae89f752cfaa47a67ec5ac4699b6cefcfead12f8ca7a47ebb0a03",
+      "faceCount": 0,
+      "crop": [
+        108,
+        0,
+        864,
+        1080
+      ]
+    },
+    {
+      "id": "2008:Christian Bale",
+      "film": "The Dark Knight",
+      "role": "Bruce Wayne",
+      "url": "./assets/photos/d3ce999cc877d91d36d27db0.jpg",
+      "source": "https://ie.pinterest.com/pin/bruce-wayne-the-dark-knight--232709505739770198/",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        736,
+        736
+      ],
+      "sha256": "004d12d4eeb4619148576d0502e9c6767234965bdca58bf2512545a9aa3f4811",
+      "faceCount": 0,
+      "crop": [
+        74,
+        0,
+        589,
+        736
+      ]
+    },
+    {
+      "id": "2008:Benicio del Toro",
+      "film": "Che",
+      "role": "Ernesto Che Guevara",
+      "url": "./assets/photos/21cd42cfe3deeac5ab6a3ce1.jpg",
+      "source": "https://www.cubecinema.com/id/3299/",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        560,
+        676
+      ],
+      "sha256": "7a0b85df213cb2dcc5c4ea6ff764e8e85f9a8913e0aef5457d07f1040e0f82c5",
+      "faceCount": 0,
+      "crop": [
+        10,
+        0,
+        541,
+        676
+      ]
+    },
+    {
+      "id": "2008:Meryl Streep",
+      "film": "Doubt",
+      "role": "Sister Aloysius",
+      "url": "./assets/photos/7187873c2f78acbb545c8662.jpg",
+      "source": "https://www.csmonitor.com/The-Culture/Movies/2008/1213/p25s01-almo.html",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        1200,
+        800
+      ],
+      "sha256": "afb728c681c19d06d30db40c9f922fb1a9e66562ddaf054b54fcaf508ee47b2f",
+      "faceCount": 0,
+      "crop": [
+        280,
+        0,
+        640,
+        800
+      ]
+    },
+    {
+      "id": "2008:Mickey Rourke",
+      "film": "The Wrestler",
+      "role": "Randy Robinson",
+      "url": "./assets/photos/ae0e485084e1c3bd670f4a0d.jpg",
+      "source": "https://www.welt.de/kultur/article3276553/Mickey-Rourke-The-Wrestler-Aufgepumpt-fast-taub-verzweifelt.html",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        748,
+        421
+      ],
+      "sha256": "b95b5413b760b5e4771f0663437508655a4a0afcf1bd043f85584b9e1ac56155",
+      "faceCount": 0,
+      "crop": [
+        206,
+        0,
+        337,
+        421
+      ]
+    },
+    {
+      "id": "2008:Brad Pitt",
+      "film": "The Curious Case of Benjamin Button",
+      "role": "Benjamin Button",
+      "url": "./assets/photos/c4bc0975a7407d41e307bd65.jpg",
+      "source": "https://www.glamourmagazine.co.uk/gallery/brad-pitt-in-benjamin-button-photo-gallery",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        1280,
+        1280
+      ],
+      "sha256": "49e212e815c7d4fe329daaadb99dc07318abf9bbafbf39aa9860b437948dde43",
+      "faceCount": 0,
+      "crop": [
+        128,
+        0,
+        1024,
+        1280
+      ]
+    },
+    {
+      "id": "2008:Cate Blanchett",
+      "film": "The Curious Case of Benjamin Button",
+      "role": "Daisy",
+      "url": "./assets/photos/1719a92598447a6bba8225f9.jpg",
+      "source": "https://www.imdb.com/poll/mRqNpCbyXsA/",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        2048,
+        1362
+      ],
+      "sha256": "485d016765d3e853403fc3793efd58009025ec9b66cc4fa4058006f9fd20a393",
+      "faceCount": 0,
+      "crop": [
+        421,
+        0,
+        958,
+        1197
+      ]
+    },
+    {
+      "id": "2008:Philip Seymour Hoffman",
+      "film": "Doubt",
+      "role": "Father Flynn",
+      "url": "./assets/photos/5cabf4e5ecc7d05924eecc57.jpg",
+      "source": "https://letterboxd.com/highonfilms/story/10-best-philip-seymour-hoffman-film-performances/",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        1200,
+        675
+      ],
+      "sha256": "618431d24886471afda398fe60793ae74c8661875ac8757cdd8a190cd78467ce",
+      "faceCount": 0,
+      "crop": [
+        330,
+        0,
+        540,
+        675
+      ]
+    },
+    {
+      "id": "2008:Kristen Stewart",
+      "film": "Twilight",
+      "role": "Bella Swan",
+      "url": "./assets/photos/f321815a832d64becb01f348.jpg",
+      "source": "https://www.vogue.com/article/56-thoughts-i-had-while-rewatching-twilight",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        1439,
+        1079
+      ],
+      "sha256": "a327e931722248c828648f03e92c1a2f3ecdbe27701ec4dc5da4c223d83b050a",
+      "faceCount": 0,
+      "crop": [
+        288,
+        0,
+        863,
+        1079
+      ]
+    },
+    {
+      "id": "2008:Colin Farrell",
+      "film": "In Bruges",
+      "role": "Ray",
+      "url": "./assets/photos/c38f254fb7466ce48179ba5c.jpg",
+      "source": "https://bamfstyle.com/2023/01/24/in-bruges-farrell/",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        1530,
+        1989
+      ],
+      "sha256": "ff4719708594fdba776feb31c062e5373a99ef870796818e2e69e74a3bf0f40d",
+      "faceCount": 0,
+      "crop": [
+        0,
+        0,
+        1385,
+        1731
+      ]
+    },
+    {
+      "id": "2008:Ralph Fiennes",
+      "film": "In Bruges",
+      "role": "Harry",
+      "url": "./assets/photos/83fc2f32fd663290462994fb.jpg",
+      "source": "https://www.csfd.sk/en/film/228433-in-bruges/reviews/",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        639,
+        800
+      ],
+      "sha256": "e95ec0832718212afc6f392573e8eee34fab2cfbcc47da6a3dee700293d91074",
+      "faceCount": 0,
+      "crop": [
+        0,
+        0,
+        639,
+        799
+      ]
+    },
+    {
+      "id": "2008:Amy Adams",
+      "film": "Doubt",
+      "role": "Sister James",
+      "url": "./assets/photos/352ee1cba73abad96eb4159e.jpg",
+      "source": "https://www.csfd.cz/film/233931-pochyby/recenze/",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        936,
+        1409
+      ],
+      "sha256": "6839b994c0a7acffbc613a6aafbb579846d1df6533e766fbdafb21e10b362328",
+      "faceCount": 0,
+      "crop": [
+        0,
+        0,
+        936,
+        1170
+      ]
+    },
+    {
+      "id": "2008:Harrison Ford",
+      "film": "Indiana Jones and the Kingdom of the Crystal Skull",
+      "role": "Indiana Jones",
+      "url": "./assets/photos/261c09c74d38092d3c87d15a.jpg",
+      "source": "https://www.statesidestills.com/d/ford_harrison_indiana_jones_and_the_kingdom_of_the_crystal_skull_36657.php",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        400,
+        500
+      ],
+      "sha256": "3431b1f6cb26fa7d7aee53319060896e7593140958f54a579beed76c6aa043e2",
+      "faceCount": 0,
+      "crop": [
+        0,
+        0,
+        400,
+        500
+      ]
+    },
+    {
+      "id": "2008:Kim Yoon-seok",
+      "film": "The Chaser",
+      "role": "엄중호",
+      "url": "./assets/photos/26c09532f1b251293455577e.jpg",
+      "source": "https://www.filmtotaal.nl/film/15531",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        1280,
+        720
+      ],
+      "sha256": "420aec1931dfc9d12fa4be0bec86041c1b5178b140ecdbe578301c6e1fb2cf1d",
+      "faceCount": 0,
+      "crop": [
+        352,
+        0,
+        576,
+        720
+      ]
+    },
+    {
+      "id": "2008:Ben Stiller",
+      "film": "Tropic Thunder",
+      "role": "Tugg Speedman",
+      "url": "./assets/photos/1e1b7b3e42db417decd4b90a.jpg",
+      "source": "https://www.slashfilm.com/702924/movies-like-tropic-thunder-that-will-surely-make-you-laugh/",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        1600,
+        898
+      ],
+      "sha256": "e46c5c92264919aaab5e51dde6e93cfe0e78de7327eb6e3a86617227490eaf00",
+      "faceCount": 0,
+      "crop": [
+        441,
+        0,
+        718,
+        898
+      ]
+    },
+    {
+      "id": "2008:Russell Crowe",
+      "film": "Body of Lies",
+      "role": "Ed Hoffman",
+      "url": "./assets/photos/7a213649d8615dc0fd7e3b34.jpg",
+      "source": "https://www.gazetadopovo.com.br/caderno-g/leonardo-dicaprio-e-russell-crowe-sao-agentes-da-cia-em-rede-de-mentiras-ba0ie9ac6e703ppg29rhj5v0u/",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        660,
+        440
+      ],
+      "sha256": "ad7edd686b0622298c4d85ca27cf78fae3a6db052eaab7121c0165049f10e4df",
+      "faceCount": 0,
+      "crop": [
+        154,
+        0,
+        352,
+        440
+      ]
+    },
+    {
+      "id": "2008:Viola Davis",
+      "film": "Doubt",
+      "role": "Mrs. Miller",
+      "url": "./assets/photos/6605b060cb6876a6e37453b6.jpg",
+      "source": "https://www.vanityfair.com/hollywood/photos/2021/04/viola-davis-10-most-iconic-roles?srsltid=AfmBOoqglrD4giRUuxHyfubvJl59v4faKkggwGP6VyJIrMGEvwhiJwPT",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        1024,
+        843
+      ],
+      "sha256": "1b36a6a6049137f8d31483c0e656b6a94264e8863293cc6cfb5164708646a492",
+      "faceCount": 0,
+      "crop": [
+        175,
+        0,
+        674,
+        843
+      ]
+    },
+    {
+      "id": "2008:Jean-Claude Van Damme",
+      "film": "JCVD",
+      "role": "Jean-Claude Van Damme",
+      "url": "./assets/photos/14d14ed60c5bdde82209a76b.jpg",
+      "source": "https://www.avcesar.com/critique/jcvd-1319",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        580,
+        386
+      ],
+      "sha256": "46dac351c4c05b5b30c763a97f18e33e6137d3a96993e40133fcb57d16dd23ad",
+      "faceCount": 0,
+      "crop": [
+        136,
+        0,
+        309,
+        386
+      ]
+    },
+    {
+      "id": "2008:Marisa Tomei",
+      "film": "The Wrestler",
+      "role": "Cassidy",
+      "url": "./assets/photos/4a6f4f25fd0be815d42e232c.jpg",
+      "source": "https://www.imdb.com/title/tt1125849/characters/nm0000673/",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        1099,
+        1630
+      ],
+      "sha256": "ee47b282793351861cda20f1877c0c127e17eaf1616bc7d3630f945df3f2bac0",
+      "faceCount": 0,
+      "crop": [
+        0,
+        0,
+        1099,
+        1374
+      ]
+    },
+    {
+      "id": "2008:Clint Eastwood",
+      "film": "Gran Torino",
+      "role": "Walt Kowalski",
+      "url": "./assets/photos/a05ca158797949b71bb38c84.jpg",
+      "source": "https://www.filmstarts.de/nachrichten/1000102111.html",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        1280,
+        720
+      ],
+      "sha256": "8e9a2846641a6d95b4da3b5266c791b77600808dd9155533aae9c71a5f46677a",
+      "faceCount": 0,
+      "crop": [
+        352,
+        0,
+        576,
+        720
+      ]
+    },
+    {
+      "id": "2008:Aaron Eckhart",
+      "film": "The Dark Knight",
+      "role": "Harvey Dent",
+      "url": "./assets/photos/460cfda47067cada4b5243e4.jpg",
+      "source": "https://chrisnolan.wikia.com/wiki/Harvey_Dent",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        1280,
+        800
+      ],
+      "sha256": "a0753d36c61086613493ffbab79e4d1d5ac1e4de192464468f6f06e4c8f624f6",
+      "faceCount": 0,
+      "crop": [
+        320,
+        0,
+        640,
+        800
+      ]
+    },
+    {
+      "id": "2008:Donnie Yen",
+      "film": "Ip Man",
+      "role": "Ip Man",
+      "url": "./assets/photos/aab25da0055ceedd77592744.jpg",
+      "source": "https://www.silenzioinsala.com/blog/post/75667/ip-man",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        1080,
+        720
+      ],
+      "sha256": "d129cb885e64b3ddf7356b2f79ffffb7665c26718308c6dae4a27ec6cb03e2e0",
+      "faceCount": 0,
+      "crop": [
+        252,
+        0,
+        576,
+        720
+      ]
+    },
+    {
+      "id": "2008:Irrfan Khan",
+      "film": "Slumdog Millionaire",
+      "role": "Police Inspector",
+      "url": "./assets/photos/99ec901e43d92bd4a68989d1.jpg",
+      "source": "https://nicksfilmjottings.blogspot.com/2020/06/slumdog-millionaire-2008-danny-boyle.html",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        1200,
+        630
+      ],
+      "sha256": "9f61fdec20918b563f39e5cd023a89029495027134059bacb4f1bb75d7ec017e",
+      "faceCount": 0,
+      "crop": [
+        348,
+        0,
+        504,
+        630
+      ]
+    },
+    {
+      "id": "2008:Will Smith",
+      "film": "Seven Pounds",
+      "role": "Ben Thomas",
+      "url": "./assets/photos/298916a3373ec61ded7c8651.jpg",
+      "source": "https://zloteprzeboje.pl/rozrywka/polacy-nie-oderwa-sie-od-telewizorow-hit-z-netflixa-zarobil-az-169-tys",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        1920,
+        1080
+      ],
+      "sha256": "df34c37511aca068070154c8ec2bc051eb0ceb798ad10338ae5a0ecfe83f6bec",
+      "faceCount": 0,
+      "crop": [
+        495,
+        0,
+        810,
+        1013
+      ]
+    },
+    {
+      "id": "2008:James McAvoy",
+      "film": "Wanted",
+      "role": "Wesley Gibson",
+      "url": "./assets/photos/e8705da6f9222e0957b63102.jpg",
+      "source": "https://www.afisha.ru/movie/osobo-opasen-181128/reviews/",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        1920,
+        1080
+      ],
+      "sha256": "83b6bd2c61690af672c0bc26b6ff3d28d1586b4720feda62f053b13e997b5897",
+      "faceCount": 0,
+      "crop": [
+        495,
+        0,
+        810,
+        1013
+      ]
+    },
+    {
+      "id": "2008:Michelle Williams",
+      "film": "Wendy and Lucy",
+      "role": "Wendy Carroll",
+      "url": "./assets/photos/f637c0055c279d2658c726cb.jpg",
+      "source": "https://www.moma.org/calendar/events/3468",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        2000,
+        1119
+      ],
+      "sha256": "1bedb569dc58c15b5d85616f2040de7e32af84ba97fb7df74b15c9564d04b77c",
+      "faceCount": 0,
+      "crop": [
+        497,
+        0,
+        806,
+        1007
+      ]
+    },
+    {
+      "id": "2008:Frank Langella",
+      "film": "Frost/Nixon",
+      "role": "",
+      "url": "./assets/photos/864d78ebc62d11e3e672cc86.jpg",
+      "source": "https://filmfed.com/movies/7ffu6l0f0of-frostnixon",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        1920,
+        1080
+      ],
+      "sha256": "fef0704beca624f4dadb60ca9b066df820183ab88c94028e5f4f26a1fe36708d",
+      "faceCount": 0,
+      "crop": [
+        495,
+        0,
+        810,
+        1013
+      ]
+    },
+    {
+      "id": "2008:Robert Pattinson",
+      "film": "Twilight",
+      "role": "Edward Cullen",
+      "url": "./assets/photos/0f38f80d6a016a40f449c644.jpg",
+      "source": "https://wegotthiscovered.com/celebrities/oh-wow-some-joker-thought-robert-pattinson-quit-acting-after-twilight-and-things-quickly-got-airport-awkward/",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        1200,
+        675
+      ],
+      "sha256": "ab79d74a65af49bb155750cd502685a65baf019f9a1f67a301bf19cfd01cbdc6",
+      "faceCount": 0,
+      "crop": [
+        330,
+        0,
+        540,
+        675
+      ]
+    },
+    {
+      "id": "2008:Josh Brolin",
+      "film": "Milk",
+      "role": "",
+      "url": "./assets/photos/711d2ddb8e3ef2d7ecf5fed1.jpg",
+      "source": "https://www.gamereactor.eu/josh-brolins-top-five-performances-1430853/",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        1468,
+        1074
+      ],
+      "sha256": "6d332104085e356caaaa6999d3da218a4a1c0fdf9befa858186b075692003295",
+      "faceCount": 0,
+      "crop": [
+        304,
+        0,
+        859,
+        1074
+      ]
+    },
+    {
+      "id": "2008:Richard Jenkins",
+      "film": "The Visitor",
+      "role": "",
+      "url": "./assets/photos/9613de13cd29c043d329ae68.jpg",
+      "source": "https://www.imdb.com/title/tt0857191/mediaviewer/rm3404157952/",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        1000,
+        669
+      ],
+      "sha256": "6aa0b9a5ca1f0bf5a12836eccef70dabc897ee207f17b4d39aa3c38959de4062",
+      "faceCount": 0,
+      "crop": [
+        232,
+        0,
+        535,
+        669
+      ]
+    },
+    {
+      "id": "2008:Melissa Leo",
+      "film": "Frozen River",
+      "role": "",
+      "url": "./assets/photos/6f4282b2a9fa2a3c3907933d.jpg",
+      "source": "https://www.sfgate.com/movies/article/Movie-review-Frozen-River-3273203.php",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        525,
+        432
+      ],
+      "sha256": "867dfa4f9ba563cc1fa45f043c15ddbe6efac5f820f900e51e258a0f4a7486be",
+      "faceCount": 0,
+      "crop": [
+        90,
+        0,
+        346,
+        432
+      ]
+    },
+    {
+      "id": "2008:Angelina Jolie",
+      "film": "Changeling",
+      "role": "",
+      "url": "./assets/photos/1af5b92fb72a9ee2b4c6e709.jpg",
+      "source": "https://movieplayer.it/news/changeling-storia-vera-ha-ispirato-film-angelina-jolie_89362/",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        1200,
+        900
+      ],
+      "sha256": "c4970413c497a1be0eb49592e4aefdab2f3ee6d0854a087dba310b85f0e798ff",
+      "faceCount": 0,
+      "crop": [
+        240,
+        0,
+        720,
+        900
+      ]
+    },
+    {
+      "id": "2008:Javier Bardem",
+      "film": "Vicky Cristina Barcelona",
+      "role": "",
+      "url": "./assets/photos/ba18a9ec5dc80c7264585bd7.jpg",
+      "source": "https://www.pinterest.com/pin/594967800758641024/",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        436,
+        600
+      ],
+      "sha256": "083f2a3d7eadafa0c5724a2aca37a1eb3f28f92c5a7289f9bb38128d2bfcb339",
+      "faceCount": 0,
+      "crop": [
+        0,
+        0,
+        436,
+        545
+      ]
+    },
+    {
+      "id": "2008:Al Pacino",
+      "film": "88 Minutes",
+      "role": "Jack Gramm",
+      "url": "./assets/photos/773efbcc6b6092f2b4a98c39.jpg",
+      "source": "https://www.imdb.com/fr/title/tt0411061/",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        1360,
+        2048
+      ],
+      "sha256": "c8f248a330601be5fd547333bc092947f6cad2756a9113259a11654bf9d3f48b",
+      "faceCount": 0,
+      "crop": [
+        0,
+        0,
+        1195,
+        1494
+      ]
+    },
+    {
+      "id": "2008:Brendan Gleeson",
+      "film": "In Bruges",
+      "role": "",
+      "url": "./assets/photos/778146b93d713073e270518c.jpg",
+      "source": "https://almostginger.com/in-bruges-filming-locations/",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        1536,
+        647
+      ],
+      "sha256": "8b3315a28c69484fc26dc676efc53a0d5d4690778db8aaf7ba1bb9d218b26ef0",
+      "faceCount": 0,
+      "crop": [
+        509,
+        0,
+        518,
+        647
+      ]
+    },
+    {
+      "id": "2008:Leonardo DiCaprio",
+      "film": "Revolutionary Road",
+      "role": "",
+      "url": "./assets/photos/dd91487e377e631cff8db00b.jpg",
+      "source": "https://uk.pinterest.com/pin/leonardo-dicaprio-revolutionary-road--602567625174494099/",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        736,
+        736
+      ],
+      "sha256": "a4aa3f8401a3e0894c782091b9940918a73e1dfb2b5ff9a2357f4b0eb19212a8",
+      "faceCount": 0,
+      "crop": [
+        74,
+        0,
+        589,
+        736
+      ]
+    },
+    {
+      "id": "2008:Jim Carrey",
+      "film": "Yes Man",
+      "role": "Carl Allen",
+      "url": "./assets/photos/f008d31b43881981700db33d.jpg",
+      "source": "https://www.mymovies.it/film/2008/yesman/",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        800,
+        756
+      ],
+      "sha256": "86a34d5614ff429a406faafa3f2d0c3895c5366f85db82f4e0db73bba0738f36",
+      "faceCount": 0,
+      "crop": [
+        98,
+        0,
+        605,
+        756
+      ]
+    },
+    {
+      "id": "2008:Masahiro Motoki",
+      "film": "Departures",
+      "role": "",
+      "url": "./assets/photos/923c5e53ffea8017bdb18eee.jpg",
+      "source": "https://www.mymovies.it/film/2008/departures/foto/32761/",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        420,
+        500
+      ],
+      "sha256": "44d72c36f655ec2d28e21c503382770f7f8bf2dd8e02cbd6fbdf0525f058cd16",
+      "faceCount": 0,
+      "crop": [
+        10,
+        0,
+        400,
+        500
+      ]
+    },
+    {
+      "id": "2008:Michael Fassbender",
+      "film": "Hunger",
+      "role": "",
+      "url": "./assets/photos/05cab0d13f8446c822d12d27.jpg",
+      "source": "https://www.filmweb.pl/film/G%C5%82%C3%B3d-2008-470880",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        650,
+        410
+      ],
+      "sha256": "d9ac1b315de266bdc6aa4aa283480b54d20a37121c99a9ee6376d00bae62ac4b",
+      "faceCount": 0,
+      "crop": [
+        161,
+        0,
+        328,
+        410
+      ]
+    },
+    {
+      "id": "2008:Toni Servillo",
+      "film": "Gomorrah",
+      "role": "",
+      "url": "./assets/photos/244c495dc2f22b13e9607510.jpg",
+      "source": "https://www.mymovies.it/film/2008/gomorra/foto/255003/",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        1280,
+        720
+      ],
+      "sha256": "d95dc933fd30f27f80fcff484d08662b21eb754fad98b429802ec5f17fcf0f0a",
+      "faceCount": 0,
+      "crop": [
+        352,
+        0,
+        576,
+        720
+      ]
+    },
+    {
+      "id": "2008:Ha Jung-woo",
+      "film": "The Chaser",
+      "role": "",
+      "url": "./assets/photos/0cd3e3e32d7683bdfe623db2.jpg",
+      "source": "https://www.vogue.com.tw/movie/content-38073",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        1024,
+        683
+      ],
+      "sha256": "7a584b972afd601c94d7f28c02963183f23dc0323eaef9dff83d7a78b70de4cb",
+      "faceCount": 0,
+      "crop": [
+        239,
+        0,
+        546,
+        683
+      ]
+    },
+    {
+      "id": "2008:Daniel Craig",
+      "film": "Quantum of Solace",
+      "role": "",
+      "url": "./assets/photos/95157edbded8f49e8c153c23.jpg",
+      "source": "https://whatculture.com/film/james-bond-the-true-story-of-quantum-of-solaces-failure?page=5",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        1200,
+        675
+      ],
+      "sha256": "d5265aae0ccb95ed4d4e7c435f02b47f78db9b969966cc328fa77c834f3be33f",
+      "faceCount": 0,
+      "crop": [
+        330,
+        0,
+        540,
+        675
+      ]
+    },
+    {
+      "id": "2008:Tom Cruise",
+      "film": "Tropic Thunder",
+      "role": "Les Grossman",
+      "url": "./assets/photos/0f0e3984b1154386fda94ae7.jpg",
+      "source": "https://www.gamesradar.com/entertainment/comedy-movies/tom-cruise-had-two-bizarre-requests-for-tropic-thunder-according-to-ben-stiller/",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        1080,
+        1080
+      ],
+      "sha256": "66b25fee0f993192d3ed2ee9e6b199f1e49684b8426ef0752183af2df97000be",
+      "faceCount": 0,
+      "crop": [
+        108,
+        0,
+        864,
+        1080
+      ]
+    },
+    {
+      "id": "2008:Liam Neeson",
+      "film": "Taken",
+      "role": "",
+      "url": "./assets/photos/a63f53c5cb813053d84c83ec.jpg",
+      "source": "https://www.adorocinema.com/personalidades/personalidade-5568/fotos/detalhe/?cmediafile=18886463",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        600,
+        400
+      ],
+      "sha256": "697084ac022118ac6dd604341317d3032cd48e6e8cddac7c72e5fc02681a6293",
+      "faceCount": 0,
+      "crop": [
+        140,
+        0,
+        320,
+        400
+      ]
+    },
+    {
+      "id": "2008:Jason Statham",
+      "film": "Death Race",
+      "role": "Jensen Ames",
+      "url": "./assets/photos/f65fe89ea46994b955083483.jpg",
+      "source": "https://www.philo.com/player/show/U2hvdzo2MDg1NDg4OTk2NDg0NTQxODI",
+      "format": "JPEG",
+      "size": [
+        640,
+        800
+      ],
+      "sourceSize": [
+        420,
+        630
+      ],
+      "sha256": "f5de8509a784a217999fdd57e404fb724e509a444f710732134fb669b2b3e7a9",
+      "faceCount": 0,
+      "crop": [
+        0,
+        0,
+        420,
+        525
+      ]
+    }
+  ]
+}
