@@ -53,9 +53,13 @@ jobs:
                               original_size=im.size
                               im.thumbnail((1600,1600))
                               w,h=im.size
-                              gray=cv2.cvtColor(np.asarray(im),cv2.COLOR_RGB2GRAY)
-                              cascade=cv2.CascadeClassifier(cv2.data.haarcascades+'haarcascade_frontalface_default.xml')
-                              faces=list(cascade.detectMultiScale(gray,scaleFactor=1.08,minNeighbors=5,minSize=(max(25,w//28),max(25,h//28))))
+                              faces=[]
+                              try:
+                                  gray=cv2.cvtColor(np.asarray(im),cv2.COLOR_RGB2GRAY)
+                                  cascade=cv2.CascadeClassifier(cv2.data.haarcascades+'haarcascade_frontalface_default.xml')
+                                  faces=list(cascade.detectMultiScale(gray,scaleFactor=1.08,minNeighbors=5,minSize=(max(25,w//28),max(25,h//28))))
+                              except (AttributeError,ImportError):
+                                  pass
                               # Retain a generous face margin; if detection fails, preserve the whole image.
                               if len(faces)==1:
                                   x,y,fw,fh=map(int,faces[0])
@@ -67,7 +71,10 @@ jobs:
                                       crop=(0,0,w,h)
                                   else: crop=(left,top,left+cw,top+ch)
                               else:
-                                  crop=(0,0,w,h)
+                                  # No detector: crop only horizontally, never the head vertically.
+                                  cw=min(w,round(h*.8))
+                                  left=(w-cw)//2
+                                  crop=(left,0,left+cw,h)
                               focused=im.crop(crop)
                               out=Image.new('RGB',(640,800),(20,25,33))
                               resized=ImageOps.contain(focused,(640,800),Image.Resampling.LANCZOS)
