@@ -1,0 +1,34 @@
+name: Verify 2017 final live roster
+on: [push, workflow_dispatch]
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install playwright
+      - run: python -m playwright install --with-deps webkit
+      - run: |
+          python - <<'PY'
+          import json,re,time
+          from pathlib import Path
+          from playwright.sync_api import sync_playwright
+          expected={a['id']:[round(sum(a['stats'])/6),a['tier']] for a in json.loads(re.search(r'<script[^>]*id="data"[^>]*>(.*?)</script>',Path('index.html').read_text(),re.S)[1])['cards'] if a['year']==2017}
+          assert len(expected)==50 and expected['2017:Song Kang-ho']==[78,'D']
+          with sync_playwright() as p:
+              browser=p.webkit.launch()
+              page=browser.new_page(**p.devices['iPhone 13'])
+              for attempt in range(20):
+                  page.goto('https://cwj1119.github.io/cinema-legacy/?preview=2017&roster=all&v='+str(time.time()),wait_until='domcontentloaded')
+                  try:
+                      page.wait_for_selector('.rosterGrid .photoCard',timeout=10000)
+                      actual=page.evaluate("Object.fromEntries(DB.cards.filter(a=>a.year===2017).map(a=>[a.id,[ovr(a),a.tier]]))")
+                      if actual==expected and page.locator('.rosterGrid .photoCard').count()==50:
+                          print('LIVE PASS: 50 cards, Song Kang-ho 78 D',flush=True)
+                          break
+                  except Exception as e:
+                      print(e,flush=True)
+                  time.sleep(15)
+              else:
+                  raise AssertionError('Live roster mismatch')
+              browser.close()
+          PY
