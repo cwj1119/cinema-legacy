@@ -1,0 +1,34 @@
+name: Verify 2025 live balance
+on: [push, workflow_dispatch]
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install playwright
+      - run: python -m playwright install --with-deps webkit
+      - run: |
+          python - <<'PY'
+          import json,re,time
+          from playwright.sync_api import sync_playwright
+          s=open('index.html').read()
+          db=json.loads(re.search(r'<script[^>]*id="data"[^>]*>(.*?)</script>',s,re.S)[1])
+          expected={a['id']:{'ovr':int(sum(a['stats'])/6+0.5),'tier':a['tier']} for a in db['cards'] if a['year']==2025}
+          assert len(expected)==50
+          with sync_playwright() as p:
+              b=p.webkit.launch()
+              page=b.new_page(**p.devices['iPhone 13'])
+              for i in range(15):
+                  try:
+                      page.goto('https://cwj1119.github.io/cinema-legacy/?preview=2025&roster=all&v='+str(time.time_ns()),wait_until='domcontentloaded')
+                      page.locator('.rosterGrid .photoCard').first.wait_for()
+                      actual=page.evaluate("""() => Object.fromEntries([...document.querySelectorAll('.rosterGrid .photoCard')].map(c=>[c.querySelector('.portrait').dataset.photoId,{ovr:parseInt(c.querySelector('.miniOvr').textContent),tier:c.querySelector('.miniTop b').textContent.trim()}]))""")
+                      assert actual==expected, [(k,expected[k],actual.get(k)) for k in expected if expected[k]!=actual.get(k)]
+                      print('LIVE WEBKIT PASS 50/50',actual,flush=True)
+                      break
+                  except Exception as e:
+                      print(e,flush=True)
+                      if i==14: raise
+                      time.sleep(5)
+              b.close()
+          PY
