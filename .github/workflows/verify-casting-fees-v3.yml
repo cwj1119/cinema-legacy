@@ -1,0 +1,62 @@
+name: Verify annual and legend casting fee revision
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/verify-casting-fees-v3.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+      - run: pip install playwright
+      - run: python -m playwright install --with-deps webkit
+      - name: Verify all 1910 records and live roster prices
+        run: |
+          python - <<'PY'
+          import json, re, pathlib, subprocess, time
+          from playwright.sync_api import sync_playwright
+          def db(s): return json.loads(re.search(r'<script[^>]*id="data"[^>]*>(.*?)</script>',s,re.S).group(1))
+          old=db(subprocess.check_output(['git','show','HEAD^:index.html'],text=True))
+          new=db(pathlib.Path('index.html').read_text())
+          audit=json.loads(pathlib.Path('data/casting-fee-audit-v3.json').read_text())
+          assert len(new['cards'])==1910==len(old['cards'])==len(audit['cards'])
+          assert {k:v for k,v in old.items() if k!='cards'}=={k:v for k,v in new.items() if k!='cards'}
+          keys={'fee','feeMethod','feeRevision'}
+          expected={}
+          for a,b,c in zip(old['cards'],new['cards'],audit['cards']):
+              assert {k:v for k,v in a.items() if k not in keys}=={k:v for k,v in b.items() if k not in keys}
+              assert a['id']==b['id']==c['id'] and a['fee']==c['previous'] and b['fee']==c['fee'] and b['fee']>0
+              assert b['feeRevision']=='historical-market-fees-v3'
+              expected[b['id']]=b['fee']
+          print('LOCAL PASS: 1910 prices and unchanged all non-fee data',flush=True)
+          with sync_playwright() as p:
+              browser=p.webkit.launch()
+              page=browser.new_page(**p.devices['iPhone 13'])
+              base='https://cwj1119.github.io/cinema-legacy/'
+              for attempt in range(35):
+                  try:
+                      page.goto(base+'?preview=2026&roster=all&v='+str(time.time_ns()),wait_until='domcontentloaded',timeout=30000)
+                      page.wait_for_function("DB.cards.length===1910 && DB.cards.every(a=>a.feeRevision==='historical-market-fees-v3')",timeout=5000)
+                      assert page.evaluate("Object.fromEntries(DB.cards.map(a=>[a.id,a.fee]))")==expected
+                      break
+                  except Exception as e:
+                      print('Waiting for live deployment',attempt+1,str(e)[:200],flush=True)
+                      if attempt==34: raise
+                      time.sleep(8)
+              for y in [1990,1994,1996,2000,2008,2015,2023,2026]:
+                  page.goto(base+'?preview='+str(y)+'&roster=all&v='+str(time.time_ns()),wait_until='domcontentloaded')
+                  page.wait_for_function("document.querySelectorAll('.rosterGrid .photoCard').length===50")
+                  rows=page.locator('.rosterGrid .photoCard').evaluate_all("""els=>els.map(e=>({id:e.querySelector('.portrait').dataset.photoId,fee:e.querySelector('.miniCost').textContent.trim()}))""")
+                  assert len(rows)==50
+                  for r in rows:
+                      assert float(r['fee'].replace('$','').replace('M',''))==expected[r['id']],r
+                  print('LIVE WEBKIT PRICE PASS',y,len(rows),flush=True)
+              browser.close()
+          print('LIVE PASS: all 1910 database fees; 400 displayed annual card prices',flush=True)
+          PY
