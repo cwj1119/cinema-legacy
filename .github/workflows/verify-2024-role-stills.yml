@@ -59,7 +59,8 @@ jobs:
               assert len({r['src'] for r in rows})==50
               for r in rows: print(r['id'],r['w'],r['h'],'rendered',r['src'],flush=True)
               print('LIVE WEBKIT PASS: 50/50 actual JPEG portraits rendered, unique URLs, Korean names, unchanged OVR and tiers',flush=True)
-              page.screenshot(path='2024-live-webkit.png',full_page=True)
+              page.evaluate('window.scrollTo(0,0)')
+              page.screenshot(path='2024-live-webkit.png',full_page=False,scale='css')
               browser.close()
           PY
       - uses: actions/upload-artifact@v4
