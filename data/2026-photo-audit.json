@@ -1,0 +1,1108 @@
+{
+  "year": 2026,
+  "scope": "50 final actors; only roleImage fields changed",
+  "sourceRights": "Publicly accessible film stills and distributor images; redistribution rights not independently verified",
+  "verification": "Local JPEG decoding and visual review complete; live browser verification triggered by workflow",
+  "images": [
+    {
+      "id": "2026:Meryl Streep",
+      "name": "메릴 스트립",
+      "film": "악마는 프라다를 입는다 2",
+      "source": "20 Thoughts I Had While Watching The Devil Wears Prada 2 (https://www.voguehk.com/en/article/art-lifestyle/20-thoughts-i-had-while-watching-the-devil-wears-prada-2/)",
+      "originalUrl": "https://img.voguehk.com/media/2026/05/01091951/Screenshot-2026-05-01-at-9.19.16-AM.png",
+      "path": "assets/photos/7e59ddabf0d45d9720d4043c.jpg",
+      "sourceSize": [
+        1566,
+        1260
+      ],
+      "crop": [
+        279,
+        0,
+        1287,
+        1260
+      ],
+      "width": 640,
+      "height": 800,
+      "sha256": "7e59ddabf0d45d9720d4043c4b6f3b5c6bf38ec7dcbe200ac306592825af19cf",
+      "blob": "a00842f096863f334511e5aa9826ddb648b2c43f"
+    },
+    {
+      "id": "2026:Julianne Moore",
+      "name": "줄리앤 무어",
+      "film": "더 데뷔",
+      "source": "A Grande Estreia - Festival do Rio (https://www.festivaldorio.com.br/br/filmes/the-debut)",
+      "originalUrl": "https://s3.amazonaws.com/festivaldorio/2026/site/peliculas/large2/thedebu_f01cor_2026118394.jpg",
+      "path": "assets/photos/ec9f81789f7e47258ce1fcc8.jpg",
+      "sourceSize": [
+        1920,
+        1281
+      ],
+      "crop": [
+        578,
+        6,
+        1265,
+        865
+      ],
+      "width": 640,
+      "height": 800,
+      "sha256": "ec9f81789f7e47258ce1fcc8e99a4468371e39104604b6f6b1250ed492f15f01",
+      "blob": "9214cfdf2ad40507b73e165e40405e51307c27bd"
+    },
+    {
+      "id": "2026:Olivia Colman",
+      "name": "올리비아 콜먼",
+      "film": "엘시노어",
+      "source": "Digital Spy first look (https://www.digitalspy.com/movies/a73617879/olivia-colman-andrew-scott-elsinore-first-look/)",
+      "originalUrl": "https://hips.hearstapps.com/hmg-prod/images/ce19ecc4-6225-41eb-81ef-5b5d41a42a26.jpg",
+      "path": "assets/photos/2333833375db7856d36af9e4.jpg",
+      "sourceSize": [
+        2200,
+        1467
+      ],
+      "crop": [
+        1100,
+        0,
+        2156,
+        1320
+      ],
+      "width": 640,
+      "height": 800,
+      "sha256": "2333833375db7856d36af9e44b373a5a9391dad01a4a7884b22710d3acb858da",
+      "blob": "9dbe3588bb824de0c69bf871ddecc23eaa5ca9c0"
+    },
+    {
+      "id": "2026:Matt Damon",
+      "name": "맷 데이먼",
+      "film": "오디세이",
+      "source": "12 movies you won’t want to miss at the cinema in 2026 – The Irish News (https://www.irishnews.com/entertainment/12-movies-you-wont-want-to-miss-at-the-cinema-in-2026-6TLSH2OEQFBH7O4PHEVWHQJV24/)",
+      "originalUrl": "https://www.irishnews.com/resizer/v2/YYBUMCFC2ZHNXAWXNDI3LFSNAA.jpg?auth=13b2407e738a18387c98caddc0f8d33e38d504f2accd33ed74f3d9f75a96a92c&height=1440&width=1440",
+      "path": "assets/photos/d7f8d1cdf28af3ae322bf5fd.jpg",
+      "sourceSize": [
+        1440,
+        1440
+      ],
+      "crop": [
+        259,
+        29,
+        1181,
+        1181
+      ],
+      "width": 640,
+      "height": 800,
+      "sha256": "d7f8d1cdf28af3ae322bf5fdf7492cd1f5b048c65e436898ae44f69613614435",
+      "blob": "ad2320d0988ec9f1ddc09995d14cc2e96c9f1b38"
+    },
+    {
+      "id": "2026:Ryan Gosling",
+      "name": "라이언 고슬링",
+      "film": "프로젝트 헤일메리",
+      "source": "'Project Hail Mary' Ending Explained: Why That Twist Is So Essential, According To The Author (https://www.inverse.com/entertainment/project-hail-mary-ending-explained-twist-ryland-grace-andy-weir)",
+      "originalUrl": "https://imgix.bustle.com/uploads/image/2026/3/18/407a692d/ryan-gosling-hail-mary.jpeg?crop=faces&fit=crop&fm=jpg&h=1200&w=1200",
+      "path": "assets/photos/6d308ce14849feebfb045f0c.jpg",
+      "sourceSize": [
+        1200,
+        1200
+      ],
+      "crop": [
+        96,
+        0,
+        1056,
+        1200
+      ],
+      "width": 640,
+      "height": 800,
+      "sha256": "6d308ce14849feebfb045f0c22728a14352ef9e7c2fecdb92b165257fe532d51",
+      "blob": "36628a5b2dd0b4128e758400afd2051710c615d0"
+    },
+    {
+      "id": "2026:Natalie Portman",
+      "name": "나탈리 포트만",
+      "film": "더 갤러리스트",
+      "source": "12 Films to Look Out for at the 2026 Sundance Film Festival | Vogue (https://www.vogue.com/article/anticipated-releases-sundance-film-festival-2026)",
+      "originalUrl": "https://assets.vogue.com/photos/695d4039b1736ffccb097a06/2%3A3/w_960%2Ch_1440%2Cc_limit/The_Gallerist-Still_1.jpg",
+      "path": "assets/photos/d7dc3d4ce9bb5f94a561c08c.jpg",
+      "sourceSize": [
+        960,
+        1440
+      ],
+      "crop": [
+        0,
+        120,
+        960,
+        1320
+      ],
+      "width": 640,
+      "height": 800,
+      "sha256": "d7dc3d4ce9bb5f94a561c08cf363c6ee27a9136abf0933d436a19b367d1534c2",
+      "blob": "4974ba706b26cc1e9e5fd70323211a595d5c7fb9"
+    },
+    {
+      "id": "2026:Zendaya",
+      "name": "젠데이아",
+      "film": "듄: 파트 3",
+      "source": "Dune: Part Three (2026) - IMDb (https://www.imdb.com/title/tt31378509/)",
+      "originalUrl": "https://m.media-amazon.com/images/M/MV5BMmE2YTRmZDAtZmM0ZS00YWJlLWE2NGMtYmFmYzJiMzhkYzhjXkEyXkFqcGc%40._V1_.jpg",
+      "path": "assets/photos/25679d1652c55c9a3da360e2.jpg",
+      "sourceSize": [
+        4313,
+        3007
+      ],
+      "crop": [
+        911,
+        0,
+        3316,
+        3007
+      ],
+      "width": 640,
+      "height": 800,
+      "sha256": "25679d1652c55c9a3da360e2192027290932077505a901852b7111b077a76bc0",
+      "blob": "27bc34e83a0ecea62c89f10778eb6dbc04d5681a"
+    },
+    {
+      "id": "2026:Pedro Pascal",
+      "name": "페드로 파스칼",
+      "film": "만달로리안과 그로구",
+      "source": "Pedro Pascal is unmasked and back in gunslinging action in new Mandalorian and Grogu trailer | GamesRadar+ (https://www.gamesradar.com/entertainment/star-wars-movies/mandalorian-and-grogu-trailer-2-pedro-pascal-unmasked/)",
+      "originalUrl": "https://cdn.mos.cms.futurecdn.net/v2/t%3A0%2Cl%3A420%2Ccw%3A1080%2Cch%3A1080%2Cq%3A80%2Cw%3A1080/yy2q76aj3HqNDNeLcErLPn.jpg",
+      "path": "assets/photos/b40a38d7582c5bb1de81721b.jpg",
+      "sourceSize": [
+        1080,
+        1080
+      ],
+      "crop": [
+        108,
+        0,
+        972,
+        1080
+      ],
+      "width": 640,
+      "height": 800,
+      "sha256": "b40a38d7582c5bb1de81721b118af57cc7810844c23e9fba328d2ecd1ae420e4",
+      "blob": "bdb09bebaf83d9e066752c402660de13134d6910"
+    },
+    {
+      "id": "2026:Antonio Banderas",
+      "name": "안토니오 반데라스",
+      "film": "토니",
+      "source": "#FIRSTLOOK: BEFORE BOURDAIN, THERE WAS 'TONY' - A24 REVEALS CANADIAN RELEASE DATE (https://www.moviescenecanada.com/post/firstlook-before-bourdain-there-was-tony-a24-reveals-canadian-release-date)",
+      "originalUrl": "https://static.wixstatic.com/media/934f16_6fe80fc9912d475e8207b4b253a7fcc1~mv2.jpg/v1/fill/w_1000%2Ch_667%2Cal_c%2Cq_85%2Cusm_0.66_1.00_0.01/934f16_6fe80fc9912d475e8207b4b253a7fcc1~mv2.jpg",
+      "path": "assets/photos/aaf958daa931cb7e23eb9da8.jpg",
+      "sourceSize": [
+        1000,
+        667
+      ],
+      "crop": [
+        30,
+        0,
+        510,
+        600
+      ],
+      "width": 640,
+      "height": 800,
+      "sha256": "aaf958daa931cb7e23eb9da860ceddea5f14cd9dfc2793d238dce94d4842cbfb",
+      "blob": "d6b567eb87aa86fec4ff54d3091ae1f4b835e9c9"
+    },
+    {
+      "id": "2026:Guy Pearce",
+      "name": "가이 피어스",
+      "film": "잉크",
+      "source": "Venice Film Festival opens with Danny Boyle's Murdoch film, an award for Clooney and geopolitics (https://www.local10.com/entertainment/2026/09/02/the-venice-film-festival-opens-with-a-rupert-murdoch-film-george-clooney-and-plenty-of-geopolitics/)",
+      "originalUrl": "https://wplginc-wplg-prod.web.arc-cdn.net/resizer/v2/5MAS3ORP6EH7DBWOAZ5HZQ3LUQ.jpg?auth=f3965211e0ade692c4eb97e311b09c90aa5f375c712a4a273ba7b113f969dc2f&height=4802&width=7200",
+      "path": "assets/photos/f7bdd1a429a5f8c39c5613bd.jpg",
+      "sourceSize": [
+        5000,
+        3335
+      ],
+      "crop": [
+        283,
+        67,
+        2417,
+        2735
+      ],
+      "width": 640,
+      "height": 800,
+      "sha256": "f7bdd1a429a5f8c39c5613bdcf0df9f5c0aac987ca1db90d45ebda8aea5ad12a",
+      "blob": "51c654ab031acd3c37b27752526236cf7906b071"
+    },
+    {
+      "id": "2026:Jeon Do-yeon",
+      "name": "전도연",
+      "film": "가능한 사랑",
+      "source": "'가능한 사랑' 이창동 24년 만·한국영화 14년만 수상 도전…베니스 폐막 D-1 - 파이낸셜뉴스 (https://www.fnnews.com/news/202609111221579489)",
+      "originalUrl": "https://image.fnnews.com/resource/media/image/2026/09/08/202609081122271237_l.jpg",
+      "path": "assets/photos/ecd2301bf204a0479ce1eb84.jpg",
+      "sourceSize": [
+        800,
+        432
+      ],
+      "crop": [
+        227,
+        0,
+        573,
+        432
+      ],
+      "width": 640,
+      "height": 800,
+      "sha256": "ecd2301bf204a0479ce1eb847bfe73e3396afeabc127fbcceac12405555d483d",
+      "blob": "d3bb4c156dfde762f3b3e616fb7fd0d0976c8112"
+    },
+    {
+      "id": "2026:Sam Rockwell",
+      "name": "샘 록웰",
+      "film": "와일드 호스 나인",
+      "source": "Sam Rockwell y John Malkovich lideran el estreno global de “Wild Horse Nine” con su primer tráiler oficial - Infobae (https://www.infobae.com/que-puedo-ver/2026/03/20/sam-rockwell-y-john-malkovich-lideran-el-estreno-global-de-wild-horse-nine-con-su-primer-trailer-oficial/)",
+      "originalUrl": "https://assets-jpcust.jwpsrv.com/thumbnails/qpswhrzz-720.jpg",
+      "path": "assets/photos/f507e2bb4fe8052acdcf3e34.jpg",
+      "sourceSize": [
+        720,
+        406
+      ],
+      "crop": [
+        378,
+        63,
+        602,
+        343
+      ],
+      "width": 640,
+      "height": 800,
+      "sha256": "f507e2bb4fe8052acdcf3e34d61be3ecc35a135cbc316b6587eba058c3eafd06",
+      "blob": "a0e02a8cb3cb6c8639e20b4233c484b59a62b733"
+    },
+    {
+      "id": "2026:Andrew Scott",
+      "name": "앤드류 스콧",
+      "film": "엘시노어",
+      "source": "Andrew Scott had to 'unlearn' Hamlet for his emotional 'Elsinore' role - AOL (https://www.aol.com/articles/andrew-scott-had-unlearn-hamlet-163019000.html)",
+      "originalUrl": "https://hermes.media.static.aol.com/media/2026/09/15/edb48f9b-b0a5-3aea-af60-1a314cb3b4cf/7b39aed6-0fe2-4d13-8c9d-c0bb182e7a7d.jpg",
+      "path": "assets/photos/0a382f3023d900ee2810c9b6.jpg",
+      "sourceSize": [
+        4500,
+        3000
+      ],
+      "crop": [
+        915,
+        0,
+        3315,
+        3000
+      ],
+      "width": 640,
+      "height": 800,
+      "sha256": "0a382f3023d900ee2810c9b6b8afca04cd47597ccf205175156af75697db7c02",
+      "blob": "53042b7f3fed0ab356c1ba96c3bf3c8e72ba1536"
+    },
+    {
+      "id": "2026:Tom Holland",
+      "name": "톰 홀랜드",
+      "film": "스파이더맨: 브랜드 뉴 데이",
+      "source": "Nuevo vistazo a Tom Holland en ‘Spider-Man Brand New Day’ - Cine3.com (https://cine3.com/nuevo-vistazo-a-tom-holland-en-spider-man-brand-new-day/)",
+      "originalUrl": "https://s3.cine3.com/2026/07/spider-man-brand-new-day-tom-holland.jpg",
+      "path": "assets/photos/d1963179b2ded1fe26b68694.jpg",
+      "sourceSize": [
+        1168,
+        798
+      ],
+      "crop": [
+        276,
+        0,
+        915,
+        798
+      ],
+      "width": 640,
+      "height": 800,
+      "sha256": "d1963179b2ded1fe26b68694acb6c571f8f68fe6dea4c287ae99f3b91c9db343",
+      "blob": "cd43568d8a555a02099cf57d8869ef861b0bebab"
+    },
+    {
+      "id": "2026:Sadie Sink",
+      "name": "세이디 싱크",
+      "film": "스파이더맨: 브랜드 뉴 데이",
+      "source": "Kevin Feige Says Sadie Sink's Jean Grey Has \"Immense Significance\" to the Future of the MCU — GeekTyrant (https://geektyrant.com/news/kevin-feige-says-sadie-sinks-jean-grey-has-immense-significance-to-the-future-of-the-mcu)",
+      "originalUrl": "https://images.squarespace-cdn.com/content/v1/51b3dc8ee4b051b96ceb10de/f05004b0-bafc-45c8-9419-864eb1d45b78/Screenshot%2B2026-08-04%2Bat%2B7.59.12%E2%80%AFAM.jpg",
+      "path": "assets/photos/8af13398e9453e227becf6e4.jpg",
+      "sourceSize": [
+        1744,
+        1000
+      ],
+      "crop": [
+        524,
+        0,
+        1324,
+        1000
+      ],
+      "width": 640,
+      "height": 800,
+      "sha256": "8af13398e9453e227becf6e41d9e7be18195b12ea8671be052aa9906da258aa2",
+      "blob": "dd05cbbfab803eed139fa81bdf6e01221e534682"
+    },
+    {
+      "id": "2026:Sandra Hüller",
+      "name": "산드라 휠러",
+      "film": "로즈",
+      "source": "Berlinale 2026 : Sandra Hüller fait sensation dans “Rose”, de Markus Schleinzer (https://www.telerama.fr/cinema/berlinale-2026-sandra-huller-fait-sensation-dans-rose-de-markus-schlinzer-7029738.php)",
+      "originalUrl": "https://focus.telerama.fr/2026/02/15/0/332/2844/1896/1200/0/60/0/adb1a2a_upload-1-2ghjqvl3tuuy-202614656-1.jpg",
+      "path": "assets/photos/b855f5448c23c352734bc1fd.jpg",
+      "sourceSize": [
+        1200,
+        800
+      ],
+      "crop": [
+        316,
+        0,
+        956,
+        800
+      ],
+      "width": 640,
+      "height": 800,
+      "sha256": "b855f5448c23c352734bc1fd68fec1ae85771996fe333d7045f9474337394a22",
+      "blob": "2777a2a7a326fd6f2c9d264569c859f9c2e62ddb"
+    },
+    {
+      "id": "2026:Mahershala Ali",
+      "name": "마허샬라 알리",
+      "film": "유어 마더 유어 마더 유어 마더",
+      "source": "‘Your Mother Your Mother Your Mother’ review: Mahershala Ali is outstanding as a Muslim assassin in Bassam Tariq’s audacious follow-up to ‘Mogul Mowgli’ | Reviews | Screen (https://www.screendaily.com/reviews/your-mother-your-mother-your-mother-review-mahershala-ali-is-outstanding-as-a-muslim-assassin-in-bassam-tariqs-audacious-follow-up-to-mogul-mowgli/5220364.article)",
+      "originalUrl": "https://d1nslcd7m2225b.cloudfront.net/Pictures/600xany/2/5/9/1487259_yourmotheryourmotheryourmother_894089.jpg",
+      "path": "assets/photos/0bb3c7fc9833a3744afd7d9d.jpg",
+      "sourceSize": [
+        600,
+        400
+      ],
+      "crop": [
+        158,
+        0,
+        478,
+        400
+      ],
+      "width": 640,
+      "height": 800,
+      "sha256": "0bb3c7fc9833a3744afd7d9dab838302eab46a4ccb972ca61f6cfbff4906267a",
+      "blob": "bcde07e50801de998d387e5e81be244525e2337c"
+    },
+    {
+      "id": "2026:Emily Blunt",
+      "name": "에밀리 블런트",
+      "film": "악마는 프라다를 입는다 2",
+      "source": "'Devil Wears Prada 2': Emily Blunt's Character Is Still Iconic (https://www.bustle.com/entertainment/devil-wears-prada-2-emily-blunt-character-iconic)",
+      "originalUrl": "https://imgix.bustle.com/uploads/image/2026/5/1/e381c918/g_the_devil_wears_prada_2_20cs_1_95522504.jpeg?crop=faces&fit=crop&fm=jpg&h=900&w=1200",
+      "path": "assets/photos/a84e88b0b4749b2e902e2ea5.jpg",
+      "sourceSize": [
+        1200,
+        900
+      ],
+      "crop": [
+        312,
+        0,
+        1032,
+        900
+      ],
+      "width": 640,
+      "height": 800,
+      "sha256": "a84e88b0b4749b2e902e2ea59e8e77ca36ecc2bb8e6c8f13a72e159cabf3adab",
+      "blob": "7bf601e2e8562e8d2eae500d97ab5eaf71470ad1"
+    },
+    {
+      "id": "2026:Adam Driver",
+      "name": "애덤 드라이버",
+      "film": "페이퍼 타이거",
+      "source": "Adam Driver & Miles Teller Are Brothers in 'Paper Tiger' Official Trailer | FirstShowing.net (https://www.firstshowing.net/2026/adam-driver-miles-teller-are-brothers-in-paper-tiger-official-trailer/)",
+      "originalUrl": "https://media2.firstshowing.net/firstshowing/img18/papertigerposterneonbigmaintw1.jpg",
+      "path": "assets/photos/f3099e65e7126f441b200def.jpg",
+      "sourceSize": [
+        2000,
+        867
+      ],
+      "crop": [
+        1093,
+        0,
+        1787,
+        867
+      ],
+      "width": 640,
+      "height": 800,
+      "sha256": "f3099e65e7126f441b200def7451d02c14708955cbf74568a636ca33c518755d",
+      "blob": "e0143edc7fb59dcef6dea279e84cde5b15e0422a"
+    },
+    {
+      "id": "2026:Tom Cruise",
+      "name": "톰 크루즈",
+      "film": "디거",
+      "source": "Digger Review: Alejandro G. Iñárritu's Audacious Satire Is Saved By Tom Cruise (https://www.slashfilm.com/2271749/digger-review-tom-cruise/)",
+      "originalUrl": "https://www.slashfilm.com/img/gallery/digger-review-tom-cruise/l-intro-1790872983.jpg",
+      "path": "assets/photos/a292ff084f4cc774028109ed.jpg",
+      "sourceSize": [
+        1600,
+        899
+      ],
+      "crop": [
+        488,
+        0,
+        1208,
+        899
+      ],
+      "width": 640,
+      "height": 800,
+      "sha256": "a292ff084f4cc774028109ed75a65b2bb3c2d72359ecd0c51aa0665eada9d6d4",
+      "blob": "ff8abc937f4f6e5d2d5328be5f1966a69d69d3e3"
+    },
+    {
+      "id": "2026:Jack O'Connell",
+      "name": "잭 오코넬",
+      "film": "잉크",
+      "source": "‘Ink' review: Jack O’Connell is magnetic as ‘The Sun’ tabloid editor Larry Lamb in Danny Boyle’s feverish Venice opener | Reviews | Screen (https://www.screendaily.com/festivals/ink-review-jack-oconnell-is-magnetic-as-the-sun-tabloid-editor-larry-lamb-in-danny-boyles-feverish-venice-opener/5219901.article)",
+      "originalUrl": "https://d1nslcd7m2225b.cloudfront.net/Pictures/780xany/2/6/9/1486269_ink_firstlook_lowres_studiocanalsas_930083_crop.jpg",
+      "path": "assets/photos/58bd35ee51a02a92aff2e013.jpg",
+      "sourceSize": [
+        780,
+        519
+      ],
+      "crop": [
+        226,
+        5,
+        616,
+        493
+      ],
+      "width": 640,
+      "height": 800,
+      "sha256": "58bd35ee51a02a92aff2e013838d518e39df182d58d014c8da35d6545e146c5f",
+      "blob": "187357d6e3d69c3da48c65962df18be0990a9c16"
+    },
+    {
+      "id": "2026:Timothée Chalamet",
+      "name": "티모시 샬라메",
+      "film": "듄: 파트 3",
+      "source": "The first 'Dune: Part 3' trailer just dropped and Timothée Chalamet's epic war cry has me beyond hyped for the epic conclusion | Tom's Guide (https://www.tomsguide.com/entertainment/the-first-dune-part-3-trailer-just-dropped-and-timothee-chalamets-epic-war-cry-has-me-beyond-hyped-for-the-epic-conclusion)",
+      "originalUrl": "https://cdn.mos.cms.futurecdn.net/v2/t%3A0%2Cl%3A262%2Ccw%3A675%2Cch%3A675%2Cq%3A80%2Cw%3A675/QvuwJyo9X9oJLmypAV2xDo.jpg",
+      "path": "assets/photos/5bdc5748277f4dca7f3326e2.jpg",
+      "sourceSize": [
+        675,
+        675
+      ],
+      "crop": [
+        68,
+        0,
+        608,
+        675
+      ],
+      "width": 640,
+      "height": 800,
+      "sha256": "5bdc5748277f4dca7f3326e25b56fcffbb4a2f13365242cf552678a88318ae12",
+      "blob": "1140a44683f821520f7e1071d39994b3b11426ec"
+    },
+    {
+      "id": "2026:Anya Taylor-Joy",
+      "name": "안야 테일러조이",
+      "film": "듄: 파트 3",
+      "source": "Dune: Part 3's Anya Taylor-Joy Has A Fascinating Description Of Her 'Very Intense' Role, But I Still Have One Big Question About Alia | Cinemablend (https://www.cinemablend.com/movies/dune-part-3s-anya-taylor-joy-has-a-fascinating-description-of-her-very-intense-role-but-i-still-have-one-big-question-about-alia)",
+      "originalUrl": "https://cdn.mos.cms.futurecdn.net/v2/t%3A0%2Cl%3A280%2Ccw%3A720%2Cch%3A720%2Cq%3A80%2Cw%3A720/mSMf4Qm6XW3qi43ezHK9nR.jpg",
+      "path": "assets/photos/d1eee3f2728f8b8bfca73191.jpg",
+      "sourceSize": [
+        720,
+        720
+      ],
+      "crop": [
+        72,
+        0,
+        648,
+        720
+      ],
+      "width": 640,
+      "height": 800,
+      "sha256": "d1eee3f2728f8b8bfca731916a22cebfc977074c4db20aade48427912641d081",
+      "blob": "e70190c046dec2450faf6b4d1bdbdde6d5d0b213"
+    },
+    {
+      "id": "2026:Paul Giamatti",
+      "name": "폴 지아마티",
+      "film": "더 데뷔",
+      "source": "Official film distributor (https://a24films.com/films/the-debut)",
+      "originalUrl": "https://api-asset-production.s3.amazonaws.com/media/images/TheDebut_16x9_Trailer_Thubmnail.jpg",
+      "path": "assets/photos/b755d33e862f220fad873bb6.jpg",
+      "sourceSize": [
+        2000,
+        1125
+      ],
+      "crop": [
+        358,
+        17,
+        1122,
+        973
+      ],
+      "width": 640,
+      "height": 800,
+      "sha256": "b755d33e862f220fad873bb69368b9cbd7a4db4fd65eee6901db218afce9bf0b",
+      "blob": "3bd0a74bb70607f24a4360c95165c72aa5c85347"
+    },
+    {
+      "id": "2026:Ethan Hawke",
+      "name": "에단 호크",
+      "film": "더 웨이트",
+      "source": "Russell Crowe ve Ethan Hawke'ı Buluşturan \"The Weight\" Filminden İlk Fragman Yayınlandı! - Haberler - Beyazperde.com (https://www.beyazperde.com/haberler/filmler/haberler-1000210520/)",
+      "originalUrl": "https://tr.web.img4.acsta.net/img/02/58/0258233f9d96e2acc099ec22467d8af8.png",
+      "path": "assets/photos/a05f17a2d74fce1c702e2f4e.jpg",
+      "sourceSize": [
+        1280,
+        720
+      ],
+      "crop": [
+        582,
+        0,
+        1158,
+        720
+      ],
+      "width": 640,
+      "height": 800,
+      "sha256": "a05f17a2d74fce1c702e2f4e66faabf41cd9745484f49d5aa7a7576c1ce09b3e",
+      "blob": "f6054cef471a5d3b4a4a2453f46997bb3090a4c5"
+    },
+    {
+      "id": "2026:Anne Hathaway",
+      "name": "앤 해서웨이",
+      "film": "마더 메리",
+      "source": "Anne Hathaway will play a ‘Lady Gaga-Taylor Swift’ popstar in Mother Mary, starring opposite Michaela Coel | Glamour UK (https://www.glamourmagazine.co.uk/article/mother-mary-anne-hathaway-michaela-coel-cast-plot-trailer)",
+      "originalUrl": "https://media.glamourmagazine.co.uk/photos/692ed75950c237fd9a16a15b/2%3A3/w_1280%2Ch_1920%2Cc_limit/MOTHER%20MARY%20TRAILER%20021225%20MAIN.jpg",
+      "path": "assets/photos/6d2ebe74126af73fab0a7419.jpg",
+      "sourceSize": [
+        1280,
+        1920
+      ],
+      "crop": [
+        0,
+        160,
+        1280,
+        1760
+      ],
+      "width": 640,
+      "height": 800,
+      "sha256": "6d2ebe74126af73fab0a7419d638f4eafc866d641d3b9c0a736e376d928bfe4c",
+      "blob": "f1568ffa90499b25a82271ede7d2dd647131a0dd"
+    },
+    {
+      "id": "2026:Christian Bale",
+      "name": "크리스찬 베일",
+      "film": "더 브라이드!",
+      "source": "Christian Bale \"cherry-picked\" his version of Frankenstein's monster from the bits Mary Shelley and Boris Karloff \"got right\" for The Bride: \"'Oh, apparently he's got a flat head'? That's wrong\" | GamesRadar+ (https://www.gamesradar.com/entertainment/horror-movies/christian-bale-cherry-picked-his-version-of-frankensteins-monster-from-the-bits-mary-shelley-and-boris-karloff-got-right-for-the-bride-oh-apparently-hes-got-a-flat-head-thats-wrong/)",
+      "originalUrl": "https://cdn.mos.cms.futurecdn.net/v2/t%3A0%2Cl%3A420%2Ccw%3A1080%2Cch%3A1080%2Cq%3A80%2Cw%3A1080/JsPfca3kr52ryuh5Ho5JpX.jpg",
+      "path": "assets/photos/b44c63272cd33b30209a8fa7.jpg",
+      "sourceSize": [
+        1080,
+        1080
+      ],
+      "crop": [
+        108,
+        0,
+        972,
+        1080
+      ],
+      "width": 640,
+      "height": 800,
+      "sha256": "b44c63272cd33b30209a8fa72f949f66d70bb0b9d215a49177dcd93b5098882e",
+      "blob": "d70566c1c22bb918463d1765038a22f39de4a921"
+    },
+    {
+      "id": "2026:Edward Norton",
+      "name": "에드워드 노튼",
+      "film": "더 인바이트",
+      "source": "LA Times film still (https://www.latimes.com/entertainment-arts/business/story/2026-01-28/a24-acquires-olivia-wildes-the-invite-in-major-deal-out-of-sundance)",
+      "originalUrl": "https://california-times-brightspot.s3.amazonaws.com/bf/26/c10caf8f4614b7581cbdbcd38169/the-invite-still-1.jpg",
+      "path": "assets/photos/09d666075e5ced666a6f5271.jpg",
+      "sourceSize": [
+        3840,
+        2160
+      ],
+      "crop": [
+        2170,
+        130,
+        3206,
+        1426
+      ],
+      "width": 640,
+      "height": 800,
+      "sha256": "09d666075e5ced666a6f52710ab885c6770a8ae8860cbd363a671576b25591c4",
+      "blob": "d14f512620d67219a27fb1486289b9a64fe2b080"
+    },
+    {
+      "id": "2026:Robert Pattinson",
+      "name": "로버트 패틴슨",
+      "film": "듄: 파트 3",
+      "source": "Robert Pattinson as Scytale is my most-anticipated part of Dune 3, and it's about time that he played a proper blockbuster villain | GamesRadar+ (https://www.gamesradar.com/entertainment/sci-fi-movies/robert-pattinson-as-scytale-is-my-most-anticipated-part-of-dune-3-and-its-long-overdue-that-he-played-a-proper-blockbuster-villain/)",
+      "originalUrl": "https://cdn.mos.cms.futurecdn.net/v2/t%3A0%2Cl%3A420%2Ccw%3A1080%2Cch%3A1080%2Cq%3A80%2Cw%3A1080/xUkaHY2xyj75EuXfGvGL2Y.jpg",
+      "path": "assets/photos/c10f0c932fbbbdf0860a41e6.jpg",
+      "sourceSize": [
+        1080,
+        1080
+      ],
+      "crop": [
+        130,
+        0,
+        994,
+        1080
+      ],
+      "width": 640,
+      "height": 800,
+      "sha256": "c10f0c932fbbbdf0860a41e69397c47f7f400bb1075fd1087e065f41ba1e7068",
+      "blob": "dc56619bfebb2d748951372f61deac4bd2c56618"
+    },
+    {
+      "id": "2026:Lupita Nyong'o",
+      "name": "루피타 뇽오",
+      "film": "오디세이",
+      "source": "Vulture film analysis (https://www.vulture.com/article/the-odysseys-warning-is-all-over-lupita-nyongos-face.html)",
+      "originalUrl": "https://pyxis.nymag.com/v1/imgs/c14/04c/773981c70dc0b53340c9296e6769472026-CT-10309.1x.rsocial.w1200.jpg",
+      "path": "assets/photos/e38c52bd38234bd9df5e9ed8.jpg",
+      "sourceSize": [
+        1200,
+        632
+      ],
+      "crop": [
+        467,
+        0,
+        973,
+        632
+      ],
+      "width": 640,
+      "height": 800,
+      "sha256": "e38c52bd38234bd9df5e9ed8f11840bc2416aa94b0af2d53838a791606636882",
+      "blob": "e703b2481de8ca65d86fb689ebff3b3c1e5d776e"
+    },
+    {
+      "id": "2026:Margot Robbie",
+      "name": "마고 로비",
+      "film": "폭풍의 언덕",
+      "source": "Готика, кутюр и страсть: стиль Марго Робби в новом фильме \"Грозовой перевал\" | Lifestyle | Селдон Новости (https://myseldon.com/ru/news/index/340411175)",
+      "originalUrl": "https://static.gazetametro.ru/media/20260113110152/a16b834a-8b45-4013-be7f-df8f641a3b68.jpg",
+      "path": "assets/photos/7dff8f6cf48dd54a80431bbb.jpg",
+      "sourceSize": [
+        1400,
+        934
+      ],
+      "crop": [
+        163,
+        5,
+        873,
+        892
+      ],
+      "width": 640,
+      "height": 800,
+      "sha256": "7dff8f6cf48dd54a80431bbb5678e7607ada75de41e1ce2ee20355f270387005",
+      "blob": "f6042e666f34fb84a2b602dc4c5e33ff9927a5bb"
+    },
+    {
+      "id": "2026:Jacob Elordi",
+      "name": "제이콥 엘로디",
+      "film": "폭풍의 언덕",
+      "source": "“Wuthering Heights” Ending Explained: What Happens to Heathcliff? - AOL (https://www.aol.com/articles/wuthering-heights-ending-explained-happens-212031396.html)",
+      "originalUrl": "https://s.yimg.com/ny/api/res/1.2/OZWbqojxii6SBS8mcsGEew--/YXBwaWQ9aGlnaGxhbmRlcjt3PTY0MDtoPTQyNw--/https%3A/media.zenfs.com/en/aol_people_articles_471/21f66b4a96adc4d93c77fee3a2a8dba9",
+      "path": "assets/photos/fed80e0bf909832a1358be8b.jpg",
+      "sourceSize": [
+        640,
+        427
+      ],
+      "crop": [
+        181,
+        0,
+        523,
+        427
+      ],
+      "width": 640,
+      "height": 800,
+      "sha256": "fed80e0bf909832a1358be8bca41f9a74ff90a03a429b0441875a0cf1690b4d9",
+      "blob": "949db25511218ee35d45c79fe835f12c4f3231a7"
+    },
+    {
+      "id": "2026:Jessie Buckley",
+      "name": "제시 버클리",
+      "film": "더 브라이드!",
+      "source": "The Bride! review – Jessie Buckley and Maggie Gyllenhaal’s punky revival isn’t as feminist as it thinks it is | The Independent (https://www.independent.co.uk/arts-entertainment/films/reviews/the-bride-review-maggie-gyllenhaal-jessie-buckley-b2931738.html)",
+      "originalUrl": "https://assets-jpcust.jwpsrv.com/thumbnails/gEZqyoFD-1920.jpg",
+      "path": "assets/photos/db7a12923ffec18de1a6d5cc.jpg",
+      "sourceSize": [
+        1920,
+        1080
+      ],
+      "crop": [
+        566,
+        0,
+        1430,
+        1080
+      ],
+      "width": 640,
+      "height": 800,
+      "sha256": "db7a12923ffec18de1a6d5cc7f8c3c8428a43613d64bffa495b24953b10a561c",
+      "blob": "3f7ee12969edad9c0143203bfc399e502303fa8f"
+    },
+    {
+      "id": "2026:Jaafar Jackson",
+      "name": "자파 잭슨",
+      "film": "마이클",
+      "source": "Michael (2026) - News - IMDb (https://www.imdb.com/title/tt11378946/news/)",
+      "originalUrl": "https://m.media-amazon.com/images/M/MV5BOGEyNGFmODQtMmVlOC00NzdiLWJhZGMtMmQyZWM1MTcyZGU0XkEyXkFqcGc%40._V1_.jpg",
+      "path": "assets/photos/4aa24c36c83601fdc32f1df0.jpg",
+      "sourceSize": [
+        3000,
+        2000
+      ],
+      "crop": [
+        700,
+        0,
+        2300,
+        2000
+      ],
+      "width": 640,
+      "height": 800,
+      "sha256": "4aa24c36c83601fdc32f1df07a778aadaea86cd5e69613fe8f67495ad5444e88",
+      "blob": "e4b5a04c037209cb59c1b19005fd74e18cd910a7"
+    },
+    {
+      "id": "2026:Colman Domingo",
+      "name": "콜먼 도밍고",
+      "film": "마이클",
+      "source": "Michael (2026): How does the movie tackle Michael Jackson’s legacy? - Digital Trends (https://www.digitaltrends.com/movies/michael-2026-how-does-the-movie-tackle-michael-jacksons-legacy/)",
+      "originalUrl": "https://www.digitaltrends.com/tachyon/2026/04/Colman-Domingo-as-Joe-Jackson-in-the-2026-Lionsgate-film-Michael-scaled.jpg?resize=2560%2C1707",
+      "path": "assets/photos/6f6f7b5d03d84911357215bd.jpg",
+      "sourceSize": [
+        2560,
+        1707
+      ],
+      "crop": [
+        776,
+        0,
+        2142,
+        1707
+      ],
+      "width": 640,
+      "height": 800,
+      "sha256": "6f6f7b5d03d84911357215bd56d017071ec9be48067b7c47ac43ce9a5bd4cfb4",
+      "blob": "7eab25d4a98a70f40f32b09fd6ff352fc4804ee7"
+    },
+    {
+      "id": "2026:Josh O'Connor",
+      "name": "조쉬 오코너",
+      "film": "디스클로저 데이",
+      "source": "Disclosure Day: todo sobre la misteriosa nueva película de Steven Spielberg | GQ (https://www.gq.com.mx/articulo/disclosure-day-de-que-trata-trailer-cuando-se-estrena-actores-y-personajes)",
+      "originalUrl": "https://media.gq.com.mx/photos/6942b87a1fe39d244ac2daa4/1%3A1/w_2000%2Ch_2000%2Cc_limit/Disclosure%20Day.jpg",
+      "path": "assets/photos/a7e6393af7c2d0ba1ad10a47.jpg",
+      "sourceSize": [
+        2000,
+        2000
+      ],
+      "crop": [
+        484,
+        80,
+        1636,
+        1520
+      ],
+      "width": 640,
+      "height": 800,
+      "sha256": "a7e6393af7c2d0ba1ad10a474b2cc8c1cccd9d0f0c891355df520a0cc223f8df",
+      "blob": "bb2a5a1f90a66270bfc072810c1228821a23ae11"
+    },
+    {
+      "id": "2026:Colin Firth",
+      "name": "콜린 퍼스",
+      "film": "디스클로저 데이",
+      "source": "Disclosure Day, de qué trata y cómo ver la película de Steven Spielberg | EL COMERCIO PERÚ (https://elcomercio.pe/mag/fama/que-ver/disclosure-day-de-que-trata-y-como-ver-la-pelicula-de-steven-spielberg-el-dia-de-la-revelacion-nnda-nnlt-noticia/)",
+      "originalUrl": "https://elcomercio.pe/resizer/v2/GHSHUSXUY5AZ5CGDK3LHXM6FO4.jpg?auth=1813f9c4b6c385987d6e130bc47c19d0fb43044ae093fa26c2f713734ac7e8e1&height=1620&quality=75&smart=true&width=2400",
+      "path": "assets/photos/5967f330966416abf7e994fa.jpg",
+      "sourceSize": [
+        2400,
+        1620
+      ],
+      "crop": [
+        576,
+        0,
+        1872,
+        1620
+      ],
+      "width": 640,
+      "height": 800,
+      "sha256": "5967f330966416abf7e994fa3b35a9a8f06df9957602e33cc53399eaccc4650b",
+      "blob": "a019d04bcbebe0e93871a4a14a398bb87c9f81e9"
+    },
+    {
+      "id": "2026:Ben Affleck",
+      "name": "벤 애플렉",
+      "film": "더 립",
+      "source": "Despite Getting Called Out For His Dad Bod, Ben Affleck Admits Shirtless The Rip Scene Was Necessary (Plus He 'Can't Live Without... Bread') | Cinemablend (https://www.cinemablend.com/streaming-news/despite-getting-called-out-dad-bod-ben-affleck-admits-shirtless-the-rip-scene-necessary)",
+      "originalUrl": "https://cdn.mos.cms.futurecdn.net/v2/t%3A0%2Cl%3A280%2Ccw%3A720%2Cch%3A720%2Cq%3A80%2Cw%3A720/k5xEiwMBWuRg2iEmRxKs9R.jpg",
+      "path": "assets/photos/d8ca32f99415e4b68f36afd1.jpg",
+      "sourceSize": [
+        720,
+        720
+      ],
+      "crop": [
+        22,
+        0,
+        598,
+        720
+      ],
+      "width": 640,
+      "height": 800,
+      "sha256": "d8ca32f99415e4b68f36afd1c3bc2a18bb053196724c75bd82e6e6f79693ef6d",
+      "blob": "05f81b48dc28ef41652eeb3d67898a4e7ae6a819"
+    },
+    {
+      "id": "2026:Hugh Jackman",
+      "name": "휴 잭맨",
+      "film": "더 데스 오브 로빈 후드",
+      "source": "How “The Death of Robin Hood” 'surprised' Hugh Jackman with this unexpected ending (exclusive) - AOL (https://www.aol.com/articles/death-robin-hood-surprised-hugh-190000000.html)",
+      "originalUrl": "https://hermes.media.static.aol.com/media/2026/06/19/7240b99d-ff20-3a12-8b95-9d5c217f6650/acc9f3b7-0187-45d6-ac9f-c0390cd2bf5c.jpg",
+      "path": "assets/photos/d2e3f50fea27ef64a634a6da.jpg",
+      "sourceSize": [
+        1280,
+        853
+      ],
+      "crop": [
+        363,
+        0,
+        1045,
+        853
+      ],
+      "width": 640,
+      "height": 800,
+      "sha256": "d2e3f50fea27ef64a634a6da930e825536f36873cf722ff10f1ef25321aa7be5",
+      "blob": "4e97f05ba5e6d932153013df028c2b640bf5def3"
+    },
+    {
+      "id": "2026:Jodie Comer",
+      "name": "조디 코머",
+      "film": "더 데스 오브 로빈 후드",
+      "source": "Stylist film still (https://www.stylist.co.uk/entertainment/film/the-death-of-robin-hood-jodie-comer/1080194)",
+      "originalUrl": "https://media.stylist.co.uk/app/uploads/2026/05/jodie-comer-the-death-of-robin-hood091-121225-4597c4be79414818b3fca27aa16ec945.jpg",
+      "path": "assets/photos/7d4467f5c47baff614ec5947.jpg",
+      "sourceSize": [
+        1200,
+        742
+      ],
+      "crop": [
+        452,
+        0,
+        796,
+        430
+      ],
+      "width": 640,
+      "height": 800,
+      "sha256": "7d4467f5c47baff614ec5947d1198de3060a415c94b4a36dd337445360d674af",
+      "blob": "b820aa97e9eef0695c9ab499797e8f7c80867909"
+    },
+    {
+      "id": "2026:Sophie Okonedo",
+      "name": "소피 오코네도",
+      "film": "마우스",
+      "source": "Official Trailer for Acclaimed Indie Film 'Mouse' Feat. Sophie Okonedo | FirstShowing.net (https://www.firstshowing.net/2026/official-trailer-for-acclaimed-indie-film-mouse-feat-sophie-okonedo/)",
+      "originalUrl": "https://media2.firstshowing.net/firstshowing/img18/mousefilmpostermaintrl1bigtw2.jpg",
+      "path": "assets/photos/d13f87d882af1a42c52c5b65.jpg",
+      "sourceSize": [
+        2000,
+        1207
+      ],
+      "crop": [
+        157,
+        0,
+        1123,
+        1207
+      ],
+      "width": 640,
+      "height": 800,
+      "sha256": "d13f87d882af1a42c52c5b65edcfc383e4c11f11013f11d94b239df382cf3a04",
+      "blob": "53b0b31783943de00c2a4e70508b3156869020a0"
+    },
+    {
+      "id": "2026:Anthony Ippolito",
+      "name": "앤서니 이폴리토",
+      "film": "아이 플레이 록키",
+      "source": "[PHOTO] Découvrez la première image de l’acteur Anthony Ippolito sous les traits de Sylvester Stallone dans le film «I Play Rocky» | JDM (https://www.journaldemontreal.com/2025/10/21/photo-decouvrez-la-premiere-image-de-lacteur-anthony-ippolito-sous-les-traits-de-sylvester-stallone-dans-le-film-i-play-rocky)",
+      "originalUrl": "https://m1.quebecormedia.com/emp/emp/Rockyf953b862-6b37-4f70-9d6d-953f6421681b_ORIGINAL.jpg?h=1238&impolicy=crop-resize&w=2200&width=1400&x=0&y=0",
+      "path": "assets/photos/a86b0a8d688a170346c9502a.jpg",
+      "sourceSize": [
+        1400,
+        788
+      ],
+      "crop": [
+        385,
+        0,
+        1015,
+        788
+      ],
+      "width": 640,
+      "height": 800,
+      "sha256": "a86b0a8d688a170346c9502a86afe53523d032f86e99ef44bc9f427e9f052a06",
+      "blob": "798738e617a827657b29eff07ef0b036c6c8c277"
+    },
+    {
+      "id": "2026:Rachel McAdams",
+      "name": "레이첼 맥아담스",
+      "film": "센드 헬프",
+      "source": "‘Send Help' review: Rachel McAdams saves Sam Raimi's grisly ‘Survivor' riff (https://www.yahoo.com/entertainment/movies/articles/send-help-review-rachel-mcadams-211326998.html)",
+      "originalUrl": "https://s.yimg.com/ny/api/res/1.2/bI2fAZsaoLyQ9nB5TFu2ig--/YXBwaWQ9aGlnaGxhbmRlcjt3PTk2MDtoPTY0MDtjZj13ZWJw/https%3A/media.zenfs.com/en/san_francisco_chronicle_hearst_178/26f162b6d24c8741d27a89bf640a487a",
+      "path": "assets/photos/31bbdb05138aed3b9f3b53ec.jpg",
+      "sourceSize": [
+        960,
+        640
+      ],
+      "crop": [
+        339,
+        0,
+        851,
+        640
+      ],
+      "width": 640,
+      "height": 800,
+      "sha256": "31bbdb05138aed3b9f3b53ec2615118bff71f7bd5e0e104126f1e43144c693c8",
+      "blob": "493d8cb897eeb0f6cd6fd51af55ca720f55ecad9"
+    },
+    {
+      "id": "2026:Andrew Garfield",
+      "name": "앤드류 가필드",
+      "film": "아티피셜",
+      "source": "Artificial teaser | Andrew Garfield transforms into OpenAI CEO Sam Altman in Luca Guadagnino’s ‘Artificial’, teaser out - Telegraph India (https://www.telegraphindia.com/entertainment/andrew-garfield-transforms-into-openai-ceo-sam-altman-in-luca-guadagninos-artificial-teaser-out/cid/2179069)",
+      "originalUrl": "https://assets.telegraphindia.com/telegraph/2026/Sep/1788930148_artificial.jpg",
+      "path": "assets/photos/2b22a25abf1ed00eea396315.jpg",
+      "sourceSize": [
+        900,
+        600
+      ],
+      "crop": [
+        237,
+        0,
+        717,
+        600
+      ],
+      "width": 640,
+      "height": 800,
+      "sha256": "2b22a25abf1ed00eea3963156cb30f6927b08b7678427fe9dcb59da50c610f73",
+      "blob": "3e898b5e3ecd91f2e341c474695d43ec98b06874"
+    },
+    {
+      "id": "2026:John Malkovich",
+      "name": "존 말코비치",
+      "film": "와일드 호스 나인",
+      "source": "Trailer du film Wild Horse Nine -  Wild Horse Nine Bande-annonce VO STFR - AlloCiné (https://www.allocine.fr/video/player_gen_cmedia%3D20635427%26cfilm%3D298024.html)",
+      "originalUrl": "https://fr.web.img2.acsta.net/img/97/56/97567e05d31321ab0783a723a232b62f.jpg",
+      "path": "assets/photos/fd693660f96995f7388b5acf.jpg",
+      "sourceSize": [
+        960,
+        540
+      ],
+      "crop": [
+        341,
+        0,
+        773,
+        540
+      ],
+      "width": 640,
+      "height": 800,
+      "sha256": "fd693660f96995f7388b5acffd2d4c3f0ecd4b16c0ea14eab5ee2453edec931a",
+      "blob": "b2e8485525bef3f0302fb7e15120259c024441f8"
+    },
+    {
+      "id": "2026:Rebecca Ferguson",
+      "name": "레베카 퍼거슨",
+      "film": "머시",
+      "source": "How Chris Pratt & Rebecca Ferguson’s New Sci-Fi Thriller Goes Beyond Traditional Filmmaking Explained By Director & Stars - AOL (https://www.aol.com/articles/chris-pratt-rebecca-ferguson-sci-160018971.html)",
+      "originalUrl": "https://s.yimg.com/ny/api/res/1.2/FP4n2A6IJhlry_AEBMPrHg--/YXBwaWQ9aGlnaGxhbmRlcjt3PTY0MDtoPTczMg--/https%3A/media.zenfs.com/en/aol_screenrant_articles_823/d7e11438a1aa4f590d48aa48045340d0",
+      "path": "assets/photos/8d4ac17b2c5415a6bf2a44d1.jpg",
+      "sourceSize": [
+        640,
+        732
+      ],
+      "crop": [
+        27,
+        0,
+        613,
+        732
+      ],
+      "width": 640,
+      "height": 800,
+      "sha256": "8d4ac17b2c5415a6bf2a44d1300f54aaa769307fb152c43a8dae73bd57068854",
+      "blob": "8f72a1efd000efe974dc3626ff01bddbd704a336"
+    },
+    {
+      "id": "2026:Milly Alcock",
+      "name": "밀리 앨콕",
+      "film": "슈퍼걸",
+      "source": "'Supergirl'den Yeni Fragman (https://sinetopya.com/post/supergirlden-yeni-fragman/)",
+      "originalUrl": "https://sinetopya.com/content/images/size/w2000/2026/02/supergirl-fragman.jpg",
+      "path": "assets/photos/218b1aedfc20f12963f75ea6.jpg",
+      "sourceSize": [
+        1200,
+        800
+      ],
+      "crop": [
+        304,
+        0,
+        944,
+        800
+      ],
+      "width": 640,
+      "height": 800,
+      "sha256": "218b1aedfc20f12963f75ea6c3f7cd90b5173e0db46f6a5b55cbc3d95cd52d38",
+      "blob": "f1719dc1824c544b867c491c304c29e70c043881"
+    },
+    {
+      "id": "2026:Inde Navarrette",
+      "name": "인데 나바레트",
+      "film": "옵세션",
+      "source": "'Obsession' is a delightfully creepy thrill ride and a must-watch for a star-making performance from Inde Navarrette | Tom's Guide (https://www.tomsguide.com/entertainment/movies/obsession-is-a-delightfully-creepy-thrill-ride-and-a-must-watch-for-a-star-making-performance-from-inde-navarrette)",
+      "originalUrl": "https://cdn.mos.cms.futurecdn.net/v2/t%3A0%2Cl%3A136%2Ccw%3A813%2Cch%3A610%2Cq%3A80%2Cw%3A813/RTKDtMHftfSwW3TRsqsNy4.png",
+      "path": "assets/photos/b51accf64c57e979d430d3d6.jpg",
+      "sourceSize": [
+        813,
+        610
+      ],
+      "crop": [
+        162,
+        0,
+        650,
+        610
+      ],
+      "width": 640,
+      "height": 800,
+      "sha256": "b51accf64c57e979d430d3d6e5fe46a30f0582d7430977f6869b5a72797a6b8a",
+      "blob": "236750d4c8378b480e100934b09fc97fb6f8649a"
+    },
+    {
+      "id": "2026:Ralph Fiennes",
+      "name": "랄프 파인즈",
+      "film": "28년 후: 본 템플",
+      "source": "28 Years Later is still infectious in The Bone Temple - CultureMap Austin (https://austin.culturemap.com/news/entertainment/bone-temple-movie-review-2026/)",
+      "originalUrl": "https://austin.culturemap.com/media-library/ralph-fiennes-in-28-years-later-the-bone-temple.jpg?coordinates=225%2C0%2C225%2C0&height=1200&id=62812375&width=1200",
+      "path": "assets/photos/fbfe3c0305639616ce2a2bfb.jpg",
+      "sourceSize": [
+        1200,
+        1200
+      ],
+      "crop": [
+        288,
+        150,
+        912,
+        930
+      ],
+      "width": 640,
+      "height": 800,
+      "sha256": "fbfe3c0305639616ce2a2bfb61af34e41dc2d3f1bbaaf2e71683a0a45112d87f",
+      "blob": "8b9df7e98a5a3ebcb81c9f83071e90ab474a527c"
+    },
+    {
+      "id": "2026:Virginie Efira",
+      "name": "비르지니 에피라",
+      "film": "올 오브 어 서든",
+      "source": "Cannes: Hamaguchi critica capitalismo em novo filme - 15/05/2026 - Ilustrada - Folha (https://www1.folha.uol.com.br/ilustrada/2026/05/novo-filme-de-hamaguchi-debate-deterioracao-humana-pelo-capitalismo-em-cannes.shtml)",
+      "originalUrl": "https://f.i.uol.com.br/fotografia/2026/05/08/177828545369fe7b8de8901_1778285453_3x2_rt.jpg",
+      "path": "assets/photos/93830242af0ce72bbf127a25.jpg",
+      "sourceSize": [
+        2400,
+        1600
+      ],
+      "crop": [
+        336,
+        0,
+        1488,
+        1440
+      ],
+      "width": 640,
+      "height": 800,
+      "sha256": "93830242af0ce72bbf127a252ca890a6397830c42455a956d9826055d3f64f66",
+      "blob": "52af8f146affc1b4102bf7268c61fd765ec5e062"
+    }
+  ]
+}

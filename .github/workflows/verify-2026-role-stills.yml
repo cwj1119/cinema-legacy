@@ -1,0 +1,69 @@
+name: Verify 2026 live role stills
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/verify-2026-role-stills.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install playwright Pillow
+      - run: python -m playwright install --with-deps webkit
+      - name: Verify every 2026 JPEG in live mobile WebKit
+        run: |
+          python - <<'PY'
+          import hashlib, json, pathlib, re, time
+          from PIL import Image
+          from playwright.sync_api import sync_playwright
+          db=json.loads(re.search(r'<script[^>]*id="data"[^>]*>(.*?)</script>',pathlib.Path('index.html').read_text(),re.S).group(1))
+          cards=[a for a in db['cards'] if a['year']==2026]
+          assert len(cards)==50
+          expected={}
+          hashes=set()
+          for a in cards:
+              p=a['roleImage']
+              f=pathlib.Path(p['url'])
+              assert p['film']==a['film'] and p['filmYear']==2026 and p['kind']=='role'
+              assert re.search('[가-힣]',a['name']) and re.search('[가-힣]',a['film'])
+              with Image.open(f) as im:
+                  assert im.format=='JPEG' and im.size==(640,800), a['id']
+                  im.load()
+              h=hashlib.sha256(f.read_bytes()).hexdigest()
+              assert h not in hashes, a['id']
+              hashes.add(h)
+              expected[a['id']]={'path':p['url'].removeprefix('./'), 'name':a['name'], 'tier':a['tier'], 'ovr':int(sum(a['stats'])/6+0.5)}
+          print('LOCAL JPEG PASS: 50 unique 640x800 images, Korean names and films',flush=True)
+          base='https://cwj1119.github.io/cinema-legacy/'
+          with sync_playwright() as pw:
+              browser=pw.webkit.launch()
+              page=browser.new_page(**pw.devices['iPhone 13'])
+              for attempt in range(35):
+                  try:
+                      page.goto(base+'?preview=2026&roster=all&v='+str(time.time_ns()),wait_until='domcontentloaded',timeout=25000)
+                      page.wait_for_function("Object.values(DB.cards.filter(a=>a.year===2026)).every(a=>a.roleImage?.reviewRevision==='2026-photo-v1')",timeout=5000)
+                      assert page.locator('.rosterGrid .photoCard').count()==50
+                      for card in page.locator('.rosterGrid .photoCard').all():
+                          card.scroll_into_view_if_needed(timeout=5000)
+                      page.wait_for_function("""expected=>{let c=[...document.querySelectorAll('.rosterGrid .photoCard')];return c.length===50&&c.every(e=>{let p=e.querySelector('.portrait'),i=p?.querySelector('img'),x=expected[p?.dataset.photoId];return x&&i&&!i.hidden&&i.complete&&i.naturalWidth===640&&i.naturalHeight===800&&new URL(i.currentSrc,location.href).pathname.endsWith('/'+x.path)&&e.querySelector('h3').textContent.trim()===x.name&&e.querySelector('.miniTop b').textContent.trim()===x.tier&&parseInt(e.querySelector('.miniOvr').textContent)===x.ovr})}""",arg=expected,timeout=30000)
+                      break
+                  except Exception as e:
+                      print('Live attempt',attempt+1,str(e)[:500],flush=True)
+                      if attempt==34: raise
+                      time.sleep(8)
+              rows=page.locator('.rosterGrid .photoCard').evaluate_all("""els=>els.map(e=>{let p=e.querySelector('.portrait'),i=p.querySelector('img');return {id:p.dataset.photoId,src:i.currentSrc,w:i.naturalWidth,h:i.naturalHeight,visible:!i.hidden}})""")
+              assert len({r['src'] for r in rows})==50
+              for r in rows: print(r['id'],r['w'],r['h'],'rendered',r['src'],flush=True)
+              print('LIVE WEBKIT PASS: 50/50 actual JPEG portraits rendered, unique URLs, Korean names, unchanged OVR and tiers',flush=True)
+              page.evaluate('window.scrollTo(0,0)')
+              page.screenshot(path='2026-live-webkit.png',full_page=False,scale='css')
+              browser.close()
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: 2026-live-webkit
+          path: 2026-live-webkit.png
