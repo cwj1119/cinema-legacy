@@ -1,0 +1,70 @@
+{
+  "version": "chemistry-v3",
+  "baseCommit": "731f3a12112b0dacd9c61b5b2d87b4fb4acdb991",
+  "originalNamed": 164,
+  "activeNamed": 483,
+  "counts": {
+    "actor": 161,
+    "director": 304,
+    "ensemble": 18
+  },
+  "activeClassRules": 15,
+  "total": 498,
+  "restoredNameMismatch": 21,
+  "removedInactive": [
+    {
+      "id": "C26",
+      "name": "호그와트의 동행",
+      "actors": [
+        "Daniel Radcliffe",
+        "Rupert Grint"
+      ],
+      "dir": null,
+      "art": 1,
+      "hype": 1,
+      "genre": null
+    },
+    {
+      "id": "C28",
+      "name": "왕의 귀환",
+      "actors": [
+        "Viggo Mortensen",
+        "Orlando Bloom"
+      ],
+      "dir": null,
+      "art": 1,
+      "hype": 0,
+      "genre": null
+    },
+    {
+      "id": "C141",
+      "name": "컬트의 유산",
+      "actors": [
+        "Bruce Campbell"
+      ],
+      "dir": "Sam Raimi",
+      "art": 1,
+      "hype": 0,
+      "genre": null
+    },
+    {
+      "id": "X17",
+      "name": "마법의 기억",
+      "actors": [
+        "Emma Watson",
+        "Rupert Grint"
+      ],
+      "art": 1,
+      "hype": 0
+    }
+  ],
+  "directorCoverage": 118,
+  "notes": [
+    "Original card data and director data unchanged. Stable identity from card ID suffix (normalized Unicode, punctuation and accents).",
+    "New curated combinations use known co-credits as inspiration; all bonuses are fictional gameplay values, not a statement about real personal relationships.",
+    "Old G ids retained where possible; prior discoveries are preserved separately if IDs shifted.",
+    "Class +2 per dimension; total +5 per dimension; scene +3 max (actor +2, director +1), requires participating actors.",
+    "Three award cards give +1 art and +1 hype once; no double counting. Missing roster actors archived, not counted in obtainable total.",
+    "Current in-progress productions before editing recompute; completed results remain unchanged."
+  ]
+}
