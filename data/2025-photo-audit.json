@@ -1,0 +1,1162 @@
+{
+  "year": 2025,
+  "revision": "2025-photo-v1",
+  "count": 50,
+  "unique": 50,
+  "format": "JPEG",
+  "width": 640,
+  "height": 800,
+  "review": "Visually reviewed actor/film match and 640x800 framing; external still reuse rights not independently confirmed; live browser verification pending.",
+  "cards": [
+    {
+      "id": "2025:Sean Penn",
+      "name": "숀 펜",
+      "film": "원 배틀 애프터 어나더",
+      "roleName": "Steven Lockjaw",
+      "source": "https://www.gq-magazine.co.uk/article/i-cant-stop-thinking-about-sean-penns-walk-in-one-battle-after-another",
+      "originalUrl": "https://media.gq-magazine.co.uk/photos/68de6778a2b02da228b5155a/4%3A3/w_1920%2Ch_1440%2Cc_limit/Sean%20penn%20one%20battle%20after%20another_0000_MCDONBA_WB032.jpg",
+      "path": "assets/photos/ead879c0fbe13f4cdb66ec07.jpg",
+      "sourceSize": [
+        1920,
+        1440
+      ],
+      "crop": [
+        384,
+        0,
+        1536,
+        1440
+      ],
+      "width": 640,
+      "height": 800,
+      "sha256": "ead879c0fbe13f4cdb66ec077293b470bbe49bb1020d176a4c9b8ad641363ff2",
+      "blob": "d72a8c78e67bf04633a242cf13b679c48f9d7251"
+    },
+    {
+      "id": "2025:Michael B Jordan",
+      "name": "마이클 B. 조던",
+      "film": "씨너스: 죄인들",
+      "roleName": "Smoke and Stack",
+      "source": "https://www.gamesradar.com/entertainment/horror-movies/black-panther-directors-new-vampire-horror-movie-starring-michael-b-jordan-debuts-to-fang-tastic-100-percent-rotten-tomatoes-score/",
+      "originalUrl": "https://cdn.mos.cms.futurecdn.net/v2/t%3A0%2Cl%3A240%2Ccw%3A1440%2Cch%3A1080%2Cq%3A80%2Cw%3A1440/PZ44k3NS9MQaMbvn65svHC.jpg",
+      "path": "assets/photos/38f36656c2f4b683afee3aa5.jpg",
+      "sourceSize": [
+        1440,
+        1080
+      ],
+      "crop": [
+        374,
+        0,
+        1238,
+        1080
+      ],
+      "width": 640,
+      "height": 800,
+      "sha256": "38f36656c2f4b683afee3aa5438913c7664bba68e39d5286ff9557d21f6746f3",
+      "blob": "3c60988eb4863490154906e5cfd338a435729891"
+    },
+    {
+      "id": "2025:Jessie Buckley",
+      "name": "제시 버클리",
+      "film": "햄넷",
+      "roleName": "Agnes",
+      "source": "https://www.cinematografo.it/riflettori/oscar-lunica-certezza-e-jessie-buckley-jlw6v4ep",
+      "originalUrl": "https://www.cinematografo.it/image-service/version/c%3AZjdkMGM2MzItZjY2ZS00%3ANzQzNmFlNDYtZDQ0Zi00/webphoto_hamnet-nel-nome-d_075607_28-jpg.jpeg?f=3%3A2",
+      "path": "assets/photos/159f9641494b4f71d4d5feb6.jpg",
+      "sourceSize": [
+        1012,
+        675
+      ],
+      "crop": [
+        408,
+        0,
+        948,
+        675
+      ],
+      "width": 640,
+      "height": 800,
+      "sha256": "159f9641494b4f71d4d5feb6c5e1f73c0858d5fe33953f38988841dc9fe04c1f",
+      "blob": "261793dce41a62ff9999e01443d11af5a8b30af2"
+    },
+    {
+      "id": "2025:Amy Madigan",
+      "name": "에이미 매디건",
+      "film": "웨폰",
+      "roleName": "Gladys",
+      "source": "https://www.techradar.com/streaming/hbo-max/amy-madigans-supporting-actress-win-was-my-oscars-2026-highlight-and-im-once-again-recommending-weapons-to-everyone-i-meet",
+      "originalUrl": "https://cdn.mos.cms.futurecdn.net/v2/t%3A0%2Cl%3A313%2Ccw%3A1725%2Cch%3A1294%2Cq%3A80%2Cw%3A1725/baoxZY8bkzwyQdi6uSaYiL.png",
+      "path": "assets/photos/afb4e9740f55a742075ff6a9.jpg",
+      "sourceSize": [
+        1725,
+        1294
+      ],
+      "crop": [
+        328,
+        0,
+        1363,
+        1294
+      ],
+      "width": 640,
+      "height": 800,
+      "sha256": "afb4e9740f55a742075ff6a9e5e496e4cc6b055c561144b3dd2b3ddea5485a4e",
+      "blob": "9141df345ae4e2789cae9156c3f5032b453ebefa"
+    },
+    {
+      "id": "2025:Leonardo DiCaprio",
+      "name": "레오나르도 디카프리오",
+      "film": "원 배틀 애프터 어나더",
+      "roleName": "Bob Ferguson",
+      "source": "https://www.cinemablend.com/movies/critics-have-seen-leonardo-dicaprio-one-battle-after-another-have-strong-opinions-action-thriller",
+      "originalUrl": "https://cdn.mos.cms.futurecdn.net/v2/t%3A0%2Cl%3A280%2Ccw%3A720%2Cch%3A720%2Cq%3A80%2Cw%3A720/THczaBgGqGpCgX4bbWEwxZ.jpg",
+      "path": "assets/photos/8aeb931f19933127981d54c4.jpg",
+      "sourceSize": [
+        720,
+        720
+      ],
+      "crop": [
+        72,
+        0,
+        648,
+        720
+      ],
+      "width": 640,
+      "height": 800,
+      "sha256": "8aeb931f19933127981d54c4ee2591cd78ab1715fc1e6406920d8de5e84812cc",
+      "blob": "921c0929c7597aa2a1fe9063924e322179772e4d"
+    },
+    {
+      "id": "2025:Tom Cruise",
+      "name": "톰 크루즈",
+      "film": "미션 임파서블: 파이널 레코닝",
+      "roleName": "Ethan Hunt",
+      "source": "https://www.inverse.com/entertainment/mission-impossible-final-reckoning-trailer-super-bowl",
+      "originalUrl": "https://imgix.bustle.com/uploads/image/2025/2/7/8965a2d5/mission-impossible-final-reckoning.jpg?crop=faces&fit=crop&fm=jpg&h=1200&w=1200",
+      "path": "assets/photos/0289b8355a3a5cf2c7732683.jpg",
+      "sourceSize": [
+        1200,
+        1200
+      ],
+      "crop": [
+        132,
+        0,
+        1092,
+        1200
+      ],
+      "width": 640,
+      "height": 800,
+      "sha256": "0289b8355a3a5cf2c77326836a8150ece6692f1ad339710a601bce63840778c4",
+      "blob": "ed2de92de272e0c43f894d41c6114141b894f1d1"
+    },
+    {
+      "id": "2025:Brad Pitt",
+      "name": "브래드 피트",
+      "film": "F1 더 무비",
+      "roleName": "Sonny Hayes",
+      "source": "https://www.gqindia.com/content/f1-ending-explained-who-wins-the-abu-dhabi-grand-prix-lewis-hamilton-sonny-hayes-or-joshua-pearce-in-brad-pitts-sports-drama",
+      "originalUrl": "https://assets.gqindia.com/photos/686228da34495681fbcc9ec9/16%3A9/w_2560%2Cc_limit/F1-ending-explainer.jpg",
+      "path": "assets/photos/95ea22be149033433cb72bc1.jpg",
+      "sourceSize": [
+        1920,
+        1080
+      ],
+      "crop": [
+        586,
+        0,
+        1450,
+        1080
+      ],
+      "width": 640,
+      "height": 800,
+      "sha256": "95ea22be149033433cb72bc180c75c477bd678e60da57a4b11c5a79381772804",
+      "blob": "3ae20eb014fa1f4047afdfafe36c675ae8edd185"
+    },
+    {
+      "id": "2025:Benicio del Toro",
+      "name": "베니시오 델 토로",
+      "film": "원 배틀 애프터 어나더",
+      "roleName": "Sensei",
+      "source": "https://vanyaland.com/2025/12/11/year-in-review-our-favorite-film-screen-performances-of-2025/",
+      "originalUrl": "https://redefined.s3.us-east-2.amazonaws.com/wp-content/uploads/2025/12/11143258/obaa_screenshot.jpg",
+      "path": "assets/photos/9e7ce9561e6af0e176568159.jpg",
+      "sourceSize": [
+        1920,
+        1280
+      ],
+      "crop": [
+        429,
+        0,
+        1453,
+        1280
+      ],
+      "width": 640,
+      "height": 800,
+      "sha256": "9e7ce9561e6af0e176568159c1c4d42a9e50735196e7ee4c0de1a329d23923e0",
+      "blob": "afd069a5ab875261f39b2982924c8a8461a8e431"
+    },
+    {
+      "id": "2025:Daniel Day-Lewis",
+      "name": "다니엘 데이 루이스",
+      "film": "아네모네",
+      "roleName": "Ray Stoker",
+      "source": "https://www.comingsoon.it/cinema/news/anemone-il-trailer-ufficiale-del-film-con-daniel-day-lewis/n206727/",
+      "originalUrl": "https://mr.comingsoon.it/imgdb/PrimoPiano/206727_ppl.jpg",
+      "path": "assets/photos/c93c048c421e1f6f893360e1.jpg",
+      "sourceSize": [
+        1920,
+        1080
+      ],
+      "crop": [
+        509,
+        0,
+        1373,
+        1080
+      ],
+      "width": 640,
+      "height": 800,
+      "sha256": "c93c048c421e1f6f893360e1bb2d399bf74fe1e5c7edbe924e16a5b5e39870a4",
+      "blob": "474b4d8f949ad71f03691400eb2cf16bfa617531"
+    },
+    {
+      "id": "2025:David Corenswet",
+      "name": "데이비드 코렌스웻",
+      "film": "슈퍼맨",
+      "roleName": "Clark Kent",
+      "source": "https://www.slashfilm.com/1984174/david-corenswet-upset-superman-peacemaker-season-2-james-gunn/",
+      "originalUrl": "https://www.slashfilm.com/img/gallery/why-superman-star-david-corenswet-was-upset-with-james-gunns-peacemaker-season-2/l-intro-1759337927.jpg",
+      "path": "assets/photos/abb294e9743b3b56dc62caad.jpg",
+      "sourceSize": [
+        1600,
+        900
+      ],
+      "crop": [
+        344,
+        0,
+        1064,
+        900
+      ],
+      "width": 640,
+      "height": 800,
+      "sha256": "abb294e9743b3b56dc62caada4e172a4e657a11e84f7a4b9557614ddf0ee1aa9",
+      "blob": "a5e79a841a6c8d56b00a4ad84b634e5ad4518744"
+    },
+    {
+      "id": "2025:Cynthia Erivo",
+      "name": "신시아 에리보",
+      "film": "위키드: 포 굿",
+      "roleName": "Elphaba",
+      "source": "https://www.thedailybeast.com/wicked-for-good-sets-new-record-on-opening-weekend/",
+      "originalUrl": "https://www.thedailybeast.com/resizer/v2/LH42E2BPVZAYDJLTKYQUQ5KGKM.jpg?auth=a66767dee8e513d3b5afde11e33ebc2f2599cd1b2056a70f4be01f74383dc7ed&height=1200&smart=true&width=1200",
+      "path": "assets/photos/0cfb7f17d6d2d96cc6bbe471.jpg",
+      "sourceSize": [
+        1200,
+        1200
+      ],
+      "crop": [
+        84,
+        0,
+        1044,
+        1200
+      ],
+      "width": 640,
+      "height": 800,
+      "sha256": "0cfb7f17d6d2d96cc6bbe4711a1547b07519e70020792d677cc4a9ffaf7b741c",
+      "blob": "63638bd48539dfb0692365736ea708b16c445d9c"
+    },
+    {
+      "id": "2025:Denzel Washington",
+      "name": "덴젤 워싱턴",
+      "film": "하이스트 2 로웨스트",
+      "roleName": "David King",
+      "source": "https://www.independent.co.uk/arts-entertainment/films/reviews/highest-2-lowest-review-uk-release-b2811824.html",
+      "originalUrl": "https://static.independent.co.uk/2025/08/21/14/15/Highest2Lowest_Feature_11061F_f.jpeg",
+      "path": "assets/photos/98149a42a88c59418f37ef3e.jpg",
+      "sourceSize": [
+        2048,
+        1365
+      ],
+      "crop": [
+        621,
+        0,
+        1713,
+        1365
+      ],
+      "width": 640,
+      "height": 800,
+      "sha256": "98149a42a88c59418f37ef3e7acd646ec9963cf10e589b5b581ad137a0f997f2",
+      "blob": "e2d31adf5d9a573e9bbc91b2bea50b95d9de8a34"
+    },
+    {
+      "id": "2025:Florence Pugh",
+      "name": "플로렌스 퓨",
+      "film": "썬더볼츠*",
+      "roleName": "Yelena Belova",
+      "source": "https://www.espinof.com/actores-y-actrices/florence-pugh-quiere-ser-tom-cruise-ha-empezado-a-jugarsela-thunderbolts-marvel-no-les-mucha-gracia-se-me-apago-cerebro",
+      "originalUrl": "https://i.blogs.es/4bda6e/florence-pugh/1200_900.jpeg",
+      "path": "assets/photos/c6a5d7f3aa8aec5f7e0ccb98.jpg",
+      "sourceSize": [
+        1200,
+        900
+      ],
+      "crop": [
+        300,
+        0,
+        1020,
+        900
+      ],
+      "width": 640,
+      "height": 800,
+      "sha256": "c6a5d7f3aa8aec5f7e0ccb98fd3e236bc0262d3cb6604b007309227d77eb2ed7",
+      "blob": "3ba09d34ef019858f7b400b12de7ad904e838ab5"
+    },
+    {
+      "id": "2025:Robert Pattinson",
+      "name": "로버트 패틴슨",
+      "film": "미키 17",
+      "roleName": "Mickey",
+      "source": "https://www.gq.com.mx/articulo/mickey-17-entrevista-robert-pattinson",
+      "originalUrl": "https://media.gq.com.mx/photos/67c856134d0e7acf494fb678/1%3A1/w_1739%2Ch_1739%2Cc_limit/Mickey%2017.jpg",
+      "path": "assets/photos/b24fbe059dbcf16522bfa8ce.jpg",
+      "sourceSize": [
+        1739,
+        1739
+      ],
+      "crop": [
+        174,
+        0,
+        1565,
+        1739
+      ],
+      "width": 640,
+      "height": 800,
+      "sha256": "b24fbe059dbcf16522bfa8ce0b4ac63a819087827d37803c677d2dbf67ae0cf9",
+      "blob": "9c041ef56917858173efeecbbb6fcee64950e0ba"
+    },
+    {
+      "id": "2025:Hailee Steinfeld",
+      "name": "헤일리 스타인펠드",
+      "film": "씨너스: 죄인들",
+      "roleName": "Mary",
+      "source": "https://www.looper.com/1972349/hailee-steinfeld-hated-gross-blood-sinners/",
+      "originalUrl": "https://www.looper.com/img/gallery/hailee-steinfeld-hated-one-gross-part-of-sinners/l-intro-1758229158.jpg",
+      "path": "assets/photos/e9d2ad67911456f65463ffa7.jpg",
+      "sourceSize": [
+        1600,
+        898
+      ],
+      "crop": [
+        409,
+        0,
+        1127,
+        898
+      ],
+      "width": 640,
+      "height": 800,
+      "sha256": "e9d2ad67911456f65463ffa7fa5341c1d3b81226930c040c2e9feeed6e4cff27",
+      "blob": "aa17d031768ceb0647b401fa6a0aa1c411d0dc7b"
+    },
+    {
+      "id": "2025:Paul Mescal",
+      "name": "폴 메스칼",
+      "film": "햄넷",
+      "roleName": "William Shakespeare",
+      "source": "https://www.gamesradar.com/entertainment/drama-movies/after-promoting-oscar-favorite-hamnet-paul-mescal-wants-to-take-a-break-until-his-2028-beatles-movies-people-will-get-a-break-from-me-and-ill-get-a-break-from-them/",
+      "originalUrl": "https://cdn.mos.cms.futurecdn.net/v2/t%3A0%2Cl%3A420%2Ccw%3A1080%2Cch%3A1080%2Cq%3A80%2Cw%3A1080/yQmJiQpQFZz9MpfdCLj5ja.jpg",
+      "path": "assets/photos/dbcdad9c8138917852919407.jpg",
+      "sourceSize": [
+        1080,
+        1080
+      ],
+      "crop": [
+        130,
+        0,
+        994,
+        1080
+      ],
+      "width": 640,
+      "height": 800,
+      "sha256": "dbcdad9c8138917852919407ee044cdbba1f45235af895e8067ac44ef9470a6c",
+      "blob": "a2381dc5883facf8c8bda219b4c127a24652c6fd"
+    },
+    {
+      "id": "2025:Michael Fassbender",
+      "name": "마이클 패스벤더",
+      "film": "블랙 백",
+      "roleName": "George Woodhouse",
+      "source": "https://www.thehandbook.com/best-films-2025-2/",
+      "originalUrl": "https://files.thehandbook.com/uploads/2025/12/2-9.jpg",
+      "path": "assets/photos/26b7425141a2808a7d6b37e4.jpg",
+      "sourceSize": [
+        1920,
+        1120
+      ],
+      "crop": [
+        512,
+        0,
+        1408,
+        1120
+      ],
+      "width": 640,
+      "height": 800,
+      "sha256": "26b7425141a2808a7d6b37e4adbc1f7a77d316add660c254a435399e79b2ddae",
+      "blob": "054b8a87ff2df05326eb0c9a6380c7a85b2f1c6c"
+    },
+    {
+      "id": "2025:Julia Garner",
+      "name": "줄리아 가너",
+      "film": "웨폰",
+      "roleName": "Justine",
+      "source": "https://www.cinemablend.com/movies/as-a-dad-i-was-literally-afraid-to-watch-weapons-heres-what-happened",
+      "originalUrl": "https://cdn.mos.cms.futurecdn.net/v2/t%3A0%2Cl%3A160%2Ccw%3A960%2Cch%3A720%2Cq%3A80%2Cw%3A960/sELe8rnGzpjK5kJXxwTkXQ.jpg",
+      "path": "assets/photos/e0ed957b8d81353cab473037.jpg",
+      "sourceSize": [
+        960,
+        720
+      ],
+      "crop": [
+        202,
+        0,
+        778,
+        720
+      ],
+      "width": 640,
+      "height": 800,
+      "sha256": "e0ed957b8d81353cab4730375bc1441595451e3de52b5e5e85fbd03b0af12f55",
+      "blob": "0f046564464bb081e9f1ae469f6d267ca7fcbcc1"
+    },
+    {
+      "id": "2025:Josh O'Connor",
+      "name": "조쉬 오코너",
+      "film": "나이브스 아웃: 웨이크 업 데드 맨",
+      "roleName": "Jud Duplenticy",
+      "source": "https://www.cinemablend.com/interviews/knives-out-3-cinematographer-talks-epic-church-door-shots",
+      "originalUrl": "https://cdn.mos.cms.futurecdn.net/u8tPfUXbvp5ZjNE3eXuMjF.jpg",
+      "path": "assets/photos/73c31e639aaad06d109b59ee.jpg",
+      "sourceSize": [
+        1280,
+        720
+      ],
+      "crop": [
+        326,
+        0,
+        902,
+        720
+      ],
+      "width": 640,
+      "height": 800,
+      "sha256": "73c31e639aaad06d109b59ee4eb59496af3a1071b099224d936ccc8ed66d29c9",
+      "blob": "d78eac31f945b75b108881523c45fe4eac544427"
+    },
+    {
+      "id": "2025:Ariana Grande",
+      "name": "아리아나 그란데",
+      "film": "위키드: 포 굿",
+      "roleName": "Glinda",
+      "source": "https://www.tyla.com/entertainment/tv-and-film/wicked-for-good-toto-leash-explained-fan-theory-801159-20251128",
+      "originalUrl": "https://eu-images.contentstack.com/v3/assets/blt8bbf16c2d7a209e5/bltb243038a94bb831b/69285e7ebf0ced4de50d1d21/wicked-.png",
+      "path": "assets/photos/5c19fe2728f3dca4c1741343.jpg",
+      "sourceSize": [
+        822,
+        1016
+      ],
+      "crop": [
+        5,
+        0,
+        817,
+        1016
+      ],
+      "width": 640,
+      "height": 800,
+      "sha256": "5c19fe2728f3dca4c1741343aabd99288a7cc6ad5495857ffc1c7a9957039dcb",
+      "blob": "f275ce56ae71135904b8d1add23ef63da0ef508c"
+    },
+    {
+      "id": "2025:Liam Neeson",
+      "name": "리암 니슨",
+      "film": "총알탄 사나이",
+      "roleName": "Frank Drebin Jr.",
+      "source": "https://www.filmfocusonline.com/post/the-naked-gun-2025-review",
+      "originalUrl": "https://static.wixstatic.com/media/330c0f_4a7561ffdfba48eea49c774b9bd041b7~mv2.jpg/v1/fill/w_1000%2Ch_563%2Cal_c%2Cq_85%2Cusm_0.66_1.00_0.01/330c0f_4a7561ffdfba48eea49c774b9bd041b7~mv2.jpg",
+      "path": "assets/photos/10a91bbab490918a54b45185.jpg",
+      "sourceSize": [
+        1000,
+        563
+      ],
+      "crop": [
+        275,
+        0,
+        725,
+        563
+      ],
+      "width": 640,
+      "height": 800,
+      "sha256": "10a91bbab490918a54b45185abbb5719572541e505c8473cb3fd45961f669d27",
+      "blob": "b32cdbbadb1dc9f808a4511cdb6baa6380e036d2"
+    },
+    {
+      "id": "2025:Chase Infiniti",
+      "name": "체이스 인피니티",
+      "film": "원 배틀 애프터 어나더",
+      "roleName": "Willa",
+      "source": "https://www.marieclaire.com/culture/movies/best-action-movies-2025/",
+      "originalUrl": "https://cdn.mos.cms.futurecdn.net/v2/t%3A0%2Cl%3A942%2Ccw%3A2174%2Cch%3A2174%2Cq%3A80%2Cw%3A2174/XeYc8QXCZy7LbTM4SD8o9i.png",
+      "path": "assets/photos/5e3e3426a448fbd0aaab3a2d.jpg",
+      "sourceSize": [
+        2174,
+        2174
+      ],
+      "crop": [
+        0,
+        0,
+        1739,
+        2174
+      ],
+      "width": 640,
+      "height": 800,
+      "sha256": "5e3e3426a448fbd0aaab3a2d45c834de1c5f55f9ccc0cae9cc539bba68be21d1",
+      "blob": "357c2d0be2d0c892e29048cf9e07de996550a2b0"
+    },
+    {
+      "id": "2025:Miles Caton",
+      "name": "마일스 케이턴",
+      "film": "씨너스: 죄인들",
+      "roleName": "Sammie",
+      "source": "https://www.newyorker.com/culture/the-front-row/nonprofessional-actors-are-the-heart-of-the-movies",
+      "originalUrl": "https://media.newyorker.com/photos/699ddf5a0868d66557ef17c7/4%3A3/w_1432%2Ch_1074%2Cc_limit/Brody-rev-1-GCH209A_117659_High_Res_JPEG.jpg",
+      "path": "assets/photos/813021f71c16f1a38715cb30.jpg",
+      "sourceSize": [
+        1432,
+        1074
+      ],
+      "crop": [
+        272,
+        0,
+        1131,
+        1074
+      ],
+      "width": 640,
+      "height": 800,
+      "sha256": "813021f71c16f1a38715cb305e9b126893d26d34beae7375374741724591879e",
+      "blob": "8df84a2943e5920abc59edf5f652a250f70925d8"
+    },
+    {
+      "id": "2025:Jeremy Allen White",
+      "name": "제레미 앨런 화이트",
+      "film": "스프링스틴: 딜리버 미 프롬 노웨어",
+      "roleName": "Bruce Springsteen",
+      "source": "https://www.esquire.com/entertainment/movies/a69471523/deliver-me-from-nowhere-springsteen-deserved-more/",
+      "originalUrl": "https://hips.hearstapps.com/hmg-prod/images/screenshot-2025-11-18-at-10-31-38-am-691c91680245e.png?crop=0.5518518518518518xw%3A1xh%3Bcenter%2Ctop&resize=768%3A%2A",
+      "path": "assets/photos/bf1143b955c917b535c48105.jpg",
+      "sourceSize": [
+        768,
+        576
+      ],
+      "crop": [
+        169,
+        0,
+        630,
+        576
+      ],
+      "width": 640,
+      "height": 800,
+      "sha256": "bf1143b955c917b535c481054e0a461d96fbb5adb10ca2cc50d1ade3d7799b8d",
+      "blob": "945bc0d84340833e487f48940644014032fb4131"
+    },
+    {
+      "id": "2025:Teyana Taylor",
+      "name": "테야나 테일러",
+      "film": "원 배틀 애프터 어나더",
+      "roleName": "Perfidia",
+      "source": "https://www.imdb.com/title/tt30144839/characters/nm3692520/",
+      "originalUrl": "https://m.media-amazon.com/images/M/MV5BNDYxMDhlODMtMWI1Ny00YzM5LTgzYjUtYjExMWJmY2MwZWZiXkEyXkFqcGc%40._V1_.jpg",
+      "path": "assets/photos/82fbbfb4a57c5549366eb1dd.jpg",
+      "sourceSize": [
+        1920,
+        1080
+      ],
+      "crop": [
+        278,
+        0,
+        1142,
+        1080
+      ],
+      "width": 640,
+      "height": 800,
+      "sha256": "82fbbfb4a57c5549366eb1dd1928f36e2de11ac1a50c84de7403e4606b31413f",
+      "blob": "50c05c91a72358d9c16f6d641a12792499743792"
+    },
+    {
+      "id": "2025:Delroy Lindo",
+      "name": "델로이 린도",
+      "film": "씨너스: 죄인들",
+      "roleName": "Delta Slim",
+      "source": "https://www.cinemablend.com/movies/delroy-lindo-landed-first-oscar-nomination-denzel-washington-giving-him-flowers",
+      "originalUrl": "https://cdn.mos.cms.futurecdn.net/UUNcDwNLfft5gaEc99YLxV-1200-80.jpg",
+      "path": "assets/photos/89d2526b87e6a18bea19b083.jpg",
+      "sourceSize": [
+        1200,
+        675
+      ],
+      "crop": [
+        366,
+        0,
+        906,
+        675
+      ],
+      "width": 640,
+      "height": 800,
+      "sha256": "89d2526b87e6a18bea19b083af5b32600dab8288099a6c160bf9546972d2355b",
+      "blob": "7e0470e7430dd7067a6fedbea29bc065dc17a575"
+    },
+    {
+      "id": "2025:Nicholas Hoult",
+      "name": "니콜라스 홀트",
+      "film": "슈퍼맨",
+      "roleName": "Lex Luthor",
+      "source": "https://flicksided.com/ranking-lex-luthor-movie-actors",
+      "originalUrl": "https://images2.minutemediacdn.com/image/upload/c_fill%2Cw_1200%2Car_4%3A3%2Cf_auto%2Cq_auto%2Cg_auto/images/ImageExchange/mmsport/277/01jzzc8tzzhm6cbahpsx.jpg",
+      "path": "assets/photos/979eb11621a684fe0484f944.jpg",
+      "sourceSize": [
+        1200,
+        900
+      ],
+      "crop": [
+        228,
+        0,
+        948,
+        900
+      ],
+      "width": 640,
+      "height": 800,
+      "sha256": "979eb11621a684fe0484f944e8aed3def2fa00aab9ca382b268fa59a7009004a",
+      "blob": "11cfbe109776ccf8bc57833da15aa46577874e92"
+    },
+    {
+      "id": "2025:Ethan Hawke",
+      "name": "에단 호크",
+      "film": "블루 문",
+      "roleName": "Lorenz Hart",
+      "source": "https://uk.news.yahoo.com/ethan-hawke-shaved-head-had-170652976.html",
+      "originalUrl": "https://s.yimg.com/ny/api/res/1.2/SNcyipHyIqhjBa5EC5PGfw--/YXBwaWQ9aGlnaGxhbmRlcjt3PTEyNDI7aD04Mjg7Y2Y9d2VicA--/https%3A/media.zenfs.com/en/people_218/0931c6e6efe04c586e2ca10ed0b7800b",
+      "path": "assets/photos/d5f559184ac021109d9aeaa0.jpg",
+      "sourceSize": [
+        1242,
+        828
+      ],
+      "crop": [
+        339,
+        0,
+        1002,
+        828
+      ],
+      "width": 640,
+      "height": 800,
+      "sha256": "d5f559184ac021109d9aeaa02890c179db887bbe051271eb28241b7ec0ff1515",
+      "blob": "9f36f67eda10bb0562af17b68ee7de97f6c5a181"
+    },
+    {
+      "id": "2025:Jacob Elordi",
+      "name": "제이콥 엘로디",
+      "film": "프랑켄슈타인",
+      "roleName": "The Creature",
+      "source": "https://pluggedin.ru/open/pokazano-lico-monstra-frankenshteyna-iz-filyma-dely-toro--grim-ne-uznaty-57212",
+      "originalUrl": "https://pluggedin.ru/images/upload/1761419230.jpg",
+      "path": "assets/photos/ab4b5477843d6cc3a9ff0f8e.jpg",
+      "sourceSize": [
+        1200,
+        1600
+      ],
+      "crop": [
+        0,
+        50,
+        1200,
+        1550
+      ],
+      "width": 640,
+      "height": 800,
+      "sha256": "ab4b5477843d6cc3a9ff0f8e0c611b5366d4cccd45504f13b7b9e717cf3b9b2e",
+      "blob": "be3243ad0d9835154e0248a803de327266c29d96"
+    },
+    {
+      "id": "2025:Oscar Isaac",
+      "name": "오스카 아이작",
+      "film": "프랑켄슈타인",
+      "roleName": "Victor Frankenstein",
+      "source": "https://www.seudinheiro.com/2025/lifestyle/wagner-moura-no-globo-de-ouro-2026-quais-as-chances-e-quem-sao-os-concorrentes-do-ator-brasileiro-edvl/",
+      "originalUrl": "https://www.seudinheiro.com/uploads/2025/12/Oscar-Isaac-Frankestein.jpg",
+      "path": "assets/photos/836237c9b6615685543647c4.jpg",
+      "sourceSize": [
+        1200,
+        675
+      ],
+      "crop": [
+        210,
+        0,
+        750,
+        675
+      ],
+      "width": 640,
+      "height": 800,
+      "sha256": "836237c9b6615685543647c43e4f0f814661c14b7b43038ca494b312dc3ef209",
+      "blob": "0b5cb52367bf66bad1babcdf5785677b6ae2a93e"
+    },
+    {
+      "id": "2025:Timothee Chalamet",
+      "name": "티모시 샬라메",
+      "film": "마티 슈프림",
+      "roleName": "",
+      "source": "https://www.thedailybeast.com/obsessed/marty-supreme-review-timothee-chalamet-gives-the-performance-of-a-lifetime/",
+      "originalUrl": "https://www.thedailybeast.com/resizer/v2/4DBUYST2LNF57KTROE63RQPUKE.jpg?auth=06e5edb9b3904212cda45c501bd33a086a2486cef96eb49d9385675a1eb28f05",
+      "path": "assets/photos/a75ed9ec686d8e886185aabd.jpg",
+      "sourceSize": [
+        1093,
+        1093
+      ],
+      "crop": [
+        254,
+        120,
+        883,
+        907
+      ],
+      "width": 640,
+      "height": 800,
+      "sha256": "a75ed9ec686d8e886185aabd76d558460b8301ff687090e6731887e695454137",
+      "blob": "cb124d969dfbc295df61965476226ad7700106a1"
+    },
+    {
+      "id": "2025:Daniel Craig",
+      "name": "다니엘 크레이그",
+      "film": "나이브스 아웃: 웨이크 업 데드 맨",
+      "roleName": "Benoit Blanc",
+      "source": "https://faroutmagazine.co.uk/watch-daniel-craig-josh-oconnor-wake-up-dead-man-a-knives-out-mystery-trailer/",
+      "originalUrl": "https://cdn1.faroutmagazine.co.uk/uploads/1/2025/11/Wake-Up-Dead-Man-A-Knives-Out-Mystery-Daniel-Craig-Rian-Johnson-2025-Far-Out-Magazine-1140x855.jpg",
+      "path": "assets/photos/08bb54170be5578026ab3179.jpg",
+      "sourceSize": [
+        1140,
+        855
+      ],
+      "crop": [
+        228,
+        0,
+        912,
+        855
+      ],
+      "width": 640,
+      "height": 800,
+      "sha256": "08bb54170be5578026ab3179c7faf75a87df39ad4453c9cb6685c8b583775cb4",
+      "blob": "5087aee03ddd8554d2231d88d1fd0b93681b8160"
+    },
+    {
+      "id": "2025:Wagner Moura",
+      "name": "바그너 모라",
+      "film": "시크릿 에이전트",
+      "roleName": "",
+      "source": "https://www.netflixjunkie.com/hollywood-news-the-secret-agent-streaming-guide-where-to-watch-the-oscar-2026-nominated-grand-flick/",
+      "originalUrl": "https://image-cdn.netflixjunkie.com/msn/image/image_1769576288897.jpeg",
+      "path": "assets/photos/868a681a420434afb71028f5.jpg",
+      "sourceSize": [
+        1080,
+        720
+      ],
+      "crop": [
+        230,
+        0,
+        806,
+        720
+      ],
+      "width": 640,
+      "height": 800,
+      "sha256": "868a681a420434afb71028f583c7f6ff92778c1f9f7866869c497ba160f79710",
+      "blob": "e619f7e61953c6dac53256e2096b80959339d1dd"
+    },
+    {
+      "id": "2025:Rose Byrne",
+      "name": "로즈 번",
+      "film": "이프 아이 해드 레그스 아이드 킥 유",
+      "roleName": "",
+      "source": "https://www.gamesradar.com/entertainment/drama-movies/conan-obrien-rose-byrne-and-a-usdap-rocky-take-the-lead-in-a24s-stressfully-hectic-drama-if-i-had-legs-id-kick-you/",
+      "originalUrl": "https://cdn.mos.cms.futurecdn.net/v2/t%3A0%2Cl%3A420%2Ccw%3A1080%2Cch%3A1080%2Cq%3A80%2Cw%3A1080/u8aznT2CCMqK6kqfbZWSG8.jpg",
+      "path": "assets/photos/b5401481babd6f58fa4f73e9.jpg",
+      "sourceSize": [
+        1080,
+        1080
+      ],
+      "crop": [
+        65,
+        0,
+        929,
+        1080
+      ],
+      "width": 640,
+      "height": 800,
+      "sha256": "b5401481babd6f58fa4f73e9d87b20861289125dea742fd68f6fd4855a993152",
+      "blob": "ef7b2e0723f04521f30c1aaa739305d855e9f262"
+    },
+    {
+      "id": "2025:Renate Reinsve",
+      "name": "레나테 레인스베",
+      "film": "센티멘탈 밸류",
+      "roleName": "",
+      "source": "https://www.ventanaindiscreta.ulima.edu.pe/post/29-fcl-sentimental-value-2025-familias-desesperaci%C3%B3n-y-arte",
+      "originalUrl": "https://static.wixstatic.com/media/f24c57_83f6358592c046d7bcb53745c3967d5d~mv2.png/v1/fill/w_980%2Ch_654%2Cal_c%2Cq_90%2Cusm_0.66_1.00_0.01%2Cenc_avif%2Cquality_auto/f24c57_83f6358592c046d7bcb53745c3967d5d~mv2.png",
+      "path": "assets/photos/f704e3f02f87f8b152a047ab.jpg",
+      "sourceSize": [
+        980,
+        654
+      ],
+      "crop": [
+        307,
+        0,
+        830,
+        654
+      ],
+      "width": 640,
+      "height": 800,
+      "sha256": "f704e3f02f87f8b152a047abf9a659edeaf42d4796a52f943ecf4c5faa9b166d",
+      "blob": "af144fdfcc47d435b657d285f1d20641bb092dae"
+    },
+    {
+      "id": "2025:Stellan Skarsgard",
+      "name": "스텔란 스카스가드",
+      "film": "센티멘탈 밸류",
+      "roleName": "",
+      "source": "https://www.imdb.com/title/tt27714581/characters/nm0001745/",
+      "originalUrl": "https://m.media-amazon.com/images/M/MV5BYTM0NWZlNGItNGFjNi00OTQ3LWEzMDAtYzZhMTNlYTJjOTBkXkEyXkFqcGc%40._V1_.jpg",
+      "path": "assets/photos/0cb3dd1e2796a1bd1abf3e57.jpg",
+      "sourceSize": [
+        2048,
+        1116
+      ],
+      "crop": [
+        578,
+        0,
+        1470,
+        1116
+      ],
+      "width": 640,
+      "height": 800,
+      "sha256": "0cb3dd1e2796a1bd1abf3e5722e7893cb788b314e6db6e841e9900e2cb01f04f",
+      "blob": "dc898ce68f6fcde40a0db1d796c46731da1a3c3d"
+    },
+    {
+      "id": "2025:Emma Stone",
+      "name": "엠마 스톤",
+      "film": "부고니아",
+      "roleName": "",
+      "source": "https://www.gq.com/story/emma-stone-and-yorgos-lanthimos-keep-matching-each-others-freak",
+      "originalUrl": "https://media.gq.com/photos/68faea56473fb4d50e3cd2d5/1%3A1/w_1443%2Ch_1443%2Cc_limit/MCDBUGO_UC021.jpg",
+      "path": "assets/photos/c595e4b6dccb2999ef441674.jpg",
+      "sourceSize": [
+        1443,
+        1443
+      ],
+      "crop": [
+        144,
+        0,
+        1299,
+        1443
+      ],
+      "width": 640,
+      "height": 800,
+      "sha256": "c595e4b6dccb2999ef441674892022e17e59c74fb0f98d51c353675d2f0124ec",
+      "blob": "c99dd7c15ccd552fe85c789a3bed3d35552db02e"
+    },
+    {
+      "id": "2025:Jesse Plemons",
+      "name": "제시 플레먼스",
+      "film": "부고니아",
+      "roleName": "",
+      "source": "https://www.tf1.fr/tf1/bugonia/videos/bugonia-74776863.html",
+      "originalUrl": "https://photos.tf1.fr/480/270/bugonia-9907cb-cf0474-0%403x.jpg",
+      "path": "assets/photos/3f147505e56c5ea628a473be.jpg",
+      "sourceSize": [
+        1440,
+        810
+      ],
+      "crop": [
+        295,
+        0,
+        943,
+        810
+      ],
+      "width": 640,
+      "height": 800,
+      "sha256": "3f147505e56c5ea628a473be87ece1f5de64f4c40c285065c4e7f61c4c52beb6",
+      "blob": "ac753b98b9076f445ad8e47eac72eb40df83093c"
+    },
+    {
+      "id": "2025:Joel Edgerton",
+      "name": "조엘 에저턴",
+      "film": "트레인 드림스",
+      "roleName": "",
+      "source": "https://www.gamesradar.com/entertainment/drama-movies/i-was-emotionally-disembowled-by-train-dreams-an-extraordinary-movie-about-the-ordinary-life-of-a-20th-century-logger/",
+      "originalUrl": "https://cdn.mos.cms.futurecdn.net/v2/t%3A0%2Cl%3A420%2Ccw%3A1080%2Cch%3A1080%2Cq%3A80%2Cw%3A1080/hV4fhYsg4reWTtif7DuR2a.jpg",
+      "path": "assets/photos/3d4606bf1ddb9bb8de569dde.jpg",
+      "sourceSize": [
+        1080,
+        1080
+      ],
+      "crop": [
+        220,
+        65,
+        860,
+        864
+      ],
+      "width": 640,
+      "height": 800,
+      "sha256": "3d4606bf1ddb9bb8de569dde38db53771361d03167dbd098a6a4ce4ef7d876b8",
+      "blob": "c3d1f413087cbaf72f0e84d89bb2f05d5cf8d45f"
+    },
+    {
+      "id": "2025:Elle Fanning",
+      "name": "엘 패닝",
+      "film": "센티멘탈 밸류",
+      "roleName": "Rachel Kemp",
+      "source": "https://portalleodias.com/cultura/critica-valor-sentimental-e-a-reflexao-do-peso-das-memorias-que-nao-cicatrizam",
+      "originalUrl": "https://assets.portalleodias.com/2024/04/Cena-de-Valor-Sentimental.jpg",
+      "path": "assets/photos/b038c801d4910c7c2d8944ff.jpg",
+      "sourceSize": [
+        1200,
+        900
+      ],
+      "crop": [
+        312,
+        0,
+        1032,
+        900
+      ],
+      "width": 640,
+      "height": 800,
+      "sha256": "b038c801d4910c7c2d8944ff8399ca86e2a51067677ff281f5af9818fa1e63fb",
+      "blob": "2befda512a53880f0d4829e4c0b99b66141f3e2e"
+    },
+    {
+      "id": "2025:Amanda Seyfried",
+      "name": "아만다 사이프리드",
+      "film": "애너 리의 유언",
+      "roleName": "",
+      "source": "https://www.opovo.com.br/agencia/flipar/2025/12/13/amanda-seyfried-sustenta-declaracao-controversa-sobre-ativista-morto.html",
+      "originalUrl": "https://www.opovo.com.br/_midias/jpg/2025/12/13/amanda_seyfried_em_the_testament_of_ann_lee-38439611.jpg",
+      "path": "assets/photos/dfcc562aa4141a9dcd42c8ce.jpg",
+      "sourceSize": [
+        518,
+        816
+      ],
+      "crop": [
+        0,
+        19,
+        518,
+        666
+      ],
+      "width": 640,
+      "height": 800,
+      "sha256": "dfcc562aa4141a9dcd42c8ce380a30c7e3e6532e9a993edc2bf0f1a2af66830c",
+      "blob": "648b653fff7bf34054e2f5025415422d1f17e3df"
+    },
+    {
+      "id": "2025:Lee Byung-hun",
+      "name": "이병헌",
+      "film": "어쩔수가없다",
+      "roleName": "",
+      "source": "https://www.marieclaire.com/culture/movies/best-korean-movies-2025/",
+      "originalUrl": "https://cdn.mos.cms.futurecdn.net/v2/t%3A0%2Cl%3A240%2Ccw%3A1440%2Cch%3A1080%2Cq%3A80%2Cw%3A1440/yoxtqhMFW4SU76saWdtixe.jpg",
+      "path": "assets/photos/e5f7bfdbc173ffd97a0a247e.jpg",
+      "sourceSize": [
+        1440,
+        1080
+      ],
+      "crop": [
+        173,
+        0,
+        1037,
+        1080
+      ],
+      "width": 640,
+      "height": 800,
+      "sha256": "e5f7bfdbc173ffd97a0a247ec452f7b879f9bd3c26046fb0f7777a0b4c45dc09",
+      "blob": "35f21d2958f3ee203311c830ed1c47c664491ceb"
+    },
+    {
+      "id": "2025:Wunmi Mosaku",
+      "name": "우미 모사쿠",
+      "film": "씨너스: 죄인들",
+      "roleName": "Annie",
+      "source": "https://www.pinterest.com/pin/12103492743337019/",
+      "originalUrl": "https://i.pinimg.com/originals/40/7e/ed/407eed78e395b265fd9dd2f892bdf1c5.jpg?nii=t",
+      "path": "assets/photos/e385f5c0e84d3edab0950e0d.jpg",
+      "sourceSize": [
+        1632,
+        1224
+      ],
+      "crop": [
+        326,
+        0,
+        1306,
+        1224
+      ],
+      "width": 640,
+      "height": 800,
+      "sha256": "e385f5c0e84d3edab0950e0d9d7f008d073d6cce8e5205d36dbf838456a5e6ef",
+      "blob": "b1bb2c2cf5bcc964722d11ef18a5dbd2b707f1de"
+    },
+    {
+      "id": "2025:Kate Hudson",
+      "name": "케이트 허드슨",
+      "film": "송 선 블루",
+      "roleName": "Claire",
+      "source": "https://uk.news.yahoo.com/watch-emotional-trailer-hugh-jackman-215000141.html",
+      "originalUrl": "https://s.yimg.com/ny/api/res/1.2/MEfXCtAD5mSd7XYFXHnNbQ--/YXBwaWQ9aGlnaGxhbmRlcjt3PTk2MDtoPTUwNztjZj13ZWJw/https%3A/media.zenfs.com/en/digital_spy_281/c3be04798902ff37ee182def0722cd67",
+      "path": "assets/photos/7430978735df465585aa58d5.jpg",
+      "sourceSize": [
+        959,
+        507
+      ],
+      "crop": [
+        200,
+        0,
+        606,
+        507
+      ],
+      "width": 640,
+      "height": 800,
+      "sha256": "7430978735df465585aa58d5372298096c42b4da5bc9480c01d6469a95a063f9",
+      "blob": "64dcd7857134125e8746bbcecb008883c6e5a518"
+    },
+    {
+      "id": "2025:Alexander Skarsgard",
+      "name": "알렉산더 스카스가드",
+      "film": "필리언",
+      "roleName": "Ray",
+      "source": "https://www.grimstadkulturhus.no/film/EDI20251216",
+      "originalUrl": "https://cdn.sanity.io/images/j0wdmpyb/production/6de32cdb446d1100702f86e75e5f4419d0e486bf-3996x2160.jpg?auto=format&crop=focalpoint&fit=crop&fp-x=0.7088338338338338&fp-y=0.2793981481481482&h=768&w=768",
+      "path": "assets/photos/8a794b856ac78db92b0e3e28.jpg",
+      "sourceSize": [
+        768,
+        768
+      ],
+      "crop": [
+        163,
+        0,
+        605,
+        553
+      ],
+      "width": 640,
+      "height": 800,
+      "sha256": "8a794b856ac78db92b0e3e280342331476f0a43861b99007f48dcc66bd2c01a2",
+      "blob": "a48b098ede377b7ac5b1236813a43cd5f9ada7b3"
+    },
+    {
+      "id": "2025:Jason Statham",
+      "name": "제이슨 스타뎀",
+      "film": "워킹맨",
+      "roleName": "Levon Cade",
+      "source": "https://as.com/meristation/cine/jason-statham-vuelve-a-colaborar-con-stallone-en-una-nueva-pelicula-de-accion-primer-trailer-de-a-working-man-v/",
+      "originalUrl": "https://img.asmedia.epimg.net/resizer/v2/ZA4BNVVN3BDDZNUW32UM62VGPU.jpg?auth=6429987fc3054c9e10f84edc646a87269131af08879684eba5d2d4017353fd69&height=828&smart=true&width=1472",
+      "path": "assets/photos/b38a16eff9e9c9e57256b60e.jpg",
+      "sourceSize": [
+        1472,
+        828
+      ],
+      "crop": [
+        361,
+        0,
+        1023,
+        828
+      ],
+      "width": 640,
+      "height": 800,
+      "sha256": "b38a16eff9e9c9e57256b60eb51345e44c111ee495c6af484341255319025eae",
+      "blob": "2f6e48131f49756160a1c4896e249e506b5f6a0f"
+    },
+    {
+      "id": "2025:Dylan O'Brien",
+      "name": "딜런 오브라이언",
+      "film": "트윈리스",
+      "roleName": "Roman / Rocky",
+      "source": "https://www.cinemablend.com/movies/dylan-obrien-twinless-blew-me-away-give-him-his-flowers",
+      "originalUrl": "https://cdn.mos.cms.futurecdn.net/v2/t%3A0%2Cl%3A280%2Ccw%3A720%2Cch%3A720%2Cq%3A80%2Cw%3A720/Tv4f2CCxtifbqgo3G4o48J.png",
+      "path": "assets/photos/5904152b312f31c47df3b16e.jpg",
+      "sourceSize": [
+        720,
+        720
+      ],
+      "crop": [
+        72,
+        0,
+        648,
+        720
+      ],
+      "width": 640,
+      "height": 800,
+      "sha256": "5904152b312f31c47df3b16e1836ac0ace07b0e66682590ddf00925cc599ae97",
+      "blob": "c450be8306ef4b02fe69edc9d2df63908051073d"
+    },
+    {
+      "id": "2025:Jodie Comer",
+      "name": "조디 코머",
+      "film": "28년 후",
+      "roleName": "",
+      "source": "https://www.digitalspy.com/movies/a65089800/28-years-later-review/",
+      "originalUrl": "https://hips.hearstapps.com/hmg-prod/images/jodie-comer-28-years-later-685134d47e14b.jpg?crop=0.524xw%3A0.786xh%3B0.332xw%2C0.0745xh&resize=1200%3A%2A",
+      "path": "assets/photos/0dfb0216ec785e2ae489b774.jpg",
+      "sourceSize": [
+        1200,
+        1200
+      ],
+      "crop": [
+        293,
+        24,
+        1003,
+        912
+      ],
+      "width": 640,
+      "height": 800,
+      "sha256": "0dfb0216ec785e2ae489b774521ce838a438607e89bcdad993a710e0c3b33850",
+      "blob": "5896ec2a7243c93ae29809e7cd73ae8701a8ae77"
+    },
+    {
+      "id": "2025:Inga Ibsdotter Lilleaas",
+      "name": "잉가 입스도테르 릴리아스",
+      "film": "센티멘탈 밸류",
+      "roleName": "Agnes",
+      "source": "https://www.diariodolitoral.com.br/variedades/quem-e-inga-ibsdotter-lilleaas-a-atriz-norueguesa-que-fala-portugues/213078/",
+      "originalUrl": "https://cdn.diariodolitoral.com.br/img/c/1200/1200/dn_arquivo/2026/02/inga-ibsdotter-lilleaas.jpg",
+      "path": "assets/photos/eda5b963a3673d44cbc2ae0a.jpg",
+      "sourceSize": [
+        1200,
+        675
+      ],
+      "crop": [
+        402,
+        0,
+        942,
+        675
+      ],
+      "width": 640,
+      "height": 800,
+      "sha256": "eda5b963a3673d44cbc2ae0a2400f1d87b624f0df3a5cd9f741abf843c900bdd",
+      "blob": "c09fbc1cf93572d3e6c34a5444c574e6bd9b358a"
+    },
+    {
+      "id": "2025:Cate Blanchett",
+      "name": "케이트 블란쳇",
+      "film": "블랙 백",
+      "roleName": "",
+      "source": "https://www.digitalspy.com/movies/a64084590/black-bag-rotten-tomatoes/",
+      "originalUrl": "https://hips.hearstapps.com/hmg-prod/images/cate-blanchett-black-bag-67cacd8006ecd.jpg?crop=0.395xw%3A0.702xh%3B0.573xw%2C0.0578xh&resize=1200%3A%2A",
+      "path": "assets/photos/6520879b57e6890a1a1f5a9d.jpg",
+      "sourceSize": [
+        1200,
+        1200
+      ],
+      "crop": [
+        240,
+        36,
+        1008,
+        996
+      ],
+      "width": 640,
+      "height": 800,
+      "sha256": "6520879b57e6890a1a1f5a9daec852ea0d07a4ebbe3aa9f2198d9365c6ca32d1",
+      "blob": "2be8f3a7a5eb8a5df2bbb79be6022ee3399bc015"
+    }
+  ]
+}
