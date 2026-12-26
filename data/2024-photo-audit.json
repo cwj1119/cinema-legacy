@@ -1,0 +1,1162 @@
+{
+  "year": 2024,
+  "revision": "2024-photo-v1",
+  "count": 50,
+  "unique": 50,
+  "format": "JPEG",
+  "width": 640,
+  "height": 800,
+  "review": "Visual contact-sheet review of actor/film matching and face framing; redistribution rights not independently confirmed; deployed browser verification pending.",
+  "cards": [
+    {
+      "id": "2024:Mikey Madison",
+      "name": "마이키 매디슨",
+      "film": "아노라",
+      "roleName": "Ani",
+      "source": "https://nofilmschool.com/how-anora-used-makeup-to-craft-a-modern-gritty-cinderella",
+      "originalUrl": "https://nofilmschool.com/media-library/how-anora-crafted-a-modern-gritty-cinderella.jpg?coordinates=420%2C0%2C420%2C0&height=1200&id=55284629&width=1200",
+      "path": "assets/photos/76740703439132f9b147d6ab.jpg",
+      "sourceSize": [
+        1200,
+        1200
+      ],
+      "crop": [
+        120,
+        0,
+        1080,
+        1200
+      ],
+      "width": 640,
+      "height": 800,
+      "sha256": "76740703439132f9b147d6ab4ff0c684197fde0ed84ef488db90e1ad933dac64",
+      "blob": "97fcb59f0c7d8e726fca66ddbfbb8377f22e0067"
+    },
+    {
+      "id": "2024:Adrien Brody",
+      "name": "애드리언 브로디",
+      "film": "브루탈리스트",
+      "roleName": "László Tóth",
+      "source": "https://www.rnd.de/kultur/the-brutalist-mit-adrien-brody-es-war-einmal-in-amerika-OKGZAPJ2WFHE5JSCLBZJHKSCWA.html",
+      "originalUrl": "https://www.rnd.de/resizer/v2/32PRIDOF6BO3RHQMHBKPG2POZ4.jpeg?auth=54ab2d5aa2992f753b7f5e271de66da6a62bb6f9dd46c6125c1f319bb60da863&height=1441&quality=70&smart=true&width=1441",
+      "path": "assets/photos/d0d3f70519663a1242cee49f.jpg",
+      "sourceSize": [
+        1441,
+        1441
+      ],
+      "crop": [
+        144,
+        0,
+        1296,
+        1441
+      ],
+      "width": 640,
+      "height": 800,
+      "sha256": "d0d3f70519663a1242cee49f3b0ea55b7eef8a8a2ff63e35f49313fc0287acd9",
+      "blob": "7ab65077cba0ed96cbfed1dbd4241686e9588065"
+    },
+    {
+      "id": "2024:Kieran Culkin",
+      "name": "키어런 컬킨",
+      "film": "리얼 페인",
+      "roleName": "Benji Kaplan",
+      "source": "https://www.cinemablend.com/movies/streamed-a-real-pain-hulu-one-aspect-kieran-culkin-outstanding-performance-bothering-me",
+      "originalUrl": "https://cdn.mos.cms.futurecdn.net/v2/t%3A0%2Cl%3A160%2Ccw%3A960%2Cch%3A720%2Cq%3A80%2Cw%3A960/xgjQAGSeyKjQrK5emciYGX.jpg",
+      "path": "assets/photos/bfb0537c30d9bfc3b5e2ce80.jpg",
+      "sourceSize": [
+        960,
+        720
+      ],
+      "crop": [
+        192,
+        0,
+        768,
+        720
+      ],
+      "width": 640,
+      "height": 800,
+      "sha256": "bfb0537c30d9bfc3b5e2ce804557532d38bae04f0f556a2e93da89826b445d8d",
+      "blob": "5a8f277b47da61535af036c09079fa7bb8d61ece"
+    },
+    {
+      "id": "2024:Zoe Saldana",
+      "name": "조이 살다나",
+      "film": "에밀리아 페레즈",
+      "roleName": "Rita Mora Castro",
+      "source": "https://netflixlife.com/academy-awards-2025-netflix-nominations-how-watch-stream-oscars",
+      "originalUrl": "https://images2.minutemediacdn.com/image/upload/c_fill%2Cw_1200%2Car_1%3A1%2Cf_auto%2Cq_auto%2Cg_auto/images/ImageExchange/mmsport/340/01jn8xq7df6d0wmv34a8.jpg",
+      "path": "assets/photos/c41dd42eeaa2b8e4a8d205b1.jpg",
+      "sourceSize": [
+        1200,
+        1200
+      ],
+      "crop": [
+        168,
+        0,
+        1128,
+        1200
+      ],
+      "width": 640,
+      "height": 800,
+      "sha256": "c41dd42eeaa2b8e4a8d205b1269fa77713df23ac20fd6e9187968da27df17061",
+      "blob": "3f6108f1f98dd9113651ac6d8a88ff109f3ceccd"
+    },
+    {
+      "id": "2024:Demi Moore",
+      "name": "데미 무어",
+      "film": "서브스턴스",
+      "roleName": "Elisabeth Sparkle",
+      "source": "https://www.cinemablend.com/movies/after-the-substance-release-demi-moore-real-about-aging-film-pushed-her-out-of-comfort-zone",
+      "originalUrl": "https://cdn.mos.cms.futurecdn.net/v2/t%3A0%2Cl%3A280%2Ccw%3A720%2Cch%3A720%2Cq%3A80%2Cw%3A720/FM7cNzMMmiCME9vLUMEM3M.png",
+      "path": "assets/photos/e954b97354f043de69125b79.jpg",
+      "sourceSize": [
+        720,
+        720
+      ],
+      "crop": [
+        72,
+        0,
+        648,
+        720
+      ],
+      "width": 640,
+      "height": 800,
+      "sha256": "e954b97354f043de69125b79700fa731630262f387b7598951bae9464a76e500",
+      "blob": "1828ddb1351c457783cb92467e8836c6f309db40"
+    },
+    {
+      "id": "2024:Ralph Fiennes",
+      "name": "랄프 파인즈",
+      "film": "콘클라베",
+      "roleName": "Cardinal Lawrence",
+      "source": "https://www.kleinezeitung.at/kultur/stmk_kultur/19090975/konklave-ralph-fiennes-brilliert-im-intrigantenstadl-in-scharlachrot",
+      "originalUrl": "https://img.kleinezeitung.at/public/incoming/w6uyiu-Konklave_Szenenbilder_07_A4.jpg/alternates/WEBP_SQUARE_1200/Konklave_Szenenbilder_07_A4.jpg",
+      "path": "assets/photos/a16eef9d1cc33c3491cdf38a.jpg",
+      "sourceSize": [
+        1200,
+        1200
+      ],
+      "crop": [
+        120,
+        0,
+        1080,
+        1200
+      ],
+      "width": 640,
+      "height": 800,
+      "sha256": "a16eef9d1cc33c3491cdf38aa387c90ae7c367d1325765ccff1577bb266e37d5",
+      "blob": "b17e49e649d7a4ec700cd876f2fcc32731a34468"
+    },
+    {
+      "id": "2024:Edward Norton",
+      "name": "에드워드 노튼",
+      "film": "컴플리트 언노운",
+      "roleName": "Pete Seeger",
+      "source": "https://www.irishexaminer.com/lifestyle/artsandculture/arid-41555380.html",
+      "originalUrl": "https://www.irishexaminer.com/cms_media/module_img/8925/4462858_4_seoimage1x1_ACU_IMAGE_06_1_.jpg",
+      "path": "assets/photos/b41fe884d1c2e76d976f0b25.jpg",
+      "sourceSize": [
+        1200,
+        1200
+      ],
+      "crop": [
+        120,
+        0,
+        1080,
+        1200
+      ],
+      "width": 640,
+      "height": 800,
+      "sha256": "b41fe884d1c2e76d976f0b25c8a72c69d131b70f2ab9bfd3c974e02d1154f4aa",
+      "blob": "ba3bde3083259e5fb00f8ea83d54d5d2a7265a0b"
+    },
+    {
+      "id": "2024:Danielle Deadwyler",
+      "name": "다니엘 데드와일러",
+      "film": "피아노 레슨",
+      "roleName": "Berniece",
+      "source": "https://lwlies.com/reviews/the-piano-lesson",
+      "originalUrl": "https://cdn.craft.cloud/26ed9c78-feb7-4ee6-8ddf-262fd7bafb2d/assets/tco/images/2024_11_Danielle-Deadwyler-in-The-Piano-Lesson-courtesy-of-Netflix.jpg",
+      "path": "assets/photos/36d52ca4a548ac34d49806ef.jpg",
+      "sourceSize": [
+        2000,
+        1500
+      ],
+      "crop": [
+        240,
+        0,
+        1440,
+        1500
+      ],
+      "width": 640,
+      "height": 800,
+      "sha256": "36d52ca4a548ac34d49806efa52de205f5055e1912cc0b3e328abafc75f5dc76",
+      "blob": "7c5185af4ab6cfec4b3747dac26c63b1088ccb7f"
+    },
+    {
+      "id": "2024:Jesse Plemons",
+      "name": "제시 플레먼스",
+      "film": "카인즈 오브 카인드니스",
+      "roleName": "Robert / Daniel / Andrew",
+      "source": "https://www.independent.co.uk/arts-entertainment/films/reviews/kinds-of-kindness-review-b2568925.html",
+      "originalUrl": "https://static.independent.co.uk/2024/06/26/00/143_AND_20221031-00479-11648x8736-c0c18e0.jpg?fit=crop&height=1200&width=1200",
+      "path": "assets/photos/b6af6d264f80a5dcd2cbfb79.jpg",
+      "sourceSize": [
+        1200,
+        1200
+      ],
+      "crop": [
+        120,
+        0,
+        1080,
+        1200
+      ],
+      "width": 640,
+      "height": 800,
+      "sha256": "b6af6d264f80a5dcd2cbfb79a67ac61ba023fb700542ef47a495ddfd233e3bdd",
+      "blob": "13f94258b92529a5a31ae147a36f1606cf3548d6"
+    },
+    {
+      "id": "2024:Timothee Chalamet",
+      "name": "티모시 샬라메",
+      "film": "듄: 파트 2",
+      "roleName": "Paul Atreides",
+      "source": "https://www.fotogramas.es/noticias-cine/a60096821/dune-2-timothee-chalamet-taquilla-record-john-travolta/",
+      "originalUrl": "https://hips.hearstapps.com/hmg-prod/images/timothee-chalamet-john-travolta-65fad9577dba3.jpg?crop=0.497xw%3A0.884xh%3B0%2C0.0320xh&resize=1200%3A%2A",
+      "path": "assets/photos/070d705c88057a2d11ac86c9.jpg",
+      "sourceSize": [
+        994,
+        995
+      ],
+      "crop": [
+        99,
+        0,
+        895,
+        995
+      ],
+      "width": 640,
+      "height": 800,
+      "sha256": "070d705c88057a2d11ac86c9cb88de283e20f8ae52baf974d94d66baef2211aa",
+      "blob": "3abdfda75ed821e30a40427bb7750a61c08e0884"
+    },
+    {
+      "id": "2024:Cynthia Erivo",
+      "name": "신시아 에리보",
+      "film": "위키드",
+      "roleName": "Elphaba",
+      "source": "https://www.vanityfair.it/article/wicked-film-ariana-grande-cynthia-erivo-streghe-trama-cast-recensione",
+      "originalUrl": "https://media-assets.vanityfair.it/photos/673dbc43217c7d9fe103ad39/1%3A1/w_1500%2Ch_1500%2Cc_limit/2551_TP_00033.jpg",
+      "path": "assets/photos/ce4d806c4bcd0d622f11febf.jpg",
+      "sourceSize": [
+        1500,
+        1500
+      ],
+      "crop": [
+        150,
+        0,
+        1350,
+        1500
+      ],
+      "width": 640,
+      "height": 800,
+      "sha256": "ce4d806c4bcd0d622f11febf39c5eb01751eb3446d7e36ca3252f62809c76ed5",
+      "blob": "5dfb713838fbaec2897efa935781a56189a2cd5c"
+    },
+    {
+      "id": "2024:Jesse Eisenberg",
+      "name": "제시 아이젠버그",
+      "film": "리얼 페인",
+      "roleName": "David",
+      "source": "https://www.cinemablend.com/movies/finally-watched-a-real-pain-jesse-eisenberg-performance-is-being-overlooked",
+      "originalUrl": "https://cdn.mos.cms.futurecdn.net/v2/t%3A0%2Cl%3A160%2Ccw%3A960%2Cch%3A720%2Cq%3A80%2Cw%3A960/y3aVg7skH4Y3btkFRRTqZ6.jpg",
+      "path": "assets/photos/beb5fd8c884eb4ad8fba2dcc.jpg",
+      "sourceSize": [
+        960,
+        720
+      ],
+      "crop": [
+        192,
+        0,
+        768,
+        720
+      ],
+      "width": 640,
+      "height": 800,
+      "sha256": "beb5fd8c884eb4ad8fba2dcc3d120c9d8b7b74872c5289676c99d9c19fdf1d47",
+      "blob": "27e22bcfbef059ef2f0c4a6f8e7ec569b985127a"
+    },
+    {
+      "id": "2024:Josh O'Connor",
+      "name": "조쉬 오코너",
+      "film": "챌린저스",
+      "roleName": "Patrick",
+      "source": "https://www.pinterest.com/pin/3237030977384414/",
+      "originalUrl": "https://i.pinimg.com/736x/0a/cd/ae/0acdae1ed5b8033dd5909d8ea7145d59.jpg?nii=t",
+      "path": "assets/photos/ce031b614989db8d1576915c.jpg",
+      "sourceSize": [
+        736,
+        736
+      ],
+      "crop": [
+        74,
+        0,
+        662,
+        736
+      ],
+      "width": 640,
+      "height": 800,
+      "sha256": "ce031b614989db8d1576915cee2b4ecce8764fe156eecdaa96301311b1b6cbab",
+      "blob": "186e4d814713c60e16c7d06792c87ee71ec2d7c7"
+    },
+    {
+      "id": "2024:Colman Domingo",
+      "name": "콜먼 도밍고",
+      "film": "싱 싱",
+      "roleName": "Divine G",
+      "source": "https://www.elle.com/culture/movies-tv/a61899926/sing-sing-true-story-rehabilitation-arts-program/",
+      "originalUrl": "https://hips.hearstapps.com/hmg-prod/images/singsing-66bfbb5ab4899.jpg?crop=0.804xw%3A1xh%3Bcenter%2Ctop&resize=1200%3A%2A",
+      "path": "assets/photos/dd92fd2cd593c8b4d650dd49.jpg",
+      "sourceSize": [
+        1200,
+        900
+      ],
+      "crop": [
+        240,
+        0,
+        960,
+        900
+      ],
+      "width": 640,
+      "height": 800,
+      "sha256": "dd92fd2cd593c8b4d650dd4953ba9ea9c86e6b2ae73124a7d39d0519863d4aeb",
+      "blob": "03063a3a110985fa5b07322183ab4b3e8a372241"
+    },
+    {
+      "id": "2024:Karla Sofía Gascón",
+      "name": "카를라 소피아 가스콘",
+      "film": "에밀리아 페레즈",
+      "roleName": "Emilia",
+      "source": "https://www.them.us/story/karla-sofia-gascon-emilia-perez-netflix-cartel-musical-selena-gomez-oscar-buzz-interview",
+      "originalUrl": "https://media.them.us/photos/672a76a28f9c42dbc9997130/1%3A1/w_1280%2Ch_1280%2Cc_limit/karla_header.jpg",
+      "path": "assets/photos/2a8514efd3faf6e2b147ba65.jpg",
+      "sourceSize": [
+        1280,
+        1280
+      ],
+      "crop": [
+        128,
+        0,
+        1152,
+        1280
+      ],
+      "width": 640,
+      "height": 800,
+      "sha256": "2a8514efd3faf6e2b147ba65482a8070f6dff72ec4b30fde0ebd4ba08b1db461",
+      "blob": "72f9474de0c08951f7b3713e873805146b69a4d3"
+    },
+    {
+      "id": "2024:Zendaya",
+      "name": "젠데이아",
+      "film": "듄: 파트 2",
+      "roleName": "Chani",
+      "source": "https://www.inverse.com/entertainment/dune-2-chani-change-religion-writer-jon-spaihts",
+      "originalUrl": "https://imgix.bustle.com/uploads/image/2024/3/7/8f8af566-13fe-4e26-8a7f-c321d9727065-mv5bodkzztcxytktmmzhyi00otcyltk5ntktotnjmzgzzwjjzguwxkeyxkfqcgdeqxvymtuzmtg2odkz_v1_fmjpg_ux2160_.jpg?crop=faces&fit=crop&fm=jpg&h=1200&w=1200",
+      "path": "assets/photos/fe0f7a673d50aed335a0def1.jpg",
+      "sourceSize": [
+        1200,
+        1200
+      ],
+      "crop": [
+        0,
+        0,
+        960,
+        1200
+      ],
+      "width": 640,
+      "height": 800,
+      "sha256": "fe0f7a673d50aed335a0def13985fe49dd2e2f9ee660e684bff259adbfdd0842",
+      "blob": "e45ff9f299ed09304740864a52ae84b7bcfcda19"
+    },
+    {
+      "id": "2024:Ariana Grande",
+      "name": "아리아나 그란데",
+      "film": "위키드",
+      "roleName": "Glinda",
+      "source": "https://br.pinterest.com/pin/22306960650356665/",
+      "originalUrl": "https://i.pinimg.com/736x/02/87/f7/0287f70be40c8104e179aa63f7dd02ae.jpg",
+      "path": "assets/photos/78f54a306acfbb0738a055ec.jpg",
+      "sourceSize": [
+        736,
+        981
+      ],
+      "crop": [
+        0,
+        9,
+        736,
+        929
+      ],
+      "width": 640,
+      "height": 800,
+      "sha256": "78f54a306acfbb0738a055ecdd2a2f7678afb090bc959fc106b6de407a55a8b5",
+      "blob": "7ee3b958ca7136e7f5b7b57aada63f7727f4c6be"
+    },
+    {
+      "id": "2024:Bill Skarsgard",
+      "name": "빌 스카스가드",
+      "film": "노스페라투",
+      "roleName": "Count Orlok",
+      "source": "https://www.pinterest.com/pin/2674081025381474/",
+      "originalUrl": "https://i.pinimg.com/originals/48/94/6d/48946db4085a12ea356dd8d327b21e4c.jpg",
+      "path": "assets/photos/9ab3fdc4ef0ee58dae744fbf.jpg",
+      "sourceSize": [
+        1080,
+        1348
+      ],
+      "crop": [
+        1,
+        0,
+        1079,
+        1348
+      ],
+      "width": 640,
+      "height": 800,
+      "sha256": "9ab3fdc4ef0ee58dae744fbfafb8bcf8e56d2bfdb477ca57c473f536560ea591",
+      "blob": "8621f0ec051d33c15a426f176c70453bee2de257"
+    },
+    {
+      "id": "2024:Margaret Qualley",
+      "name": "마가렛 퀄리",
+      "film": "서브스턴스",
+      "roleName": "Sue",
+      "source": "https://br.pinterest.com/pin/172896073190109246/",
+      "originalUrl": "https://i.pinimg.com/736x/08/e7/2d/08e72daee728d3cac56a64f93dedacf3.jpg",
+      "path": "assets/photos/a44a8368923049a7970acadc.jpg",
+      "sourceSize": [
+        736,
+        545
+      ],
+      "crop": [
+        143,
+        0,
+        579,
+        545
+      ],
+      "width": 640,
+      "height": 800,
+      "sha256": "a44a8368923049a7970acadc9a878acd400f7635516530393f655c12409d1870",
+      "blob": "58f433e54f76d290a4d664ee58a2bb0bdd719a62"
+    },
+    {
+      "id": "2024:Yura Borisov",
+      "name": "유라 보리소프",
+      "film": "아노라",
+      "roleName": "Igor",
+      "source": "https://www.vpm.org/npr-news/npr-news/2025-02-26/how-anora-breakout-star-yura-borisov-crafted-a-sensitive-brute",
+      "originalUrl": "https://assets.vpm.org/dims4/default/220ec72/2147483647/strip/true/crop/1440x810%2B0%2B135/resize/1200x675%21/quality/90/?url=https%3A%2F%2Fnpr.brightspotcdn.com%2Fdims3%2Fdefault%2Fstrip%2Ffalse%2Fcrop%2F1440x1080+0+248%2Fresize%2F1440x1080%21%2F%3Furl%3Dhttp%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2F29%2F78%2Fb1324752465293c960d46aeaf190%2Fanora-gs-neon-nor-keyart-igor-fin-02-rgb.jpg",
+      "path": "assets/photos/f1dae66b9bd73868382ce2fe.jpg",
+      "sourceSize": [
+        1200,
+        675
+      ],
+      "crop": [
+        150,
+        0,
+        690,
+        675
+      ],
+      "width": 640,
+      "height": 800,
+      "sha256": "f1dae66b9bd73868382ce2fe799264663e1784d6f4ff943ea26cf28ee33f3de2",
+      "blob": "35c36f2b1a36ccf99e3fb374111650f85cef4c5a"
+    },
+    {
+      "id": "2024:Felicity Jones",
+      "name": "펠리시티 존스",
+      "film": "브루탈리스트",
+      "roleName": "Erzsébet",
+      "source": "https://neonmusic.co.uk/the-brutalist-cast-and-characters-whos-who-in-brady-corbets-ambitious-epic",
+      "originalUrl": "https://neonmusic.online/wp-content/uploads/2025/02/Grey-Green-Minimalist-Photo-Music-Album-Cover-4-10-750x750.jpg",
+      "path": "assets/photos/547af28feabca2447bdb141b.jpg",
+      "sourceSize": [
+        750,
+        750
+      ],
+      "crop": [
+        15,
+        0,
+        615,
+        750
+      ],
+      "width": 640,
+      "height": 800,
+      "sha256": "547af28feabca2447bdb141bb3e9d16d2b8503bd0739cb48438d9d8bb1941fd1",
+      "blob": "12fc7a6d8e65a3b05a776887eac136a5822cffce"
+    },
+    {
+      "id": "2024:David Jonsson",
+      "name": "데이비드 존슨",
+      "film": "에이리언: 로물루스",
+      "roleName": "Andy",
+      "source": "https://x.com/andycompton_/status/1827414638230659387",
+      "originalUrl": "https://pbs.twimg.com/media/GVxH7cxXIAAr03j.jpg",
+      "path": "assets/photos/0f99bfd6ca8c81003529f0cd.jpg",
+      "sourceSize": [
+        1200,
+        600
+      ],
+      "crop": [
+        396,
+        0,
+        876,
+        600
+      ],
+      "width": 640,
+      "height": 800,
+      "sha256": "0f99bfd6ca8c81003529f0cde7753825811d1229c15a35cee4424345166379c3",
+      "blob": "333943c5f516e14ce93605affdadf13dd8748776"
+    },
+    {
+      "id": "2024:Saoirse Ronan",
+      "name": "시얼샤 로넌",
+      "film": "아웃런",
+      "roleName": "Rona",
+      "source": "https://theweek.com/culture-life/film/the-outrun-saoirse-ronan-s-finest-performance",
+      "originalUrl": "https://cdn.mos.cms.futurecdn.net/v2/t%3A0%2Cl%3A437%2Ccw%3A1125%2Cch%3A1125%2Cq%3A80%2Cw%3A1125/ZjPCmLddCxXSybydWfPWxS.png",
+      "path": "assets/photos/8dbe1d418a421b82d57d6fc9.jpg",
+      "sourceSize": [
+        1125,
+        1125
+      ],
+      "crop": [
+        112,
+        0,
+        1012,
+        1125
+      ],
+      "width": 640,
+      "height": 800,
+      "sha256": "8dbe1d418a421b82d57d6fc945d607f81e822e8aa601fa3cf217dc3680659d26",
+      "blob": "3b68a616f00970d52e27b36395a1c8818c1f3e7a"
+    },
+    {
+      "id": "2024:Austin Butler",
+      "name": "오스틴 버틀러",
+      "film": "듄: 파트 2",
+      "roleName": "Feyd-Rautha",
+      "source": "https://www.gamesradar.com/dune-2-austin-butler-stellan-skarsgard-exclusive/",
+      "originalUrl": "https://cdn.mos.cms.futurecdn.net/v2/t%3A0%2Cl%3A420%2Ccw%3A1080%2Cch%3A1080%2Cq%3A80%2Cw%3A1080/ErwGQRAnth9nmNgVB7Z9GH.jpg",
+      "path": "assets/photos/f7ffd3a24521bce740378e3f.jpg",
+      "sourceSize": [
+        1080,
+        1080
+      ],
+      "crop": [
+        108,
+        0,
+        972,
+        1080
+      ],
+      "width": 640,
+      "height": 800,
+      "sha256": "f7ffd3a24521bce740378e3f2f14af38fa8e2052a7f006690c6564d2bf046d5d",
+      "blob": "799f7e9b40ce3e6b55055f89a12545f95cc3a26a"
+    },
+    {
+      "id": "2024:Lily-Rose Depp",
+      "name": "릴리 로즈 뎁",
+      "film": "노스페라투",
+      "roleName": "Ellen Hutter",
+      "source": "https://www.fotogramas.es/peliculas-criticas/a63278736/nosferatu-critica-pelicula-robert-eggers/",
+      "originalUrl": "https://hips.hearstapps.com/hmg-prod/images/nosferatu-pelicula-robert-eggers-676bfd0784b06.jpg?crop=0.564xw%3A1.00xh%3B0.219xw%2C0&resize=1200%3A%2A",
+      "path": "assets/photos/e728eec915f1fa145c2d0461.jpg",
+      "sourceSize": [
+        1128,
+        1125
+      ],
+      "crop": [
+        114,
+        0,
+        1014,
+        1125
+      ],
+      "width": 640,
+      "height": 800,
+      "sha256": "e728eec915f1fa145c2d0461408483744d920f0f82a7c2e18585faff266c81f0",
+      "blob": "c9343dc52eef4de32fdbd6a5783524500a48e079"
+    },
+    {
+      "id": "2024:Hugh Grant",
+      "name": "휴 그랜트",
+      "film": "헤레틱",
+      "roleName": "Mr. Reed",
+      "source": "https://www.wired.it/article/heretic-film-horror-hugh-grant-trama-cast-quando-esce/",
+      "originalUrl": "https://media-assets.wired.it/photos/677e80b02e1dbb1294fe6a3c/1%3A1/w_4024%2Ch_4024%2Cc_limit/unnamed%285%29.jpg",
+      "path": "assets/photos/fbdd3797a99ff76a14c543bc.jpg",
+      "sourceSize": [
+        1536,
+        1536
+      ],
+      "crop": [
+        154,
+        0,
+        1382,
+        1536
+      ],
+      "width": 640,
+      "height": 800,
+      "sha256": "fbdd3797a99ff76a14c543bc753d0f880ef11f3c06956c6c6babdc82321e05e7",
+      "blob": "5a8f16fc7594ebe7d69f58465863f873c31cee96"
+    },
+    {
+      "id": "2024:Rebecca Ferguson",
+      "name": "레베카 퍼거슨",
+      "film": "듄: 파트 2",
+      "roleName": "Lady Jessica",
+      "source": "https://www.digitalspy.com/movies/a60021028/dune-2-colonialism-orientalism/",
+      "originalUrl": "https://hips.hearstapps.com/hmg-prod/images/rebecca-ferguson-dune-part-two-64535198b3624.jpg?crop=0.669xw%3A1.00xh%3B0.166xw%2C0&resize=1200%3A%2A",
+      "path": "assets/photos/39ba16aa7c7cd883fe002670.jpg",
+      "sourceSize": [
+        1200,
+        1196
+      ],
+      "crop": [
+        14,
+        0,
+        970,
+        1196
+      ],
+      "width": 640,
+      "height": 800,
+      "sha256": "39ba16aa7c7cd883fe002670a7e5c74ed4f1532f1bc16335ec4ca8e8c8cfcbb7",
+      "blob": "78529a0c77b2374ba26c84ad9c635ce955b70066"
+    },
+    {
+      "id": "2024:Anya Taylor-Joy",
+      "name": "안야 테일러조이",
+      "film": "퓨리오사: 매드맥스 사가",
+      "roleName": "Furiosa",
+      "source": "https://elpais.com/cultura/2024-05-24/furiosa-el-fascinante-origen-de-un-personaje-mitico-para-el-cine-de-accion.html",
+      "originalUrl": "https://imagenes.elpais.com/resizer/v2/https%3A%2F%2Fcloudfront-eu-central-1.images.arcpublishing.com%2Fprisa%2FHNJ6RRKRZFGLDMRQX27EEZM7UA.jpg?auth=57947710b9f131af3fe605b0ab54de86e1d580dfb27a7cd3249f8997b8de53eb&height=980&smart=true&width=980",
+      "path": "assets/photos/930ae2e2c8ed6d3f6c926ab7.jpg",
+      "sourceSize": [
+        980,
+        980
+      ],
+      "crop": [
+        98,
+        0,
+        882,
+        980
+      ],
+      "width": 640,
+      "height": 800,
+      "sha256": "930ae2e2c8ed6d3f6c926ab7a3099d86a879e0c00c68f3ae18151a7d858d93ef",
+      "blob": "fd2c09cdd7365c302d669ee98b131ac51097c117"
+    },
+    {
+      "id": "2024:Chris Hemsworth",
+      "name": "크리스 헴스워스",
+      "film": "퓨리오사: 매드맥스 사가",
+      "roleName": "Dementus",
+      "source": "https://7news.com.au/sunrise/actor-chris-hemsworth-reveals-the-surprise-inspiration-behind-his-very-aussie-accent-in-mad-max-furiosa-c-14766386",
+      "originalUrl": "https://images.7news.com.au/publication/C-14766386/c63b4e824f58d90cd6bff866d2befe873011632a.jpg?impolicy=sevennews_v2&imwidth=650",
+      "path": "assets/photos/1cd20c4d6acedd977c1c4d35.jpg",
+      "sourceSize": [
+        650,
+        678
+      ],
+      "crop": [
+        54,
+        0,
+        596,
+        678
+      ],
+      "width": 640,
+      "height": 800,
+      "sha256": "1cd20c4d6acedd977c1c4d35ba8c99f9f86063bd28d7299e48577397a268141d",
+      "blob": "3a4c688e000aaabba8abdcd7d99b37f13591e5df"
+    },
+    {
+      "id": "2024:Nicholas Hoult",
+      "name": "니콜라스 홀트",
+      "film": "노스페라투",
+      "roleName": "Thomas Hutter",
+      "source": "https://www.elle.com/tw/entertainment/drama/g63861538/about-nosferatu/",
+      "originalUrl": "https://hips.hearstapps.com/hmg-prod/images/r1-67b84728d9ce9.jpg?crop=0.483xw%3A0.964xh%3B0.517xw%2C0&resize=640%3A%2A",
+      "path": "assets/photos/7c9afecc48c7d5a4d14776b8.jpg",
+      "sourceSize": [
+        640,
+        639
+      ],
+      "crop": [
+        64,
+        0,
+        575,
+        639
+      ],
+      "width": 640,
+      "height": 800,
+      "sha256": "7c9afecc48c7d5a4d14776b82e77f5ce849f9093b16b738fd89765a517e6924e",
+      "blob": "59d25709dda941d13d6ba0890e1c5d93bf1e32b4"
+    },
+    {
+      "id": "2024:Clarence Maclin",
+      "name": "클래런스 매클린",
+      "film": "싱 싱",
+      "roleName": "",
+      "source": "https://www.kinokopilka.pro/movies/37235-sing-sing",
+      "originalUrl": "https://static.kinokopilka.pro/system/images/screenshots/images/000/406/903/406903_original.jpg",
+      "path": "assets/photos/1d83f529118b3be0bfe34633.jpg",
+      "sourceSize": [
+        720,
+        432
+      ],
+      "crop": [
+        137,
+        0,
+        482,
+        432
+      ],
+      "width": 640,
+      "height": 800,
+      "sha256": "1d83f529118b3be0bfe34633aa1548d612b890177110d59d004aea6d1154ba18",
+      "blob": "e43f470e60843ef5e6288cb16bd9eca4bb484877"
+    },
+    {
+      "id": "2024:Guy Pearce",
+      "name": "가이 피어스",
+      "film": "브루탈리스트",
+      "roleName": "",
+      "source": "https://www.revistagq.com/articulo/guy-pearce-the-brutalist-entrevista-oscar",
+      "originalUrl": "https://media.revistagq.com/photos/67991c923f0cf0021b249ec3/1%3A1/w_2160%2Ch_2160%2Cc_limit/guy%20pearce%201.jpeg",
+      "path": "assets/photos/e2e7be0f19ae11b8c1276317.jpg",
+      "sourceSize": [
+        1536,
+        1536
+      ],
+      "crop": [
+        154,
+        0,
+        1382,
+        1536
+      ],
+      "width": 640,
+      "height": 800,
+      "sha256": "e2e7be0f19ae11b8c127631713f5dc4cdd771741bd0c6a60ad03906259687698",
+      "blob": "b8d790129bbb4429414abfe80345b40d3d604491"
+    },
+    {
+      "id": "2024:Monica Barbaro",
+      "name": "모니카 바바로",
+      "film": "컴플리트 언노운",
+      "roleName": "",
+      "source": "https://www.uhdpaper.com/2024/12/3215a-complete-unknown-monica-barbaro-4k.html?m=1",
+      "originalUrl": "https://image-5.uhdpaper.com/wallpaper/a-complete-unknown-monica-barbaro-4k-wallpaper-uhdpaper.com-321%405%40a.jpg",
+      "path": "assets/photos/e93ffd380eb44163e3bfa692.jpg",
+      "sourceSize": [
+        1536,
+        864
+      ],
+      "crop": [
+        392,
+        0,
+        1083,
+        864
+      ],
+      "width": 640,
+      "height": 800,
+      "sha256": "e93ffd380eb44163e3bfa692c10e7fb92872ea61026aca6148cce2e8d43d3628",
+      "blob": "ec2cdedb9da6f2fb2e3dd1461a0c928ea4807945"
+    },
+    {
+      "id": "2024:Daniel Craig",
+      "name": "다니엘 크레이그",
+      "film": "퀴어",
+      "roleName": "William Lee",
+      "source": "https://www.digitalspy.com/movies/a63172139/daniel-craig-queer-ending/",
+      "originalUrl": "https://hips.hearstapps.com/hmg-prod/images/daniel-craig-queer-66e1c75799f27.jpg?crop=1xw%3A0.9298959445037354xh%3B0%2C0",
+      "path": "assets/photos/386cf762f56262c1eae1b489.jpg",
+      "sourceSize": [
+        1549,
+        871
+      ],
+      "crop": [
+        581,
+        0,
+        1277,
+        871
+      ],
+      "width": 640,
+      "height": 800,
+      "sha256": "386cf762f56262c1eae1b4893e97837fb44cf7b68c4283e3a43a0519e95138cd",
+      "blob": "98855adfe374bb76087b54a7c575aba4b151b72d"
+    },
+    {
+      "id": "2024:Sebastian Stan",
+      "name": "세바스찬 스탠",
+      "film": "어프렌티스",
+      "roleName": "",
+      "source": "https://www.gamesradar.com/entertainment/drama-movies/sebastian-stans-controversial-donald-trump-biopic-the-apprentice-was-never-intended-to-be-political-according-to-the-films-team/",
+      "originalUrl": "https://cdn.mos.cms.futurecdn.net/v2/t%3A0%2Cl%3A420%2Ccw%3A1080%2Cch%3A1080%2Cq%3A80%2Cw%3A1080/eJyjErHjVNAt9J89VifJn9.jpg",
+      "path": "assets/photos/f3406bc874fc9c7dddde625c.jpg",
+      "sourceSize": [
+        1080,
+        1080
+      ],
+      "crop": [
+        108,
+        0,
+        972,
+        1080
+      ],
+      "width": 640,
+      "height": 800,
+      "sha256": "f3406bc874fc9c7dddde625c4f4c3ef4ff0d5d771678c3f6aeb3813b434c1109",
+      "blob": "10408a132ee69e973e181c936d20fb635c37cc13"
+    },
+    {
+      "id": "2024:Jeremy Strong",
+      "name": "제레미 스트롱",
+      "film": "어프렌티스",
+      "roleName": "",
+      "source": "https://movieplayer.it/articoli/the-apprentice-roy-cohn-anima-nera-america-trump_33675/",
+      "originalUrl": "https://movieplayer.net-cdn.it/t/images/2024/10/05/the_apprentice_jpg_1400x0_crop_q85.jpg",
+      "path": "assets/photos/e8f7301a68ca99bebe554d72.jpg",
+      "sourceSize": [
+        1400,
+        1050
+      ],
+      "crop": [
+        252,
+        0,
+        1092,
+        1050
+      ],
+      "width": 640,
+      "height": 800,
+      "sha256": "e8f7301a68ca99bebe554d725c8b9418c02f898dae4bfa9688fdb83ca61ec38f",
+      "blob": "743643fc15d3184a61b970d0601a321d3b9c698d"
+    },
+    {
+      "id": "2024:Fernanda Torres",
+      "name": "페르난다 토레스",
+      "film": "아임 스틸 히어",
+      "roleName": "",
+      "source": "https://www.gamesradar.com/entertainment/drama-movies/oscars-best-picture-nominee-im-still-here-tells-a-powerful-hidden-story-of-brazils-past-and-its-been-championed-by-everyone-from-guillermo-del-toro-to-alfonso-cuaron/",
+      "originalUrl": "https://cdn.mos.cms.futurecdn.net/v2/t%3A0%2Cl%3A420%2Ccw%3A1080%2Cch%3A1080%2Cq%3A80%2Cw%3A1080/V2YVpoToUMMQh8r4FzsT88.jpg",
+      "path": "assets/photos/ecdb4f067c50762800d6434d.jpg",
+      "sourceSize": [
+        1080,
+        1080
+      ],
+      "crop": [
+        108,
+        0,
+        972,
+        1080
+      ],
+      "width": 640,
+      "height": 800,
+      "sha256": "ecdb4f067c50762800d6434d8249398c77b4c8c62e560f77f8c130cef1f6a522",
+      "blob": "3582ba407094f840e2abd62104d709433944cb35"
+    },
+    {
+      "id": "2024:Naomi Scott",
+      "name": "나오미 스콧",
+      "film": "스마일 2",
+      "roleName": "Skye Riley",
+      "source": "https://www.gq.com.mx/articulo/naomi-scott-mejores-peliculas",
+      "originalUrl": "https://media.gq.com.mx/photos/671130c091168f8b8261f5ad/1%3A1/w_1501%2Ch_1501%2Cc_limit/Smile%202.jpg",
+      "path": "assets/photos/b9ba51a26f1f474e4c94b51b.jpg",
+      "sourceSize": [
+        1501,
+        1501
+      ],
+      "crop": [
+        150,
+        0,
+        1350,
+        1501
+      ],
+      "width": 640,
+      "height": 800,
+      "sha256": "b9ba51a26f1f474e4c94b51bfa30d75a7d1959dfc225865b2cbbf664d4472cf5",
+      "blob": "767508dcbd36b649ee219cc40724ad50c65d3706"
+    },
+    {
+      "id": "2024:Glen Powell",
+      "name": "글렌 파월",
+      "film": "히트맨",
+      "roleName": "Gary Johnson",
+      "source": "https://wegotthiscovered.com/movies/hit-man-parents-guide-explained/",
+      "originalUrl": "https://wegotthiscovered.com/wp-content/uploads/2024/05/Hit-Man-2-1.jpg?w=1200",
+      "path": "assets/photos/7761215f762abf41960e59ce.jpg",
+      "sourceSize": [
+        1200,
+        675
+      ],
+      "crop": [
+        450,
+        0,
+        990,
+        675
+      ],
+      "width": 640,
+      "height": 800,
+      "sha256": "7761215f762abf41960e59cef0860dd02e1d05623806b16731743de2bc553f68",
+      "blob": "78f04caea701aafb862e013a836946a93f10bcf5"
+    },
+    {
+      "id": "2024:Marianne Jean-Baptiste",
+      "name": "매리앤 장바티스트",
+      "film": "하드 트루스",
+      "roleName": "",
+      "source": "https://www.digitalspy.com/movies/a65990127/hard-truths-streaming-netflix-uk/",
+      "originalUrl": "https://hips.hearstapps.com/hmg-prod/images/marianne-jean-baptiste-hard-truths-679b5788bf79a.jpg?crop=0.537xw%3A0.807xh%3B0.259xw%2C0.0220xh&resize=1200%3A%2A",
+      "path": "assets/photos/d420a2cdb91b07a8a841a306.jpg",
+      "sourceSize": [
+        1200,
+        1202
+      ],
+      "crop": [
+        120,
+        0,
+        1081,
+        1202
+      ],
+      "width": 640,
+      "height": 800,
+      "sha256": "d420a2cdb91b07a8a841a3062f5deec08586162e913fb750af53859c459378ef",
+      "blob": "e30475022ac3658451a5e03c79801037159d04a3"
+    },
+    {
+      "id": "2024:Tilda Swinton",
+      "name": "틸다 스윈튼",
+      "film": "룸 넥스트 도어",
+      "roleName": "",
+      "source": "https://www.rottentomatoes.com/m/the_room_next_door",
+      "originalUrl": "https://statcdn.fandango.com/MPX/image/NBCU_Fandango/953/119/thumb_FA3A01BE-BC9D-4823-B37F-FF281B66A400__702323.jpg",
+      "path": "assets/photos/5e193759b740302f92c586b8.jpg",
+      "sourceSize": [
+        1920,
+        1080
+      ],
+      "crop": [
+        509,
+        0,
+        1373,
+        1080
+      ],
+      "width": 640,
+      "height": 800,
+      "sha256": "5e193759b740302f92c586b8046a1b16e0108df8ca5001ebcb8293149e44ce65",
+      "blob": "585a20d6bc1554d5aa6e5bd65febfae543f2b38d"
+    },
+    {
+      "id": "2024:Julianne Moore",
+      "name": "줄리안 무어",
+      "film": "룸 넥스트 도어",
+      "roleName": "",
+      "source": "https://elcomercio.pe/mag/fama/que-ver/la-habitacion-de-al-lado-de-que-trata-y-como-ver-la-pelicula-de-pedro-almodovar-espana-nnda-nnlt-noticia/",
+      "originalUrl": "https://elcomercio.pe/resizer/v2/BJ2N2PRMQ5CG7IY44X6RMBVMEM.jpg?auth=7f0906013e3aa87874e13c2a0dcfdbe2fe15cc8eb923ddb72aabfd2e6d7612a5&height=810&quality=90&smart=true&width=1200",
+      "path": "assets/photos/26bdcd06448d1efdc0a6681e.jpg",
+      "sourceSize": [
+        1200,
+        810
+      ],
+      "crop": [
+        96,
+        0,
+        744,
+        810
+      ],
+      "width": 640,
+      "height": 800,
+      "sha256": "26bdcd06448d1efdc0a6681e77f8464de62dd2ed11fe96239a190d67674a3129",
+      "blob": "f1e0fbee14134cb49a35cfdc028d01040d34c578"
+    },
+    {
+      "id": "2024:Angelina Jolie",
+      "name": "안젤리나 졸리",
+      "film": "마리아",
+      "roleName": "Maria Callas",
+      "source": "https://www.vanityfair.it/article/maria-film-angelina-jolie-recensione-festival-di-venezia",
+      "originalUrl": "https://media-assets.vanityfair.it/photos/66d0abf9f698b908e0f36633/1%3A1/w_1120%2Ch_1120%2Cc_limit/VF0824-Maria.png",
+      "path": "assets/photos/056db3ee6bb43f8121d9677e.jpg",
+      "sourceSize": [
+        1120,
+        1120
+      ],
+      "crop": [
+        112,
+        0,
+        1008,
+        1120
+      ],
+      "width": 640,
+      "height": 800,
+      "sha256": "056db3ee6bb43f8121d9677ead2c75dabdfb9f09f1c793bea654399d1fe7c205",
+      "blob": "5c283222477b9ad9a311cb6fa2929468ce2ee9a4"
+    },
+    {
+      "id": "2024:Ryan Reynolds",
+      "name": "라이언 레이놀즈",
+      "film": "데드풀과 울버린",
+      "roleName": "Wade Wilson",
+      "source": "https://www.kino.de/film/deadpool-wolverine-2024/news/doch-kein-marvel-auftritt-in-deadpool-3-lange-spekuliertes-mcu-debuet-laesst-weiter-auf-sich-warten/",
+      "originalUrl": "https://static.kino.de/cc/c2/93/f3a6f0b18632df78bc79b2d4be_ZmMgODAwMDgwMDBmZmZmIDEyMDAgMTIwMANjMmY2YjZkODcyYg%3D%3D.jpeg",
+      "path": "assets/photos/f4193511a6448f1b6ca3a7b8.jpg",
+      "sourceSize": [
+        1080,
+        1080
+      ],
+      "crop": [
+        108,
+        0,
+        972,
+        1080
+      ],
+      "width": 640,
+      "height": 800,
+      "sha256": "f4193511a6448f1b6ca3a7b8ab550c0559940d74be10655ee16c841bb076940b",
+      "blob": "6dacac18814603ee3124cac273ed51b00340694f"
+    },
+    {
+      "id": "2024:Nicole Kidman",
+      "name": "니콜 키드먼",
+      "film": "베이비걸",
+      "roleName": "Romy",
+      "source": "https://www.cinemablend.com/movies/most-disturbing-film-ever-seen-nicole-kidman-viewers-arent-holding-back-seeing-babygirl",
+      "originalUrl": "https://cdn.mos.cms.futurecdn.net/ANYeyeC5qWSgpxTLTcUq7k-1280-80.jpg",
+      "path": "assets/photos/b00d63383a93a4e49e55b41a.jpg",
+      "sourceSize": [
+        1280,
+        720
+      ],
+      "crop": [
+        352,
+        0,
+        928,
+        720
+      ],
+      "width": 640,
+      "height": 800,
+      "sha256": "b00d63383a93a4e49e55b41adb7ee5a12e3bcea922ca6fd94d7113e592ba279b",
+      "blob": "fc4cb9433a1f1534cf3099d5c5e18fe4af61b2cf"
+    },
+    {
+      "id": "2024:Kirsten Dunst",
+      "name": "커스틴 던스트",
+      "film": "시빌 워",
+      "roleName": "Lee Smith",
+      "source": "https://www.yucatan.com.mx/espectaculos/2024/04/15/civil-war-se-alza-en-taquilla.html",
+      "originalUrl": "https://i0.wp.com/newspack-yucatan.s3.amazonaws.com/uploads/2024/04/IMG-49211271.jpg?fit=565%2C600&ssl=1",
+      "path": "assets/photos/b272fafa93534f5aeee91ff4.jpg",
+      "sourceSize": [
+        565,
+        600
+      ],
+      "crop": [
+        42,
+        0,
+        522,
+        600
+      ],
+      "width": 640,
+      "height": 800,
+      "sha256": "b272fafa93534f5aeee91ff403624105c6cfc9db3d3f3d80490612a0e366e968",
+      "blob": "19fe64b1d77410d6634f05d421bbad8ab6dc6d2b"
+    },
+    {
+      "id": "2024:Hugh Jackman",
+      "name": "휴 잭맨",
+      "film": "데드풀과 울버린",
+      "roleName": "Logan",
+      "source": "https://www.independent.co.uk/arts-entertainment/films/features/deadpool-ryan-reynolds-channing-tatum-cameo-b2592003.html",
+      "originalUrl": "https://static.independent.co.uk/2024/08/07/13/TDW-27443_R.jpg?fit=crop&height=1200&width=1200",
+      "path": "assets/photos/c44c119b179eac3af0ffb95f.jpg",
+      "sourceSize": [
+        1200,
+        1200
+      ],
+      "crop": [
+        120,
+        0,
+        1080,
+        1200
+      ],
+      "width": 640,
+      "height": 800,
+      "sha256": "c44c119b179eac3af0ffb95fdc5b365c383fc2c1f0478fa707aadd8bdeda5b58",
+      "blob": "ba3c4ff3d0701f741f948ab13f6859e05cda5061"
+    },
+    {
+      "id": "2024:Ryan Gosling",
+      "name": "라이언 고슬링",
+      "film": "스턴트맨",
+      "roleName": "Colt Seavers",
+      "source": "https://www.gqitalia.it/article/the-fall-guy-finale-cameo",
+      "originalUrl": "https://media.gqitalia.it/photos/6639ee9075e8cb553a93961d/1%3A1/w_1080%2Ch_1080%2Cc_limit/The%20Fall%20guy%20hp_0030_MCDFAGU_UV015.jpg",
+      "path": "assets/photos/e76ab7497a861af13cfa8edb.jpg",
+      "sourceSize": [
+        1080,
+        1080
+      ],
+      "crop": [
+        194,
+        0,
+        1058,
+        1080
+      ],
+      "width": 640,
+      "height": 800,
+      "sha256": "e76ab7497a861af13cfa8edb5d87a6ac033752c4a3e5eb45ef2c06c8f28894b5",
+      "blob": "24387e185b26b8f8493de6696e390d9df387821c"
+    },
+    {
+      "id": "2024:Paul Mescal",
+      "name": "폴 메스칼",
+      "film": "글래디에이터 2",
+      "roleName": "",
+      "source": "https://www.gq-magazine.co.uk/article/gladiator-ii-historical-accuracy",
+      "originalUrl": "https://media.gq-magazine.co.uk/photos/669a597a1e9de5433a2057a6/1%3A1/w_1420%2Ch_1420%2Cc_limit/Screenshot%202024-07-19%20at%2013.17.48.png",
+      "path": "assets/photos/424e352af362b1bc592a20c5.jpg",
+      "sourceSize": [
+        1420,
+        1420
+      ],
+      "crop": [
+        142,
+        0,
+        1278,
+        1420
+      ],
+      "width": 640,
+      "height": 800,
+      "sha256": "424e352af362b1bc592a20c58028e77829eb1c668a31d7bb04113d53d54f2f91",
+      "blob": "fb9cff911c851cf4cfce536ca3ed868fe6b49448"
+    },
+    {
+      "id": "2024:Denzel Washington",
+      "name": "덴젤 워싱턴",
+      "film": "글래디에이터 2",
+      "roleName": "",
+      "source": "https://www.gamesradar.com/entertainment/movies/denzel-washington-says-hes-not-that-interested-in-oscars-despite-winning-2-on-my-last-day-it-aint-going-to-do-me-a-bit-of-good/",
+      "originalUrl": "https://cdn.mos.cms.futurecdn.net/v2/t%3A0%2Cl%3A420%2Ccw%3A1080%2Cch%3A1080%2Cq%3A80%2Cw%3A1080/JzrfqmNbRieSK6KP8NfEja.jpg",
+      "path": "assets/photos/6b171672bf2b73e6e90e2449.jpg",
+      "sourceSize": [
+        1080,
+        1080
+      ],
+      "crop": [
+        108,
+        0,
+        972,
+        1080
+      ],
+      "width": 640,
+      "height": 800,
+      "sha256": "6b171672bf2b73e6e90e24494c546fc16fff6f8051bc339bf1cd6b6f365b45fd",
+      "blob": "74b53204389ccee839b846f0edce8975557da7ba"
+    }
+  ]
+}
