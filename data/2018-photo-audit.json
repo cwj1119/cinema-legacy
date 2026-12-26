@@ -44,10 +44,10 @@
         85
       ],
       "fee": 1.25,
-      "path": "assets/photos/7f4c73a796143a14687256d5.jpg",
-      "sha": "7f4c73a796143a14687256d5c748d29ffcdf050e",
-      "source": "https://www.antena3.com/objetivotv/cine/rami-malek-rodaje-bohemian-rhapsody-enamore-freddie-mercury_201902135c6401ab0cf2a98eca534920.html",
-      "originalUrl": "https://fotografias.antena3.com/clipping/cmsimages02/2019/02/13/C89BDDC7-422D-4485-B118-8B416102CC9B/69.jpg?crop=987%2C555%2Cx0%2Cy0&format=jpg&height=720&optimize=low&width=1280",
+      "path": "assets/photos/63e28ae29189c6c8916f2942.jpg",
+      "sha": "63e28ae29189c6c8916f2942b769fbb3750f7c50",
+      "source": "https://www.npr.org/2018/11/21/669850052/you-better-own-this-how-rami-malek-came-to-embody-freddie-mercury",
+      "originalUrl": "https://media.npr.org/assets/img/2018/11/20/cred-alex-bailey-for-twentieth-c-fox_wide-d20afbce919fcb7b2d9906b13e8751f0a6b684a8.jpg",
       "width": 640,
       "height": 800
     },
@@ -100,14 +100,14 @@
       "name": "토니 콜렛",
       "film": "유전",
       "role": "Annie Graham",
-      "tier": "A",
+      "tier": "B",
       "stats": [
-        98,
-        90,
+        96,
+        84,
+        88,
         91,
-        94,
-        72,
-        89
+        70,
+        87
       ],
       "fee": 4.45,
       "path": "assets/photos/e1a4b6ea2f2a3acdadc33d05.jpg",
