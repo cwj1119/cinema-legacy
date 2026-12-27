@@ -1,0 +1,20 @@
+name: Director production styles
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+jobs:
+  mobile-style-regression:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        engine: [chromium, webkit]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install playwright
+      - run: python -m playwright install --with-deps ${{ matrix.engine }}
+      - run: python tools/test_director_styles.py --engine ${{ matrix.engine }}
