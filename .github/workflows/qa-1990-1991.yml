@@ -42,7 +42,7 @@ jobs:
                       report=page.evaluate("""() => [...document.querySelectorAll('#app .photoCard')].map(c=>{let e=c.querySelector('[data-photo-id]'),i=c.querySelector('img');return {id:e.dataset.photoId,loaded:!!i.naturalWidth&&!i.hidden,src:i.getAttribute('src'),kind:c.querySelector('.miniPhotoStatus').textContent}})""")
                       print(engine,year,'loaded',sum(r['loaded'] for r in report),'/ 50',flush=True)
                       print('PHOTO GAPS',json.dumps([r for r in report if not r['loaded']],ensure_ascii=False),flush=True)
-                      page.screenshot(path=f'/tmp/qa-{engine}-{year}.png',full_page=True)
+                      page.screenshot(path=f'/tmp/qa-{engine}-{year}.png',full_page=False)
                   page.goto(base+'index.html',wait_until='domcontentloaded')
                   page.locator('#genre').select_option('액션')
                   page.locator('#budget').select_option('70')
@@ -61,7 +61,7 @@ jobs:
                   assert page.evaluate("F().phase==='done'&&S.history.length===1")
                   assert not errors,errors
                   print('GAMEPLAY PASS',engine,json.dumps(result,ensure_ascii=False),flush=True)
-                  page.screenshot(path=f'/tmp/qa-{engine}-result.png',full_page=True)
+                  page.screenshot(path=f'/tmp/qa-{engine}-result.png',full_page=False)
                   browser.close()
           PY
       - uses: actions/upload-artifact@v4

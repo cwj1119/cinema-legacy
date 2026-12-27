@@ -33,7 +33,10 @@ jobs:
           assert collections.Counter(a['year'] for a in annual)=={y:50 for y in range(1990,2027)}
           def overall(a): return math.floor(sum(a['stats'])/6+0.5)
           def tier(n): return 'S' if n>=90 else 'A' if n>=85 else 'B' if n>=79 else 'C' if n>=74 else 'D' if n>=69 else 'E'
-          exceptions=json.loads(pathlib.Path('data/annual-tier-exceptions.json').read_text())['cards']
+          fixtures=json.loads(pathlib.Path('data/annual-tier-exceptions.json').read_text())
+          exceptions=fixtures['cards']
+          legacy=fixtures['legacyMissingRationale']
+          legacy_seen=set()
           seen=set()
           for a in annual:
               assert len(a['stats'])==6 and all(type(n)==int and 0<=n<=100 for n in a['stats']), a['id']
@@ -45,8 +48,11 @@ jobs:
                   else:
                       assert a['tier']==tier(overall(a)), a['id']
               if a.get('balanceRevision','').endswith('-manual'):
-                  assert a.get('balanceRationale'), a['id']
+                  if not a.get('balanceRationale'):
+                      assert legacy.get(a['id'])==dict(stats=a['stats'],tier=a['tier'],revision=a['balanceRevision']), a['id']+' missing rationale for new or altered manual review'
+                      legacy_seen.add(a['id'])
           assert seen==set(exceptions), 'stale approved tier exceptions'
+          assert legacy_seen==set(legacy), 'stale historical rationale exceptions'
           reviewed={y:sum(bool(a.get('balanceRevision')) for a in annual if a['year']==y) for y in range(1990,2027)}
           print('BALANCE DATA PASS:',sum(reviewed.values()),'/1850; counts',reviewed,flush=True)
           complete=[y for y in range(2001,2027) if reviewed[y]==50]

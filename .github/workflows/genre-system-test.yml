@@ -64,7 +64,7 @@ jobs:
               assert not errors,errors
               page.goto('http://127.0.0.1:8000/index.html?preview=1990&roster=all',wait_until='domcontentloaded')
               assert page.locator('#app .rosterItem').count()==50
-              page.locator('#app .rosterItem').filter(has_text='아놀드 슈워제네거').locator('button.photoChoice').click()
+              page.locator('#app .rosterItem').filter(has=page.locator('[data-photo-id="1990:Arnold Schwarzenegger"]')).locator('button.photoChoice').click()
               page.locator('#sampleDetail .genreDetail summary').click()
               assert page.locator('#sampleDetail .genreMatrix>div').count()==17
               print('WEBKIT GENRE SYSTEM PASS',flush=True)
