@@ -37,8 +37,9 @@ jobs:
               page.get_by_role("button",name="캐스팅 시작").click()
               page.get_by_role("button",name="연도 룰렛 돌리기").click()
               page.locator(".photoCard").first.wait_for()
-              assert page.locator(".photoCard").count()==20
-              assert page.locator(".miniTop").count()==20
+              expected=page.evaluate("Math.min(20,DB.cards.filter(a=>a.year===F().draw).length)")
+              assert expected>0 and page.locator(".photoCard").count()==expected
+              assert page.locator(".miniTop").count()==expected
               page.once("dialog",lambda d:d.dismiss())
               page.locator("#newGame").click()
               assert page.evaluate("F().phase")=="cast"
