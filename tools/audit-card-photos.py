@@ -2,11 +2,11 @@
 Never treat a director portrait as a missing actor role photo. Keep real failures visible.
 """
 from pathlib import Path
-import concurrent.futures, io, json, urllib.request
+import concurrent.futures, io, json, time, urllib.request
 from PIL import Image
 
 rows=json.loads(Path('photo-resolver-audit.json').read_text())
-def test(url):
+def test_once(url):
     try:
         if url.startswith('./assets/photos/'):
             with Image.open(Path(url[2:])) as im:
@@ -26,6 +26,16 @@ def test(url):
             return im.width>0 and im.height>0
     except Exception:
         return False
+
+def test(url):
+    # Do not mask broken files or URLs: each remote candidate must actually decode.
+    # Retry transient CDN/rate-limit failures before trying the next curated still.
+    for attempt in range(1 if url.startswith('./assets/photos/') else 3):
+        if test_once(url):
+            return True
+        if attempt < 2 and url.startswith('https://'):
+            time.sleep(1.5 * (attempt + 1))
+    return False
 
 # Try the primary first; only test fallback candidates for cards with failed primary.
 checked={}
