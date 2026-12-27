@@ -1,0 +1,75 @@
+name: Director portrait acquisition and card verification
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'tools/build_director_photos.py'
+      - '.github/workflows/director-photos.yml'
+concurrency:
+  group: director-photos
+  cancel-in-progress: false
+permissions:
+  contents: write
+jobs:
+  acquire:
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - run: python -m pip install Pillow playwright
+      - name: Resolve real director portraits
+        env:
+          TMDB_READ_TOKEN: ${{ secrets.TMDB_READ_TOKEN }}
+        run: python tools/build_director_photos.py
+      - name: Publish director-only portraits and catalogue
+        run: |
+          git config user.name "cinema-legacy catalogue"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add director-photos.json assets/photos
+          if ! git diff --cached --quiet; then
+            git commit -m "Publish attributed local director portrait JPEGs"
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi
+      - run: python -m playwright install chromium
+      - name: Verify each active director card uses a decoded same-origin photo
+        run: |
+          python -m http.server 8000 >/tmp/director-http.log 2>&1 &
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          from playwright.sync_api import sync_playwright
+          cat=json.loads(Path('director-photos.json').read_text())
+          rows=[]
+          with sync_playwright() as p:
+              b=p.chromium.launch()
+              page=b.new_page(viewport={'width':390,'height':844})
+              page.route('**/*',lambda r:r.continue_() if r.request.url.startswith('http://127.0.0.1:8000/') else r.abort())
+              page.goto('http://127.0.0.1:8000/?preview=directorCards')
+              page.wait_for_function('directorPhotos.coverage!==null',timeout=30000)
+              while True:
+                  page.locator('#app .photoCard').first.wait_for()
+                  try:
+                      page.wait_for_function("Array.from(document.querySelectorAll('#app .photoCard img')).every(i=>i.complete&&i.naturalWidth>0&&!i.hidden&&i.currentSrc.includes('/assets/photos/'))",timeout=12000)
+                  except Exception:pass
+                  rows.extend(page.locator('#app .photoCard img').evaluate_all("imgs=>imgs.map(i=>({id:i.closest('[data-photo-id]').dataset.photoId,loaded:!!i.naturalWidth&&!i.hidden&&i.currentSrc.includes('/assets/photos/'),src:i.currentSrc}))"))
+                  next_btn=page.get_by_role('button',name='다음',exact=True)
+                  if next_btn.is_disabled():break
+                  next_btn.click()
+              b.close()
+          report={'total':cat['coverage']['directors'],'rendered':sum(r['loaded'] for r in rows),'rows':rows,'missing':cat['missing']}
+          Path('director-photo-render-audit.json').write_text(json.dumps(report,ensure_ascii=False,indent=2))
+          print('DIRECTOR RENDER SUMMARY', {k:v for k,v in report.items() if k!='rows'},flush=True)
+          assert len(rows)==cat['coverage']['directors']
+          assert len(set(r['id'] for r in rows))==len(rows)
+          assert report['rendered']==report['total'],'Some director cards still have missing images'
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: director-photo-audit
+          path: |
+            director-photos.json
+            director-photo-render-audit.json
