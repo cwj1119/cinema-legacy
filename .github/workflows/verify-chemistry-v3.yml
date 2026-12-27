@@ -2,7 +2,7 @@ name: Verify chemistry v3
 on:
   push:
     branches: [main]
-    paths: ['index.html', 'tools/verify-chemistry-v3.cjs', '.github/workflows/verify-chemistry-v3.yml']
+    paths: ['index.html', 'tools/verify-chemistry-v3.cjs', 'tools/verify-director-chemistry-v4.cjs', '.github/workflows/verify-chemistry-v3.yml']
   workflow_dispatch:
 jobs:
   verify:
@@ -13,3 +13,4 @@ jobs:
         with:
           node-version: '22'
       - run: node tools/verify-chemistry-v3.cjs
+      - run: node tools/verify-director-chemistry-v4.cjs
