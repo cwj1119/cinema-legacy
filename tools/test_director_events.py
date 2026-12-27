@@ -55,6 +55,9 @@ with sync_playwright() as p:
       S.sound=false;view='game';S.film=__makeEventFilm(ds.find(d=>d.name==='David Fincher'));hireDir(0);styleChoosePrep(1);
       a(!!directorEventPending(F()),'prep offered');a(F().productionCost===0,'no premature event cost');
     }""")
+    # Dismiss existing card/chemistry overlay before touching the event control.
+    if page.locator("#modal:not(.hide)").count():
+        page.locator("#modal button").last.click()
     # Real mobile control: choose the paid or free option, then invoke normal game logic.
     page.locator('[data-director-event] [data-director-event-choice="0"]').click()
     result=page.evaluate("""() => {
