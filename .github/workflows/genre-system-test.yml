@@ -46,17 +46,20 @@ jobs:
                 const manual=DB.cards.filter(c=>c.year===1990&&c.genreAffinity?.length===17).length;
                 const setupOK=genreNames.every(g=>roles[g].length===10&&scenes[g].length===5);
                 const tests=[];
+              const directorMatrix=DB.directors.length===132&&DB.directors.every(d=>DIRECTOR_GENRE_V2[d.id]?.length===17&&genreProfile(d).every((v,i)=>v===DIRECTOR_GENRE_V2[d.id][i]))&&Object.values(DIRECTOR_TRAITS_V1).flat().length===264;
+              const bay=DB.directors.find(d=>d.id==='D:Michael Bay'),berg=DB.directors.find(d=>d.id==='D:Ingmar Bergman');
+              const genreSceneOK=directorSceneGenreBonus({director:bay,genre:'액션'})===7&&directorSceneGenreBonus({director:berg,genre:'액션'})===-12&&directorSceneExtraCap(7,3)===1&&directorSceneExtraCap(-12,3)===3;
                 for(const g of genreNames){
                   S.film={title:'QA',genre:g,subGenre:'',budget:180,spent:0,phase:'shoot',cast:DB.cards.filter(c=>c.year===1990).slice(0,10).map((c,i)=>({...c,slot:i})),director:DB.directors[0],scenes:[],take:null,retakes:0,skill:false,active:[],months:[],contracts:[],contractRevenue:0,awards:[],script:85};
                   for(let i=0;i<5;i++){shoot(genreModePrefs[g][0]);if(!Number.isFinite(F().take?.score))throw Error('invalid take '+g);accept()}
                   editFilm(1);market(1);
                   tests.push({genre:g,phase:F().phase,quality:F().stats.every(Number.isFinite),fit:F().genreCastFit,star:F().genreStarPower});
                 }
-                return {profileOK,manual,setupOK,tests,action:castingFit(a,{genre:'액션'})>castingFit(b,{genre:'액션'}),drama:castingFit(a,{genre:'드라마'})<castingFit(b,{genre:'드라마'}),hybrid:genreFit(a,{genre:'액션',subGenre:'SF'}),old:genreFit(a,{genre:'액션'}),bonus:genreDelta(a,{genre:'액션'}),penalty:genreDelta(a,{genre:'로맨스'}),ticket:genreTicket(a,{genre:'액션'})>genreTicket(a,{genre:'로맨스'})};
+                return {profileOK,manual,setupOK,tests,directorMatrix,genreSceneOK,action:castingFit(a,{genre:'액션'})>castingFit(b,{genre:'액션'}),drama:castingFit(a,{genre:'드라마'})<castingFit(b,{genre:'드라마'}),hybrid:genreFit(a,{genre:'액션',subGenre:'SF'}),old:genreFit(a,{genre:'액션'}),bonus:genreDelta(a,{genre:'액션'}),penalty:genreDelta(a,{genre:'로맨스'}),ticket:genreTicket(a,{genre:'액션'})>genreTicket(a,{genre:'로맨스'})};
               }""")
               print(results,flush=True)
-              assert results['profileOK'] and results['manual']==50 and results['setupOK']
-              assert results['action'] and results['drama'] and results['hybrid']==98 and results['old']==99 and results['bonus']==11 and results['penalty']==-18 and results['ticket']
+              assert results['profileOK'] and results['manual']==50 and results['setupOK'] and results['directorMatrix'] and results['genreSceneOK']
+              assert results['action'] and results['drama'] and results['hybrid']==98 and results['old']==99 and results['bonus']==11 and results['penalty']==-17 and results['ticket']
               assert len(results['tests'])==17 and all(x['phase']=='release' and x['quality'] for x in results['tests'])
               assert not errors,errors
               page.goto('http://127.0.0.1:8000/index.html?preview=1990&roster=all',wait_until='domcontentloaded')
