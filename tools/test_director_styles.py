@@ -45,6 +45,8 @@ with sync_playwright() as p:
         const d=ds.find(x=>x.name===name);
         S.film=make(d);view='game';S.sound=false;
         hireDir(0);
+        // Isolate the original style formula; dedicated event regression covers new choices.
+        delete F().directorEventState;
         assert(F().phase==='script'&&styleState(F()),'hire '+name);
         styleChoosePrep(plan);
         assert(F().productionCost===0,'no premature cost');
