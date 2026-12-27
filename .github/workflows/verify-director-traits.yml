@@ -1,0 +1,22 @@
+name: Verify director traits
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'index.html'
+      - 'tools/test_director_traits.py'
+      - '.github/workflows/verify-director-traits.yml'
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - run: python -m pip install playwright
+      - run: python -m playwright install chromium
+      - name: Verify 132 directors, 264 unique rules and actual production flow
+        run: |
+          python -m http.server 8000 >/tmp/director-traits-server.log 2>&1 &
+          python tools/test_director_traits.py
