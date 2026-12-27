@@ -1921,14 +1921,28 @@
       "kind": "profile",
       "directorId": "D:Wolfgang Petersen",
       "position": "50% 24%"
+    },
+    "D:Dardenne Brothers": {
+      "url": "./assets/photos/f286b1ea378135be15be7791.jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Dardenne_brothers_in_Bologna.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Dardenne_brothers_in_Bologna.jpg",
+      "artist": "HartemLijn",
+      "license": "CC BY-SA 4.0 · 크기 및 JPEG 변환",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "width": 900,
+      "height": 621,
+      "kind": "profile",
+      "directorId": "D:Dardenne Brothers",
+      "matchedName": "Jean-Pierre and Luc Dardenne",
+      "verification": "manual_wikimedia_both_directors",
+      "fit": "contain",
+      "position": "50% 50%"
     }
   },
   "coverage": {
     "directors": 132,
-    "local": 131,
-    "missing": 1
+    "local": 132,
+    "missing": 0
   },
-  "missing": [
-    "D:Dardenne Brothers"
-  ]
+  "missing": []
 }
