@@ -26,8 +26,9 @@ jobs:
               browser=getattr(p,engine).launch()
               page=browser.new_page(**p.devices['iPhone 13']) if engine=='webkit' else browser.new_page(viewport={'width':390,'height':844},device_scale_factor=2)
               page.goto('http://127.0.0.1:8000/?preview=actors',wait_until='domcontentloaded')
-              page.wait_for_function('tmdbPhotos.coverage!==null',timeout=30000)
+              page.wait_for_function('allCardPhotos.coverage!==null',timeout=30000)
               assert page.locator('#app .photoCard').count()==6
+              assert page.locator('[data-photo-id="2015:Leonardo DiCaprio"]').count()>=1
               try:
                   page.wait_for_function("""() => [...document.querySelectorAll('#app .photoCard img')].every(i=>i.complete&&i.naturalWidth>0&&!i.hidden)""",timeout=30000)
               finally:
@@ -56,8 +57,8 @@ jobs:
               browser=p.webkit.launch()
               page=browser.new_page(**p.devices['iPhone 13'])
               for attempt in range(30):
-                  page.goto('https://cwj1119.github.io/cinema-legacy/?preview=actors&rev=064&check='+str(int(time.time())),wait_until='domcontentloaded')
-                  if page.locator('header').first.inner_text().find('v0.6.4')>=0:break
+                  page.goto('https://cwj1119.github.io/cinema-legacy/?preview=actors&rev=071&check='+str(int(time.time())),wait_until='domcontentloaded')
+                  if page.locator('header').first.inner_text().find('v0.7.1')>=0:break
                   time.sleep(4)
               else:raise AssertionError('Latest Pages version not visible')
               wolf=page.locator('[data-photo-id="2013:Leonardo DiCaprio"] img').first
