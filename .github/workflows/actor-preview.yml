@@ -51,14 +51,18 @@ jobs:
       - name: Verify deployed Pages in mobile WebKit
         run: |
           python - <<'PY'
-          import time
+          import time, re
+          from pathlib import Path
           from playwright.sync_api import sync_playwright
+          version_pattern=r'v(\d+)\.(\d+)\.(\d+)'
+          expected=tuple(map(int,re.search(version_pattern,Path('index.html').read_text()).groups()))
           with sync_playwright() as p:
               browser=p.webkit.launch()
               page=browser.new_page(**p.devices['iPhone 13'])
               for attempt in range(30):
                   page.goto('https://cwj1119.github.io/cinema-legacy/?preview=actors&rev=071&check='+str(int(time.time())),wait_until='domcontentloaded')
-                  if page.locator('header').first.inner_text().find('v0.7.1')>=0:break
+                  match=re.search(version_pattern,page.locator('header').first.inner_text())
+                  if match and tuple(map(int,match.groups()))>=expected:break
                   time.sleep(4)
               else:raise AssertionError('Latest Pages version not visible')
               wolf=page.locator('[data-photo-id="2013:Leonardo DiCaprio"] img').first
