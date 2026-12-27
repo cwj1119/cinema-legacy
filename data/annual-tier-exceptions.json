@@ -1,0 +1,1360 @@
+{
+  "description": "Previously curated per-card tier choices preserved across historical review revisions; require exact approved tier, OVR and revision rather than forcing generic bands.",
+  "cards": {
+    "2001:Ben Stiller": {
+      "tier": "C",
+      "ovr": 79,
+      "revision": "2001-balance-v3-manual"
+    },
+    "2001:Tom Wilkinson": {
+      "tier": "C",
+      "ovr": 79,
+      "revision": "2001-balance-v3-manual"
+    },
+    "2001:Maggie Smith": {
+      "tier": "C",
+      "ovr": 79,
+      "revision": "2001-balance-v3-manual"
+    },
+    "2001:Haley Joel Osment": {
+      "tier": "C",
+      "ovr": 79,
+      "revision": "2001-balance-v3-manual"
+    },
+    "2001:Rachel Weisz": {
+      "tier": "C",
+      "ovr": 79,
+      "revision": "2001-balance-v3-manual"
+    },
+    "2001:Vin Diesel": {
+      "tier": "C",
+      "ovr": 79,
+      "revision": "2001-balance-v3-manual"
+    },
+    "2006:Penelope Cruz": {
+      "tier": "B",
+      "ovr": 86,
+      "revision": "2006-balance-v3-manual"
+    },
+    "2006:Cate Blanchett": {
+      "tier": "B",
+      "ovr": 86,
+      "revision": "2006-balance-v3-manual"
+    },
+    "2006:Sacha Baron Cohen": {
+      "tier": "B",
+      "ovr": 86,
+      "revision": "2006-balance-v3-manual"
+    },
+    "2006:Christian Bale": {
+      "tier": "B",
+      "ovr": 85,
+      "revision": "2006-balance-v3-manual"
+    },
+    "2006:Judi Dench": {
+      "tier": "B",
+      "ovr": 85,
+      "revision": "2006-balance-v3-manual"
+    },
+    "2006:Song Kang-ho": {
+      "tier": "B",
+      "ovr": 85,
+      "revision": "2006-balance-v3-manual"
+    },
+    "2006:Ryan Gosling": {
+      "tier": "B",
+      "ovr": 85,
+      "revision": "2006-balance-v3-manual"
+    },
+    "2006:Clive Owen": {
+      "tier": "B",
+      "ovr": 85,
+      "revision": "2006-balance-v3-manual"
+    },
+    "2006:Edward Norton": {
+      "tier": "C",
+      "ovr": 83,
+      "revision": "2006-balance-v3-manual"
+    },
+    "2006:Jennifer Hudson": {
+      "tier": "C",
+      "ovr": 83,
+      "revision": "2006-balance-v3-manual"
+    },
+    "2006:Hugh Jackman": {
+      "tier": "C",
+      "ovr": 82,
+      "revision": "2006-balance-v3-manual"
+    },
+    "2006:Matt Damon": {
+      "tier": "C",
+      "ovr": 82,
+      "revision": "2006-balance-v3-manual"
+    },
+    "2006:Tom Cruise": {
+      "tier": "C",
+      "ovr": 82,
+      "revision": "2006-balance-v3-manual"
+    },
+    "2006:Jackie Earle Haley": {
+      "tier": "C",
+      "ovr": 82,
+      "revision": "2006-balance-v3-manual"
+    },
+    "2006:Aaron Eckhart": {
+      "tier": "C",
+      "ovr": 82,
+      "revision": "2006-balance-v3-manual"
+    },
+    "2006:Naomi Watts": {
+      "tier": "C",
+      "ovr": 83,
+      "revision": "2006-balance-v3-manual"
+    },
+    "2006:Mark Wahlberg": {
+      "tier": "C",
+      "ovr": 82,
+      "revision": "2006-balance-v3-manual"
+    },
+    "2006:Ken Watanabe": {
+      "tier": "C",
+      "ovr": 81,
+      "revision": "2006-balance-v3-manual"
+    },
+    "2006:Philip Seymour Hoffman": {
+      "tier": "C",
+      "ovr": 81,
+      "revision": "2006-balance-v3-manual"
+    },
+    "2006:Mads Mikkelsen": {
+      "tier": "C",
+      "ovr": 81,
+      "revision": "2006-balance-v3-manual"
+    },
+    "2006:Cillian Murphy": {
+      "tier": "C",
+      "ovr": 81,
+      "revision": "2006-balance-v3-manual"
+    },
+    "2006:Alan Arkin": {
+      "tier": "C",
+      "ovr": 81,
+      "revision": "2006-balance-v3-manual"
+    },
+    "2006:Sergi López": {
+      "tier": "C",
+      "ovr": 81,
+      "revision": "2006-balance-v3-manual"
+    },
+    "2006:Brad Pitt": {
+      "tier": "C",
+      "ovr": 80,
+      "revision": "2006-balance-v3-manual"
+    },
+    "2006:Rinko Kikuchi": {
+      "tier": "C",
+      "ovr": 80,
+      "revision": "2006-balance-v3-manual"
+    },
+    "2006:Eva Green": {
+      "tier": "C",
+      "ovr": 80,
+      "revision": "2006-balance-v3-manual"
+    },
+    "2006:Adam Sandler": {
+      "tier": "D",
+      "ovr": 78,
+      "revision": "2006-balance-v3-manual"
+    },
+    "2006:Adriana Barraza": {
+      "tier": "D",
+      "ovr": 78,
+      "revision": "2006-balance-v3-manual"
+    },
+    "2006:Kazunari Ninomiya": {
+      "tier": "D",
+      "ovr": 78,
+      "revision": "2006-balance-v3-manual"
+    },
+    "2006:Ben Stiller": {
+      "tier": "D",
+      "ovr": 77,
+      "revision": "2006-balance-v3-manual"
+    },
+    "2006:Steve Carell": {
+      "tier": "D",
+      "ovr": 77,
+      "revision": "2006-balance-v3-manual"
+    },
+    "2006:James McAvoy": {
+      "tier": "D",
+      "ovr": 77,
+      "revision": "2006-balance-v3-manual"
+    },
+    "2006:Michael Sheen": {
+      "tier": "D",
+      "ovr": 77,
+      "revision": "2006-balance-v3-manual"
+    },
+    "2006:Cameron Diaz": {
+      "tier": "D",
+      "ovr": 76,
+      "revision": "2006-balance-v3-manual"
+    },
+    "2006:Jason Statham": {
+      "tier": "D",
+      "ovr": 75,
+      "revision": "2006-balance-v3-manual"
+    },
+    "2006:Anne Hathaway": {
+      "tier": "E",
+      "ovr": 74,
+      "revision": "2006-balance-v3-manual"
+    },
+    "2006:Josh Hartnett": {
+      "tier": "E",
+      "ovr": 73,
+      "revision": "2006-balance-v3-manual"
+    },
+    "2006:Bae Doona": {
+      "tier": "E",
+      "ovr": 73,
+      "revision": "2006-balance-v3-manual"
+    },
+    "2006:Emily Blunt": {
+      "tier": "E",
+      "ovr": 72,
+      "revision": "2006-balance-v3-manual"
+    },
+    "2008:Sean Penn": {
+      "tier": "A",
+      "ovr": 90,
+      "revision": "2008-balance-v2-manual"
+    },
+    "2008:Penelope Cruz": {
+      "tier": "B",
+      "ovr": 86,
+      "revision": "2008-balance-v2-manual"
+    },
+    "2008:Robert Downey Jr.": {
+      "tier": "A",
+      "ovr": 90,
+      "revision": "2008-balance-v2-manual"
+    },
+    "2008:Christian Bale": {
+      "tier": "B",
+      "ovr": 85,
+      "revision": "2008-balance-v2-manual"
+    },
+    "2008:Brad Pitt": {
+      "tier": "B",
+      "ovr": 85,
+      "revision": "2008-balance-v2-manual"
+    },
+    "2008:Cate Blanchett": {
+      "tier": "C",
+      "ovr": 83,
+      "revision": "2008-balance-v2-manual"
+    },
+    "2008:Philip Seymour Hoffman": {
+      "tier": "B",
+      "ovr": 86,
+      "revision": "2008-balance-v2-manual"
+    },
+    "2008:Ralph Fiennes": {
+      "tier": "C",
+      "ovr": 82,
+      "revision": "2008-balance-v2-manual"
+    },
+    "2008:Amy Adams": {
+      "tier": "D",
+      "ovr": 79,
+      "revision": "2008-balance-v2-manual"
+    },
+    "2008:Kim Yoon-seok": {
+      "tier": "C",
+      "ovr": 83,
+      "revision": "2008-balance-v2-manual"
+    },
+    "2008:Ben Stiller": {
+      "tier": "D",
+      "ovr": 79,
+      "revision": "2008-balance-v2-manual"
+    },
+    "2008:Viola Davis": {
+      "tier": "D",
+      "ovr": 79,
+      "revision": "2008-balance-v2-manual"
+    },
+    "2008:Marisa Tomei": {
+      "tier": "C",
+      "ovr": 82,
+      "revision": "2008-balance-v2-manual"
+    },
+    "2008:Aaron Eckhart": {
+      "tier": "C",
+      "ovr": 82,
+      "revision": "2008-balance-v2-manual"
+    },
+    "2008:Irrfan Khan": {
+      "tier": "D",
+      "ovr": 78,
+      "revision": "2008-balance-v2-manual"
+    },
+    "2008:Will Smith": {
+      "tier": "C",
+      "ovr": 83,
+      "revision": "2008-balance-v2-manual"
+    },
+    "2008:James McAvoy": {
+      "tier": "D",
+      "ovr": 78,
+      "revision": "2008-balance-v2-manual"
+    },
+    "2008:Michelle Williams": {
+      "tier": "C",
+      "ovr": 83,
+      "revision": "2008-balance-v2-manual"
+    },
+    "2008:Frank Langella": {
+      "tier": "B",
+      "ovr": 86,
+      "revision": "2008-balance-v2-manual"
+    },
+    "2008:Josh Brolin": {
+      "tier": "C",
+      "ovr": 82,
+      "revision": "2008-balance-v2-manual"
+    },
+    "2008:Richard Jenkins": {
+      "tier": "C",
+      "ovr": 82,
+      "revision": "2008-balance-v2-manual"
+    },
+    "2008:Melissa Leo": {
+      "tier": "C",
+      "ovr": 82,
+      "revision": "2008-balance-v2-manual"
+    },
+    "2008:Anne Hathaway": {
+      "tier": "B",
+      "ovr": 85,
+      "revision": "2008-balance-v2-manual"
+    },
+    "2008:Javier Bardem": {
+      "tier": "C",
+      "ovr": 81,
+      "revision": "2008-balance-v2-manual"
+    },
+    "2008:Brendan Gleeson": {
+      "tier": "C",
+      "ovr": 81,
+      "revision": "2008-balance-v2-manual"
+    },
+    "2008:Toni Servillo": {
+      "tier": "C",
+      "ovr": 81,
+      "revision": "2008-balance-v2-manual"
+    },
+    "2008:Ha Jung-woo": {
+      "tier": "C",
+      "ovr": 82,
+      "revision": "2008-balance-v2-manual"
+    },
+    "2008:Daniel Craig": {
+      "tier": "D",
+      "ovr": 78,
+      "revision": "2008-balance-v2-manual"
+    },
+    "2008:Liam Neeson": {
+      "tier": "C",
+      "ovr": 83,
+      "revision": "2008-balance-v2-manual"
+    },
+    "2014:Patricia Arquette": {
+      "tier": "B",
+      "ovr": 86,
+      "revision": "2014-balance-v1-manual"
+    },
+    "2014:Choi Min-sik": {
+      "tier": "C",
+      "ovr": 83,
+      "revision": "2014-balance-v1-manual"
+    },
+    "2014:Edward Norton": {
+      "tier": "B",
+      "ovr": 86,
+      "revision": "2014-balance-v1-manual"
+    },
+    "2014:Ben Affleck": {
+      "tier": "C",
+      "ovr": 82,
+      "revision": "2014-balance-v1-manual"
+    },
+    "2014:Jessica Chastain": {
+      "tier": "D",
+      "ovr": 79,
+      "revision": "2014-balance-v1-manual"
+    },
+    "2014:Anne Hathaway": {
+      "tier": "C",
+      "ovr": 80,
+      "revision": "2014-balance-v1-manual"
+    },
+    "2014:Tony Revolori": {
+      "tier": "D",
+      "ovr": 77,
+      "revision": "2014-balance-v1-manual"
+    },
+    "2014:Emma Stone": {
+      "tier": "C",
+      "ovr": 82,
+      "revision": "2014-balance-v1-manual"
+    },
+    "2014:Felicity Jones": {
+      "tier": "D",
+      "ovr": 79,
+      "revision": "2014-balance-v1-manual"
+    },
+    "2014:Ethan Hawke": {
+      "tier": "C",
+      "ovr": 81,
+      "revision": "2014-balance-v1-manual"
+    },
+    "2014:Emily Blunt": {
+      "tier": "B",
+      "ovr": 85,
+      "revision": "2014-balance-v1-manual"
+    },
+    "2014:David Oyelowo": {
+      "tier": "C",
+      "ovr": 82,
+      "revision": "2014-balance-v1-manual"
+    },
+    "2014:Channing Tatum": {
+      "tier": "C",
+      "ovr": 83,
+      "revision": "2014-balance-v1-manual"
+    },
+    "2014:Reese Witherspoon": {
+      "tier": "C",
+      "ovr": 82,
+      "revision": "2014-balance-v1-manual"
+    },
+    "2014:Benedict Cumberbatch": {
+      "tier": "B",
+      "ovr": 85,
+      "revision": "2014-balance-v1-manual"
+    },
+    "2014:Keira Knightley": {
+      "tier": "D",
+      "ovr": 79,
+      "revision": "2014-balance-v1-manual"
+    },
+    "2014:Bradley Cooper": {
+      "tier": "B",
+      "ovr": 86,
+      "revision": "2014-balance-v1-manual"
+    },
+    "2014:Robert Duvall": {
+      "tier": "D",
+      "ovr": 78,
+      "revision": "2014-balance-v1-manual"
+    },
+    "2014:Oscar Isaac": {
+      "tier": "C",
+      "ovr": 81,
+      "revision": "2014-balance-v1-manual"
+    },
+    "2014:Timothy Spall": {
+      "tier": "D",
+      "ovr": 79,
+      "revision": "2014-balance-v1-manual"
+    },
+    "2014:Aleksey Serebryakov": {
+      "tier": "D",
+      "ovr": 78,
+      "revision": "2014-balance-v1-manual"
+    },
+    "2014:Elena Lyadova": {
+      "tier": "E",
+      "ovr": 75,
+      "revision": "2014-balance-v1-manual"
+    },
+    "2014:Agata Kulesza": {
+      "tier": "D",
+      "ovr": 76,
+      "revision": "2014-balance-v1-manual"
+    },
+    "2014:Anne Dorval": {
+      "tier": "D",
+      "ovr": 77,
+      "revision": "2014-balance-v1-manual"
+    },
+    "2014:Antoine Olivier Pilon": {
+      "tier": "E",
+      "ovr": 74,
+      "revision": "2014-balance-v1-manual"
+    },
+    "2014:Haluk Bilginer": {
+      "tier": "E",
+      "ovr": 75,
+      "revision": "2014-balance-v1-manual"
+    },
+    "2014:Andy Serkis": {
+      "tier": "B",
+      "ovr": 86,
+      "revision": "2014-balance-v1-manual"
+    },
+    "2014:Hugh Jackman": {
+      "tier": "B",
+      "ovr": 85,
+      "revision": "2014-balance-v1-manual"
+    },
+    "2014:Chris Pratt": {
+      "tier": "C",
+      "ovr": 83,
+      "revision": "2014-balance-v1-manual"
+    },
+    "2014:Scarlett Johansson": {
+      "tier": "C",
+      "ovr": 83,
+      "revision": "2014-balance-v1-manual"
+    },
+    "2014:Michael Fassbender": {
+      "tier": "C",
+      "ovr": 83,
+      "revision": "2014-balance-v1-manual"
+    },
+    "2014:Bill Murray": {
+      "tier": "C",
+      "ovr": 83,
+      "revision": "2014-balance-v1-manual"
+    },
+    "2014:Viggo Mortensen": {
+      "tier": "C",
+      "ovr": 82,
+      "revision": "2014-balance-v1-manual"
+    },
+    "2014:Tom Hardy": {
+      "tier": "C",
+      "ovr": 82,
+      "revision": "2014-balance-v1-manual"
+    },
+    "2015:Alicia Vikander": {
+      "tier": "B",
+      "ovr": 85,
+      "revision": "2015-balance-v1-manual"
+    },
+    "2015:Mark Rylance": {
+      "tier": "B",
+      "ovr": 85,
+      "revision": "2015-balance-v1-manual"
+    },
+    "2015:Matt Damon": {
+      "tier": "B",
+      "ovr": 85,
+      "revision": "2015-balance-v1-manual"
+    },
+    "2015:Mark Ruffalo": {
+      "tier": "C",
+      "ovr": 82,
+      "revision": "2015-balance-v1-manual"
+    },
+    "2015:Samuel L Jackson": {
+      "tier": "B",
+      "ovr": 85,
+      "revision": "2015-balance-v1-manual"
+    },
+    "2015:Hwang Jung-min": {
+      "tier": "C",
+      "ovr": 82,
+      "revision": "2015-balance-v1-manual"
+    },
+    "2015:Daisy Ridley": {
+      "tier": "D",
+      "ovr": 78,
+      "revision": "2015-balance-v1-manual"
+    },
+    "2015:Jacob Tremblay": {
+      "tier": "D",
+      "ovr": 79,
+      "revision": "2015-balance-v1-manual"
+    },
+    "2015:Emily Blunt": {
+      "tier": "C",
+      "ovr": 83,
+      "revision": "2015-balance-v1-manual"
+    },
+    "2015:Tom Hardy": {
+      "tier": "B",
+      "ovr": 85,
+      "revision": "2015-balance-v1-manual"
+    },
+    "2015:Adam Driver": {
+      "tier": "D",
+      "ovr": 79,
+      "revision": "2015-balance-v1-manual"
+    },
+    "2015:Michael Keaton": {
+      "tier": "D",
+      "ovr": 79,
+      "revision": "2015-balance-v1-manual"
+    },
+    "2015:Rooney Mara": {
+      "tier": "B",
+      "ovr": 86,
+      "revision": "2015-balance-v1-manual"
+    },
+    "2015:Kurt Russell": {
+      "tier": "D",
+      "ovr": 79,
+      "revision": "2015-balance-v1-manual"
+    },
+    "2015:Yoo Ah-in": {
+      "tier": "C",
+      "ovr": 82,
+      "revision": "2015-balance-v1-manual"
+    },
+    "2015:Hugh Keays-Byrne": {
+      "tier": "D",
+      "ovr": 78,
+      "revision": "2015-balance-v1-manual"
+    },
+    "2015:Jennifer Lawrence": {
+      "tier": "C",
+      "ovr": 82,
+      "revision": "2015-balance-v1-manual"
+    },
+    "2015:Sylvester Stallone": {
+      "tier": "B",
+      "ovr": 86,
+      "revision": "2015-balance-v1-manual"
+    },
+    "2015:Kate Winslet": {
+      "tier": "C",
+      "ovr": 82,
+      "revision": "2015-balance-v1-manual"
+    },
+    "2015:Eddie Redmayne": {
+      "tier": "C",
+      "ovr": 83,
+      "revision": "2015-balance-v1-manual"
+    },
+    "2015:Saoirse Ronan": {
+      "tier": "C",
+      "ovr": 83,
+      "revision": "2015-balance-v1-manual"
+    },
+    "2015:Steve Carell": {
+      "tier": "C",
+      "ovr": 83,
+      "revision": "2015-balance-v1-manual"
+    },
+    "2015:Bryan Cranston": {
+      "tier": "C",
+      "ovr": 82,
+      "revision": "2015-balance-v1-manual"
+    },
+    "2015:Jennifer Jason Leigh": {
+      "tier": "C",
+      "ovr": 83,
+      "revision": "2015-balance-v1-manual"
+    },
+    "2015:Colin Farrell": {
+      "tier": "C",
+      "ovr": 81,
+      "revision": "2015-balance-v1-manual"
+    },
+    "2015:Géza Röhrig": {
+      "tier": "D",
+      "ovr": 79,
+      "revision": "2015-balance-v1-manual"
+    },
+    "2015:Shu Qi": {
+      "tier": "E",
+      "ovr": 75,
+      "revision": "2015-balance-v1-manual"
+    },
+    "2015:Zhao Tao": {
+      "tier": "E",
+      "ovr": 75,
+      "revision": "2015-balance-v1-manual"
+    },
+    "2015:Song Kang-ho": {
+      "tier": "C",
+      "ovr": 81,
+      "revision": "2015-balance-v1-manual"
+    },
+    "2015:Tom Cruise": {
+      "tier": "B",
+      "ovr": 86,
+      "revision": "2015-balance-v1-manual"
+    },
+    "2015:Harrison Ford": {
+      "tier": "C",
+      "ovr": 82,
+      "revision": "2015-balance-v1-manual"
+    },
+    "2015:Rebecca Ferguson": {
+      "tier": "C",
+      "ovr": 83,
+      "revision": "2015-balance-v1-manual"
+    },
+    "2015:Ryan Gosling": {
+      "tier": "C",
+      "ovr": 83,
+      "revision": "2015-balance-v1-manual"
+    },
+    "2015:Daniel Craig": {
+      "tier": "C",
+      "ovr": 82,
+      "revision": "2015-balance-v1-manual"
+    },
+    "2015:Michael Caine": {
+      "tier": "C",
+      "ovr": 83,
+      "revision": "2015-balance-v1-manual"
+    },
+    "2015:Walton Goggins": {
+      "tier": "D",
+      "ovr": 79,
+      "revision": "2015-balance-v1-manual"
+    },
+    "2015:Jake Gyllenhaal": {
+      "tier": "C",
+      "ovr": 83,
+      "revision": "2015-balance-v1-manual"
+    },
+    "2016:Viola Davis": {
+      "tier": "A",
+      "ovr": 91,
+      "revision": "2016-balance-v1-manual"
+    },
+    "2016:Mahershala Ali": {
+      "tier": "B",
+      "ovr": 86,
+      "revision": "2016-balance-v1-manual"
+    },
+    "2016:Denzel Washington": {
+      "tier": "A",
+      "ovr": 90,
+      "revision": "2016-balance-v1-manual"
+    },
+    "2016:Jaclyn Jose": {
+      "tier": "C",
+      "ovr": 82,
+      "revision": "2016-balance-v1-manual"
+    },
+    "2016:Jeff Bridges": {
+      "tier": "B",
+      "ovr": 85,
+      "revision": "2016-balance-v1-manual"
+    },
+    "2016:Jake Gyllenhaal": {
+      "tier": "C",
+      "ovr": 82,
+      "revision": "2016-balance-v1-manual"
+    },
+    "2016:Nicole Kidman": {
+      "tier": "C",
+      "ovr": 80,
+      "revision": "2016-balance-v1-manual"
+    },
+    "2016:Dev Patel": {
+      "tier": "C",
+      "ovr": 81,
+      "revision": "2016-balance-v1-manual"
+    },
+    "2016:Kim Min-hee": {
+      "tier": "C",
+      "ovr": 81,
+      "revision": "2016-balance-v1-manual"
+    },
+    "2016:Andrew Garfield": {
+      "tier": "B",
+      "ovr": 85,
+      "revision": "2016-balance-v1-manual"
+    },
+    "2016:Gong Yoo": {
+      "tier": "C",
+      "ovr": 80,
+      "revision": "2016-balance-v1-manual"
+    },
+    "2016:Kim Tae-ri": {
+      "tier": "D",
+      "ovr": 77,
+      "revision": "2016-balance-v1-manual"
+    },
+    "2016:Jeremy Renner": {
+      "tier": "D",
+      "ovr": 75,
+      "revision": "2016-balance-v1-manual"
+    },
+    "2016:Naomie Harris": {
+      "tier": "C",
+      "ovr": 80,
+      "revision": "2016-balance-v1-manual"
+    },
+    "2016:Ryan Reynolds": {
+      "tier": "B",
+      "ovr": 85,
+      "revision": "2016-balance-v1-manual"
+    },
+    "2016:Tom Hanks": {
+      "tier": "B",
+      "ovr": 85,
+      "revision": "2016-balance-v1-manual"
+    },
+    "2016:Lucas Hedges": {
+      "tier": "D",
+      "ovr": 76,
+      "revision": "2016-balance-v1-manual"
+    },
+    "2016:Trevante Rhodes": {
+      "tier": "E",
+      "ovr": 73,
+      "revision": "2016-balance-v1-manual"
+    },
+    "2016:Chris Evans": {
+      "tier": "C",
+      "ovr": 82,
+      "revision": "2016-balance-v1-manual"
+    },
+    "2016:Margot Robbie": {
+      "tier": "C",
+      "ovr": 81,
+      "revision": "2016-balance-v1-manual"
+    },
+    "2016:Hailee Steinfeld": {
+      "tier": "D",
+      "ovr": 77,
+      "revision": "2016-balance-v1-manual"
+    },
+    "2016:Ruth Negga": {
+      "tier": "D",
+      "ovr": 78,
+      "revision": "2016-balance-v1-manual"
+    },
+    "2016:Felicity Jones": {
+      "tier": "C",
+      "ovr": 79,
+      "revision": "2016-balance-v1-manual"
+    },
+    "2016:Benedict Cumberbatch": {
+      "tier": "C",
+      "ovr": 82,
+      "revision": "2016-balance-v1-manual"
+    },
+    "2016:Robert Downey Jr.": {
+      "tier": "C",
+      "ovr": 82,
+      "revision": "2016-balance-v1-manual"
+    },
+    "2016:Meryl Streep": {
+      "tier": "C",
+      "ovr": 82,
+      "revision": "2016-balance-v1-manual"
+    },
+    "2016:Hugh Grant": {
+      "tier": "D",
+      "ovr": 77,
+      "revision": "2016-balance-v1-manual"
+    },
+    "2016:Natalie Portman": {
+      "tier": "B",
+      "ovr": 87,
+      "revision": "2016-balance-v1-manual"
+    },
+    "2016:Joel Edgerton": {
+      "tier": "D",
+      "ovr": 76,
+      "revision": "2016-balance-v1-manual"
+    },
+    "2016:Viggo Mortensen": {
+      "tier": "B",
+      "ovr": 85,
+      "revision": "2016-balance-v1-manual"
+    },
+    "2016:Ben Foster": {
+      "tier": "C",
+      "ovr": 82,
+      "revision": "2016-balance-v1-manual"
+    },
+    "2016:Annette Bening": {
+      "tier": "D",
+      "ovr": 78,
+      "revision": "2016-balance-v1-manual"
+    },
+    "2016:Eddie Redmayne": {
+      "tier": "C",
+      "ovr": 81,
+      "revision": "2016-balance-v1-manual"
+    },
+    "2016:Sandra Hüller": {
+      "tier": "C",
+      "ovr": 81,
+      "revision": "2016-balance-v1-manual"
+    },
+    "2016:Peter Simonischek": {
+      "tier": "D",
+      "ovr": 78,
+      "revision": "2016-balance-v1-manual"
+    },
+    "2016:Shahab Hosseini": {
+      "tier": "C",
+      "ovr": 79,
+      "revision": "2016-balance-v1-manual"
+    },
+    "2016:Will Smith": {
+      "tier": "C",
+      "ovr": 80,
+      "revision": "2016-balance-v1-manual"
+    },
+    "2016:Dave Johns": {
+      "tier": "E",
+      "ovr": 74,
+      "revision": "2016-balance-v1-manual"
+    },
+    "2016:Song Kang-ho": {
+      "tier": "D",
+      "ovr": 77,
+      "revision": "2016-balance-v1-manual"
+    },
+    "2016:Kwak Do-won": {
+      "tier": "D",
+      "ovr": 75,
+      "revision": "2016-balance-v1-manual"
+    },
+    "2016:Hwang Jung-min": {
+      "tier": "E",
+      "ovr": 72,
+      "revision": "2016-balance-v1-manual"
+    },
+    "2017:Gary Oldman": {
+      "tier": "A",
+      "ovr": 91,
+      "revision": "2017-balance-v1-manual"
+    },
+    "2017:Frances McDormand": {
+      "tier": "A",
+      "ovr": 91,
+      "revision": "2017-balance-v1-manual"
+    },
+    "2017:Allison Janney": {
+      "tier": "B",
+      "ovr": 85,
+      "revision": "2017-balance-v1-manual"
+    },
+    "2017:Daniel Kaluuya": {
+      "tier": "B",
+      "ovr": 86,
+      "revision": "2017-balance-v1-manual"
+    },
+    "2017:Song Kang-ho": {
+      "tier": "D",
+      "ovr": 78,
+      "revision": "2017-balance-v1-manual"
+    },
+    "2017:Diane Kruger": {
+      "tier": "B",
+      "ovr": 85,
+      "revision": "2017-balance-v1-manual"
+    },
+    "2017:Saoirse Ronan": {
+      "tier": "B",
+      "ovr": 85,
+      "revision": "2017-balance-v1-manual"
+    },
+    "2017:Ryan Gosling": {
+      "tier": "B",
+      "ovr": 85,
+      "revision": "2017-balance-v1-manual"
+    },
+    "2017:Ana de Armas": {
+      "tier": "C",
+      "ovr": 80,
+      "revision": "2017-balance-v1-manual"
+    },
+    "2017:Harrison Ford": {
+      "tier": "C",
+      "ovr": 79,
+      "revision": "2017-balance-v1-manual"
+    },
+    "2017:Sally Hawkins": {
+      "tier": "A",
+      "ovr": 90,
+      "revision": "2017-balance-v1-manual"
+    },
+    "2017:Ansel Elgort": {
+      "tier": "C",
+      "ovr": 80,
+      "revision": "2017-balance-v1-manual"
+    },
+    "2017:Allison Williams": {
+      "tier": "D",
+      "ovr": 77,
+      "revision": "2017-balance-v1-manual"
+    },
+    "2017:Patrick Stewart": {
+      "tier": "C",
+      "ovr": 80,
+      "revision": "2017-balance-v1-manual"
+    },
+    "2017:Laurie Metcalf": {
+      "tier": "C",
+      "ovr": 80,
+      "revision": "2017-balance-v1-manual"
+    },
+    "2017:Dafne Keen": {
+      "tier": "D",
+      "ovr": 78,
+      "revision": "2017-balance-v1-manual"
+    },
+    "2017:Armie Hammer": {
+      "tier": "D",
+      "ovr": 78,
+      "revision": "2017-balance-v1-manual"
+    },
+    "2017:Tom Hardy": {
+      "tier": "D",
+      "ovr": 78,
+      "revision": "2017-balance-v1-manual"
+    },
+    "2017:Jake Gyllenhaal": {
+      "tier": "B",
+      "ovr": 85,
+      "revision": "2017-balance-v1-manual"
+    },
+    "2017:Barry Keoghan": {
+      "tier": "C",
+      "ovr": 81,
+      "revision": "2017-balance-v1-manual"
+    },
+    "2017:James McAvoy": {
+      "tier": "D",
+      "ovr": 78,
+      "revision": "2017-balance-v1-manual"
+    },
+    "2017:Gal Gadot": {
+      "tier": "C",
+      "ovr": 82,
+      "revision": "2017-balance-v1-manual"
+    },
+    "2017:Emma Watson": {
+      "tier": "D",
+      "ovr": 78,
+      "revision": "2017-balance-v1-manual"
+    },
+    "2017:Daniel Day-Lewis": {
+      "tier": "A",
+      "ovr": 91,
+      "revision": "2017-balance-v1-manual"
+    },
+    "2017:Vicky Krieps": {
+      "tier": "C",
+      "ovr": 81,
+      "revision": "2017-balance-v1-manual"
+    },
+    "2017:Bill Skarsgard": {
+      "tier": "C",
+      "ovr": 82,
+      "revision": "2017-balance-v1-manual"
+    },
+    "2017:Tilda Swinton": {
+      "tier": "C",
+      "ovr": 79,
+      "revision": "2017-balance-v1-manual"
+    },
+    "2017:Meryl Streep": {
+      "tier": "C",
+      "ovr": 82,
+      "revision": "2017-balance-v1-manual"
+    },
+    "2017:Tom Hanks": {
+      "tier": "C",
+      "ovr": 80,
+      "revision": "2017-balance-v1-manual"
+    },
+    "2017:Margot Robbie": {
+      "tier": "B",
+      "ovr": 86,
+      "revision": "2017-balance-v1-manual"
+    },
+    "2017:Jessica Chastain": {
+      "tier": "C",
+      "ovr": 82,
+      "revision": "2017-balance-v1-manual"
+    },
+    "2017:Tom Holland": {
+      "tier": "C",
+      "ovr": 81,
+      "revision": "2017-balance-v1-manual"
+    },
+    "2017:Holly Hunter": {
+      "tier": "D",
+      "ovr": 76,
+      "revision": "2017-balance-v1-manual"
+    },
+    "2017:Mary J. Blige": {
+      "tier": "E",
+      "ovr": 74,
+      "revision": "2017-balance-v1-manual"
+    },
+    "2017:Daniela Vega": {
+      "tier": "D",
+      "ovr": 76,
+      "revision": "2017-balance-v1-manual"
+    },
+    "2017:Maryana Spivak": {
+      "tier": "D",
+      "ovr": 75,
+      "revision": "2017-balance-v1-manual"
+    },
+    "2017:Claes Bang": {
+      "tier": "D",
+      "ovr": 75,
+      "revision": "2017-balance-v1-manual"
+    },
+    "2017:Nahuel Pérez Biscayart": {
+      "tier": "E",
+      "ovr": 73,
+      "revision": "2017-balance-v1-manual"
+    },
+    "2017:Robert Pattinson": {
+      "tier": "B",
+      "ovr": 86,
+      "revision": "2017-balance-v1-manual"
+    },
+    "2017:Lee Byung-hun": {
+      "tier": "D",
+      "ovr": 77,
+      "revision": "2017-balance-v1-manual"
+    },
+    "2017:Kim Yoon-seok": {
+      "tier": "E",
+      "ovr": 74,
+      "revision": "2017-balance-v1-manual"
+    },
+    "2017:Keanu Reeves": {
+      "tier": "C",
+      "ovr": 82,
+      "revision": "2017-balance-v1-manual"
+    },
+    "2017:Chris Hemsworth": {
+      "tier": "C",
+      "ovr": 81,
+      "revision": "2017-balance-v1-manual"
+    },
+    "2018:Olivia Colman": {
+      "tier": "A",
+      "ovr": 90,
+      "revision": "2018-balance-v2-manual"
+    },
+    "2018:Regina King": {
+      "tier": "C",
+      "ovr": 83,
+      "revision": "2018-balance-v2-manual"
+    },
+    "2018:Mahershala Ali": {
+      "tier": "B",
+      "ovr": 87,
+      "revision": "2018-balance-v2-manual"
+    },
+    "2018:Toni Collette": {
+      "tier": "B",
+      "ovr": 86,
+      "revision": "2018-balance-v3-manual"
+    },
+    "2018:Yalitza Aparicio": {
+      "tier": "D",
+      "ovr": 77,
+      "revision": "2018-balance-v2-manual"
+    },
+    "2018:Chadwick Boseman": {
+      "tier": "C",
+      "ovr": 82,
+      "revision": "2018-balance-v2-manual"
+    },
+    "2018:Viggo Mortensen": {
+      "tier": "B",
+      "ovr": 85,
+      "revision": "2018-balance-v2-manual"
+    },
+    "2018:Emily Blunt": {
+      "tier": "C",
+      "ovr": 83,
+      "revision": "2018-balance-v2-manual"
+    },
+    "2018:Yoo Ah-in": {
+      "tier": "C",
+      "ovr": 81,
+      "revision": "2018-balance-v2-manual"
+    },
+    "2018:Lily Franky": {
+      "tier": "D",
+      "ovr": 79,
+      "revision": "2018-balance-v2-manual"
+    },
+    "2018:Michael B Jordan": {
+      "tier": "C",
+      "ovr": 83,
+      "revision": "2018-balance-v2-manual"
+    },
+    "2018:Lady Gaga": {
+      "tier": "C",
+      "ovr": 81,
+      "revision": "2018-balance-v2-manual"
+    },
+    "2018:Ryan Gosling": {
+      "tier": "B",
+      "ovr": 85,
+      "revision": "2018-balance-v2-manual"
+    },
+    "2018:Nicolas Cage": {
+      "tier": "C",
+      "ovr": 82,
+      "revision": "2018-balance-v2-manual"
+    },
+    "2018:John Krasinski": {
+      "tier": "D",
+      "ovr": 78,
+      "revision": "2018-balance-v2-manual"
+    },
+    "2018:Steven Yeun": {
+      "tier": "C",
+      "ovr": 81,
+      "revision": "2018-balance-v2-manual"
+    },
+    "2018:Claire Foy": {
+      "tier": "D",
+      "ovr": 79,
+      "revision": "2018-balance-v2-manual"
+    },
+    "2018:Lupita Nyong'o": {
+      "tier": "D",
+      "ovr": 77,
+      "revision": "2018-balance-v2-manual"
+    },
+    "2018:Sam Elliott": {
+      "tier": "D",
+      "ovr": 79,
+      "revision": "2018-balance-v2-manual"
+    },
+    "2018:Henry Cavill": {
+      "tier": "D",
+      "ovr": 78,
+      "revision": "2018-balance-v2-manual"
+    },
+    "2018:John David Washington": {
+      "tier": "D",
+      "ovr": 79,
+      "revision": "2018-balance-v2-manual"
+    },
+    "2018:Adam Driver": {
+      "tier": "C",
+      "ovr": 81,
+      "revision": "2018-balance-v2-manual"
+    },
+    "2018:Rachel Weisz": {
+      "tier": "B",
+      "ovr": 85,
+      "revision": "2018-balance-v2-manual"
+    },
+    "2018:Melissa McCarthy": {
+      "tier": "C",
+      "ovr": 82,
+      "revision": "2018-balance-v2-manual"
+    },
+    "2018:Richard E. Grant": {
+      "tier": "C",
+      "ovr": 83,
+      "revision": "2018-balance-v2-manual"
+    },
+    "2018:Willem Dafoe": {
+      "tier": "B",
+      "ovr": 86,
+      "revision": "2018-balance-v2-manual"
+    },
+    "2018:Amy Adams": {
+      "tier": "C",
+      "ovr": 81,
+      "revision": "2018-balance-v2-manual"
+    },
+    "2018:Glenn Close": {
+      "tier": "B",
+      "ovr": 87,
+      "revision": "2018-balance-v2-manual"
+    },
+    "2018:Timothee Chalamet": {
+      "tier": "D",
+      "ovr": 79,
+      "revision": "2018-balance-v2-manual"
+    },
+    "2018:Elsie Fisher": {
+      "tier": "E",
+      "ovr": 75,
+      "revision": "2018-balance-v2-manual"
+    },
+    "2018:Daniel Kaluuya": {
+      "tier": "C",
+      "ovr": 80,
+      "revision": "2018-balance-v2-manual"
+    },
+    "2018:Thomasin McKenzie": {
+      "tier": "D",
+      "ovr": 76,
+      "revision": "2018-balance-v2-manual"
+    },
+    "2018:Sakura Ando": {
+      "tier": "C",
+      "ovr": 83,
+      "revision": "2018-balance-v2-manual"
+    },
+    "2018:Joanna Kulig": {
+      "tier": "D",
+      "ovr": 78,
+      "revision": "2018-balance-v2-manual"
+    },
+    "2018:Hugh Jackman": {
+      "tier": "C",
+      "ovr": 80,
+      "revision": "2018-balance-v2-manual"
+    },
+    "2018:Zain Al Rafeea": {
+      "tier": "E",
+      "ovr": 74,
+      "revision": "2018-balance-v2-manual"
+    },
+    "2018:Jeon Jong-seo": {
+      "tier": "E",
+      "ovr": 75,
+      "revision": "2018-balance-v2-manual"
+    },
+    "2018:Chris Hemsworth": {
+      "tier": "B",
+      "ovr": 85,
+      "revision": "2018-balance-v2-manual"
+    },
+    "2018:Josh Brolin": {
+      "tier": "B",
+      "ovr": 85,
+      "revision": "2018-balance-v2-manual"
+    },
+    "2018:Constance Wu": {
+      "tier": "D",
+      "ovr": 76,
+      "revision": "2018-balance-v2-manual"
+    },
+    "2018:Jason Momoa": {
+      "tier": "D",
+      "ovr": 79,
+      "revision": "2018-balance-v2-manual"
+    },
+    "2018:Ryan Reynolds": {
+      "tier": "C",
+      "ovr": 82,
+      "revision": "2018-balance-v2-manual"
+    }
+  }
+}
