@@ -1,0 +1,37 @@
+name: Actor performance v2
+on:
+  push:
+    branches: [main, actor-events-v2-validation]
+    paths:
+      - 'index.html'
+      - 'actor*.js'
+      - 'tools/*actor*'
+      - '.github/workflows/actor-events-v2.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  balance:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node tools/verify-actor-events.cjs
+      - run: node tools/verify-screenplays.cjs
+      - run: node tools/verify-director-decisions-v2.cjs
+  mobile:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        engine: [chromium, webkit]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install playwright
+      - run: python -m playwright install --with-deps ${{ matrix.engine }}
+      - run: python tools/test_actor_events.py --engine ${{ matrix.engine }}
