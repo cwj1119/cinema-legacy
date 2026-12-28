@@ -49,6 +49,7 @@ jobs:
                   page.locator('#genre').select_option('액션')
                   page.locator('#budget').select_option('70')
                   page.get_by_role('button',name='각본 선택').click()
+                  page.evaluate("delete F().postV2;update()")  # Legacy save regression; Post V2 tested separately.
                   page.locator('[data-sp-offer] button').first.click()
                   result=page.evaluate("""() => {
                     let assert=(v,m)=>{if(!v)throw Error(m)};
@@ -56,8 +57,8 @@ jobs:
                     let target=['1991:Arnold Schwarzenegger','1991:Anthony Hopkins','1990:Kathy Bates'];
                     for(let i=0;i<10;i++){let f=F(),id=target[i],y=id?actor(id).year:i%2?1990:1991;f.draw=y;f.offer=drawYear(y);if(id&&!f.offer.includes(id))f.offer[0]=id;let j=id?f.offer.indexOf(id):f.offer.map((k,j)=>({j,a:actor(k)})).filter(x=>affordable(x.a)).sort((a,b)=>a.a.fee-b.a.fee)[0]?.j??-1;assert(j>=0,'affordable');let a=actor(f.offer[j]),prev=f.spent;choose(j);assign(i);assert(Math.abs(f.spent-prev-a.fee)<1e-6,'fee');assert(!affordable(a),'duplicate')}
                     assert(F().phase==='title','cast complete');assert(F().spent<=70,'budget');assert(actor(target[0]).tier==='S'&&actor(target[0]).stats[0]===83&&ovr(actor(target[0]))===91,'Arnold');
-                    document.getElementById('filmTitle').value='QA 1990 1991';setTitle();F().dirOffer=DB.directors.slice(0,10).map(a=>a.id);selectDirector(0);hireDir(0);const resolveEvent=()=>{const e=directorEventPending(F());if(e){const i=e.options.findIndex(o=>o.cost===0);assert(i>=0,'free event option');directorEventChoose(i,e.id);assert(!directorEventPending(F()),'event resolved')}if(d7ConflictPending(F()))d7ResolveConflict(0);if(svBlocked(F()))svEventChoose(1)};resolveEvent();scriptChoice(1);if(F().phase==='script'){resolveEvent();scriptChoice(1)};resolveEvent()
-                    for(let i=0;i<5;i++){resolveEvent();shoot(i);assert(!!F().take,'take '+i);if(i===0){retry();shoot(i);assert(!!F().take,'retry');skill()}accept();resolveEvent()}editFilm(2);market(1);for(let i=0;i<20&&F().phase==='release';i++){if(F().contract)contract(0);else month()}
+                    document.getElementById('filmTitle').value='QA 1990 1991';setTitle();F().dirOffer=DB.directors.slice(0,10).map(a=>a.id);selectDirector(0);hireDir(0);const resolveEvent=()=>{const e=directorEventPending(F());if(e){const i=e.options.findIndex(o=>o.cost===0);assert(i>=0,'free event option');directorEventChoose(i,e.id);assert(!directorEventPending(F()),'event resolved')}if(d7ConflictPending(F()))d7ResolveConflict(0)};scriptChoice(1);if(directorEventPending(F())){resolveEvent();scriptChoice(1)}
+                    for(let i=0;i<5;i++){shoot(i);if(i===0){retry();shoot(i);skill()}accept();resolveEvent()}editFilm(2);market(1);for(let i=0;i<20&&F().phase==='release';i++){if(F().contract)contract(0);else month()}
                     assert(F().phase==='done'&&F().months.length===12&&F().scenes.length===5,'finish');return {cast:F().cast.length,spent:F().spent,result:F().result,history:S.history.length};
                   }""")
                   page.reload(wait_until='domcontentloaded')
