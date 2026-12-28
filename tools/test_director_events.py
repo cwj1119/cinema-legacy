@@ -52,7 +52,7 @@ with sync_playwright() as p:
       a(!cinemaDetail(DB.cards[0],ast).includes('data-director-event-catalogue'),'actor unaffected');
       const f=__makeEventFilm(ds[0]);f.director=ds[0];styleInit(f);f.phase='script';
       a(!directorEventState(f)&&!directorEventOffer(f),'legacy saved game');
-      S.sound=false;view='game';S.film=__makeEventFilm(ds.find(d=>d.name==='David Fincher'));hireDir(0);styleChoosePrep(1);
+      S.sound=false;view='game';S.film=__makeEventFilm(ds.find(d=>d.name==='David Fincher'));hireDir(0);delete F().directorDecisions;styleChoosePrep(1);
       a(!!directorEventPending(F()),'prep offered');a(F().productionCost===0,'no premature event cost');
     }""")
     # Dismiss existing card/chemistry overlay before touching the event control.

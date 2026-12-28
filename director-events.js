@@ -32,7 +32,7 @@ function directorEventEligible(f,e){
   case 'P2':return f.cast.length===10&&f.cast.every(Boolean);
   case 'S0':return fat>=35&&!restUsed;
   case 'S1':return score<=82||retries>=1;
-  case 'S2':return mode===3||mode===4||(f.productionCost||0)>=eraMoney(25,f)*.4;
+  case 'S2':return mode===3||mode===4||(f.productionCost||0)>=(typeof d7BaseCost==='function'?d7BaseCost(f):eraMoney(25,f))*.4;
   case 'S3':return n>=2&&score>=82&&retries===0;
   case 'S4':return n>=2&&[1,3,4].includes(mode)&&(retries>=1||score<=78);
   case 'S5':return n>=2&&(spread>=12||score<=78);
@@ -56,7 +56,7 @@ function directorEventPrepLocked(f){
  const s=directorEventState(f);return !!(directorEventPending(f)||s?.log.some(x=>x.phase==='사전 제작'));
 }
 function directorEventAvailableBudget(f){
- return Math.max(0,roundMoney((Number(f.budget)||0)-(Number(f.spent)||0)-(f.productionCost||0)-eraMoney(25,f)-eraMoney(8,f)));
+ return Math.max(0,roundMoney((Number(f.budget)||0)-(Number(f.spent)||0)-(f.productionCost||0)-(typeof d7BaseCost==='function'?d7BaseCost(f):eraMoney(25,f))-eraMoney(8,f)));
 }
 function directorEventQuote(f,o){return eraMoney(o.cost,f)}
 function directorEventAffordable(f,o){return directorEventQuote(f,o)<=directorEventAvailableBudget(f)+1e-8}

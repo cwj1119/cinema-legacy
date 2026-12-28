@@ -47,6 +47,7 @@ with sync_playwright() as p:
         hireDir(0);
         // Isolate the original style formula; dedicated event regression covers new choices.
         delete F().directorEventState;
+        delete F().directorDecisions;
         assert(F().phase==='script'&&styleState(F()),'hire '+name);
         styleChoosePrep(plan);
         assert(F().productionCost===0,'no premature cost');

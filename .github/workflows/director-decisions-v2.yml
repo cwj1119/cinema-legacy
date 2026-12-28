@@ -1,0 +1,29 @@
+name: Director decision systems v2
+on:
+  push:
+    branches: [main]
+    paths: ['index.html','director-events.js','tools/verify-director-decisions-v2.cjs','tools/test_director_decisions.py','.github/workflows/director-decisions-v2.yml']
+  workflow_dispatch:
+jobs:
+  profiles:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node tools/verify-director-decisions-v2.cjs
+  mobile:
+    strategy:
+      fail-fast: false
+      matrix:
+        engine: [chromium, webkit]
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install playwright
+      - run: python -m playwright install --with-deps ${{ matrix.engine }}
+      - run: python tools/test_director_decisions.py --engine ${{ matrix.engine }}
