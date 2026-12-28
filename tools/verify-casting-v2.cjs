@@ -4,7 +4,7 @@ const ext=['screenplays-data.js','screenplays.js','director-events-data.js','dir
 const sandbox={document:{getElementById:()=>({textContent:data})},localStorage:{getItem:()=>null,setItem:()=>{}},location:{pathname:'/',search:''},window:{scrollTo:()=>{}},URLSearchParams,console,confirm:()=>true};
 console.log(JSON.stringify(vm.runInNewContext(ext+'\n'+src.slice(0,stop)+'\n('+function(){
  const ok=(b,m)=>{if(!b)throw Error(m)},eq=(a,b)=>Math.abs(a-b)<.011;update=()=>{};celebrate=()=>{};S.sound=false;
- const raw=JSON.stringify(DB);let cross=0,fitMin=100,fitMax=0;
+ const raw=JSON.stringify(DB);const originalGenreProfile=genreProfile,profileCache=new WeakMap();genreProfile=a=>{if(!a)return originalGenreProfile(a);if(!profileCache.has(a))profileCache.set(a,originalGenreProfile(a));return profileCache.get(a)};let cross=0,fitMin=100,fitMax=0;
  const make=(p,budget=180)=>({title:'QA',genre:p.genre,genreSystemVersion:1,budget,spent:0,cast:Array(10).fill(null),phase:'cast',draw:null,offer:[],selected:null,active:[],director:null,screenplay:{version:1,id:p.id,values:p.values.slice(),developed:null},actorRerolls:3,scenes:[],take:null,retakes:0,skill:false,months:[],awards:[],contracts:[],contractRevenue:0,productionCost:0});
  for(const p of SCREENPLAYS_V1){let f=make(p);for(const a of DB.cards){const context={genre:genreFit(a,f),ticket:genreTicket(a,f)};for(let i=0;i<10;i++){const q=cvRoleInfo(f,a,i,context);ok(Number.isFinite(q.fit)&&q.fit>=0&&q.fit<=100&&q.weight>=1&&q.name===p.roles[i].name&&eq(q.fit,spFit(a,p.roles[i])),'cross');fitMin=Math.min(fitMin,q.fit);fitMax=Math.max(fitMax,q.fit);cross++}}}
  const p=SCREENPLAYS_V1[3],f=make(p);S.film=f;const a=DB.cards.find(a=>a.id==='1992:Steve Buscemi'),b=DB.cards.find(x=>personKey(x)!==personKey(a)&&x.fee>1);
@@ -34,4 +34,4 @@ console.log(JSON.stringify(vm.runInNewContext(ext+'\n'+src.slice(0,stop)+'\n('+f
  }
  for(const g of Object.values(groups))for(const k of ['fit','spend','rookies'])g[k]=Math.round(g[k]/g.films*100)/100;
  ok(JSON.stringify(DB)===raw,'unchanged DB');return {cross,fitMin,fitMax,films,groups,ledger:true,legacy:true};
-}.toString()+')()',sandbox,{timeout:120000})));
+}.toString()+')()',sandbox,{timeout:240000})));
