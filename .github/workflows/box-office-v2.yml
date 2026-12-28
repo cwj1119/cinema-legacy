@@ -6,6 +6,20 @@ on:
 permissions:
   contents: read
 jobs:
+  simulation:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [0, 1, 2, 3]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node tools/verify-box-office-v2.cjs
+        env:
+          BX_SHARD: ${{ matrix.shard }}
   balance:
     runs-on: ubuntu-latest
     steps:
@@ -13,7 +27,6 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-      - run: node tools/verify-box-office-v2.cjs
       - run: node tools/verify-marketing-v2.cjs
       - run: node tools/verify-post-production-v2.cjs
       - run: node tools/verify-shooting-v2.cjs
