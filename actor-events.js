@@ -197,7 +197,7 @@ function aeCost(f,o){return eraMoney(o.cost,f)}
 function aeAffordable(f,o){return aeCost(f,o)===0||aeCost(f,o)<=directorEventAvailableBudget(f)+1e-8}
 function aeBoundaryOK(f){
  const st=aeState(f),ops=styleState(f),n=f?.scenes?.length;
- return !!(st&&ops&&f.phase==='shoot'&&!f.take&&!f.retakes&&st.log.length<2&&!st.log.some(e=>e.scene===n)&&!directorEventPending(f)&&!d7ConflictPending(f)&&!ops.rests.includes(n)&&d7State(f)?.conflict?.boundary!==n&&!directorEventState(f)?.log.some(x=>x.boundary===n&&x.phase==='촬영'));
+ return !!(st&&ops&&f.phase==='shoot'&&!f.take&&!f.retakes&&st.log.length<2&&!st.log.some(e=>e.scene===n)&&!directorEventPending(f)&&!d7ConflictPending(f)&&!(typeof svBoundaryBusy==='function'&&svBoundaryBusy(f))&&!ops.rests.includes(n)&&d7State(f)?.conflict?.boundary!==n&&!directorEventState(f)?.log.some(x=>x.boundary===n&&x.phase==='촬영'));
 }
 function aeEligible(f,slot,mode){
  if(!aeBoundaryOK(f)||!Number.isInteger(slot)||!Number.isInteger(mode)||!spSceneSlots(f).includes(slot)||directorTraitFor(f,'shoot',mode,f.scenes.length+1))return false;
