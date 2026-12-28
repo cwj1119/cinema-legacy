@@ -27,6 +27,7 @@ with sync_playwright() as pw:
     page.locator('#genre').select_option('범죄')
     page.locator('#budget').select_option('180')
     page.locator('button[onclick="start()"]').click()
+    page.evaluate("delete F().shootV2;save()")
     assert page.evaluate('!!aeState(F())')
     page.locator('[data-sp-offer="SP04"] button').click()
     for i in range(10):
