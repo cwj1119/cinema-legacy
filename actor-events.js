@@ -132,10 +132,47 @@ function aeFamily(a){
  if(c==='BREAKOUT')return 'L';
  return a.stats[3]>=90?'M':'L';
 }
+// Each cue is individually authored. Technique plans implement the cue; no extra
+// passive or genre score is introduced, and there is no tier-based gain.
+const AE_REFINED_PLANS=[
+ {match:/수어|손짓|언어 없이|대사 없이|말 없는|비언어|눈과 내적|말보다 행동|말이 아닌/,label:'비언어 표현',action:'시선·손짓 동선 리허설',short:'핵심 반응 큐 점검',types:['I','A'],modes:[0,3],cost:.12,days:1,load:3,gain:3,fit:68,limit:60},
+ {match:/퍼포먼스 캡처|기계적 몸짓|인공적.*동작|인공적.*몸짓|기계적 발성/,label:'정밀 동작',action:'동작과 표정 동기화 테스트',short:'동작 기준점 점검',types:['A','R'],modes:[3,4],cost:.32,days:2,load:5,gain:4,fit:70,limit:52},
+ {match:/음악|노래|연주|무용|춤|공연|피아노|드럼|지휘 동작|박자|재즈|발성과 무대/,label:'공연 리듬',action:'음악·동작 타이밍 맞춤',short:'핵심 박자 리허설',types:['A','R'],modes:[2,3],cost:.23,days:1,load:5,gain:3,fit:68,limit:55},
+ {match:/액션|무술|격투|권투|추격|훈련 동작|경주|스턴트|고난도|신체적 수행|동선의 정밀|정밀한 동작/,label:'동선 제어',action:'안전 감독과 동선별 리허설',short:'스턴트팀과 간단한 동선 점검',types:['A'],modes:[3],cost:.37,days:2,load:7,gain:3,fit:68,limit:50},
+ {match:/시대별|시기별|여러 인물|두 인물|다른 인물|정체성의 변화|외형|분장|노화|신체적 변화|다른 자아|말투와 자세|말투와 몸짓 차이|목소리와 자세/,label:'인물 변주',action:'인물별 자세·발성 분리 리허설',short:'말투와 자세 핵심 비교',types:['R','I'],modes:[0,4],cost:.30,days:2,load:4,gain:4,fit:70,limit:58},
+ {match:/법정|연설|설득|논증|협상|정치적 논쟁|독백|방송 발성|운문|설명|발화/,label:'대사 설계',action:'대사의 호흡·강약 추가 테이크',short:'핵심 문장 발성 점검',types:['P','I'],modes:[1,4],cost:.13,days:1,load:2,gain:3,fit:68,limit:65},
+ {match:/농담|유머|코미디|풍자|재치|엉뚱|즉각적 반응/,label:'반응 리듬',action:'상대 반응과 대사 간격 변주',short:'짧은 반응 큐 맞춤',types:['E','P'],modes:[2,1],cost:.08,days:1,load:2,gain:3,fit:65,limit:63},
+ {match:/침묵|정적|시선|여백|절제|무표정|말없는|작은 표정|조용한 반응/,label:'미세 표현',action:'시선·표정 유지 클로즈업',short:'표정과 시선만 점검',types:['I','E'],modes:[0,4],cost:.06,days:1,load:1,gain:3,fit:65,limit:65},
+ {match:/권위|위압|권력|주도권|통제적|지도자|카리스마/,label:'주도권 구현',action:'인물 간 거리와 발성 조율',short:'시선과 대사 강약 점검',types:['P','E'],modes:[1,0],cost:.10,days:1,load:2,gain:3,fit:68,limit:65},
+ {match:/일상|생활|돌봄|가족.*행동|현실감|관찰자/,label:'생활 연기',action:'소품과 일상 행동 중심 추가 테이크',short:'일상 행동의 호흡 점검',types:['I','E'],modes:[0,2],cost:.05,days:1,load:2,gain:3,fit:65,limit:65},
+ {match:/상실|고립|불안|후회|죄책감|정서|갈등|감정|절박|분노|사랑/,label:'감정 흐름',action:'인물의 감정 전후를 연결한 테이크',short:'감정 전환 리허설',types:['I','R'],modes:[0,1],cost:.15,days:1,load:3,gain:3,fit:65,limit:60}
+];
+function aeRefinedProfile(a,row){
+ const [film,family,cue,evidence,source]=row,p=AE_FAMILIES[family];
+ // Choose technique from authored cue, not from tier or arbitrary hash. The family supplies
+ // fallback role types; intersect/union with technique where compatible to keep reachability.
+ const t=AE_REFINED_PLANS.find(x=>x.match.test(cue)&&x.types.some(y=>p.types.includes(y))&&x.modes.some(y=>p.modes.includes(y)));
+ const plan=t||{action:p.options[0][0],short:p.options[1][0],types:p.types,modes:p.modes,cost:p.options[0][1],days:p.options[0][2],load:p.options[0][3],gain:p.options[0][4],fit:65,limit:p.fatigue,label:p.name};
+ const typeMatches=p.types.filter(x=>plan.types.includes(x)),modeMatches=p.modes.filter(x=>plan.modes.includes(x));
+ const types=typeMatches.length?typeMatches:p.types,modes=modeMatches.length?modeMatches:p.modes;
+ const support=family==='S';
+ const gain=evidence==='provisional'?Math.min(2,plan.gain):support?4:Math.min(4,plan.gain);
+ const cost=support?Math.min(.06,plan.cost):plan.cost;
+ const light=Math.round(cost*100/3)/100;
+ const lightDays=plan.days>1?1:0,lightLoad=Math.max(1,Math.floor(plan.load/2));
+ const options=[
+ {label:cue+' · '+plan.action,cost,days:plan.days,fatigue:plan.load,gain},
+ {label:cue+' · '+plan.short,cost:light,days:lightDays,fatigue:lightLoad,gain:1},
+ {label:'기존 촬영 계획 유지',cost:0,days:0,fatigue:0,gain:0}];
+ return {id:a.id,film,role:a.roleName||'',family,name:cue,focus:'《'+filmKR(film)+'》'+(a.roleName?' · '+a.roleName:'')+' — '+cue+' (가상 촬영 제안)',evidence,source,technique:plan.label,types,modes,support,fatigue:Math.min(plan.limit,p.fatigue),minFit:a.id==='2005:Hayden Christensen'?65:plan.fit,options};
+}
+
 function aeProfile(a){
  if(!a||!a.id||!a.film||a.cls==='ROOKIE')return null;
  if(AE_CACHE.has(a.id))return AE_CACHE.get(a.id);
- const row=AE_CURATED.get(a.id),family=row?.[1]||aeFamily(a),p=AE_FAMILIES[family];
+ const row=AE_CURATED.get(a.id),refined=AE_PERFORMANCE_V2.get(a.id);
+ if(!row&&refined&&refined[0]===a.film){const p=aeRefinedProfile(a,refined);AE_CACHE.set(a.id,p);return p}
+ const family=row?.[1]||aeFamily(a),p=AE_FAMILIES[family];
  const role=a.roleName||'',film=a.film,subject=filmKR(film);
  const evidence=row?'performance-reading':role?'credited-role-model':'film-genre-model';
  const name=row?.[2]||subject+' · '+p.name+' ('+(a.nameKo||nameKR(a.name))+')';
@@ -143,8 +180,8 @@ function aeProfile(a){
  const raw=[row?.[4]||p.options[0],row?.[5]||p.options[1],['기존 촬영 계획 유지',0,0,0,0]];
  const options=raw.map(([label,cost,days,fatigue,gain])=>({label,cost,days,fatigue,gain}));
  const conditions={
- '2007:Daniel Day-Lewis':{genres:['드라마','범죄','시대극'],main:true},
- 'MODERN:Daniel Day-Lewis':{genres:['드라마','범죄','시대극'],main:true},
+ '2007:Daniel Day-Lewis':{genres:['드라마','범죄','시대극·역사'],main:true},
+ 'MODERN:Daniel Day-Lewis':{genres:['드라마','범죄','시대극·역사'],main:true},
  '2018:Tom Cruise':{genres:['액션']},
  '1992:Steve Buscemi':{genres:['범죄','코미디'],support:true,types:['E','P']},
  '1997:Philip Seymour Hoffman':{genres:['드라마','로맨스'],support:true,types:['I','E']},
@@ -153,7 +190,7 @@ function aeProfile(a){
  const out={id:a.id,family,name,focus,film,role,evidence,types:p.types,modes:p.modes,fatigue:p.fatigue,options,...conditions};
  AE_CACHE.set(a.id,out);return out;
 }
-function aeEvidence(p){return p.evidence==='performance-reading'?'대표작 연기 해석 · 가상 이벤트':p.evidence==='credited-role-model'?'기존 배역·필모그래피 기반 모델 · 개별 제작 자료 미검증':'대표작·장르 기반 모델 · 배역/제작 자료 미검증'}
+function aeEvidence(p){return p.evidence==='interview'?'공개 인터뷰 참고 · 가상 촬영 제안':p.evidence==='provisional'?'2026 등록 정보 기반 잠정 설계 · 실제 연기/배역 미검증':p.evidence==='performance-reading'?'개별 작품·배역 해석 · 실제 촬영 사실 아님':p.evidence==='credited-role-model'?'기존 배역·필모그래피 기반 모델 · 개별 제작 자료 미검증':'대표작·장르 기반 모델 · 배역/제작 자료 미검증'}
 function aeInit(f){f.actorEvents={version:1,log:[]}}
 function aeState(f){return f?.actorEvents?.version===1&&Array.isArray(f.actorEvents.log)?f.actorEvents:null}
 function aeCost(f,o){return eraMoney(o.cost,f)}
@@ -165,7 +202,7 @@ function aeBoundaryOK(f){
 function aeEligible(f,slot,mode){
  if(!aeBoundaryOK(f)||!Number.isInteger(slot)||!Number.isInteger(mode)||!spSceneSlots(f).includes(slot)||directorTraitFor(f,'shoot',mode,f.scenes.length+1))return false;
  const a=f.cast[slot],p=aeProfile(a),r=spRole(f,slot),fit=spFit(a,r),ops=styleState(f);
- if(!p||!p.modes.includes(mode)||!r||!p.types.includes(r.type)||fit<65||ops.fatigue[slot]>=p.fatigue||aeState(f).log.some(e=>e.id===a.id))return false;
+ if(!p||!p.modes.includes(mode)||!r||!p.types.includes(r.type)||fit<(p.minFit||65)||ops.fatigue[slot]>=p.fatigue||aeState(f).log.some(e=>e.id===a.id))return false;
  if((p.family==='S'||p.support)&&slot<2||p.main&&slot>3||p.genres&&!p.genres.includes(sceneGenre(f)))return false;
  return true;
 }
@@ -189,7 +226,7 @@ function aeApply(f,e,individual){
  return {id:e.id,name:e.name,label:e.label,applied:e.applied,cost:e.cost,days:e.days,fatigue:e.fatigue};
 }
 function aeAccept(f){const e=aeState(f)?.log.find(x=>x.scene===f.scenes.length);if(e)e.accepted=!!f.take?.actorEvent&&f.take.actorEvent.id===e.id}
-function aeDetails(a){const p=aeProfile(a);return p?'<section class="directorTraits" data-actor-profile><h3>배우 고유 연기 특성</h3><b>'+esc(p.name)+'</b><p class="muted">'+esc(p.focus)+'</p><small>'+esc(aeEvidence(p))+' · 배역 '+esc(p.types.map(t=>SP_TYPES[t].name).join(' / '))+' · 피로 '+p.fatigue+' 미만 · 해당 테이크 개인 연기만 최대 +'+p.options[0].gain+'</small></section>':''}
+function aeDetails(a){const p=aeProfile(a);return p?'<section class="directorTraits" data-actor-profile><h3>배우 고유 연기 특성</h3><b>'+esc(p.name)+'</b><p class="muted">'+esc(p.focus)+'</p><small>'+esc(aeEvidence(p))+' · 배역 '+esc(p.types.map(t=>SP_TYPES[t].name).join(' / '))+' · 배역 적합도 '+(p.minFit||65)+' 이상 · 피로 '+p.fatigue+' 미만 · 해당 테이크 개인 연기만 최대 +'+p.options[0].gain+'</small>'+ (p.source?'<p><a href="'+esc(p.source)+'" target="_blank" rel="noopener noreferrer">연기 방식 참고 자료</a></p>':'')+'</section>':''}
 function aePanel(f){
  if(!aeBoundaryOK(f))return '';
  let found=[];
