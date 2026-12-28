@@ -1,18 +1,23 @@
 const fs=require('node:fs'),vm=require('node:vm');
 const html=fs.readFileSync('index.html','utf8'),data=html.match(/<script id="data"[^>]*>([\s\S]*?)<\/script>/)[1],src=html.match(/<script>([\s\S]*?)<\/script><\/body><\/html>/)[1],stop=src.lastIndexOf('syncChemistry();save();render();');
 const sandbox={document:{getElementById:()=>({textContent:data})},localStorage:{getItem:()=>null,setItem:()=>{}},location:{pathname:'/',search:''},window:{scrollTo:()=>{}},URLSearchParams,console};
-const ext=['screenplays-data.js','screenplays.js','director-events-data.js','director-events.js','actor-events.js'].map(p=>fs.readFileSync(p,'utf8')).join('\n');
+const ext=['screenplays-data.js','screenplays.js','director-events-data.js','director-events.js','actor-performance-data.js','actor-events.js'].map(p=>fs.readFileSync(p,'utf8')).join('\n');
 console.log(JSON.stringify(vm.runInNewContext(ext+'\n'+src.slice(0,stop)+'\n('+function(){
  const ok=(v,m)=>{if(!v)throw Error(m)};
  update=()=>{};celebrate=()=>{};S.sound=false;Math.random=()=>.5;
  const raw=JSON.stringify(DB),counts={},families={},available=new Set();
+ ok(AE_CURATED.size===88&&AE_PERFORMANCE_V2.size===1777,'coverage');
+ ok([...AE_PERFORMANCE_V2].every(([id,r])=>!AE_CURATED.has(id)&&DB.cards.some(c=>c.id===id&&c.film===r[0])&&r[2].length>=5),'individual card data');
  for(const c of DB.cards){
   const p=aeProfile(c);ok(p&&p.id===c.id&&p.options.length===3&&p.focus&&p.film===c.film,'profile '+c.id);
   ok(p.options.every(o=>o.gain>=0&&o.gain<=4&&o.cost>=0&&o.fatigue>=0&&o.days>=0),'option cap');
+  ok(p.evidence!=='provisional'||p.options.every(o=>o.gain<=2),'provisional cap');
+  ok(AE_CURATED.has(c.id)||p.name===AE_PERFORMANCE_V2.get(c.id)[2],'no generic fallback');
   ok(p.options[2].cost===0&&p.options[2].gain===0,'free baseline');
   counts[p.evidence]=(counts[p.evidence]||0)+1;families[p.family]=(families[p.family]||0)+1;
-  if(SCREENPLAYS_V1.some(s=>s.roles.some((r,j)=>p.types.includes(r.type)&&spFit(c,r)>=65&&(!p.support&&p.family!=='S'||j>=2)&&(!p.main||j<4)&&(!p.genres||p.genres.includes(s.genre))&&s.scenes.some(sc=>sc.slots.includes(j)))))available.add(c.id);
+  if(SCREENPLAYS_V1.some(s=>s.roles.some((r,j)=>p.types.includes(r.type)&&spFit(c,r)>=(p.minFit||65)&&(!p.support&&p.family!=='S'||j>=2)&&(!p.main||j<4)&&(!p.genres||p.genres.includes(s.genre))&&s.scenes.some(sc=>sc.slots.includes(j)))))available.add(c.id);
  }
+ ok(counts.provisional===50&&available.size===DB.cards.length,'provisional and eligibility coverage '+available.size+' '+counts.provisional+' '+DB.cards.filter(c=>!available.has(c.id)).map(c=>c.id).join(','));
  ok(JSON.stringify(DB)===raw,'data untouched');
  ok(AE_CURATED_ROWS.every(r=>DB.cards.some(c=>c.id===r[0])),'unknown curated id');
  let filmCount=0,enabled=0,lowEvents=0,gainSum=0,artDelta=0,artMin=999,artMax=-999,events=0,paid=0;
