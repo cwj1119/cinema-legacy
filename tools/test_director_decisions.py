@@ -25,7 +25,7 @@ with sync_playwright() as pw:
     page.evaluate("""() => {
       const a=(v,m)=>{if(!v)throw Error(m)};
       const d=DB.directors.find(x=>x.name==='Martin Scorsese'),cs=[...new Map(DB.cards.map(c=>[personKey(c),c])).values()].slice(0,10);
-      S.sound=false;view='game';S.film={title:'전략 검수',genre:'범죄',subGenre:'드라마',genreSystemVersion:1,budget:400,spent:30,cast:cs.map((c,i)=>({...c,slot:i})),phase:'director',dirOffer:[d.id],dirSelected:d.id,active:[],scenes:[],take:null,retakes:0,skill:false,productionCost:0,months:[],contracts:[],awards:[],contractRevenue:0,productionEra:2020};
+      S.sound=false;view='game';S.film={title:'전략 검수',genre:'범죄',subGenre:'드라마',genreSystemVersion:1,budget:400,spent:30,cast:cs.map((c,i)=>({...c,stats:c.stats.map(v=>Math.min(v,60)),slot:i})),phase:'director',dirOffer:[d.id],dirSelected:d.id,active:[],scenes:[],take:null,retakes:0,skill:false,productionCost:0,months:[],contracts:[],awards:[],contractRevenue:0,productionEra:2020};
       hireDir(0);a(d7State(F())&&d7Fusion(F())===2,'new state and hybrid');closeModal();
       window.__resolveVanillaEvent=()=>{const e=directorEventPending(F());if(e)directorEventChoose(e.options.findIndex(o=>o.cost===0),e.id)};
     }""")
@@ -35,7 +35,7 @@ with sync_playwright() as pw:
       scriptChoice(1);if(directorEventPending(F())){__resolveVanillaEvent();scriptChoice(1)}
       a(F().phase==='shoot','script');
       const old=Math.random;Math.random=()=>.5;try{shoot(d7Profile(F().director).mode)}finally{Math.random=old}
-      a(F().take&&!F().take.directorTrait,'first take');
+      a(F().take&&!F().take.directorTrait,'first take');a(d7SkillAvailable(F()),'skill available: '+JSON.stringify({take:F().take.score,genre:F().take.directorGenreBonus,mode:F().take.mode,expected:d7Profile(F().director).mode,budget:directorEventAvailableBudget(F())}));
     }""")
     page.locator('[data-d7-skill]').click()
     page.evaluate("""() => {
