@@ -75,7 +75,7 @@ function postHire(role,id,chem=false){const f=F(),s=postState(f);if(!s||!postRol
 function postHouse(f,role){const s=postState(f);if(s&&!Object.hasOwn(s.contracts,role))s.contracts[role]={id:'house',chem:false,fee:0}}
 function postCrew(f,role){const x=postState(f)?.contracts[role];return x&&!x.chem&&!postState(f).benefitUsed[role]?POST_CREW_MAP.get(x.id):null}
 function postCrewReady(f,c){return c&&c.stats[c.skill]>=80&&postFit(f,c)>=80}
-function postShotQuote(f,i,q){const s=postState(f),c=postCrew(f,'C'),n=f.scenes.length,sc=postProfile(f)?.scenes[n],slots=spSceneSlots(f,n),scale=postScale(f);if(!s||!postCrewReady(f,c)||!sc||f.retakes||!sc)return q;
+function postShotQuote(f,i,q){const s=postState(f),c=postCrew(f,'C'),n=f.scenes.length,sc=postProfile(f)?.scenes[n],slots=spSceneSlots(f,n),scale=postScale(f);if(!s||s.dpEnabled===false||!postCrewReady(f,c)||!sc||f.retakes)return q;
  const m=i,w=sc.weight,d=sc.difficulty,a=slots.length,p=slots.includes(0)||slots.includes(1),both=slots.includes(0)&&slots.includes(1),j=n+1,has=(...xs)=>xs.includes(m);
  const ok=[has(0,4)&&(w>=24||d>=85),has(3,4)&&d>=80,has(1,4)&&d>=75,m===3&&[3,4].includes(j),m===3&&d>=85,has(0,4)&&j>=2&&j<=4,has(1,4)&&both,has(0,4)&&[1,5].includes(j),has(3,4)&&j>=2&&j<=4,m===4&&[1,5].includes(j),m===0&&w>=20,m===3&&a>=4,has(2,4)&&p,has(4,1)&&a>=3,has(1,3)&&[3,4].includes(j),m===4&&p,m===3&&d>=80&&scale>=2,has(0,4)&&j<=3,m===3&&w>=24,has(2,3)&&p,m===4&&j<=4,has(2,3)&&d>=70,has(4,1)&&d>=75,has(0,4)&&scale<=2,has(2,3)&&scale<=2,has(0,4)&&[2,3].includes(j),has(3,2)&&d>=75,m===4&&a>=3,has(2,4)&&j>=2,has(0,4)&&p][+c.id.slice(1)-1];
  if(!ok)return q;
@@ -100,7 +100,8 @@ function postRuntime(f,p){const a=postProfile(f),total=a.runtime+(postScale(f)-1
  return {base:total,mins:mins.map((v,i)=>v+p.length[i]),total:total+p.length.reduce((a,b)=>a+b,0)}
 }
 function postEvidence(f){const p=postProfile(f);return f.scenes.map((s,i)=>({mode:s.mode,score:s.score,weight:p.scenes[i].weight,difficulty:p.scenes[i].difficulty,slots:spSceneSlots(f,i),n:i+1}))}
-function postGrammarCount(f,id){const e=postEvidence(f),v=spValues(f)||[0,0,0,0,0];switch(id){case 0:return 2;case 1:return e.filter(x=>[0,4].includes(x.mode)&&x.score>=80).length;case 2:return v[3]>=75?e.filter(x=>x.slots.some(j=>j<2)).length:0;case 3:return e.filter(x=>x.mode===2).length;case 4:return e.filter(x=>[1,3].includes(x.mode)).length;case 5:return e.filter(x=>[0,4].includes(x.mode)).length;default:return 0}}
+function postGrammarScene(f,id,x){switch(id){case 1:return [0,4].includes(x.mode)&&x.score>=80;case 2:return (spValues(f)||[])[3]>=75&&x.slots.some(j=>j<2);case 3:return x.mode===2;case 4:return [1,3].includes(x.mode);case 5:return [0,4].includes(x.mode);default:return false}}
+function postGrammarCount(f,id){return id===0?2:postEvidence(f).filter(x=>postGrammarScene(f,id,x)).length}
 function postGrammarOK(f,id){return !!POST_GRAMMARS[id]&&(postGrammarCount(f,id)>=2||postState(f).pickup?.grammar===id&&postGrammarCount(f,id)===1)}
 function postEditBenefit(f,d){let c=postCrew(f,'E');if(!postCrewReady(f,c))return false;const e=postEvidence(f),v=spValues(f),g=d.grammar,adj=d.length.some(Boolean),cont=g===0&&adj,cross=g===4,mont=g===3,non=g===2,min=g===5,long=g===1,has=(...ms)=>e.some(x=>ms.includes(x.mode)),inc=(...ns)=>e.some(x=>ns.includes(x.n));
  const ok=[(cross||mont)&&e.some(x=>x.weight>=24),(cont||cross)&&inc(4),(non||mont)&&v[1]>=75,(non||cross)&&inc(3)&&inc(4),(cont||cross)&&inc(2,3),(cross||cont)&&postScale(f)>=2,(mont||cross)&&inc(4),(non||cross)&&v[3]>=75,(mont||cross)&&has(2,3),cross&&has(3),(non||min)&&has(4),(non||cross)&&!!f.subGenre,(non||cross)&&inc(3),(mont||cross)&&has(1),(non||cross)&&v[4]>=65,mont&&v[1]>=75,(cont||long)&&e.some(x=>x.slots.includes(0)&&x.slots.includes(1)),(cont||cross)&&e.some(x=>x.slots.length>=4),cont||cross,mont||cross][+c.id.slice(1)-1];
@@ -126,12 +127,12 @@ function postDraftValid(f,d){return d&&Number.isInteger(d.mode)&&d.mode>=0&&d.mo
 function postCanEdit(f){const s=postState(f);return !!s&&f.phase==='editFilm'&&!s.locked&&!s.ready&&!s.pending&&!directorEventPending(f)&&!d7ConflictPending(f)}
 function postChange(type,value,index){const f=F(),s=postState(f);if(!postCanEdit(f))return;const d=JSON.parse(JSON.stringify(s.draft||postBlank()));
  if(type==='mode')d.mode=value;else if(type==='grammar')d.grammar=value;else if(type==='ending')d.ending=value;else if(type==='length'&&Number.isInteger(index)&&index>=0&&index<5)d.length[index]=value;else if(type==='enh'){if(!POST_ENH.some(x=>x.id===value))return;d.enh=d.enh.includes(value)?d.enh.filter(x=>x!==value):[...d.enh.filter(id=>POST_ENH.find(x=>x.id===id).cat!==POST_ENH.find(x=>x.id===value).cat),value]}else return;
- if(!postDraftValid(f,d)||postPlan(f,d).cost>postAvailable(f,'post')+1e-8)return;s.draft=d;update()
+ if(!postDraftValid(f,d)){s.notice='촬영 자료·선택 조건을 충족하지 못했습니다.';update();return}if(postPlan(f,d).cost>postAvailable(f,'post')+1e-8){s.notice='가용 후반 예산을 초과합니다. 다른 추가 작업을 해제하세요.';update();return}s.notice='';s.draft=d;update()
 }
 function postPickupQuote(f,kind,target,scene){const s=postState(f),p=postProfile(f),e=postEvidence(f);if(!s||!p||s.pickup||!svState(f)||svState(f).retries>=5||!Number.isInteger(scene)||scene<0||scene>4)return null;
  let slots=e[scene].slots.slice(0,2),data={kind,scene,slots,cost:0,days:0,fatigue:0,delta:[0,0,0]};
  if(kind==='ending'){if(scene!==4||!p.variants.some(x=>x.id===target)||postEndAvailable(f,target))return null;data={...data,slots:p.slots,ending:target,cost:.55,days:2,fatigue:6}}
- else if(kind==='reaction'){const valid=target===0?f.scenes[scene].score<=svQuality(f)-6:POST_GRAMMARS[target]&&postGrammarCount(f,target)===1&&(target!==2||(spValues(f)||[])[3]>=75);if(!valid)return null;data={...data,grammar:target||undefined,cost:.35,days:1,fatigue:4,delta:target?[0,0,0]:[.25,0,0]}}
+ else if(kind==='reaction'){const valid=target===0?f.scenes[scene].score<=svQuality(f)-6:POST_GRAMMARS[target]&&postGrammarCount(f,target)===1&&!postGrammarScene(f,target,e[scene])&&(target!==2||(spValues(f)||[])[3]>=75);if(!valid)return null;data={...data,grammar:target||undefined,cost:.35,days:1,fatigue:4,delta:target?[0,0,0]:[.25,0,0]}}
  else if(kind==='insert'&&e[scene].difficulty>=85&&e[scene].mode===3)data={...data,cost:.65,days:2,fatigue:4,delta:[0,.25,0]};else return null;
  data.cost=postPrice(f,data.cost);return postFatigueOK(f,data.slots,data.fatigue)?data:null
 }
@@ -167,7 +168,7 @@ function postPreview(){const f=F(),s=postState(f);if(!postCanEdit(f)||!postPrevi
  const q=postPrice(f,.25),plan=postPlan(f,s.draft);if(q+plan.cost>postAvailable(f,'post')+1e-8)return;
  if(postCheckEvent(f,'draft')){update();return}
  if(!postCharge(f,'post','preview','테스트 시사회',q,1))return;
- s.preview={estimate:postDelta([80,80,80],plan.delta,postPrimary(s.draft.mode)).slice(0,2).map((v,i)=>v+Math.floor(postHash(s.seed,'preview'+i)*5)-2),runtime:plan.runtime.total,ending:s.draft.ending};s.locked=true;update()
+ s.preview={estimate:postDelta([80,80,80],plan.delta,postPrimary(s.draft.mode)).slice(0,2).map((v,i)=>v+Math.floor(postHash(s.seed,'preview'+i)*5)-2),runtime:plan.runtime.total,ending:s.draft.ending,readability:s.draft.ending==='A'?'열린 결말 · 해석 여백에 따른 이해 부담':s.draft.ending==='B'?'해소형 결말 · 인과관계 명료': '기본 결말 · 각본 원안 유지',pace:plan.runtime.total>plan.runtime.base?'기준보다 길어짐':plan.runtime.total<plan.runtime.base?'기준보다 짧아짐':'기준 분량 유지'};s.locked=true;update()
 }
 function postRevise(){const f=F(),s=postState(f);if(!s||f.phase!=='editFilm'||!s.preview||s.revised||s.pending||s.ready)return;s.revised=true;s.locked=false;update()}
 function postPrepareFinish(f,i){const s=postState(f);if(!s)return true;if(s.ready)return s.draft.mode===i;if(!postProfile(f)||s.pending||!Number.isInteger(i)||i<0||i>(d7State(f)?3:2))return false;
@@ -190,7 +191,7 @@ function postCrewCard(f,c,detail=false){const pair=detail&&postPair(f,c),fee=pos
  let h='<div class="card" data-post-candidate="'+c.id+'"><div class="row"><b>'+esc(c.name)+'</b><b>'+c.tier+' · '+c.ovr+'</b></div><small>'+money(fee)+' · 장르 적성 '+Math.round(postFit(f,c))+' · '+esc(c.genres.join(' / '))+'</small>';
  if(detail){h+='<p>'+esc(c.films)+'</p><div class="cinemaStats">'+c.labels.map((x,i)=>'<div class="cinemaStat"><b>'+c.stats[i]+'</b><span>'+esc(x)+'</span></div>').join('')+'</div><p><b>'+esc(c.trait)+'</b><br><small>'+esc(c.description)+'</small></p>';
  if(pair)h+='<p class="gold">협업 케미스트리 · '+esc(pair.films)+'<br><small>호흡 계약: 8% 할인, 고유 특성 대신 적용</small></p>';
- h+=postBtn('일반 계약 · '+money(fee),'postHire('+JSON.stringify(c.role)+','+JSON.stringify(c.id)+',false)',full(fee));
+ if(full(fee))h+='<p class="muted">필수 제작비·가안 예산·계약 상한을 제외한 가용 예산 부족</p>';h+=postBtn('일반 계약 · '+money(fee),'postHire('+JSON.stringify(c.role)+','+JSON.stringify(c.id)+',false)',full(fee));
  if(pair)h+=postBtn('호흡 계약 · '+money(postFee(f,c,true)),'postHire('+JSON.stringify(c.role)+','+JSON.stringify(c.id)+',true)',full(postFee(f,c,true)));
  }else h+=postBtn('상세 및 계약 조건','postInspect('+JSON.stringify(c.role)+','+JSON.stringify(c.id)+')');
  return h+'</div>'
@@ -200,7 +201,8 @@ function postCrewPanel(f,role){const s=postState(f);if(!s)return '';const c=s.co
  const ids=postOffers(f,role),sel=s.selected?.[role];return '<section class="card" data-post-role="'+role+'"><h3>'+POST_ROLE[role]+' 영입</h3><p class="muted">계약비 가용 '+money(postAvailable(f,'crew'))+' · 후보 3명 고정 / 한 명 선택</p>'+ids.map(id=>postCrewCard(f,POST_CREW_MAP.get(id),sel===id)).join('')+postBtn('무료 기본 제작팀','postHire('+JSON.stringify(role)+',"house")')+'</section>'
 }
 function postBeforeShootHTML(f){const s=postState(f);return s&&postProfile(f)?postCrewPanel(f,'C'):''}
-function postCoverageHTML(f){const s=postState(f),p=postProfile(f);if(!s||!p||f.scenes.length!==4||f.take)return '';return '<section class="card" data-post-coverage><h3>마지막 장면 · 대안 결말 커버리지</h3><small>추가 '+money(postPrice(f,.12))+' · +1일 · 참여 배우 2명 피로 +2. 지정 촬영 모드의 최종 테이크 채택 시만 비용 반영.</small>'+postBtn((!s.coveragePlan?'✓ ':'')+'기본 결말만 촬영','postCoveragePick("base")')+p.variants.map(x=>postBtn((s.coveragePlan===x.id?'✓ ':'')+esc(x.label+' · '+x.text)+'<small style="display:block">'+esc(modes[x.mode])+'</small>','postCoveragePick('+JSON.stringify(x.id)+')',!postFatigueOK(f,p.slots,2)||postPrice(f,.12)>postAvailable(f,'post'))).join('')+'</section>'}
+function postToggleDP(){const f=F(),s=postState(f);if(!s||f.phase!=='shoot'||f.take||!postCrew(f,'C')||directorEventPending(f)||d7ConflictPending(f)||svBlocked(f))return;s.dpEnabled=s.dpEnabled===false;update()}
+function postCoverageHTML(f){const s=postState(f),p=postProfile(f);if(!s||!p||f.take)return '';const c=postCrew(f,'C'),dp=c?'<section class="card"><h3>'+esc(c.name)+' · 촬영 효율</h3><small>'+esc(c.condition)+' · 해당 장면 1회 적용</small>'+postBtn(s.dpEnabled===false?'효율 적용 켜기':'효율 적용 끄기','postToggleDP()')+'</section>':'';if(f.scenes.length!==4)return dp;return dp+'<section class="card" data-post-coverage><h3>마지막 장면 · 대안 결말 커버리지</h3><small>추가 '+money(postPrice(f,.12))+' · +1일 · 참여 배우 2명 피로 +2. 지정 촬영 모드의 최종 테이크 채택 시만 비용 반영.</small>'+postBtn((!s.coveragePlan?'✓ ':'')+'기본 결말만 촬영','postCoveragePick("base")')+p.variants.map(x=>postBtn((s.coveragePlan===x.id?'✓ ':'')+esc(x.label+' · '+x.text)+'<small style="display:block">'+esc(modes[x.mode])+'</small>','postCoveragePick('+JSON.stringify(x.id)+')',!postFatigueOK(f,p.slots,2)||postPrice(f,.12)>postAvailable(f,'post'))).join('')+'</section>'}
 function postEventHTML(f){const s=postState(f),e=POST_EVENTS.find(x=>x.id===s.pending);if(!e)return '';const q=postPrice(f,e.cost);return '<section class="card" data-post-event="'+e.id+'"><h3>'+esc(e.title)+'</h3><p>별도 점수·피로 보너스 없음</p>'+postBtn(esc(e.a)+' · '+money(q)+' / +'+e.days+'일','postEventChoice('+JSON.stringify(e.id)+',0)',postPlan(f,s.draft||postBlank()).cost+q>postAvailable(f,'post'))+postBtn(esc(e.b)+' · 무료 / +'+e.freeDays+'일','postEventChoice('+JSON.stringify(e.id)+',1)')+'</section>'}
 function postPickupHTML(f){const s=postState(f),p=postProfile(f);if(s.pickup)return '<p>추가 촬영 완료 · '+esc(s.pickup.kind)+' · 재촬영 '+svState(f).retries+'/5</p>';
  if(!svState(f)||svState(f).retries>=5)return '<p class="muted">추가 촬영 불가 · 재촬영 한도 소진</p>';
@@ -212,8 +214,8 @@ function postPickupHTML(f){const s=postState(f),p=postProfile(f);if(s.pickup)ret
 function postEditHTML(f){const s=postState(f),p=postProfile(f);if(!s||!p)return '';
  if(s.pending)return postEventHTML(f);
  const changed=postCheckEvent(f,'entry');if(changed)return postEventHTML(f);
- const d=s.draft||postBlank(),q=postPlan(f,d),locked=s.locked,avail=postAvailable(f,'post');
- let h='<section class="card" data-post-v2><h2>후반 제작 V2</h2><p>'+esc(p.title)+' · 추가 작업 가용 '+money(avail)+' · 제작진 계약 별도</p><small>신규 점수 영향: 작품성 / 대중성 / 연출 ±2 / ±2 / ±1, 순증 최대 +1.</small></section>';
+ if(s.draft&&!postDraftValid(f,s.draft)&&!s.ready){s.draft=postBlank();s.locked=false;s.notice='유효하지 않은 가안을 기본으로 복구했습니다. 기존 지출은 유지됩니다.'}const d=s.draft||postBlank(),q=postPlan(f,d),locked=s.locked,avail=postAvailable(f,'post');
+ let h='<section class="card" data-post-v2><h2>후반 제작 V2</h2><p>'+esc(p.title)+' · 추가 작업 가용 '+money(avail)+' · 제작진 계약 별도</p><small>신규 점수 영향: 작품성 / 대중성 / 연출 ±2 / ±2 / ±1, 순증 최대 +1.</small>'+(s.notice?'<p class="gold">'+esc(s.notice)+'</p>':'')+'</section>';
  if(!locked)h+=postCrewPanel(f,'E')+postCrewPanel(f,'M');
  h+='<section class="card"><h3>편집판</h3>';
  for(let i=0;i<(d7State(f)?4:3);i++)h+=postBtn((d.mode===i&&s.draft?'✓ ':'')+POST_MODES[i]+d7EditHint(f,i),'postChange("mode",'+i+')',locked);
@@ -225,7 +227,7 @@ function postEditHTML(f){const s=postState(f),p=postProfile(f);if(!s||!p)return 
  h+='<section class="card"><h3>음악 · 음향 · 색보정 · 특수효과</h3><p>기본 작업 무료. 추가 작업 최대 2개, 같은 분야 중복 불가. 실제 영화 음악은 재생하지 않습니다.</p>'+POST_ENH.map(o=>postBtn((d.enh.includes(o.id)?'✓ ':'')+o.cat+' · '+o.name+' · '+money(postPrice(f,o.cost))+' / '+o.days+'일<small style="display:block">적성 '+esc(o.genres.join(' / '))+' · '+postVec(o.d)+'</small>','postChange("enh",'+JSON.stringify(o.id)+')',locked||!postEnhOK(f,o)||d.enh.length>=2&&!d.enh.some(id=>POST_ENH.find(x=>x.id===id).cat===o.cat))).join('')+'</section>';
  if(!locked)h+='<section class="card"><h3>추가 촬영</h3>'+postPickupHTML(f)+'</section>';
  h+='<section class="card"><h3>최종 검수</h3><p>미집행 비용 '+money(q.cost)+' · +'+q.days+'일 · 원시 변화 '+postVec(q.delta)+'</p>'+(q.editBenefit||q.musicBenefit?'<small>제작진 특성 절감 적용</small>':'');
- if(s.preview)h+='<p>테스트 시사회: 작품성 예상 '+postVec([s.preview.estimate[0]])+' / 대중성 예상 '+postVec([s.preview.estimate[1]])+' · '+s.preview.runtime+'분 · 오차 ±2</p>'+(!s.revised?postBtn('시사회 후 가안 1회 수정','postRevise()'):'<small>수정 기회 사용</small>');
+ if(s.preview)h+='<p>테스트 시사회: 작품성 예상 '+postVec([s.preview.estimate[0]])+' / 대중성 예상 '+postVec([s.preview.estimate[1]])+' · '+s.preview.runtime+'분 · 오차 ±2</p><small>'+esc(s.preview.pace||'')+' · '+esc(s.preview.readability||'')+'</small>'+(!s.revised?postBtn('시사회 후 가안 1회 수정','postRevise()'):'<small>수정 기회 사용</small>');
  else h+=postBtn('테스트 시사회 · '+money(postPrice(f,.25))+' / +1일','postPreview()',locked||!s.draft||!postPreviewAllowed(f)||q.cost+postPrice(f,.25)>avail);
  h+=postBtn('최종 편집 확정 · 개봉 전략으로','postFinish()',!s.draft||q.cost>avail,'data-post-finalize')+'</section>';
  return h
