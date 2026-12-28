@@ -56,7 +56,7 @@ function directorEventPrepLocked(f){
  const s=directorEventState(f);return !!(directorEventPending(f)||s?.log.some(x=>x.phase==='사전 제작'));
 }
 function directorEventAvailableBudget(f){
- return Math.max(0,roundMoney((Number(f.budget)||0)-(Number(f.spent)||0)-(f.productionCost||0)-(typeof d7BaseCost==='function'?d7BaseCost(f):eraMoney(25,f))-eraMoney(8,f)));
+ return Math.max(0,roundMoney((Number(f.budget)||0)-(Number(f.spent)||0)-(f.productionCost||0)+(typeof postDedicatedSpent==='function'?postDedicatedSpent(f):0)-(typeof d7BaseCost==='function'?d7BaseCost(f):eraMoney(25,f))-eraMoney(8,f)));
 }
 function directorEventQuote(f,o){return eraMoney(o.cost,f)}
 function directorEventAffordable(f,o){return directorEventQuote(f,o)<=directorEventAvailableBudget(f)+1e-8}

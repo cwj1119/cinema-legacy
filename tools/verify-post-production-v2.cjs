@@ -23,6 +23,18 @@ console.log(JSON.stringify(vm.runInNewContext(ext+'\n'+src.slice(0,stop)+'\n('+f
  for(let k=0;k<51;k++)for(const id of ['A','B']){let f=make(k,'shoot');let p=postProfile(f);f.scenes=spProfile(f).scenes.slice(0,4).map(x=>({mode:x.modes[0],score:85}));f.take={mode:p.variants.find(x=>x.id===id).mode};f.postV2.coveragePlan=id;const before=f.productionCost;postAcceptCoverage(f);ok(postEndAvailable(f,id)&&Math.abs(f.productionCost-before-postPrice(f,.12))<.011,'coverage '+p.id);const paid=f.productionCost;postAcceptCoverage(f);ok(f.productionCost===paid,'coverage repeat');covers++}
  // Director pair and fee: real contract, repeat tap, save/load.
  let f=make(0,'script',300);let pair=POST_CHEMISTRY.find(x=>x.crew.startsWith('C'));f.director=DB.directors.find(d=>d.id===pair.director);d7Init(f);let c=POST_CREW_MAP.get(pair.crew);f.postV2.offers.C=[c.id];let fee=postFee(f,c,true);postHire('C',c.id,true);ok(f.postV2.contracts.C.chem&&Math.abs(f.productionCost-fee)<.011&&!postCrew(f,'C'),'chem contract');postHire('C',c.id,true);ok(f.productionCost===fee,'contract idempotent');S.film=f=JSON.parse(JSON.stringify(f));ok(postPair(f,c)&&postState(f).contracts.C.id===c.id,'saved contract');
+ // Exhausted actor-only budget: paid crew and technical work have independent bounded envelopes.
+ f=make(0,'script',70);f.spent=70;let before=directorEventAvailableBudget(f),crewStart=postAvailable(f,'crew');ok(before===0&&crewStart>0,'tight budget repro');
+ let cheap=postOffers(f,'C')[0];postHire('C',cheap);ok(f.postV2.contracts.C.id===cheap&&postSpent(f,'crew')>0,'tight paid DP');
+ ok(directorEventAvailableBudget(f)===before,'no leak from dedicated budget');
+ const paid=f.productionCost;postHire('C',cheap);ok(f.productionCost===paid,'no repeat charge');
+ S.film=f=JSON.parse(JSON.stringify(f));ok(postState(f).contracts.C.id===cheap&&f.productionCost===paid,'old save reload');
+ f.phase='editFilm';f.scenes=spProfile(f).scenes.map((x,i)=>({mode:x.modes[0],score:85+i,signature:false,individual:x.slots.map(j=>({id:f.cast[j].id,score:85,expected:80}))}));
+ for(let r of ['E','M'])postHire(r,postOffers(f,r)[0]);ok(['E','M'].every(r=>f.postV2.contracts[r].id!=='house'),'tight paid editing/music');
+ ok(postSpent(f,'crew')<=crewStart&&postAvailable(f,'crew')>=0,'crew cap');
+ postChange('enh','sound-clear');ok(f.postV2.draft.enh.includes('sound-clear'),'tight sound');postClearEnh('음향');ok(!f.postV2.draft.enh.length,'free sound');
+ // A fully exhausted crew envelope still allows free contracts; committed old costs are not retroactively reclassified.
+ f=make(0,'script',70);f.spent=10;f.postV2.ledger.push({kind:'crew',key:'old',cost:postAvailable(f,'crew')});f.productionCost=f.postV2.ledger[0].cost;ok(postDedicatedSpent(f)===0,'legacy charge unchanged');postHire('C',postOffers(f,'C')[0]);ok(!f.postV2.contracts.C,'cap blocks paid');postHire('C','house');ok(f.postV2.contracts.C.id==='house','free team at cap');
  // Low budget: every paid path denied; basic still works.
  f=make(0,'editFilm',0);f.postV2.offers.E=[POST_CREW.find(c=>c.role==='E').id];postHire('E',f.postV2.offers.E[0]);ok(!f.postV2.contracts.E,'crew budget');postChange('enh','music-min');ok(!f.postV2.draft,'enh budget');postHouse(f,'E');postHouse(f,'M');f.postV2.checkedEvents=['entry','draft','delivery'];editFilm(2);ok(f.phase==='marketing'&&f.postV2.finalized&&f.postV2.delta.every(x=>x===0),'free default '+JSON.stringify({phase:f.phase,state:f.postV2,stats:f.stats,avail:postAvailable(f,'post')}));
  // New films: all 51 screenplays, legacy baseline vs post plan; protect existing scores and actors.

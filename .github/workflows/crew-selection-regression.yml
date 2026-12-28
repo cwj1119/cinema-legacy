@@ -1,0 +1,55 @@
+name: Crew selection regression
+on:
+  push:
+    branches: [main, crew-selection-fix]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  engine:
+    runs-on: ubuntu-latest
+    if: github.ref_name != 'main'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node tools/verify-post-production-v2.cjs
+      - run: node tools/verify-marketing-v2.cjs
+      - run: node tools/verify-shooting-v2.cjs
+      - run: node tools/verify-director-decisions-v2.cjs
+  mobile:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        engine: [chromium, webkit]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install playwright
+      - run: python -m playwright install --with-deps ${{ matrix.engine }}
+      - name: Wait for verified public deployment
+        if: github.ref_name == 'main'
+        shell: bash
+        run: |
+          expected=$(sha256sum post-production-v2.js | cut -d' ' -f1)
+          expected_events=$(sha256sum director-events.js | cut -d' ' -f1)
+          for i in $(seq 1 90); do
+            if curl -fsS --max-time 15 'https://cwj1119.github.io/cinema-legacy/post-production-v2.js?v=2' -o /tmp/live-post.js && [ "$(sha256sum /tmp/live-post.js | cut -d' ' -f1)" = "$expected" ] && curl -fsS --max-time 15 'https://cwj1119.github.io/cinema-legacy/director-events.js?v=20261229-crew-fix' -o /tmp/live-events.js && [ "$(sha256sum /tmp/live-events.js | cut -d' ' -f1)" = "$expected_events" ] && curl -fsS --max-time 15 'https://cwj1119.github.io/cinema-legacy/index.html' -o /tmp/live-index.html && grep -q 'post-production-v2.js?v=2' /tmp/live-index.html && grep -q 'director-events.js?v=20261229-crew-fix' /tmp/live-index.html; then
+              echo "Public crew engine SHA256 matches: $expected"
+              exit 0
+            fi
+            sleep 10
+          done
+          exit 1
+      - name: Touch tests paid and free, save reload, audio and marketing
+        shell: bash
+        run: |
+          url=()
+          if [ "${{ github.ref_name }}" = main ]; then url=(--url https://cwj1119.github.io/cinema-legacy/); fi
+          for case in tight-paid tight-free; do
+            python tools/test_post_production_v2.py --engine ${{ matrix.engine }} --crew-case "$case" "${url[@]}"
+          done

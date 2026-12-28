@@ -7,6 +7,8 @@ from playwright.sync_api import sync_playwright
 p=argparse.ArgumentParser()
 p.add_argument('--engine',choices=['chromium','webkit'],default='chromium')
 p.add_argument('--url',default='')
+p.add_argument('--crew-case',choices=['standard','tight-paid','tight-free'],default='standard')
+p.add_argument('--executable',default='')
 a=p.parse_args()
 base=a.url.rstrip('/')+'/' if a.url else ''
 if not base:
@@ -14,7 +16,7 @@ if not base:
     threading.Thread(target=srv.serve_forever,daemon=True).start()
     base=f'http://127.0.0.1:{srv.server_port}/'
 with sync_playwright() as pw:
-    browser=getattr(pw,a.engine).launch()
+    browser=getattr(pw,a.engine).launch(**({'executable_path':a.executable} if a.executable else {}))
     page=browser.new_page(viewport={'width':390,'height':844},is_mobile=True,has_touch=True)
     errors=[]
     page.on('pageerror',lambda e:errors.append(str(e)))
@@ -22,7 +24,7 @@ with sync_playwright() as pw:
     page.goto(base+'index.html',wait_until='domcontentloaded')
     page.wait_for_function("typeof POST_CREW!=='undefined'&&POST_CREW.length===80")
     page.locator('#genre').select_option('드라마')
-    page.locator('#budget').select_option('180')
+    page.locator('#budget').select_option('180' if a.crew_case=='standard' else '70')
     page.locator('button[onclick="start()"]').click()
     assert page.evaluate("F().postV2.version===2")
     page.locator('[data-sp-offer="SP01"] button').click()
@@ -50,14 +52,34 @@ with sync_playwright() as pw:
     def width():
         assert page.evaluate('document.documentElement.scrollWidth<=innerWidth'),page.evaluate('[document.documentElement.scrollWidth,innerWidth]')
     resolve()
+    if a.crew_case!='standard':
+        # Valid equivalent maxed-out casting-budget save; leave all other production state intact.
+        page.evaluate("""()=>{const f=F();f.cast[0].fee+=f.budget-f.spent;f.spent=f.budget;F().postV2.seed=42;update()}""")
+        assert page.evaluate('directorEventAvailableBudget(F())===0')
     panel=page.locator('[data-post-role="C"]')
     assert panel.locator('[data-post-candidate]').count()==3
     offers=page.evaluate('JSON.stringify(F().postV2.offers.C)')
     page.reload(wait_until='domcontentloaded')
     assert page.evaluate('JSON.stringify(F().postV2.offers.C)')==offers
-    panel.locator('[data-post-candidate]').first.locator('button').click()
-    panel.locator('[data-post-candidate]').first.get_by_text('일반 계약',exact=False).click()
-    assert page.evaluate("F().postV2.contracts.C.id!=='house'")
+    def hire(role,paid):
+        panel=page.locator(f'[data-post-role="{role}"]')
+        before=page.evaluate('F().productionCost||0')
+        if paid:
+            candidate=panel.locator('[data-post-candidate]').first
+            candidate.get_by_text('상세 및 계약 조건',exact=True).tap()
+            assert candidate.get_by_text('상세 닫기',exact=True).is_visible()
+            button=candidate.locator('[data-post-hire="normal"]')
+            assert button.is_enabled(), panel.inner_text()
+            button.tap()
+        else:
+            assert panel.locator('[data-post-hire="house"]').is_enabled()
+            panel.locator('[data-post-hire="house"]').tap()
+        contract=page.evaluate(f'F().postV2.contracts.{role}')
+        assert (contract['id']!='house')==paid
+        assert abs(page.evaluate('F().productionCost||0')-before-contract['fee'])<.011
+        page.reload(wait_until='domcontentloaded')
+        assert page.evaluate(f'F().postV2.contracts.{role}')==contract
+    hire('C',a.crew_case!='tight-free')
     width()
     page.locator('button[onclick="scriptChoice(1)"]').click()
     if page.evaluate("F().phase==='script'"):
@@ -78,12 +100,15 @@ with sync_playwright() as pw:
     width()
     # Actual UI: crew, edit mode, alternative ending, technical option, test screening.
     for role in ('E','M'):
-        panel=page.locator(f'[data-post-role="{role}"]')
-        panel.get_by_text('무료 기본 제작팀',exact=True).click()
+        hire(role,a.crew_case=='tight-paid')
     page.locator('[onclick=\'postChange("mode",0)\']').click()
     page.locator('[onclick=\'postChange("ending","A")\']').click()
     page.locator('[onclick=\'postChange("enh","music-min")\']').click()
     assert page.evaluate("F().postV2.draft.ending==='A'&&F().postV2.draft.enh.includes('music-min')")
+    page.get_by_role('button',name='음향 · 명료형',exact=False).tap()
+    assert page.evaluate("F().postV2.draft.enh.includes('sound-clear')")
+    page.get_by_role('button',name='음향 · 무료 기본 작업',exact=False).tap()
+    assert page.evaluate("!F().postV2.draft.enh.includes('sound-clear')")
     # Director-specific preview suppression is valid; otherwise run preview and revise.
     preview=page.locator('[onclick="postPreview()"]')
     if preview.is_enabled():
@@ -114,5 +139,5 @@ with sync_playwright() as pw:
     page.reload(wait_until='domcontentloaded')
     assert page.evaluate("F().phase==='done'&&F().postV2.finalized&&S.history[0].postV2.finalized")
     assert not errors,errors
-    print('POST V2 MOBILE PASS',a.engine,page.evaluate("JSON.stringify({crew:Object.values(F().postV2.contracts),ending:F().postV2.draft.ending,delta:F().postV2.delta,runtime:F().postV2.plan.runtime.total,identity:F().postV2.identity})"),flush=True)
+    print('POST V2 MOBILE PASS',a.engine,a.crew_case,page.evaluate("JSON.stringify({crew:Object.values(F().postV2.contracts),ending:F().postV2.draft.ending,delta:F().postV2.delta,runtime:F().postV2.plan.runtime.total,identity:F().postV2.identity})"),flush=True)
     browser.close()

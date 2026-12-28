@@ -39,12 +39,16 @@ function postReserve(f){// Legacy cost and minimum marketing budget are already 
  if(['script','shoot'].includes(f.phase))r+=Math.max(0,5-f.scenes.length-(f.take?1:0))*mx(5,i=>styleQuote(f,'shoot',i).cost);
  return r
 }
-function postAvailable(f,kind){const cap=eraMoney((kind==='crew'?POST_CREW_CAP:POST_CAP)[postScale(f)],f);
- return Math.max(0,Math.min(roundMoney(cap-postSpent(f,kind)),roundMoney(directorEventAvailableBudget(f)-postReserve(f))))
+// Casting budget is for actors. The approved per-scale crew and post caps
+// are independent production envelopes. Every contract still enters actual film cost.
+function postAvailable(f,kind){
+ const cap=eraMoney((kind==='crew'?POST_CREW_CAP:POST_CAP)[postScale(f)],f);
+ return Number(f.budget)>0?Math.max(0,roundMoney(cap-postSpent(f,kind))):0
 }
+function postDedicatedSpent(f){return (postState(f)?.ledger||[]).filter(x=>x.funding==='post-v2').reduce((sum,x)=>sum+x.cost,0)}
 function postCharge(f,kind,key,label,cost,days,slots=[],fatigue=0){
  const s=postState(f),ops=styleState(f);if(!s||s.ledger.some(x=>x.key===key)||!Number.isFinite(cost)||cost<0||cost>postAvailable(f,kind)+1e-8)return false;
- s.ledger.push({kind,key,label,cost,days,slots:slots.slice(),fatigue});
+ s.ledger.push({kind,key,label,cost,days,slots:slots.slice(),fatigue,funding:"post-v2"});
  if(ops){styleRecord(f,'post-v2',label,{cost,days,load:fatigue});for(const j of slots)ops.fatigue[j]=clamp((ops.fatigue[j]||0)+fatigue,0,100)}
  else f.productionCost=roundMoney((f.productionCost||0)+cost);
  return true
@@ -63,16 +67,14 @@ function postOffers(f,role){const s=postState(f);if(!s||!POST_ROLE[role]||!f.dir
  s.offers[role]=[low.id,fit.id,wild.id];return s.offers[role]
 }
 function postRoleOpen(f,r){return r==='C'?f.phase==='script'&&!f.scenes.length:['E','M'].includes(r)&&f.phase==='editFilm'&&!postState(f)?.locked}
-function postHire(role,id,chem=false){const f=F(),s=postState(f);if(!s||!postRoleOpen(f,role)||Object.hasOwn(s.contracts,role)||directorEventPending(f)||s.pending)return;
+function postHire(role,id,chem=false){const f=F(),s=postState(f);if(!s||!postRoleOpen(f,role)||Object.prototype.hasOwnProperty.call(s.contracts,role)||directorEventPending(f)||s.pending)return;
  if(id==='house'){s.contracts[role]={id:'house',chem:false,fee:0};update();return}
  const c=POST_CREW_MAP.get(id);if(!c||c.role!==role||!postOffers(f,role).includes(id)||chem&&!postPair(f,c))return;
  const fee=postFee(f,c,chem);if(fee>postAvailable(f,'crew')+1e-8)return;
- // Preserve reserved optional plan cost across recruitment.
- if(s.draft&&fee+postPlan(f,s.draft).cost>Math.max(0,directorEventAvailableBudget(f)-postReserve(f))+1e-8)return;
  if(!postCharge(f,'crew','hire:'+role,c.name+' 계약',fee,0))return;
  s.contracts[role]={id,chem:!!chem,fee};update()
 }
-function postHouse(f,role){const s=postState(f);if(s&&!Object.hasOwn(s.contracts,role))s.contracts[role]={id:'house',chem:false,fee:0}}
+function postHouse(f,role){const s=postState(f);if(s&&!Object.prototype.hasOwnProperty.call(s.contracts,role))s.contracts[role]={id:'house',chem:false,fee:0}}
 function postCrew(f,role){const x=postState(f)?.contracts[role];return x&&!x.chem&&!postState(f).benefitUsed[role]?POST_CREW_MAP.get(x.id):null}
 function postCrewReady(f,c){return c&&c.stats[c.skill]>=80&&postFit(f,c)>=80}
 function postShotQuote(f,i,q){const s=postState(f),c=postCrew(f,'C'),n=f.scenes.length,sc=postProfile(f)?.scenes[n],slots=spSceneSlots(f,n),scale=postScale(f);if(!s||s.dpEnabled===false||!postCrewReady(f,c)||!sc||f.retakes)return q;
@@ -129,6 +131,7 @@ function postChange(type,value,index){const f=F(),s=postState(f);if(!postCanEdit
  if(type==='mode')d.mode=value;else if(type==='grammar')d.grammar=value;else if(type==='ending')d.ending=value;else if(type==='length'&&Number.isInteger(index)&&index>=0&&index<5)d.length[index]=value;else if(type==='enh'){if(!POST_ENH.some(x=>x.id===value))return;d.enh=d.enh.includes(value)?d.enh.filter(x=>x!==value):[...d.enh.filter(id=>POST_ENH.find(x=>x.id===id).cat!==POST_ENH.find(x=>x.id===value).cat),value]}else return;
  if(!postDraftValid(f,d)){s.notice='촬영 자료·선택 조건을 충족하지 못했습니다.';update();return}if(postPlan(f,d).cost>postAvailable(f,'post')+1e-8){s.notice='가용 후반 예산을 초과합니다. 다른 추가 작업을 해제하세요.';update();return}s.notice='';s.draft=d;update()
 }
+function postClearEnh(cat){const f=F(),s=postState(f);if(!postCanEdit(f))return;const d=JSON.parse(JSON.stringify(s.draft||postBlank()));d.enh=d.enh.filter(id=>POST_ENH.find(x=>x.id===id)?.cat!==cat);s.draft=d;s.notice='';update()}
 function postPickupQuote(f,kind,target,scene){const s=postState(f),p=postProfile(f),e=postEvidence(f);if(!s||!p||s.pickup||!svState(f)||svState(f).retries>=5||!Number.isInteger(scene)||scene<0||scene>4)return null;
  let slots=e[scene].slots.slice(0,2),data={kind,scene,slots,cost:0,days:0,fatigue:0,delta:[0,0,0]};
  if(kind==='ending'){if(scene!==4||!p.variants.some(x=>x.id===target)||postEndAvailable(f,target))return null;data={...data,slots:p.slots,ending:target,cost:.55,days:2,fatigue:6}}
@@ -172,10 +175,11 @@ function postPreview(){const f=F(),s=postState(f);if(!postCanEdit(f)||!postPrevi
 }
 function postRevise(){const f=F(),s=postState(f);if(!s||f.phase!=='editFilm'||!s.preview||s.revised||s.pending||s.ready)return;s.revised=true;s.locked=false;update()}
 function postPrepareFinish(f,i){const s=postState(f);if(!s)return true;if(s.ready)return s.draft.mode===i;if(!postProfile(f)||s.pending||!Number.isInteger(i)||i<0||i>(d7State(f)?3:2))return false;
- postHouse(f,'E');postHouse(f,'M');const d=s.draft||(s.draft=postBlank(i));if(!s.locked&&d.mode!==i)d.mode=i;if(d.mode!==i||!postDraftValid(f,d))return false;
+ const d=s.draft||(s.draft=postBlank(i));if(!s.locked&&d.mode!==i)d.mode=i;if(d.mode!==i||!postDraftValid(f,d))return false;
  if(postCheckEvent(f,'draft')||postCheckEvent(f,'delivery')){update();return false}
  let q=postPlan(f,d);if(q.cost>postAvailable(f,'post')+1e-8){s.locked=false;update();return false}
  if(!postCharge(f,'post','final-plan','편집 V2 확정',q.cost,q.days))return false;
+ postHouse(f,'E');postHouse(f,'M');
  if(q.editBenefit)s.benefitUsed.E={effect:'editDays'};if(q.musicBenefit)s.benefitUsed.M={effect:'musicCost'};s.plan=q;s.ready=true;s.locked=true;return true
 }
 function postFinalize(f){const s=postState(f);if(!s||!s.ready||s.finalized)return;
@@ -186,19 +190,20 @@ function postFinalize(f){const s=postState(f);if(!s||!s.ready||s.finalized)retur
 }
 function postBtn(label,action,disabled=false,extra=''){return '<button class="full" style="white-space:normal;text-align:left" '+(disabled?'disabled ':'')+extra+' onclick="'+esc(action)+'">'+label+'</button>'}
 const postVec=v=>v.map(x=>x>0?'+'+x:String(x)).join(' / ');
-function postInspect(role,id){const f=F(),s=postState(f);if(!s||!postRoleOpen(f,role)||s.contracts[role]||!postOffers(f,role).includes(id))return;(s.selected??={})[role]=id;update()}
-function postCrewCard(f,c,detail=false){const pair=detail&&postPair(f,c),fee=postFee(f,c),s=postState(f),q=s.draft?postPlan(f,s.draft).cost:0,full=(cost)=>cost>postAvailable(f,'crew')+1e-8||cost+q>Math.max(0,directorEventAvailableBudget(f)-postReserve(f))+1e-8;
+function postInspect(role,id){const f=F(),s=postState(f);if(!s||!postRoleOpen(f,role)||s.contracts[role]||!postOffers(f,role).includes(id))return;(s.selected??={})[role]=s.selected[role]===id?null:id;update()}
+function postCrewCard(f,c,detail=false){const pair=postPair(f,c),fee=postFee(f,c),full=cost=>cost>postAvailable(f,'crew')+1e-8;
  let h='<div class="card" data-post-candidate="'+c.id+'"><div class="row"><b>'+esc(c.name)+'</b><b>'+c.tier+' · '+c.ovr+'</b></div><small>'+money(fee)+' · 장르 적성 '+Math.round(postFit(f,c))+' · '+esc(c.genres.join(' / '))+'</small>';
- if(detail){h+='<p>'+esc(c.films)+'</p><div class="cinemaStats">'+c.labels.map((x,i)=>'<div class="cinemaStat"><b>'+c.stats[i]+'</b><span>'+esc(x)+'</span></div>').join('')+'</div><p><b>'+esc(c.trait)+'</b><br><small>'+esc(c.description)+'</small></p>';
- if(pair)h+='<p class="gold">협업 케미스트리 · '+esc(pair.films)+'<br><small>호흡 계약: 8% 할인, 고유 특성 대신 적용</small></p>';
- if(full(fee))h+='<p class="muted">필수 제작비·가안 예산·계약 상한을 제외한 가용 예산 부족</p>';h+=postBtn('일반 계약 · '+money(fee),'postHire('+JSON.stringify(c.role)+','+JSON.stringify(c.id)+',false)',full(fee));
- if(pair)h+=postBtn('호흡 계약 · '+money(postFee(f,c,true)),'postHire('+JSON.stringify(c.role)+','+JSON.stringify(c.id)+',true)',full(postFee(f,c,true)));
- }else h+=postBtn('상세 및 계약 조건','postInspect('+JSON.stringify(c.role)+','+JSON.stringify(c.id)+')');
+ h+=postBtn(detail?'상세 닫기':'상세 및 계약 조건','postInspect('+JSON.stringify(c.role)+','+JSON.stringify(c.id)+')',false,'aria-expanded="'+Boolean(detail)+'"');if(detail)h+='<div><p>'+esc(c.films)+'</p><div class="cinemaStats">'+c.labels.map((x,i)=>'<div class="cinemaStat"><b>'+c.stats[i]+'</b><span>'+esc(x)+'</span></div>').join('')+'</div><p><b>'+esc(c.trait)+'</b><br><small>'+esc(c.description)+'</small></p>';
+ if(detail&&pair)h+='<p class="gold">협업 케미스트리 · '+esc(pair.films)+'<br><small>호흡 계약: 8% 할인, 고유 특성 대신 적용</small></p>';
+ if(detail)h+='</div>';
+ if(full(fee))h+='<p class="muted">남은 제작진 계약 예산 부족 · 무료 기본팀은 선택 가능</p>';
+ h+=postBtn('일반 계약 · '+money(fee),'postHire('+JSON.stringify(c.role)+','+JSON.stringify(c.id)+',false)',full(fee),'data-post-hire="normal"');
+ if(pair)h+=postBtn('호흡 계약 · '+money(postFee(f,c,true)),'postHire('+JSON.stringify(c.role)+','+JSON.stringify(c.id)+',true)',full(postFee(f,c,true)),'data-post-hire="chem"');
  return h+'</div>'
 }
 function postCrewPanel(f,role){const s=postState(f);if(!s)return '';const c=s.contracts[role],p=c&&POST_CREW_MAP.get(c.id);
- if(c)return '<section class="card" data-post-role="'+role+'"><h3>'+POST_ROLE[role]+'</h3><p>'+esc(p?.name||'기본 제작팀')+' · '+money(c.fee)+' '+(c.chem?'· 호흡 계약':'')+'</p>'+(p?'<small>'+esc(p.trait)+(s.benefitUsed[role]?' · 발동 완료':'')+'</small>':'')+'</section>';
- const ids=postOffers(f,role),sel=s.selected?.[role];return '<section class="card" data-post-role="'+role+'"><h3>'+POST_ROLE[role]+' 영입</h3><p class="muted">계약비 가용 '+money(postAvailable(f,'crew'))+' · 후보 3명 고정 / 한 명 선택</p>'+ids.map(id=>postCrewCard(f,POST_CREW_MAP.get(id),sel===id)).join('')+postBtn('무료 기본 제작팀','postHire('+JSON.stringify(role)+',"house")')+'</section>'
+ if(c)return '<section class="card" data-post-role="'+role+'"><h3>'+POST_ROLE[role]+' · 계약 확정</h3><p>'+esc(p?.name||'기본 제작팀')+' · '+money(c.fee)+' '+(c.chem?'· 호흡 계약':'')+'</p>'+(p?'<small>'+esc(p.trait)+(s.benefitUsed[role]?' · 발동 완료':'')+'</small>':'')+'</section>';
+ const ids=postOffers(f,role),sel=s.selected?.[role];return '<section class="card" data-post-role="'+role+'"><h3>'+POST_ROLE[role]+' 영입</h3><p>공유 제작진 계약 예산 <b class="gold">'+money(postAvailable(f,'crew'))+'</b> · 배우 섭외비와 별도</p><small>후보 3명 또는 무료팀 중 한 명 확정. 확정 후 변경 불가. 계약비는 실제 제작비에 합산됩니다.</small>'+postBtn('무료 기본 제작팀','postHire('+JSON.stringify(role)+',"house")',false,'data-post-hire="house"')+ids.map(id=>postCrewCard(f,POST_CREW_MAP.get(id),sel===id)).join('')+'</section>'
 }
 function postBeforeShootHTML(f){const s=postState(f);return s&&postProfile(f)?postCrewPanel(f,'C'):''}
 function postToggleDP(){const f=F(),s=postState(f);if(!s||f.phase!=='shoot'||f.take||!postCrew(f,'C')||directorEventPending(f)||d7ConflictPending(f)||svBlocked(f))return;s.dpEnabled=s.dpEnabled===false;update()}
@@ -215,7 +220,7 @@ function postEditHTML(f){const s=postState(f),p=postProfile(f);if(!s||!p)return 
  if(s.pending)return postEventHTML(f);
  const changed=postCheckEvent(f,'entry');if(changed)return postEventHTML(f);
  if(s.draft&&!postDraftValid(f,s.draft)&&!s.ready){s.draft=postBlank();s.locked=false;s.notice='유효하지 않은 가안을 기본으로 복구했습니다. 기존 지출은 유지됩니다.'}const d=s.draft||postBlank(),q=postPlan(f,d),locked=s.locked,avail=postAvailable(f,'post');
- let h='<section class="card" data-post-v2><h2>후반 제작 V2</h2><p>'+esc(p.title)+' · 추가 작업 가용 '+money(avail)+' · 제작진 계약 별도</p><small>신규 점수 영향: 작품성 / 대중성 / 연출 ±2 / ±2 / ±1, 순증 최대 +1.</small>'+(s.notice?'<p class="gold">'+esc(s.notice)+'</p>':'')+'</section>';
+ let h='<section class="card" data-post-v2><h2>후반 제작 V2</h2><p>'+esc(p.title)+' · 추가 작업 가용 '+money(avail)+' · 배우 섭외비·제작진 계약 별도</p><small>신규 점수 영향: 작품성 / 대중성 / 연출 ±2 / ±2 / ±1, 순증 최대 +1.</small>'+(s.notice?'<p class="gold">'+esc(s.notice)+'</p>':'')+'</section>';
  if(!locked)h+=postCrewPanel(f,'E')+postCrewPanel(f,'M');
  h+='<section class="card"><h3>편집판</h3>';
  for(let i=0;i<(d7State(f)?4:3);i++)h+=postBtn((d.mode===i&&s.draft?'✓ ':'')+POST_MODES[i]+d7EditHint(f,i),'postChange("mode",'+i+')',locked);
@@ -224,7 +229,7 @@ function postEditHTML(f){const s=postState(f),p=postProfile(f);if(!s||!p)return 
  p.scenes.forEach((x,i)=>{h+='<div class="card"><b>'+esc(x.name)+'</b><p>'+q.runtime.mins[i]+'분 · 중요도 '+x.weight+'% · 난도 '+x.difficulty+' · 촬영 '+f.scenes[i].score+'점</p><div class="row">'+[-4,0,4].map(n=>'<button '+(locked||!postAdjOK(f,i,n)||n!==0&&d.length.filter(Boolean).length>=2&&!d.length[i]?'disabled ':'')+'onclick="postChange(\'length\','+n+','+i+')">'+(d.length[i]===n?'✓ ':'')+(n===0?'기본':(n>0?'+':'')+n+'분')+'</button>').join('')+'</div></div>'});
  h+='</section><section class="card"><h3>편집 문법</h3>'+POST_GRAMMARS.map((g,i)=>postBtn((d.grammar===i?'✓ ':'')+esc(g.name)+' · '+money(postPrice(f,g.cost))+' / '+g.days+'일<small style="display:block">'+esc(g.req)+' · '+postVec(g.d)+'</small>','postChange("grammar",'+i+')',locked||!postGrammarOK(f,i))).join('')+'</section>';
  h+='<section class="card"><h3>결말 선택</h3>'+postBtn((d.ending==='base'?'✓ ':'')+esc(p.base)+' · 기본 결말','postChange("ending","base")',locked)+p.variants.map(x=>postBtn((d.ending===x.id?'✓ ':'')+esc(x.label+' · '+x.text)+'<small style="display:block">'+(postEndAvailable(f,x.id)?'촬영 자료 확보':'미확보 · 추가 촬영 필요')+' · '+postVec(x.delta)+'</small>','postChange("ending",'+JSON.stringify(x.id)+')',locked||!postEndAvailable(f,x.id))).join('')+'</section>';
- h+='<section class="card"><h3>음악 · 음향 · 색보정 · 특수효과</h3><p>기본 작업 무료. 추가 작업 최대 2개, 같은 분야 중복 불가. 실제 영화 음악은 재생하지 않습니다.</p>'+POST_ENH.map(o=>postBtn((d.enh.includes(o.id)?'✓ ':'')+o.cat+' · '+o.name+' · '+money(postPrice(f,o.cost))+' / '+o.days+'일<small style="display:block">적성 '+esc(o.genres.join(' / '))+' · '+postVec(o.d)+'</small>','postChange("enh",'+JSON.stringify(o.id)+')',locked||!postEnhOK(f,o)||d.enh.length>=2&&!d.enh.some(id=>POST_ENH.find(x=>x.id===id).cat===o.cat))).join('')+'</section>';
+ h+='<section class="card"><h3>음악 · 음향 · 색보정 · 특수효과</h3><p>기본 작업 무료. 추가 작업 최대 2개, 같은 분야 중복 불가. 실제 영화 음악은 재생하지 않습니다.</p><p>남은 후반 작업 예산 '+money(Math.max(0,avail-q.cost))+'</p>'+(s.notice?'<p class="gold" role="status">'+esc(s.notice)+'</p>':'')+['음악','음향','색보정','VFX'].map(cat=>postBtn((d.enh.some(id=>POST_ENH.find(x=>x.id===id)?.cat===cat)?'':'✓ ')+cat+' · 무료 기본 작업','postClearEnh('+JSON.stringify(cat)+')',locked)).join('')+POST_ENH.map(o=>postBtn((d.enh.includes(o.id)?'✓ ':'')+o.cat+' · '+o.name+' · '+money(postPrice(f,o.cost))+' / '+o.days+'일<small style="display:block">적성 '+esc(o.genres.join(' / '))+' · '+postVec(o.d)+'</small>','postChange("enh",'+JSON.stringify(o.id)+')',locked||!postEnhOK(f,o)||d.enh.length>=2&&!d.enh.some(id=>POST_ENH.find(x=>x.id===id).cat===o.cat))).join('')+'</section>';
  if(!locked)h+='<section class="card"><h3>추가 촬영</h3>'+postPickupHTML(f)+'</section>';
  h+='<section class="card"><h3>최종 검수</h3><p>미집행 비용 '+money(q.cost)+' · +'+q.days+'일 · 원시 변화 '+postVec(q.delta)+'</p>'+(q.editBenefit||q.musicBenefit?'<small>제작진 특성 절감 적용</small>':'');
  if(s.preview)h+='<p>테스트 시사회: 작품성 예상 '+postVec([s.preview.estimate[0]])+' / 대중성 예상 '+postVec([s.preview.estimate[1]])+' · '+s.preview.runtime+'분 · 오차 ±2</p><small>'+esc(s.preview.pace||'')+' · '+esc(s.preview.readability||'')+'</small>'+(!s.revised?postBtn('시사회 후 가안 1회 수정','postRevise()'):'<small>수정 기회 사용</small>');

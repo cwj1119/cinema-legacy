@@ -55,7 +55,7 @@ with sync_playwright() as pw:
     offers=page.evaluate('JSON.stringify(F().postV2.offers.C)')
     page.reload(wait_until='domcontentloaded')
     assert page.evaluate('JSON.stringify(F().postV2.offers.C)')==offers
-    panel.locator('[data-post-candidate]').first.locator('button').click()
+    panel.locator('[data-post-candidate]').first.get_by_text('상세 및 계약 조건',exact=True).click()
     panel.locator('[data-post-candidate]').first.get_by_text('일반 계약',exact=False).click()
     assert page.evaluate("F().postV2.contracts.C.id!=='house'")
     width()
