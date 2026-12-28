@@ -1,0 +1,35 @@
+name: BOX OFFICE V2 public deployment mobile check
+on:
+  push:
+    branches: [box-office-v2-live-check]
+permissions:
+  contents: read
+jobs:
+  live:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        engine: [chromium, webkit]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install playwright
+      - run: python -m playwright install --with-deps ${{ matrix.engine }}
+      - name: Confirm exact production engine is published
+        shell: bash
+        run: |
+          expected=$(sha256sum marketing-v2.js | cut -d' ' -f1)
+          for i in $(seq 1 60); do
+            if curl -fsS --max-time 15 'https://cwj1119.github.io/cinema-legacy/marketing-v2.js?v=2' -o /tmp/deployed-engine.js && [ "$(sha256sum /tmp/deployed-engine.js | cut -d' ' -f1)" = "$expected" ] && curl -fsS --max-time 15 'https://cwj1119.github.io/cinema-legacy/index.html' -o /tmp/deployed-index.html && grep -q 'marketing-v2.js?v=2' /tmp/deployed-index.html; then
+              echo "Public engine SHA256 $expected matched verified source."
+              exit 0
+            fi
+            sleep 10
+          done
+          echo "Published file did not match"
+          exit 1
+      - name: Full mobile game on public Pages URL
+        run: python tools/test_box_office_v2.py --engine ${{ matrix.engine }} --url https://cwj1119.github.io/cinema-legacy/
