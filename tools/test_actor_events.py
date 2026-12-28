@@ -22,8 +22,8 @@ with sync_playwright() as pw:
     errors=[]
     page.on('pageerror',lambda e:errors.append(str(e)))
     if not args.url:page.route('**/*',lambda r:r.continue_() if r.request.url.startswith(base) else r.abort())
-    page.goto(base+'index.html?actor-events-v1',wait_until='domcontentloaded')
-    assert page.evaluate("DB.cards.length===1865 && DB.cards.every(a=>aeProfile(a))")
+    page.goto(base+'index.html?actor-events-v2',wait_until='domcontentloaded')
+    assert page.evaluate("DB.cards.length===1865 && AE_PERFORMANCE_V2.size===1777 && DB.cards.every(a=>aeProfile(a)) && [...AE_PERFORMANCE_V2].every(([id,row])=>aeProfile(actor(id)).name===row[2])")
     page.locator('#genre').select_option('범죄')
     page.locator('#budget').select_option('180')
     page.locator('button[onclick="start()"]').click()
