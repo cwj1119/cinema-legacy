@@ -48,7 +48,8 @@ jobs:
                   page.goto(base+'index.html',wait_until='domcontentloaded')
                   page.locator('#genre').select_option('액션')
                   page.locator('#budget').select_option('70')
-                  page.get_by_role('button',name='캐스팅 시작').click()
+                  page.get_by_role('button',name='각본 선택').click()
+                  page.locator('[data-sp-offer] button').first.click()
                   result=page.evaluate("""() => {
                     let assert=(v,m)=>{if(!v)throw Error(m)};
                     for(let year of [1990,1991])for(let i=0;i<1000;i++){let ids=drawYear(year);assert(ids.length===20&&new Set(ids).size===20&&ids.every(id=>actor(id).year===year),'draw '+year)}
@@ -71,3 +72,4 @@ jobs:
         with:
           name: qa-1990-1991
           path: /tmp/qa-*.png
+

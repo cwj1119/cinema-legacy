@@ -19,7 +19,7 @@ function directorEventPending(f){
 function directorEventEligible(f,e){
  const st=directorEventState(f),ops=styleState(f);if(!st||!ops||e.phase!==directorEventPhase(f)||st.log.length>=3||st.log.some(x=>x.phase===e.phase||x.id===e.id))return false;
  const n=f.scenes.length,prev=f.scenes[n-1],score=prev?.score??0,mode=prev?.mode,retries=st.lastRetakes||0;
- const nextSlots=sceneSlots[n]||[],fat=Math.max(0,...nextSlots.map(i=>ops.fatigue[i]||0));
+ const nextSlots=spSceneSlots(f,n),fat=Math.max(0,...nextSlots.map(i=>ops.fatigue[i]||0));
  const scores=prev?.individual?.map(x=>x.score)||[],spread=scores.length?Math.max(...scores)-Math.min(...scores):0;
  const restUsed=ops.rests.includes(n);
  if(e.phase==='촬영'&&(n<1||n>4||f.take))return false;
@@ -70,7 +70,7 @@ function directorEventChoose(i,id){
  st.log.push(entry);st.pending=null;
  f.productionCost=roundMoney((f.productionCost||0)+cost);ops.days+=o.days;
  if(e.phase==='촬영'&&o.fatigue){
-  for(const j of sceneSlots[f.scenes.length]||[]){
+  for(const j of spSceneSlots(f)){
    const before=ops.fatigue[j]||0,after=styleLimit(before+o.fatigue,0,100);ops.fatigue[j]=after;
    changes.push({slot:j,delta:after-before});
   }
@@ -107,3 +107,4 @@ function directorEventCardHTML(d){
  const events=directorEvents(d);if(!events.length)return '';
  return '<section class="directorTraits" data-director-event-catalogue aria-label="감독 고유 제작 이벤트"><h3>고유 제작 이벤트 · '+events.length+'개</h3><small>영화당 최대 3개 · 조건에 따라 발생 · 비용은 2020년 기준</small>'+events.map(e=>'<details data-director-event-entry><summary>'+esc(e.phase+' · '+e.title)+(e.priority==='대체 우선'?' (대체)':'')+'</summary><p class="muted">'+esc(e.trigger)+'</p>'+e.options.map((o,i)=>directorEventOptionHTML(e,o,i)).join('')+'</details>').join('')+'</section>';
 }
+

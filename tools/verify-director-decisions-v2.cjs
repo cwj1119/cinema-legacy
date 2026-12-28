@@ -1,7 +1,7 @@
 const fs=require('node:fs'),vm=require('node:vm');
 const html=fs.readFileSync('index.html','utf8'),data=html.match(/<script id="data"[^>]*>([\s\S]*?)<\/script>/)[1],src=html.match(/<script>([\s\S]*?)<\/script><\/body><\/html>/)[1];const stop=src.lastIndexOf('syncChemistry();save();render();');
 const sandbox={document:{getElementById:()=>({textContent:data})},localStorage:{getItem:()=>null,setItem:()=>{}},location:{pathname:'/',search:''},window:{},URLSearchParams,console};
-const ext=fs.readFileSync('director-events-data.js','utf8')+'\n'+fs.readFileSync('director-events.js','utf8');
+const ext=fs.readFileSync('screenplays-data.js','utf8')+'\n'+fs.readFileSync('screenplays.js','utf8')+'\n'+fs.readFileSync('director-events-data.js','utf8')+'\n'+fs.readFileSync('director-events.js','utf8');
 const result=vm.runInNewContext(ext+'\n'+src.slice(0,stop)+'\n('+function(){
  const a=(v,m)=>{if(!v)throw Error(m)},eq=(x,y)=>Math.abs(x-y)<.011;
  update=()=>{};const original=Math.random;Math.random=()=>.5;
