@@ -1,0 +1,43 @@
+name: Marketing and Distribution V2 validation
+on:
+  push:
+    branches: [main, marketing-v2-validation]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  balance:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node tools/verify-marketing-v2.cjs
+      - run: node tools/verify-post-production-v2.cjs
+      - run: node tools/verify-shooting-v2.cjs
+      - run: node tools/verify-casting-v2.cjs
+      - run: node tools/verify-actor-events.cjs
+      - run: node tools/verify-screenplays.cjs
+      - run: node tools/verify-director-decisions-v2.cjs
+      - run: node tools/verify-director-chemistry-v4.cjs
+  mobile:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        engine: [chromium, webkit]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install playwright
+      - run: python -m playwright install --with-deps ${{ matrix.engine }}
+      - run: python tools/test_marketing_v2.py --engine ${{ matrix.engine }}
+      - run: python tools/test_post_production_v2.py --engine ${{ matrix.engine }}
+      - run: python tools/test_shooting_v2.py --engine ${{ matrix.engine }}
+      - run: python tools/test_actor_events.py --engine ${{ matrix.engine }}
+      - run: python tools/test_casting_v2.py --engine ${{ matrix.engine }}
+      - run: python tools/test_screenplays.py --engine ${{ matrix.engine }}
+      - run: python tools/test_director_events.py --engine ${{ matrix.engine }}
