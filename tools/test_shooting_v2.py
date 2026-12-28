@@ -32,7 +32,7 @@ with sync_playwright() as pw:
     page.locator('#subGenre').select_option('드라마')
     page.locator('#budget').select_option('180')
     page.locator('button[onclick="start()"]').click()
-    page.evaluate("delete F().postV2;update()")  # Existing-save compatibility path; V2 is tested separately.
+    page.evaluate("delete F().postV2;delete F().marketingV2;update()")  # Existing-save compatibility path; V2 is tested separately.
     assert page.evaluate("F().shootV2.version===2")
     page.locator('[data-sp-offer]').first.wait_for()
     assert page.locator('[data-sp-offer]').count()==3
