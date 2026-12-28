@@ -49,7 +49,7 @@ jobs:
                   page.locator('#genre').select_option('액션')
                   page.locator('#budget').select_option('70')
                   page.get_by_role('button',name='각본 선택').click()
-                  page.evaluate("delete F().postV2;update()")  # Legacy save regression; Post V2 tested separately.
+                  page.evaluate("delete F().postV2;delete F().marketingV2;update()")  # Legacy save regression; Post V2 tested separately.
                   page.locator('[data-sp-offer] button').first.click()
                   result=page.evaluate("""() => {
                     let assert=(v,m)=>{if(!v)throw Error(m)};
