@@ -25,6 +25,7 @@ with sync_playwright() as pw:
     page.locator('#budget').select_option('180')
     page.locator('button[onclick="start()"]').click()
     assert page.evaluate("F().postV2.version===2")
+    page.evaluate("delete F().boxOfficeV2;update()")
     page.locator('[data-sp-offer="SP01"] button').click()
     for i in range(10):
         page.evaluate("""i=>{const f=F(),c=DB.cards.filter(a=>a.year===1995&&a.fee<=5&&!f.cast.some(x=>x&&personKey(x)===personKey(a)))[0];f.draw=1995;f.offer=[c.id];choose(0)}""",i)
