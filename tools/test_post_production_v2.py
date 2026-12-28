@@ -104,6 +104,7 @@ with sync_playwright() as pw:
     after=page.evaluate("JSON.stringify([F().stats,F().productionCost,F().postV2.ledger])")
     page.reload(wait_until='domcontentloaded')
     assert page.evaluate("JSON.stringify([F().stats,F().productionCost,F().postV2.ledger])")==after
+    page.evaluate("delete F().marketingV2;update()")  # Old-market save with Post V2 data retained.
     page.locator('button[onclick="market(1)"]').click()
     page.evaluate("()=>{for(let i=0;i<20&&F().phase==='release';i++){if(F().contract)contract(0);else month()}}")
     assert page.evaluate("F().phase==='done'&&F().performance.length===10")
