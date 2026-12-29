@@ -36,7 +36,7 @@ console.log(JSON.stringify(vm.runInNewContext(ext+'\n'+src.slice(0,stop)+'\n('+f
     delete f.directorEventState;delete f.actorEvents;delete f.shootV2;delete f.directorDecisions;ok(directorEventSpent(f)===0&&directorEventAvailableBudget(f)>0,'legacy defaults');
   }
   function run(k,scale,paid){
-    const seed=10001+k*31+scale*171;seedMath(seed);const f=make(k,scale,seed),p=spProfile(f);f.spent=f.budget;f.productionStyle.plan=1;
+    const seed=10001+k*31+scale*171;seedMath(seed);const f=make(k,scale,seed),p=spProfile(f);f.productionStyle.plan=1;
     const e=directorEventOffer(f);ok(!!e,'prep offered');const i=e.options.findIndex(o=>paid?o.cost>0:o.cost===0);directorEventChoose(i,e.id);const charged=directorEventSpent(f);ok(paid?charged>0:charged===0,'actual event choice');
     postHire('C','house');f.phase='editFilm';f.scenes=p.scenes.map((x,i)=>({mode:x.modes[0],score:65+(k*7+i)%32,signature:false,individual:x.slots.map(j=>({id:f.cast[j].id,score:65+(k*7+j)%32,expected:80}))}));
     for(const r of ['E','M'])postHire(r,'house');editFilm(2);ok(f.phase==='marketing','edit finished');
