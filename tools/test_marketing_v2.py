@@ -120,7 +120,7 @@ with sync_playwright() as pw:
     page.locator('[data-md-field="plan"]').select_option('platform')
     page.locator('[onclick="mdPreset(0)"]').click()
     assert page.evaluate("F().marketingV2.campaigns.length>0&&F().marketingV2.campaigns.every(x=>MD_C.get(x.id).from<=1990)")
-    rights=page.locator('details').filter(has=page.get_by_text('해외 지역 판권 및 후속 창구',exact=True))
+    rights=page.locator('[data-md-rights]')
     rights.locator('summary').click()
     page.locator("""[onclick='mdRegion(1,"fixed")']""").click()
     page.locator("""[onclick='mdFollow(0,"tv","fixed")']""").click()
