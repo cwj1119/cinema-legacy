@@ -38,7 +38,7 @@ jobs:
             matched=1
             for asset in index.html actor-genre-v2.js casting-strategy.js; do
               expected=$(sha256sum "$asset" | cut -d' ' -f1)
-              actual=$(curl -fsSL "https://cwj1119.github.io/cinema-legacy/$asset?commit=${{ github.sha }}" | sha256sum | cut -d' ' -f1)
+              actual=$(curl -fsSL "https://cwj1119.github.io/cinema-legacy/$asset?commit=${{ github.sha }}" | sha256sum | cut -d' ' -f1) || { matched=0; continue; }
               if [ "$actual" != "$expected" ]; then matched=0; fi
             done
             if [ "$matched" = 1 ]; then exit 0; fi
