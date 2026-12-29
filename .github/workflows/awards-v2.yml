@@ -28,4 +28,14 @@ jobs:
           python-version: '3.12'
       - run: pip install playwright
       - run: python -m playwright install --with-deps ${{ matrix.engine }}
-      - run: python tools/test_box_office_v2.py --engine ${{ matrix.engine }}
+      - name: Wait for exact public deployment
+        shell: bash
+        run: |
+          expected=$(sha256sum marketing-v2.js | cut -d' ' -f1)
+          for i in $(seq 1 60); do
+            actual=$(curl -fsSL "https://cwj1119.github.io/cinema-legacy/marketing-v2.js?v=2" | sha256sum | cut -d' ' -f1)
+            if [ "$actual" = "$expected" ]; then exit 0; fi
+            sleep 10
+          done
+          exit 1
+      - run: python tools/test_box_office_v2.py --engine ${{ matrix.engine }} --url https://cwj1119.github.io/cinema-legacy/

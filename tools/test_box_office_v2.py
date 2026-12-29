@@ -160,6 +160,9 @@ with sync_playwright() as pw:
     page.reload(wait_until='domcontentloaded')
     assert page.evaluate("F().phase==='done'&&F().marketingV2.settlement&&S.history[0].marketingV2.stage==='done'")
     assert page.evaluate('Object.keys(F().awardsV2.rounds).length===9 && F().awardsV2.spent<=8')
+    page.get_by_role('button',name='명예의 전당',exact=True).tap()
+    page.locator('[data-awards-career]').wait_for()
+    width()
     assert not errors,errors
     print('BOX OFFICE V2 MOBILE PASS',a.engine,page.evaluate("JSON.stringify({distributor:F().marketingV2.selected,rights:F().marketingV2.rightsLedger.length,profit:F().result.profit,months:F().months.length})"),flush=True)
     browser.close()

@@ -332,9 +332,9 @@ function awOdds(f,show,k,round,only=null){
  return list.map(c=>({...c,rating:awScore(f,show,k,c,round)})).sort((x,y)=>y.rating-x.rating||x.id.localeCompare(y.id)).map((c,i,all)=>({...c,prob:Math.exp((c.rating-all[0].rating)/7)/all.reduce((n,z)=>n+Math.exp((z.rating-all[0].rating)/7),0)}))
 }
 function awNominate(f,show,round){
- const seed=mdState(f).seed;round.categories={};
+ const seed=mdState(f).seed;round.categories={};round.predictions={};
  for(const k of show[3]){
- const all=awOdds(f,show,k,round);let nominees=all.map(c=>({...c,v:c.rating+(mdHash(seed,'awNom:'+show[0]+k+c.id)-.5)*20})).sort((x,y)=>y.v-x.v).slice(0,show[0]==='oscar'&&k==='picture'?8:5);
+ const all=awOdds(f,show,k,round);round.predictions[k]=all.map(c=>({id:c.id,prob:c.prob}));let nominees=all.map(c=>({...c,v:c.rating+(mdHash(seed,'awNom:'+show[0]+k+c.id)-.5)*20})).sort((x,y)=>y.v-x.v).slice(0,show[0]==='oscar'&&k==='picture'?8:5);
  round.categories[k]={nominees:nominees.map(c=>({id:c.id,title:c.title,person:c.person})),winner:null};
  }
  round.stage='nominees';
@@ -400,7 +400,7 @@ function awPanel(f,show,r){
  let h='<section class="card" data-awards-v2><div class="eyebrow">AWARDS SEASON V2</div><h2>'+esc(show[1])+'</h2><p>'+esc(show[4])+' · '+AW_HEAD[r.event]+'</p><small>게임용 시즌 · 연기상은 성별 구분 없이 경쟁합니다.</small>';
  if(r.stage==='brief'){
  if(fest)return h+'<p>경쟁 부문 초청 확률 '+Math.round(a.festival.prob*100)+'% · 프리미어 확정</p>'+mdBtn('경쟁 부문 후보 발표','awAdvance()',false,'primary')+'</section>';
- h+='<p>시상식 캠페인 가용 '+mdMoney(f,Math.max(0,Math.min(8-a.spent,s.budget-mdTotal(f))))+' · 누적 '+mdMoney(f,a.spent)+'</p><h3>예상 판세 (후보 발표 전)</h3>'+awOdds(f,show,show[3][0],r).slice(0,5).map(c=>'<div class="row"><span>'+esc(c.title)+'</span><b>'+Math.round(c.prob*100)+'%</b></div>').join('')+'<h3>캠페인 전략 선택</h3>'+AW_ACTIONS.slice(0,6).map((ac,i)=>mdBtn(ac[1]+' · '+mdMoney(f,ac[2]),'awAct('+i+')',!awCan(f,i))).join('')+'<details><summary>특정 부문 집중</summary>'+show[3].map(k=>mdBtn(AW_CATS[k]+' · '+mdMoney(f,AW_ACTIONS[6][2]),'awAct(6,"'+k+'")',!awCan(f,6))).join('')+'</details>';
+ h+='<p>시상식 캠페인 가용 '+mdMoney(f,Math.max(0,Math.min(8-a.spent,s.budget-mdTotal(f))))+' · 누적 '+mdMoney(f,a.spent)+'</p><h3>예상 판세 (후보 발표 전)</h3>'+awOdds(f,show,show[3][0],r).slice(0,5).map(c=>{const past=AW_SHOW.filter(z=>z[2]<show[2]).reverse().map(z=>a.rounds[z[0]]?.predictions?.[show[3][0]]).find(Boolean),prior=past?.find(x=>x.id===c.id),delta=prior?Math.round((c.prob-prior.prob)*100):0;return '<div class="row"><span>'+esc(c.title)+'</span><b>'+Math.round(c.prob*100)+'%'+(prior?' ('+(delta>0?'+':'')+delta+'%p)':'')+'</b></div>'}).join('')+'<h3>캠페인 전략 선택</h3>'+AW_ACTIONS.slice(0,6).map((ac,i)=>mdBtn(ac[1]+' · '+mdMoney(f,ac[2]),'awAct('+i+')',!awCan(f,i))).join('')+'<details><summary>특정 부문 집중</summary>'+show[3].map(k=>mdBtn(AW_CATS[k]+' · '+mdMoney(f,AW_ACTIONS[6][2]),'awAct(6,"'+k+'")',!awCan(f,6))).join('')+'</details>';
  }else if(r.stage==='nominees'||r.stage==='result'){h+=(r.stage==='result'?'<h3>'+r.nominations+'개 후보 · '+r.wins+'개 수상</h3>':'<h3>후보 발표 · 예상 수상 확률</h3>')+awTable(f,show,r)+mdBtn(r.stage==='nominees'?'수상 결과 공개':'시상식 종료 · 다음 일정','awAdvance()',false,'primary')}
  return h+'</section>'
 }
@@ -410,10 +410,24 @@ function awSummary(f){const a=awState(f);if(!a)return '';let rounds=AW_SHOW.filt
 // Integration: one source of truth for tournament state, charge ledger and receipts.
 const awOldFest=mdFestApply,awOldMarket=mdMarketHTML,awOldLock=mdLock,awOldMonth=mdMonth,awOldAdvance=bxAdvance,awOldRelease=mdReleaseHTML,awOldResult=mdResultHTML,awOldLater=mdLaterOffer;
 mdFestApply=awFestPick;
-mdMarketHTML=function(f){const a=awInit(f),h=awOldMarket(f);if(!a)return h;if(a.festival?.selected&&a.festival.stage!=='done')return awPanel(f,awFestShow(a),a.festival);return h+(a.festival?'<section class="card"><h3>영화제 결과</h3><p>'+AW_FEST[a.festival.id][0]+' · '+(a.festival.selected?(a.festival.wins||0)+'관왕':'선정 불발 · 플랫폼 전환')+'</p></section>':'')};
+mdMarketHTML=function(f){const a=awInit(f),h=awOldMarket(f);if(!a)return h;if(a.festival?.selected&&a.festival.stage!=='done')return awPanel(f,awFestShow(a),a.festival);let preview='';const st=mdState(f);if(st.stage==='plan'&&st.plan==='festival'&&!st.festival)preview='<section class="card"><h3>영화제 출품 가이드</h3><p>한 작품당 경쟁 프리미어 1회 · 선정 불발 시 플랫폼 개봉 전환</p>'+AW_FEST.map((z,i)=>'<p><b>'+z[0]+'</b> · '+z[1]+' · '+z[2].length+'개 시상 부문</p>').join('')+'</section>';return preview+h+(a.festival?'<section class="card"><h3>영화제 결과</h3><p>'+AW_FEST[a.festival.id][0]+' · '+(a.festival.selected?(a.festival.wins||0)+'관왕':'선정 불발 · 플랫폼 전환')+'</p></section>':'')};
 mdLock=function(){const f=F(),a=awInit(f);if(a?.festival?.selected&&a.festival.stage!=='done')return;awOldLock();if(f.phase==='release'&&a?.festival?.wins&&!a.festival.pulsed){a.festival.pulsed=true;awBoost(f,a.festival.wins);update()}};
 mdMonth=function(f){awInit(f);if(awPending(f))return;return awOldMonth(f)};
 bxAdvance=function(f=F(),fast=false){awInit(f);if(awPending(f))return;return awOldAdvance(f,fast)};
 mdReleaseHTML=function(f){awInit(f);const z=awPending(f);return z?awPanel(f,z,awRound(f,z)):awOldRelease(f)+awSummary(f)};
-mdResultHTML=function(f){return awOldResult(f)+awSummary(f)};
+function awCareerHTML(){
+ const films=S.history.filter(x=>awState(x)),board=new Map(),filmRows=[];
+ for(const f of films){
+   const a=awState(f),rounds=[...(a.festival?.categories?[a.festival]:[]),...Object.values(a.rounds)],tot={title:f.title,noms:0,wins:0,oscar:a.rounds.oscar?.wins||0};
+   for(const r of rounds)for(const [k,c] of Object.entries(r.categories||{})){
+    if(c.nominees.some(x=>x.id==='player'))tot.noms++;
+    if(c.winner!=='player')continue;tot.wins++;
+    const person=c.nominees.find(x=>x.id==='player')?.person;if(!person)continue;const key=k+'|'+person,rec=board.get(key)||{name:person,category:k,wins:0};rec.wins++;board.set(key,rec)
+   }
+   filmRows.push(tot)
+ }
+ if(!films.length)return '';
+ return '<section class="card" data-awards-career><h3>명예의 전당 · 시상식 기록</h3><p>'+films.length+'편 · '+filmRows.reduce((n,x)=>n+x.noms,0)+'개 후보 · '+filmRows.reduce((n,x)=>n+x.wins,0)+'개 수상</p><h4>최다 수상 작품</h4>'+filmRows.sort((a,b)=>b.wins-a.wins||b.oscar-a.oscar||b.noms-a.noms).slice(0,10).map(x=>'<div class="row"><span>'+esc(x.title)+'</span><b>'+x.wins+'관왕 · 오스카 '+x.oscar+'</b></div>').join('')+'<h4>인물별 수상 기록</h4>'+[...board.values()].sort((a,b)=>b.wins-a.wins||a.name.localeCompare(b.name)).slice(0,20).map(x=>'<p>'+esc(x.name)+' · '+AW_CATS[x.category]+' '+x.wins+'회</p>').join('')+'</section>'
+}
+mdResultHTML=function(f){const career=typeof view!=='undefined'&&view==='history'&&[...S.history].sort((a,b)=>b.result.score-a.result.score)[0]===f?awCareerHTML():'';return career+awOldResult(f)+awSummary(f)};
 mdLaterOffer=function(f){let r=awOldLater(f),a=awState(f);if(r&&a){let wins=Object.values(a.rounds).reduce((n,x)=>n+(x.wins||0),0);r.amount=mdRound(r.amount*(1+Math.min(.2,.035*wins)))}return r};
