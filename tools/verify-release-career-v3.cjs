@@ -94,16 +94,46 @@ console.log(JSON.stringify(vm.runInNewContext(ext+'\n'+src.slice(0,stop)+'\n('+f
   ok(f.phase==='done'&&f.months.length===12&&bxState(f).week===26,'V5 completed');ok(JSON.stringify([f.stats,f.performance,f.cast,f.director])===frozen,'V5 ratings unchanged');
   ok(f.festivalV5.rounds.every(r=>!r.selected||r.stage==='done'&&Number.isFinite(r.wins)),'independent festivals complete');
   for(const r of f.festivalV5.rounds.filter(x=>x.selected)){v5Shows++;if([1,2,3].includes(r.id))ok(new Set(Object.values(r.categories).map(x=>x.winner)).size===Object.keys(r.categories).length,'festival exclusivity per show')}
-  const v=f.receptionV5,ev=v5Evidence(f);ok(v.critics.length===7&&v.audience.length>0&&new Set(v.audience.map(x=>x.text)).size===v.audience.length,'unique reception');
-  ok(v.audience.every(x=>x.week>0&&x.stars>=.5&&x.stars<=5&&ev.some(y=>y.key===x.evidence)),'grounded review references');
+  const v=f.receptionV5,ev=v6Facets(f,s.finalRating);ok(v.critics.length===7&&v.audience.length>0&&new Set(v.audience.map(x=>x.text)).size===v.audience.length,'unique reception');
+  ok(v.reviewVersion===6&&v.critics.every(x=>x.version===6&&x.text.length>100&&x.evidenceKeys.every(k=>ev.some(y=>y.key===k)))&&new Set(v.critics.map(x=>x.score)).size>=3,'independent grounded long reviews');
+  ok(v.audience.every(x=>x.persona&&x.week>0&&x.stars>=.5&&x.stars<=5&&ev.some(y=>y.key===x.evidence)),'grounded review references');
   ok(v.autoSpend<=2.001&&mdTotal(f)<=s.budget+.001&&bxState(f).spend<=8.001,'automatic cost caps');
   ok(Math.abs(s.settlement.profit-(s.settlement.theater+s.settlement.rights-s.settlement.producerCost))<.04,'V5 profit exactly once');
   ok(S.history[0].receptionV5.audience.length===v.audience.length,'archive saved');
   const stable=JSON.stringify(v.audience);v5Sync(f);ok(JSON.stringify(v.audience)===stable,'reload idempotence');
-  v5Comments+=v.audience.length;v5AutoCost+=v.autoSpend;
+  ok(new Set(v.audience.map(x=>x.persona)).size>=9&&new Set(v.audience.map(x=>x.stars)).size>=3,'audience diversity');v5Comments+=v.audience.length;v5AutoCost+=v.autoSpend;
  }
  ok(v5Invited>0&&v5Rejected>0&&v5Shows===v5Invited,'festival balance');
  console.log(JSON.stringify({v5Films:12,v5Invited,v5Rejected,v5Shows,v5Comments,v5AutoCost}));
+
+ // Actual candidate distributions for five festivals and Oscar. 24 scenarios × 5,000 draws.
+ // Seeded draw helper is identical to awResolve, no external random approximation.
+ let draws=0,upsets=0,expectedUpsets=0,maxError=0,binExpected=0,binActual=0,elite=[],genreWeights=new Set();
+ for(let ix=0;ix<6;ix++){
+  let film=make(ix),s=mdState(film),a=awInit(film);mdBid();mdChoose('SELF');
+  const r={id:ix,circuitV4:true,circuitV5:true,jury:fvJury(film,ix%5),stage:'brief',event:0};
+  const show=ix<5?v5FestShow(r):AW_SHOW[8];
+  if(ix<5)genreWeights.add(V6_FEST_WEIGHTS[ix].join(','));
+  for(const quality of [55,75,90,100]){
+   s.snapshot.stats=Array(5).fill(quality);s.snapshot.crit=quality;s.snapshot.aud=quality;
+   film.script=quality;film.performance.forEach(x=>x.score=quality);film.scenes.forEach(x=>x.score=quality);film.screenplay.developed=Array(5).fill(quality);
+   const odds=ix<5?v5WithFest(film,r,()=>awOdds(film,show,'picture',r)):awOdds(film,show,'picture',r);
+   ok(odds.every(x=>Number.isFinite(x.prob)&&x.prob>0)&&Math.abs(odds.reduce((n,x)=>n+x.prob,0)-1)<1e-10,'finite probabilities');
+   const player=odds.find(x=>x.id==='player');ok(player&&player.prob>0,'100 score or any eligible film never zero');if(quality===100)elite.push(player.prob);
+   const counts=new Map(odds.map(x=>[x.id,0]));
+   for(let n=1;n<=5000;n++){const winner=v6Pick(odds,mdHash(n+ix*17576+quality*997,'awWin:'+show[0]+':picture'));counts.set(winner.id,counts.get(winner.id)+1);draws++;if(winner.prob<.08&&odds[0].prob>=.35)upsets++;if(winner.prob<.05)binActual++}
+   expectedUpsets+=5000*odds.filter(x=>x.prob<.08&&odds[0].prob>=.35).reduce((n,x)=>n+x.prob,0);
+   binExpected+=5000*odds.filter(x=>x.prob<.05).reduce((n,x)=>n+x.prob,0);
+   maxError=Math.max(maxError,...odds.map(x=>Math.abs(counts.get(x.id)/5000-x.prob)));
+   if(ix<5&&quality===100){
+    v5WithFest(film,r,()=>{awNominate(film,show,r);awResolve(film,show,r);const html=awTable(film,show,r);ok(!/\d+%/.test(html),'no numeric award odds');for(const [k,cat] of Object.entries(r.categories))for(const id of cat.excluded||[])ok(v6CatOutlook(film,show,k,r,cat,id,true).includes('심사 제외'),'excluded not zero')});}
+  }
+ }
+ ok(draws===120000&&genreWeights.size===5&&maxError<.035&&Math.abs(upsets-expectedUpsets)/draws<.006&&Math.abs(binActual-binExpected)/draws<.006,'calibrated actual award draw');
+ ok(elite.every(p=>p>.4),'excellent work competitive');
+ const low=make(5),lq=mdState(low).snapshot;low.scenes.forEach(x=>x.score=55);low.performance.forEach(x=>x.score=55);lq.stats=Array(5).fill(60);low.script=60;v6Rate(low,lq,100);ok(lq.crit<90,'no perfect critic inflation from raw 100');
+ console.log(JSON.stringify({v6Draws:draws,maxError,upsets,expectedUpsets,lowOddsWins:binActual,lowOddsExpected:binExpected,elite,weakRaw100:lq.crit}));
+
  // Financing loss, emergency recap once, and repayment accounting.
  S.film=null;delete S.studioV3;clCreateStudio('Stress');const stress=clStudio();clCash(stress,'loss',-390,'stress loss');ok(stress.debt===90&&stress.cash===0&&!clCanStart(stress,45),'funding limit');clRestructure();let rec=stress.cash;clRestructure();ok(stress.cash===rec&&stress.equity===.25&&clCanStart(stress,45),'single recap');clRepay();ok(stress.debt===0&&Math.abs(stress.cash-(300+clSum(stress.ledger.map(x=>x.amount))))<.03,'repay ledger');
  delete S.studioV3;S.film=null;

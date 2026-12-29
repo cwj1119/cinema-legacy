@@ -166,6 +166,8 @@ with sync_playwright() as pw:
     assert page.evaluate("F().boxOfficeV2.week===1&&F().receptionV5.audience.length>0")
     page.locator('[data-v5-comment]').first.wait_for()
     page.locator('[data-v5-critic]').first.wait_for()
+    page.locator('[data-v6-stars]').wait_for()
+    assert page.evaluate('F().receptionV5.reviewVersion===6&&F().receptionV5.critics.every(x=>x.version===6&&x.text.length>100)&&F().receptionV5.audience.every(x=>x.persona)')
     reviews=page.evaluate("JSON.stringify(F().receptionV5.audience)")
     page.reload(wait_until='domcontentloaded')
     assert page.evaluate("JSON.stringify(F().receptionV5.audience)")==reviews
@@ -174,6 +176,7 @@ with sync_playwright() as pw:
     for _ in range(200):
         if page.evaluate("F().phase==='done'"):break
         if page.locator('[data-awards-v2]').count():
+            assert '%' not in page.locator('[data-awards-v2]').inner_text(),page.locator('[data-awards-v2]').inner_text()
             if page.locator('[onclick="awAct(0)"]').count():
                 paid=page.locator('[onclick="awAct(3)"]')
                 if paid.count() and paid.is_enabled():paid.tap()
