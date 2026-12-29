@@ -135,35 +135,12 @@ with sync_playwright() as pw:
     assert page.evaluate("JSON.stringify(F().marketingV2.offers)")==offers
     page.locator('[data-md-offer="SELF"] button').click()
     page.locator('[data-md-field="plan"]').select_option('platform')
-    # All three festivals through actual touch controls, using a deterministic accepted seed.
-    mark=page.evaluate("JSON.stringify(F())")
-    for fid,label in [(1,'황금곰상'),(2,'황금종려상'),(3,'황금사자상')]:
-        if fid!=1:page.evaluate("(saved)=>{S.film=JSON.parse(saved);update()}",mark)
-        page.evaluate("(i)=>{const s=mdState(F());while(mdHash(s.seed,'festival:'+i)>=fvProbability(F(),i))s.seed++;update()}",fid)
-        button=page.locator(f'[data-fv-entry] [onclick="mdFestApply({fid})"]')
-        assert button.is_enabled()
-        button.tap()
-        assert page.evaluate("F().marketingV2.plan==='platform' && F().awardsV2.festival.selected")
-        page.locator('[data-fv-brief]').wait_for()
-        page.locator('[data-awards-v2] [onclick="awAdvance()"]').tap()
-        page.locator('[data-awards-v2] [onclick="awAdvance()"]').tap()
-        assert page.evaluate("Object.keys(F().awardsV2.festival.categories).at(-1)==='picture'")
-        assert page.evaluate("new Set(Object.values(F().awardsV2.festival.categories).map(x=>x.winner)).size===Object.keys(F().awardsV2.festival.categories).length")
-        if fid==2:
-            page.evaluate("F().awardsV2.festival.revealIndex=Object.keys(F().awardsV2.festival.categories).length-1;update()")
-            assert page.locator('[data-aw-stage] h2').inner_text()==label
-            page.locator('[onclick="awReveal()"]').tap()
-            page.locator('.aw-winner').wait_for(timeout=7000)
-        page.locator('[onclick="awSkip()"]').tap()
-        assert label in page.locator('[data-awards-v2]').inner_text()
-        page.locator('[data-awards-v2] [onclick="awAdvance()"]').tap()
-        assert page.evaluate("F().awardsV2.festival.stage==='done'")
-        width()
-    page.reload(wait_until='domcontentloaded')
-    assert page.evaluate("F().awardsV2.festival.id===3 && F().awardsV2.festival.stage==='done'")
+    # Use deterministic accepted invitation fixture without altering film scores.
+    page.locator('[data-v5-entry]').wait_for()
+    page.evaluate("()=>{const f=F(),s=mdState(f);let n=0;while(![0,1,2,3,4].every(i=>mdHash(s.seed,'v5:invite:'+i)<fvProbability(f,i))&&n++<50000)s.seed++;if(n>=50000)throw Error('fixture invitation seed');update()}")
     page.locator('[onclick="mdPreset(0)"]').click()
     assert page.evaluate("F().marketingV2.campaigns.length>0")
-    rights=page.locator('details').filter(has=page.get_by_text('해외 지역 판권 및 후속 창구',exact=True))
+    rights=page.locator('[data-md-rights]')
     rights.locator('summary').click()
     page.locator("""[onclick='mdRegion(1,"fixed")']""").click()
     page.locator("""[onclick='mdFollow(0,"tv","fixed")']""").click()
@@ -181,28 +158,20 @@ with sync_playwright() as pw:
     page.reload(wait_until='domcontentloaded')
     assert page.evaluate("JSON.stringify(F().marketingV2.rightsLedger)")==before
     width()
-    page.locator('[data-cl-weekly]').wait_for()
-    assert page.locator('[data-cl-reviews]').count()==1
-    assert page.locator('[data-cl-action]').count()==8
-    before_week=page.evaluate('mdTotal(F())')
-    paid_action=page.locator('[data-cl-action="talk"] button')
-    assert paid_action.is_enabled()
-    paid_action.tap()
-    assert page.evaluate('F().releaseV3.decisions.length===1&&F().releaseV3.decisions[0].id==="talk"')
-    page.locator('[data-fv-feedback]').wait_for()
-    assert page.evaluate('F().releaseFeedbackV4.entries[0].expected.total>=0')
-    after_week=page.evaluate('mdTotal(F())')
-    assert after_week>before_week
-    page.evaluate('clDecide("talk",0)')
-    assert page.evaluate('mdTotal(F())')==after_week
+    page.locator('[data-v5-release]').wait_for()
+    assert page.locator('[data-cl-action]').count()==0
+    assert page.evaluate("F().festivalV5.rounds.length===5&&F().festivalV5.rounds.every(r=>r.selected)")
+    assert page.evaluate("!F().marketingV2.ledger.some(x=>x.id==='festival')")
+    page.locator('[data-v5-one]').tap()
+    assert page.evaluate("F().boxOfficeV2.week===1&&F().receptionV5.audience.length>0")
+    page.locator('[data-v5-comment]').first.wait_for()
+    page.locator('[data-v5-critic]').first.wait_for()
+    reviews=page.evaluate("JSON.stringify(F().receptionV5.audience)")
     page.reload(wait_until='domcontentloaded')
-    assert page.locator('[data-cl-selected]').count()==1
-    assert page.evaluate('F().releaseV3.decisions.length===1')
-    page.locator('[data-md-release] [onclick="month()"]').tap()
-    assert page.evaluate('F().releaseFeedbackV4.entries[0].weeks.length===1 && F().releaseFeedbackV4.entries[0].weeks[0].total===F().boxOfficeV2.rows[0].total')
-    assert '실제 누적 추가 매출' in page.locator('[data-fv-feedback]').inner_text()
+    assert page.evaluate("JSON.stringify(F().receptionV5.audience)")==reviews
     played_ceremony=False
-    for _ in range(150):
+    played_festival=False
+    for _ in range(200):
         if page.evaluate("F().phase==='done'"):break
         if page.locator('[data-awards-v2]').count():
             if page.locator('[onclick="awAct(0)"]').count():
@@ -213,7 +182,13 @@ with sync_playwright() as pw:
                 page.reload(wait_until='domcontentloaded')
                 assert page.evaluate('JSON.stringify(F().awardsV2)')==previous
             elif page.locator('[data-aw-stage]').count():
-                if not played_ceremony:
+                festival=page.evaluate("!!v5FestPending(F())")
+                if festival and not played_festival:
+                    page.evaluate("v5FestPending(F()).revealIndex=Object.keys(v5FestPending(F()).categories).length-1;update()")
+                    page.locator('[onclick="awReveal()"]').tap()
+                    page.locator('.aw-winner').wait_for(timeout=7000)
+                    played_festival=True
+                elif not festival and not played_ceremony:
                     page.locator('[onclick="awReveal()"]').tap()
                     page.locator('[data-aw-envelope]').wait_for()
                     assert not page.locator('.aw-winner').count()
@@ -226,12 +201,15 @@ with sync_playwright() as pw:
             else:page.locator('[data-awards-v2] [onclick="awAdvance()"]').tap()
             width()
             continue
-        if page.locator('[data-bx-event]').count():
-            page.locator('[data-bx-event] button').last.tap()
+        if page.locator('[data-v5-major]').count():
+            page.locator('[data-v5-major] button').last.tap()
             assert page.evaluate('F().releaseFeedbackV4.entries.at(-1).id.startsWith("event:")')
-        if page.locator('[data-md-later]').count():page.locator('[data-md-later] button').first.click()
-        page.locator('[data-md-release] [onclick="month()"]').click()
-    assert played_ceremony
+            continue
+        if page.locator('[data-md-later]').count():
+            page.locator('[data-md-later] button').first.tap()
+            continue
+        page.locator('[data-v5-run]').tap()
+    assert played_ceremony and played_festival
     assert page.evaluate("F().phase==='done'&&F().months.length===12&&F().result&&F().marketingV2.settlement&&F().boxOfficeV2.week===26")
     page.locator('[data-bx-result]').wait_for()
     width()
@@ -240,6 +218,12 @@ with sync_playwright() as pw:
     assert page.evaluate("F().phase==='done'&&F().marketingV2.settlement&&S.history[0].marketingV2.stage==='done'")
     assert page.evaluate('Object.keys(F().awardsV2.rounds).length===9 && F().awardsV2.spent<=8')
     assert page.locator('[data-cl-legacy]').count()==1
+    assert page.evaluate("F().festivalV5.rounds.every(r=>r.stage==='done'&&Number.isFinite(r.wins))")
+    assert page.evaluate("F().festivalV5.rounds.filter(r=>[1,2,3].includes(r.id)).every(r=>new Set(Object.values(r.categories).map(x=>x.winner)).size===Object.keys(r.categories).length)")
+    assert page.evaluate("new Set(F().receptionV5.audience.map(x=>x.text)).size===F().receptionV5.audience.length && F().receptionV5.autoSpend<=2.001")
+    assert page.evaluate("S.history[0].receptionV5.audience.length===F().receptionV5.audience.length")
+    page.locator('[data-v5-archive]').wait_for()
+
     if a.career:
         assert page.evaluate("S.studioV3.catalog.length===1&&S.studioV3.ledger.filter(x=>x.key.endsWith(':film')).length===1")
         budget=page.evaluate('S.studioV3.cash')
@@ -261,7 +245,9 @@ with sync_playwright() as pw:
         assert page.evaluate('F().legacyV3.checkpoints.length===2&&!S.studioV3')
         page.get_by_role('button',name='명예의 전당',exact=True).tap()
     page.locator('[data-awards-career]').wait_for()
+    page.locator('[data-v5-archive] summary').first.tap()
+    assert page.locator('[data-v5-archive]').count()>=1
     width()
     assert not errors,errors
-    print('BOX OFFICE V2 MOBILE PASS',a.engine,page.evaluate("JSON.stringify({distributor:S.history[0].marketingV2.selected,rights:S.history[0].marketingV2.rightsLedger.length,profit:S.history[0].result.profit,months:S.history[0].months.length})"),flush=True)
+    print('RECEPTION V5 MOBILE PASS',a.engine,page.evaluate("JSON.stringify({distributor:S.history[0].marketingV2.selected,rights:S.history[0].marketingV2.rightsLedger.length,profit:S.history[0].result.profit,months:S.history[0].months.length})"),flush=True)
     browser.close()

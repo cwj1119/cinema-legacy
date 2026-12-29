@@ -107,7 +107,7 @@ function mdSettlement(f,grossByRegion,ledger){const s=mdState(f),o=mdOffer(s),co
  if(l.contract==='primary'){mainRent+=rent;fee+=deduct}else other+=net;receipts.push({region:l.region,gross,rent,fee:deduct,payout:l.contract==='primary'?null:net})}
  const mg=(s.plan==='stream'?0:o.mg)*era,pd=cost.pd*era,pay=mg+Math.max(0,mainRent-fee-pd-mg)+other,producerCost=(cost.pp+cost.other)*era+(s.productionFinal??s.snapshot.cost),delay=mdCl((mdDistributor(s).stats[6]>=85?1:mdDistributor(s).stats[6]>=75?2:3)+(s.adjust.settle||0),1,4);
  return {gross:mdRound(grossByRegion.reduce((a,b)=>a+b,0)),rights:mdRound(rights),receipts,mainRent:mdRound(mainRent),fee:mdRound(fee),pd:mdRound(pd),mg:mdRound(mg),other:mdRound(other),theater:mdRound(pay),producerCost:mdRound(producerCost),profit:mdRound(pay+rights-producerCost),delay,balanceDue:mdRound(Math.max(0,pay-mg)*delay/12)}}
-function mdReady(f){let s=mdState(f),o=mdOffer(s);if(!o||!o.plans.includes(s.plan)&&!(s.plan==='platform'&&s.festival&&!s.festival.selected)||s.pending!=null)return '개봉 방식을 확인하세요.';if(mdTotal(f)>s.budget+.001||s.selected==='SELF'&&mdTotal(f)>8)return '예산 한도 초과';if(mdCampaignCost(s)<MD_MIN[s.plan]-.001)return '선택 개봉 방식의 최소 P&A를 충족하세요.';if(s.plan==='festival'&&!s.festival?.selected)return '영화제 선정 또는 플랫폼 전환이 필요합니다.';if(s.plan==='hybrid'&&!Object.values(s.followups).some(z=>z.channel==='svod'&&o.regions.includes(z.region)))return '단기 스트리밍 지역·계약을 선택하세요.';if(!mdBuildLedger(f))return '권리 중복 또는 창구 충돌';return ''}
+function mdReady(f){let s=mdState(f),o=mdOffer(s);if(!o||!o.plans.includes(s.plan)&&!(s.plan==='platform'&&s.festival&&!s.festival.selected)||s.pending!=null)return '개봉 방식을 확인하세요.';if(mdTotal(f)>s.budget+.001||s.selected==='SELF'&&mdTotal(f)>8)return '예산 한도 초과';if(mdCampaignCost(s)<MD_MIN[s.plan]-.001)return '선택 개봉 방식의 최소 홍보비를 충족하세요.';if(s.plan==='festival'&&!s.festival?.selected)return '영화제 선정 또는 플랫폼 전환이 필요합니다.';if(s.plan==='hybrid'&&!Object.values(s.followups).some(z=>z.channel==='svod'&&o.regions.includes(z.region)))return '단기 스트리밍 지역·계약을 선택하세요.';if(!mdBuildLedger(f))return '권리 중복 또는 창구 충돌';return ''}
 function mdLock(){let x=mdCurrent();if(!x||x.s.stage!=='plan')return;const {f,s}=x,err=mdReady(f);if(err)return mdNotice(s,err);if(mdEventCheck(f,'campaign')){update();return}if(mdEventCheck(f,'release')){update();return}
  const led=mdBuildLedger(f);if(!led)return;const before=JSON.stringify(f.stats);f.marketing=s.goal;styleFinishStage(f,'market',s.goal);const vals=applyDirectorTraitStage(f,'market',s.goal,[s.snapshot.crit,s.snapshot.aud,s.snapshot.hype]);[f.crit,f.audience,f.hype]=vals;s.finalRating={...s.snapshot,crit:f.crit,aud:f.audience,hype:f.hype};s.productionFinal=mdRound(f.spent+d7BaseCost(f)+(f.productionCost||0));
  const demand=mdDemand(f,led,.8+.35*mdHash(s.seed,'market-demand'),s.finalRating);const releaseDate=new Date(Date.UTC(s.year,s.month-1,1+(s.week-1)*7));const calendar=s.campaigns.map(x=>({id:x.id,start:new Date(releaseDate.getTime()-Math.max(MD_C.get(x.id).days, x.id==='teaser'?56:x.id==='trailer'?28:7)*86400000).toISOString().slice(0,10),days:MD_C.get(x.id).days}));s.releasePlan={year:s.year,month:s.month,week:s.week,releaseDate:releaseDate.toISOString().slice(0,10),calendar,strategy:s.plan,regions:led.filter(x=>x.channel==='theater').map(x=>x.region),window:mdOffer(s).window,competition:mdCompetitors(f),curve:MD_DATA.releasePlans[s.plan].curve.slice(),demand,monthly:mdMonthly(f,demand,led),seed:s.seed,remainingDemand:demand.gross};
@@ -126,26 +126,26 @@ function mdMarketHTML(f){const s=mdState(f);if(!s?.snapshot)return '<section cla
  let h='<section class="card" data-marketing-v2><h2>마케팅 및 배급 V2</h2><p class="muted">완성된 영화의 점수는 잠겨 있습니다. 계약·개봉·관객 도달만 바뀝니다.</p><div class="grid"><div class="card"><small>평론 예상</small><b class="big">'+q.crit+'%</b></div><div class="card"><small>관객 예상</small><b class="big">'+q.aud+'%</b></div></div><p>완성 점수 '+q.stats.join(' / ')+' · '+q.runtime+'분 · '+esc(q.identity.join(' · ')||genreLabel(f))+'</p><p>제작 누적비 '+money(q.cost)+' · '+(bxState(f)?'시대 통합 시장':'개봉 시장 '+s.year+'년')+'</p>';
  if(s.notice)h+='<p class="gold" role="status">'+esc(s.notice)+'</p>';
  if(s.stage==='brief'){if(bxState(f))h+='<div class="card"><h3>인근 개봉 경쟁작</h3>'+bxMarketRivals(f).map(x=>'<p>'+esc(x.title+' · '+x.genre+' · '+x.releaseMonth+'월 '+x.week+'주 · 기대 '+x.hype)+'</p>').join('')+'<small>개봉 일정을 조정해 경쟁을 피할 수 있습니다.</small></div>';h+=(bxState(f)?'<p>시대 통합 시장 · 모든 시대의 배급사와 홍보 창구</p>':mdSelect('개봉 시장 연도 (배우 연도 룰렛과 별개)','year',Array.from({length:37},(_,i)=>[1990+i,1990+i+'년']),s.year))+mdSelect('개봉 월','month',Array.from({length:12},(_,i)=>[i+1,(i+1)+'월']),s.month)+mdSelect('개봉 주','week',Array.from({length:4},(_,i)=>[i+1,(i+1)+'주']),s.week)+mdSelect('주 관객','target',MD_TARGETS.map((v,i)=>[i,v]),s.target)+mdSelect('보조 관객','secondary',MD_TARGETS.map((v,i)=>[i,v]),s.secondary)+mdSelect('홍보 예산 한도','budget',[8,16,30,45].map(v=>[v,mdMoney(f,v)]),s.budget)+mdBtn('배급사 입찰 요청','mdBid()',false,'primary')+(bxState(f)?'<small>배우 카드 연도와 개봉 시즌은 별개입니다.</small>':'<small>시대별 실제 활동 범위로 업체 및 디지털 캠페인을 제한합니다.</small>')+'</section>';return h}
- if(s.stage==='offers'){h+=mdSelect('개봉 월 · ±4주 무료 조정 1회','month',Array.from({length:12},(_,i)=>[i+1,(i+1)+'월']),s.month);h+='<h3>배급사 제안</h3><p>계열사의 동일 권리 중복 입찰 제한 · 거절 여부 고정</p>';for(const o of s.offers){const d=bxState(f)?(MD_D.get(o.id)||MD_SELF):mdProfile(MD_D.get(o.id)||MD_SELF,s.year),tier=mdTier(d);h+='<div class="card" data-md-offer="'+esc(o.id)+'"><div class="row"><b>'+esc(mdName(d,s.year))+'</b><small>'+tier[0]+' · '+tier[1]+'</small></div><p>'+esc(d.special)+'</p><small>적합 '+Math.round(mdFit(f,d)*100)+' · '+esc(o.regions.map(r=>MD_REG[r]).join(' · '))+'</small><p>'+(d.scope==='stream'?'확정 라이선스 '+mdMoney(f,o.license):'수수료 '+Math.round(o.fee*100)+'% · MG '+mdMoney(f,o.mg)+' · P&amp;A 회수 상한 '+mdMoney(f,o.pa)+' · '+o.window+'일 창구')+'</p><details><summary>능력치 · 장르 적성 · 지역망</summary>'+MD_DATA.axes.map((v,i)=>'<div class="row"><span>'+esc(v)+'</span><b>'+d.stats[i]+'</b></div>').join('')+'<p>'+esc(MD_DATA.genreNames.map((v,i)=>v+' '+d.genres[i]).join(' · '))+'</p><p>'+esc(MD_REG.map((v,i)=>v+' '+d.access[i]).join(' · '))+'</p><p>'+esc(d.films)+'</p></details>'+mdBtn('이 제안으로 계약 준비','mdChoose('+JSON.stringify(o.id)+')',false,'primary')+'</div>'}
+ if(s.stage==='offers'){h+=mdSelect('개봉 월 · ±4주 무료 조정 1회','month',Array.from({length:12},(_,i)=>[i+1,(i+1)+'월']),s.month);h+='<h3>배급사 제안</h3><p>계열사의 동일 권리 중복 입찰 제한 · 거절 여부 고정</p>';for(const o of s.offers){const d=bxState(f)?(MD_D.get(o.id)||MD_SELF):mdProfile(MD_D.get(o.id)||MD_SELF,s.year),tier=mdTier(d);h+='<div class="card" data-md-offer="'+esc(o.id)+'"><div class="row"><b>'+esc(mdName(d,s.year))+'</b><small>'+tier[0]+' · '+tier[1]+'</small></div><p>'+esc(d.special)+'</p><small>적합 '+Math.round(mdFit(f,d)*100)+' · '+esc(o.regions.map(r=>MD_REG[r]).join(' · '))+'</small><p>'+(d.scope==='stream'?'확정 라이선스 '+mdMoney(f,o.license):'수수료 '+Math.round(o.fee*100)+'% · 최소 보장금 '+mdMoney(f,o.mg)+' · 배급사 홍보비 회수 상한 '+mdMoney(f,o.pa)+' · '+o.window+'일 창구')+'</p><details><summary>능력치 · 장르 적성 · 지역망</summary>'+MD_DATA.axes.map((v,i)=>'<div class="row"><span>'+esc(v)+'</span><b>'+d.stats[i]+'</b></div>').join('')+'<p>'+esc(MD_DATA.genreNames.map((v,i)=>v+' '+d.genres[i]).join(' · '))+'</p><p>'+esc(MD_REG.map((v,i)=>v+' '+d.access[i]).join(' · '))+'</p><p>'+esc(d.films)+'</p></details>'+mdBtn('이 제안으로 계약 준비','mdChoose('+JSON.stringify(o.id)+')',false,'primary')+'</div>'}
  h+=mdBtn('추가 문의 1회 · '+mdMoney(f,.25)+' · 3일','mdRequery()',s.requery||!mdCanSpend(f,.25))+'</section>';return h}
  if(s.stage!=='plan')return h+'</section>';
  const o=mdOffer(s),d=mdDistributor(s),c=mdPlanCost(f),ex=mdExposure(f,d),err=mdReady(f),ledger=mdBuildLedger(f);
- h+='<div class="card"><h3>'+esc(mdName(d,s.year))+'</h3><p>'+(d.scope==='stream'?'확정 라이선스 '+mdMoney(f,o.license):'수수료 '+Math.round(o.fee*100)+'% · MG '+mdMoney(f,o.mg)+' · 창구 '+o.window+'일')+'</p>';if(d.id!=='SELF'&&d.scope!=='stream')h+='<p>계약 방식: '+(s.contractType==='mg'?'MG+회수형':'서비스 배급형')+'</p>'+mdBtn('서비스 배급 · MG 없음','mdContractType("service")',s.negotiated||s.contractType==='service')+mdBtn('MG+회수형','mdContractType("mg")',s.negotiated||!o.quotedMG||s.contractType==='mg')+'<details><summary>조건 협상 (1회)</summary>'+[['fee','수수료 -2%p'],['window','창구 +15일'],['mg','MG +15%']].map(([k,v])=>mdBtn(v+' · '+mdMoney(f,.15)+' / 2일','mdNegotiate('+JSON.stringify(k)+')',s.negotiated)).join('')+'</details>';
- h+=mdSelect('개봉 전략','plan',o.plans.map(k=>[k,MD_DATA.releasePlans[k].name]),s.plan)+'<small>'+esc(MD_DATA.releasePlans[s.plan].note)+'</small>'+mdSelect('홍보 예산 한도','budget',(s.selected==='SELF'?[8]:[8,16,30,45]).map(v=>[v,mdMoney(f,v)]),s.budget)+mdSelect('배급사 P&A 분담 (회수 대상)','split',[[0,'제작사 전액'],[.5,'50% 분담'],[1,'배급사 최대 부담']],s.split)+'<small>제작사 부담 '+mdMoney(f,c.pp)+' · 배급사 회수 '+mdMoney(f,c.pd)+' · 기타 직접비 '+mdMoney(f,c.other)+'</small></div>';
+ h+='<div class="card"><h3>'+esc(mdName(d,s.year))+'</h3><p>'+(d.scope==='stream'?'확정 라이선스 '+mdMoney(f,o.license):'수수료 '+Math.round(o.fee*100)+'% · 최소 보장금 '+mdMoney(f,o.mg)+' · 창구 '+o.window+'일')+'</p>';if(d.id!=='SELF'&&d.scope!=='stream')h+='<p>계약 방식: '+(s.contractType==='mg'?'최소 보장금 지급 후 수익 회수':'서비스 배급형')+'</p>'+mdBtn('서비스 배급 · 최소 보장금 없음','mdContractType("service")',s.negotiated||s.contractType==='service')+mdBtn('최소 보장금 지급 후 수익 회수','mdContractType("mg")',s.negotiated||!o.quotedMG||s.contractType==='mg')+'<details><summary>조건 협상 (1회)</summary>'+[['fee','수수료 -2%p'],['window','창구 +15일'],['mg','최소 보장금 +15%']].map(([k,v])=>mdBtn(v+' · '+mdMoney(f,.15)+' / 2일','mdNegotiate('+JSON.stringify(k)+')',s.negotiated)).join('')+'</details>';
+ h+=mdSelect('개봉 전략','plan',o.plans.map(k=>[k,MD_DATA.releasePlans[k].name]),s.plan)+'<small>'+esc(MD_DATA.releasePlans[s.plan].note)+'</small>'+mdSelect('홍보 예산 한도','budget',(s.selected==='SELF'?[8]:[8,16,30,45]).map(v=>[v,mdMoney(f,v)]),s.budget)+mdSelect('배급사의 홍보비 부담 비율','split',[[0,'제작사 전액'],[.5,'50% 분담'],[1,'배급사 최대 부담']],s.split)+'<small>제작사 직접 홍보비 '+mdMoney(f,c.pp)+' · 배급사 선지출 '+mdMoney(f,c.pd)+' · 기타 직접비 '+mdMoney(f,c.other)+'</small><p><small>배급사가 대신 낸 홍보비는 무료 지원금이 아닙니다. 극장 수익에서 먼저 회수하고 남은 금액을 정산합니다. 최소 보장금은 이후 수익과 중복 지급되지 않습니다.</small></p></div>';
  
  if(s.festival)h+='<p class="gold">'+esc(s.festival.name+' · '+(s.festival.selected?'선정':'불발 / 마켓 전환'))+'</p>';
  h+='<div class="card"><h3>관객과 캠페인</h3>'+mdSelect('주 관객','target',MD_TARGETS.map((v,i)=>[i,v]),s.target)+mdSelect('보조 관객','secondary',MD_TARGETS.map((v,i)=>[i,v]),s.secondary)+'<p>선택 캠페인 '+s.campaigns.length+' · 총 예산 '+mdMoney(f,mdTotal(f))+' / '+mdMoney(f,s.budget)+'</p>'+['작품성 중심','균형 홍보','스타·스펙터클'].map((v,i)=>mdBtn(v+' 프리셋','mdPreset('+i+')',false,s.goal===i?'primary':'')).join('')+'<details open><summary>캠페인 직접 편성 (최대 6개 + A/B)</summary>';
  for(const z of MD_DATA.campaigns){const selected=s.campaigns.some(x=>x.id===z.id);h+='<div class="card"><b>'+esc(z.name)+'</b><p class="muted">'+esc(z.note)+' · '+z.days+'일 · '+mdMoney(f,z.cost)+'</p>'+mdBtn(selected?'✓ 선택됨 · 취소':'추가','mdToggleCampaign('+JSON.stringify(z.id)+')',!selected&&!mdCampaignOK(f,z),selected?'primary':'')+'</div>'}
  h+='</details><p>예상 도달 '+Math.round((ex.awareness-1)*100)+'% · 기대 불일치 '+Math.round(ex.loss*100)+'% · 준비 '+Math.max(0,...s.campaigns.map(x=>MD_C.get(x.id).days))+'일 + 계약 조율 '+s.days+'일</p></div>';
- if(s.plan!=='stream'){h+='<details class="card" data-md-rights '+(typeof document!=='undefined'&&document.querySelector('[data-md-rights]')?.open?'open':'')+'><summary>해외 지역 판권 및 후속 창구</summary><p>1차 계약 지역은 중복 판매할 수 없습니다.</p>';for(let r=0;r<6;r++){const rr=mdRegionOffer(f,r),current=s.regionDeals[r];h+='<div class="card"><h3>'+MD_REG[r]+'</h3>';if(rr){h+='<small>'+esc(rr.name)+' · 접근 '+rr.access+'</small><p>'+esc(current?.kind==='fixed'?'확정 판매':current?.kind==='variable'?'변동 정산':'미판매')+'</p>'+mdBtn('고정 판매 '+mdMoney(f,rr.fixed),'mdRegion('+r+',"fixed")',current?.kind==='fixed')+mdBtn('변동 계약 '+Math.round(rr.fee*100)+'%','mdRegion('+r+',"variable")',current?.kind==='variable')+mdBtn('권리 보존','mdRegion('+r+',"none")',!current)}else h+='<p>1차 극장 계약 포함</p>';for(const [ch,label] of [['home',s.year<2000?'홈비디오 / VHS':s.year<2005?'DVD / 홈비디오':'PVOD / 홈비디오'],['svod','SVOD'],['tv','TV']]){if(ch==='svod'&&s.year<2015)continue;let v=s.followups[r+'|'+ch];if(ch==='svod'&&!v){for(const pr of MD_DATA.distributors.filter(x=>x.scope==='stream'&&x.from<=s.year&&s.year<=x.to))h+=mdBtn(mdName(pr,s.year)+' · 후속 SVOD 계약','mdFollow('+r+',"svod","fixed",'+JSON.stringify(pr.id)+')')}else h+=mdBtn(label+(v?' '+mdMoney(f,v.amount)+' · 계약 해제':' · 후속 라이선스 견적 및 예약'),'mdFollow('+r+','+JSON.stringify(ch)+','+JSON.stringify(v?'none':'fixed')+')')}h+='</div>'}h+='</details>'}
+ if(s.plan!=='stream'){h+='<details class="card" data-md-rights '+(typeof document!=='undefined'&&document.querySelector('[data-md-rights]')?.open?'open':'')+'><summary>해외 배급권 판매 및 TV·온라인 계약</summary><p>지역별 극장 상영 권리를 판매합니다. 확정 판매는 계약 수익을 확보하지만 그 지역 흥행 추가 수익은 포기합니다. 확보된 금액은 최종 정산에 포함되고 지금 당장 제작 예산이 늘어나지는 않습니다. 수익 배분은 흥행에 따라 받으며 보장은 없습니다. 보유는 아직 판매하지 않아 해당 지역 극장 매출이 발생하지 않을 수 있습니다. TV·온라인 권리는 극장 상영권과 별도로 계약합니다.</p>';for(let r=0;r<6;r++){const rr=mdRegionOffer(f,r),current=s.regionDeals[r];h+='<div class="card"><h3>'+MD_REG[r]+'</h3>';if(rr){h+='<small>'+esc(rr.name)+' · 상영망 '+rr.access+'/100</small><p>흥행 수익 배분 시 현 시점 예상 제작사 극장 수입 '+mdMoney(f,mdBase(s.snapshot)*MD_W[r]*(.25+.75*rr.access/100)*MD_RENT[r]*(1-rr.fee))+' (흥행 결과에 따라 변동, 보장 없음)</p><p>'+esc(current?.kind==='fixed'?'확정 판매':current?.kind==='variable'?'변동 정산':'미판매')+'</p>'+mdBtn('확정 금액 판매 '+mdMoney(f,rr.fixed)+' · 추가 극장 수익 없음','mdRegion('+r+',"fixed")',current?.kind==='fixed')+mdBtn('흥행 수익 배분 · 배급 수수료 '+Math.round(rr.fee*100)+'%','mdRegion('+r+',"variable")',current?.kind==='variable')+mdBtn('판매하지 않기','mdRegion('+r+',"none")',!current)}else h+='<p>1차 극장 계약 포함</p>';for(const [ch,label] of [['home',s.year<2000?'홈비디오 / VHS':s.year<2005?'DVD / 홈비디오':'PVOD / 홈비디오'],['svod','SVOD'],['tv','TV']]){if(ch==='svod'&&s.year<2015)continue;let v=s.followups[r+'|'+ch];if(ch==='svod'&&!v){for(const pr of MD_DATA.distributors.filter(x=>x.scope==='stream'&&x.from<=s.year&&s.year<=x.to))h+=mdBtn(mdName(pr,s.year)+' · 후속 SVOD 계약','mdFollow('+r+',"svod","fixed",'+JSON.stringify(pr.id)+')')}else h+=mdBtn(label+(v?' '+mdMoney(f,v.amount)+' · 계약 해제':' · 방영·온라인 공개권 판매 견적'),'mdFollow('+r+','+JSON.stringify(ch)+','+JSON.stringify(v?'none':'fixed')+')')}h+='</div>'}h+='</details>'}
  h+='<div class="card"><h3>개봉 캘린더</h3>'+mdSelect('개봉 월 (변경 시 '+mdMoney(f,.75)+')','month',Array.from({length:12},(_,i)=>[i+1,(i+1)+'월']),s.month)+'<p>'+(bxState(f)?'시즌 ':s.year+'년 ')+s.month+'월 '+s.week+'주 · 경쟁 압력 '+Math.round((bxState(f)?bxPreviewPressure(f):1-mdCompetition(f))*100)+'%</p>'+mdCompetitors(f).map(x=>'<p class="muted">'+esc(x.title+' · '+x.genre+' · '+MD_REG[x.region]+' · '+(x.releaseMonth?x.releaseMonth+'월 ':'')+x.week+'주 · 기대 '+x.expect)+'</p>').join('')+'</div>';
  if(s.pending!=null){const event=MD_DATA.events[s.pending];h+='<div class="card" data-md-event><h3>'+esc(event[0])+'</h3><p>'+esc(event[1])+'</p>'+mdBtn(event[2],'mdEventChoice(0)')+mdBtn(event[3],'mdEventChoice(1)')+'</div>'}
- if(ledger){let forecast=[.835,.975,1.115].map(v=>{let q=mdDemand(f,ledger,v),by=bxState(f)?bxForecast(f,q,ledger):mdMonthly(f,q,ledger).reduce((a,row)=>a.map((x,i)=>x+row[i]),Array(6).fill(0));return mdSettlement(f,by,ledger)});h+='<div class="card"><h3>계약 전 예상 정산</h3>'+forecast.map((v,i)=>'<div class="row"><small>'+['하위 10%','중앙값','상위 10%'][i]+'</small><b>'+money(v.gross)+' / '+money(v.profit)+'</b></div>').join('')+'<small>극장 매출 / 제작사 예상 순손익 · 감독 홍보 준비비 및 돌발 상황의 최종 확정 전 추정</small><p>보장 수익 '+mdMoney(f,s.plan==='stream'?o.license:o.mg)+' · 최소 P&amp;A '+mdMoney(f,MD_MIN[s.plan])+'</p></div>'}
+ if(ledger){let forecast=[.835,.975,1.115].map(v=>{let q=mdDemand(f,ledger,v),by=bxState(f)?bxForecast(f,q,ledger):mdMonthly(f,q,ledger).reduce((a,row)=>a.map((x,i)=>x+row[i]),Array(6).fill(0));return mdSettlement(f,by,ledger)});h+='<div class="card"><h3>계약 전 예상 정산</h3>'+forecast.map((v,i)=>'<div class="row"><small>'+['하위 10%','중앙값','상위 10%'][i]+'</small><b>'+money(v.gross)+' / '+money(v.profit)+'</b></div>').join('')+'<small>극장 매출 / 제작사 예상 순손익 · 감독 홍보 준비비 및 돌발 상황의 최종 확정 전 추정</small><p>보장 수익 '+mdMoney(f,s.plan==='stream'?o.license:o.mg)+' · 최소 홍보비 '+mdMoney(f,MD_MIN[s.plan])+'</p></div>'}
  h+='<p class="muted">'+esc(err||'이 계약과 홍보안을 잠그면 개봉이 시작됩니다. 기존 작품 점수는 변경되지 않습니다.')+'</p>'+mdBtn('최종 계약 및 개봉 확정','mdLock()',!!err,'primary')+'</section>';return h
 }
 function mdReleaseHTML(f){if(bxState(f)?.stage==='release')return bxReleaseHTML(f);const s=mdState(f);if(!s?.locked)return '';const o=mdOffer(s),gross=mdRound(f.months.reduce((a,b)=>a+b.gross,0));let h='<section class="card" data-md-release><h2>개봉 · '+f.months.length+'/12개월</h2><p>'+esc(mdName(mdDistributor(s),s.year))+' · '+esc(f.pattern)+' · '+s.releasePlan.releaseDate+'</p><div class="grid"><div class="card"><small>평론가 긍정</small><div class="big">'+f.crit+'%</div></div><div class="card"><small>관객 긍정</small><div class="big">'+f.audience+'%</div></div></div><div class="card"><small>누적 세계 극장 흥행</small><div class="big">'+money(gross)+'</div><p>MG / 라이선스 확정 '+money(s.advance)+'</p>'+f.months.map((m,i)=>'<div class="row"><small>'+(i+1)+'개월 차</small><b>'+money(m.gross)+'</b></div><div class="bar"><span style="width:'+Math.round(m.gross/Math.max(1,...f.months.map(x=>x.gross))*100)+'%"></span></div><small>'+esc(m.text)+'</small>').join('')+'</div>';
  if(s.plan==='stream')h+='<p>스트리밍 독점 · 극장 일반 매출 0 · 가상 도달지수 '+Math.round(s.releasePlan.demand.ex.awareness*mdDistributor(s).stats[5]/1.22)+'</p>';
- h+='<details><summary>지역별 누적 흥행 · 판권 원장</summary>'+MD_REG.map((r,i)=>'<p>'+r+' · '+money(s.grossByRegion[i])+'</p>').join('')+s.rightsLedger.map(x=>'<p class="muted">'+esc(MD_REG[x.region]+' · '+x.channel+' · '+x.start+'~'+x.end+'일 · '+x.kind)+'</p>').join('')+'</details>'+(s.laterOffer?'<div class="card" data-md-later><h3>후속 판권 제안</h3><p>'+esc(MD_REG[s.laterOffer.region]+' · '+s.laterOffer.channel)+' · '+mdMoney(f,s.laterOffer.amount)+'</p>'+mdBtn('확정 계약','mdLaterChoice(0)')+mdBtn('권리 보존','mdLaterChoice(1)')+'</div>':'')+mdBtn('다음 달 진행','month()',!!s.laterOffer,'primary')+'</section>';return h}
+ h+='<details><summary>지역별 누적 흥행 · 판권 원장</summary>'+MD_REG.map((r,i)=>'<p>'+r+' · '+money(s.grossByRegion[i])+'</p>').join('')+s.rightsLedger.map(x=>'<p class="muted">'+esc(MD_REG[x.region]+' · '+x.channel+' · '+x.start+'~'+x.end+'일 · '+x.kind)+'</p>').join('')+'</details>'+(s.laterOffer?'<div class="card" data-md-later><h3>추가 방영·온라인 공개권 제안</h3><p>'+esc(MD_REG[s.laterOffer.region]+' · '+s.laterOffer.channel)+' · '+mdMoney(f,s.laterOffer.amount)+'</p>'+mdBtn('확정 계약','mdLaterChoice(0)')+mdBtn('권리 보존','mdLaterChoice(1)')+'</div>':'')+mdBtn('다음 달 진행','month()',!!s.laterOffer,'primary')+'</section>';return h}
 function mdResultHTML(f){let s=mdState(f),r=s?.settlement;if(!r)return '';return '<section class="card" data-md-result><h3>마케팅·배급 최종 정산</h3><p>'+esc(mdName(mdDistributor(s),s.year))+' · '+esc(MD_DATA.releasePlans[s.plan].name)+' · '+(bxState(f)?'시대 통합 시장':s.year+'년')+'</p><p>세계 극장 총매출 '+money(r.gross)+'<br>극장 수취 '+money(r.theater)+' (MG '+money(r.mg)+' 포함)<br>1차 대여료 '+money(r.mainRent)+' · 배급 수수료 '+money(r.fee)+'<br>배급사 P&amp;A 회수 약정 '+money(r.pd)+'<br>후속/고정 라이선스 '+money(r.rights)+'<br>제작사 직접 비용 '+money(r.producerCost)+'<br>최종 순이익 <b>'+money(r.profit)+'</b></p><p>기말 미수금 추정 '+money(r.balanceDue)+' (최종 손익에 포함)<br>정산 지연 '+r.delay+'개월</p><details><summary>권역별 매출 및 계약</summary>'+r.receipts.map(x=>'<div class="row"><span>'+MD_REG[x.region]+'</span><b>'+money(x.gross)+'</b></div>').join('')+s.rightsLedger.map(x=>'<p>'+esc(MD_REG[x.region]+' · '+x.channel+' · '+x.owner+' · '+x.kind)+'</p>').join('')+'</details><details><summary>캠페인·이벤트 기록</summary>'+s.campaigns.map(x=>'<p>'+esc(MD_C.get(x.id).name)+' · '+mdMoney(f,x.cost)+'</p>').join('')+s.incidentLog.map(x=>'<p>'+esc(MD_DATA.events[x.id][0]+' · '+MD_DATA.events[x.id][x.choice+2])+'</p>').join('')+'</details></section>'}
 
 /* BOX OFFICE V2 — era-independent fictional slate. All currency is M USD.
@@ -231,7 +231,7 @@ function bxReleaseHTML(f){let b=bxState(f),s=mdState(f),m=b.models[0],row=b.rows
  if(row){h+='<h3>북미 주간 박스오피스 · 이번 경쟁군</h3>'+row.chart.map((x,i)=>'<div class="row"><span>'+ (i+1)+'. '+esc(x.title)+'</span><b>'+money(x.gross)+'</b></div>').join('')+'<details><summary>지역별 관객 · 상영관 · 매출</summary>'+MD_REG.map((x,i)=>'<p>'+x+' · '+row.screens[i].toLocaleString()+' 스크린 · '+money(row.gross[i])+'</p>').join('')+'</details><details><summary>주간 흥행 기록</summary>'+b.rows.map((x,i)=>'<div class="row"><small>'+(i+1)+'주</small><b>'+money(x.total)+'</b></div>').join('')+'</details>'}
  h+='<details><summary>가상 경쟁 제작사 및 출연진</summary>'+b.rivals.map(x=>'<div class="card"><b>'+esc(x.title)+'</b><p>'+BX_STUDIOS[x.studio]+' · '+esc(x.genre)+' · '+money(x.cost)+' · '+esc(MD_D.get(x.distributor)?.name||'')+'</p><p>'+esc(nameKR(x.director.name))+' / '+esc(x.cast.map(c=>nameKR(c.name)+' ('+c.year+')').join(' · '))+'</p><small>기대 '+x.hype+' · 평론 '+x.crit+' · 관객 '+x.aud+'</small></div>').join('')+'</details>';
  if(b.pending){let e=BX_EVENTS[b.pending.id];h+='<div class="card" data-bx-event><h3>'+e[0]+'</h3><p>추가 투자 한도 '+money(Math.max(0,Math.min(8-b.spend,s.budget-mdTotal(f))))+' · 계약 변경 없이 남은 수요만 활용</p>'+[...new Set([e[3],e[4],14])].map(i=>mdBtn(BX_ACTIONS[i][0]+' · '+money(BX_ACTIONS[i][1])+(i===14?'':' · '+BX_ACTIONS[i][4]+'주 / 상영 '+Math.round((BX_ACTIONS[i][2]-1)*100)+'% / 수요 '+Math.round((BX_ACTIONS[i][3]-1)*100)+'%'),'bxChoose('+i+')',b.spend+BX_ACTIONS[i][1]>8||!mdCanSpend(f,BX_ACTIONS[i][1]))).join('')+'</div>'}
- if(s.laterOffer)h+='<div class="card" data-md-later><h3>후속 판권 제안</h3><p>'+esc(MD_REG[s.laterOffer.region]+' · '+s.laterOffer.channel)+' · '+money(s.laterOffer.amount)+'</p>'+mdBtn('확정 계약','mdLaterChoice(0)')+mdBtn('권리 보존','mdLaterChoice(1)')+'</div>';
+ if(s.laterOffer)h+='<div class="card" data-md-later><h3>추가 방영·온라인 공개권 제안</h3><p>'+esc(MD_REG[s.laterOffer.region]+' · '+s.laterOffer.channel)+' · '+money(s.laterOffer.amount)+'</p>'+mdBtn('확정 계약','mdLaterChoice(0)')+mdBtn('권리 보존','mdLaterChoice(1)')+'</div>';
  h+='<p>현장 대응 지출 '+money(b.spend)+' · 누적 정산 '+f.months.length+'/12개월</p>'+mdBtn(b.week<26&&s.plan!=='stream'?'다음 주 진행':'다음 달 정산','month()',!!b.pending||!!s.laterOffer,'primary')+(b.week>=4&&b.week<26&&s.plan!=='stream'?mdBtn('최대 4주 자동 진행 (이벤트 발생 시 중단)','bxAdvance(F(),true)',!!b.pending||!!s.laterOffer):'')+'</section>';return h}
 const bxOriginalResultHTML=mdResultHTML;
 mdResultHTML=function(f){let h=bxOriginalResultHTML(f),b=bxState(f);if(b?.stage!=='done')return h;return h+'<section class="card" data-bx-result><h3>BOX OFFICE V2 최종 성적표</h3><p>'+esc(b.pattern)+' · ROI '+b.roi+'% · 관객 '+Math.round(b.admissions/10000)+'만 · 북미 1위 '+b.rank1+'주</p><p>'+esc(b.achievements.join(' · ')||'특별 업적 없음')+'</p><p>1년 유산 잠재력 '+b.legacy.potential+' / 100 · 5년·10년 평가는 향후 커리어 시간 경과에 예약</p><details><summary>경쟁작 최종 흥행</summary>'+b.rivals.slice().sort((a,c)=>c.gross-a.gross).map(x=>'<p>'+esc(x.title)+' · '+money(x.gross)+'</p>').join('')+'</details></section>'}
@@ -270,12 +270,12 @@ for(const z of AW_FEST)z[2]=awOrder(z[2].flatMap(k=>k==='lead'||k==='support'?[k
 for(const z of AW_SHOW)z[3]=awOrder(z[3].flatMap(k=>k==='lead'||k==='support'?[k+'M',k+'F']:[k]));
 const AW_ACTIONS=[
  ['none','무캠페인',0,[],0],
- ['fyc','FYC 광고',.8,['picture','director','lead','support','writing','camera','edit','music','ensemble'],3],
+ ['fyc','시상식 투표권자 대상 홍보',.8,['picture','director','lead','support','writing','camera','edit','music','ensemble'],3],
  ['screen','특별 시사회',.65,['picture','ensemble','writing'],5],
  ['actor','배우 인터뷰',.45,['lead','support','ensemble'],6],
- ['director','감독 Q&A',.4,['director','picture','writing'],5],
+ ['director','감독 질의응답',.4,['director','picture','writing'],5],
  ['critic','평론가 집중 홍보',.35,['picture','writing','camera','edit','music'],4],
- ['focus','특정 부문 집중',.55,[],8]
+ ['focus','특정 수상 부문 집중 홍보',.55,[],8]
 ];
 const AW_HEAD=['평론가 재평가','경쟁작의 막판 추격','캠페인 피로','관객 입소문','조합의 관심','기술 부문 재조명'];
 const awMean=a=>a.length?a.reduce((s,n)=>s+n,0)/a.length:65;
@@ -329,7 +329,7 @@ function awScore(f,show,k,c,round){
  let v=c.score,weight=id==='globe'?.24:id==='pga'||(festival&&ix===4)?.30:id==='critics'||festival?.23:.10;
  v=v*(1-weight)+weight*(id==='globe'?c.hype:id==='pga'||(festival&&ix===4)?c.aud:c.crit);
  if(festival){if(a.festival.circuitV4){const j=a.festival.jury;v+=(c.crit-c.aud)*j.art/100+(k==='director'||k==='writing'?(c.score-75)*j.craft/10:0);if(k==='picture'||k==='grand'||k==='jury')v+= (c.crit-75)*j.original/100;}const fest=AW_FEST[ix];if(fest?.[2]&&fest[3].includes(c.genre))v+=3;if(c.id==='player'){const p=d7Profile(f.director);if(p&&MD_FEST[ix])v+=d7FestivalAffinity(MD_FEST[ix][3],p)*.45;if(ix===0&&s.snapshot.cost<35)v+=4;}}
- const prior=a.momentum[c.id+'|'+k]||0;
+ const prior=round?.circuitV5?0:a.momentum[c.id+'|'+k]||0;
  v+=Math.min(5,prior)*1.1;
  if(c.id==='player'){
  const campaign=round?.action;
@@ -346,7 +346,7 @@ function awOdds(f,show,k,round,only=null){
 function awNominate(f,show,round){
  const seed=mdState(f).seed;round.categories={};round.predictions={};
  for(const k of awOrder(show[3])){
- const all=awOdds(f,show,k,round);round.predictions[k]=all.map(c=>({id:c.id,prob:c.prob}));let nominees=all.map(c=>({...c,v:c.rating+(mdHash(seed,'awNom:'+show[0]+k+c.id)-.5)*20})).sort((x,y)=>y.v-x.v).slice(0,show[0]==='festival'&&awState(f).festival.circuitV4?all.length:5);
+ const all=awOdds(f,show,k,round);round.predictions[k]=all.map(c=>({id:c.id,prob:c.prob}));let nominees=all.map(c=>({...c,v:c.rating+(mdHash(seed,'awNom:'+show[0]+(round.circuitV5?':'+round.id:'')+k+c.id)-.5)*20})).sort((x,y)=>y.v-x.v).slice(0,show[0]==='festival'&&awState(f).festival.circuitV4?all.length:5);
  round.categories[k]={nominees:nominees.map(c=>({id:c.id,title:c.title,person:c.person})),winner:null};
  }
  round.stage='nominees';
@@ -357,10 +357,10 @@ function awResolve(f,show,round){
  const used=new Set(),strict=show[0]==='festival'&&a.festival.circuitV4&&[1,2,3].includes(a.festival.id);
  const order=strict?Object.keys(round.categories).reverse():Object.keys(round.categories);
  for(const k of order){const cat=round.categories[k];
- let eligible=cat.nominees.map(c=>c.id).filter(id=>!strict||!used.has(id));if(!eligible.length)eligible=cat.nominees.map(c=>c.id);let odds=awOdds(f,show,k,round,eligible),r=mdHash(seed,'awWin:'+show[0]+k),winner=odds[odds.length-1];
+ let eligible=cat.nominees.map(c=>c.id).filter(id=>!strict||!used.has(id));if(!eligible.length)eligible=cat.nominees.map(c=>c.id);let odds=awOdds(f,show,k,round,eligible),r=mdHash(seed,'awWin:'+show[0]+(round.circuitV5?':'+round.id:'')+k),winner=odds[odds.length-1];
  for(const c of odds){r-=c.prob;if(r<=0){winner=c;break}}
  cat.winner=winner.id;used.add(winner.id);cat.odds=odds.map(c=>({id:c.id,prob:c.prob}));
- a.momentum[winner.id+'|'+k]=(a.momentum[winner.id+'|'+k]||0)+1;
+ if(!round.circuitV5)a.momentum[winner.id+'|'+k]=(a.momentum[winner.id+'|'+k]||0)+1;
  if(winner.id==='player')f.awards.push(show[1]+' · '+awLabel(show,k,a.festival)+(winner.person?' · '+winner.person:''));
  }
  round.stage='result';round.wins=Object.values(round.categories).filter(c=>c.winner==='player').length;
@@ -465,7 +465,7 @@ function awPanel(f,show,r){
  let h='<section class="card" data-awards-v2><div class="eyebrow">AWARDS SEASON V2</div><h2>'+esc(show[1])+'</h2><p>'+esc(show[4])+' · '+AW_HEAD[r.event]+'</p><small>'+(fest?'공식 경쟁 부문 기반 · 가상 폐막식':'게임용 시즌 · 남녀 주연·조연 부문 분리')+'</small>';
  if(r.stage==='brief'){
  if(fest)return h+fvBrief(f,show,r)+mdBtn('경쟁 부문 공개 · 폐막식 준비','awAdvance()',false,'primary')+'</section>';
- h+='<p>시상식 캠페인 가용 '+mdMoney(f,Math.max(0,Math.min(8-a.spent,s.budget-mdTotal(f))))+' · 누적 '+mdMoney(f,a.spent)+'</p><h3>예상 판세 (후보 발표 전)</h3>'+awOdds(f,show,show[3][0],r).slice(0,5).map(c=>{const past=AW_SHOW.filter(z=>z[2]<show[2]).reverse().map(z=>a.rounds[z[0]]?.predictions?.[show[3][0]]).find(Boolean),prior=past?.find(x=>x.id===c.id),delta=prior?Math.round((c.prob-prior.prob)*100):0;return '<div class="row"><span>'+esc(c.title)+'</span><b>'+Math.round(c.prob*100)+'%'+(prior?' ('+(delta>0?'+':'')+delta+'%p)':'')+'</b></div>'}).join('')+'<h3>캠페인 전략 선택</h3>'+AW_ACTIONS.slice(0,6).map((ac,i)=>mdBtn(ac[1]+' · '+mdMoney(f,ac[2]),'awAct('+i+')',!awCan(f,i))).join('')+'<details><summary>특정 부문 집중</summary>'+show[3].map(k=>mdBtn(AW_CATS[k]+' · '+mdMoney(f,AW_ACTIONS[6][2]),'awAct(6,"'+k+'")',!awCan(f,6))).join('')+'</details>';
+ h+='<p>시상식 홍보 가능 금액 '+mdMoney(f,Math.max(0,Math.min(8-a.spent,s.budget-mdTotal(f))))+' · 누적 '+mdMoney(f,a.spent)+'</p><h3>예상 판세 (후보 발표 전)</h3>'+awOdds(f,show,show[3][0],r).slice(0,5).map(c=>{const past=AW_SHOW.filter(z=>z[2]<show[2]).reverse().map(z=>a.rounds[z[0]]?.predictions?.[show[3][0]]).find(Boolean),prior=past?.find(x=>x.id===c.id),delta=prior?Math.round((c.prob-prior.prob)*100):0;return '<div class="row"><span>'+esc(c.title)+'</span><b>'+Math.round(c.prob*100)+'%'+(prior?' ('+(delta>0?'+':'')+delta+'%p)':'')+'</b></div>'}).join('')+'<h3>캠페인 전략 선택</h3>'+AW_ACTIONS.slice(0,6).map((ac,i)=>mdBtn(ac[1]+' · '+mdMoney(f,ac[2]),'awAct('+i+')',!awCan(f,i))).join('')+'<details><summary>특정 수상 부문 집중 홍보</summary>'+show[3].map(k=>mdBtn(AW_CATS[k]+' · '+mdMoney(f,AW_ACTIONS[6][2]),'awAct(6,"'+k+'")',!awCan(f,6))).join('')+'</details>';
  }else if(r.stage==='nominees'){h+='<h3>'+(fest?'경쟁작 심사 완료':'후보 명단 확정')+'</h3><p>부문별 경쟁작이 무대에서 순서대로 공개됩니다.</p>'+mdBtn('시상식 입장','awAdvance()',false,'primary')}
  else if(r.stage==='ceremony')h+=awStage(f,show,r);
  else if(r.stage==='result')h+='<h3>'+r.nominations+'개 후보 · '+r.wins+'개 수상</h3>'+awTable(f,show,r)+mdBtn('시상식 종료 · 다음 일정','awAdvance()',false,'primary');
@@ -485,7 +485,7 @@ mdReleaseHTML=function(f){awInit(f);const z=awPending(f);return z?fvFeedbackHTML
 function awCareerHTML(){
  const films=S.history.filter(x=>awState(x)),board=new Map(),filmRows=[];
  for(const f of films){
-   const a=awState(f),rounds=[...(a.festival?.categories?[a.festival]:[]),...Object.values(a.rounds)],tot={title:f.title,noms:0,wins:0,oscar:a.rounds.oscar?.wins||0};
+   const a=awState(f),rounds=[...(a.festival?.categories?[a.festival]:[]),...Object.values(a.rounds),...(f.festivalV5?.rounds||[]).filter(x=>!x.legacy&&x.categories)],tot={title:f.title,noms:0,wins:0,oscar:a.rounds.oscar?.wins||0};
    for(const r of rounds)for(const [k,c] of Object.entries(r.categories||{})){
     if(c.nominees.some(x=>x.id==='player'))tot.noms++;
     if(c.winner!=='player')continue;tot.wins++;
@@ -514,7 +514,7 @@ const CL_ACTIONS=[
  {id:'hold',name:'현 전략 유지',cost:0,cap:1,demand:1,days:1,tip:'비용 없이 자연 입소문을 확인'},
  {id:'talk',name:'관객 추천 캠페인',cost:.35,cap:1.04,demand:1.13,days:2,tip:'만족도가 높은 관객의 입소문 활용'},
  {id:'screen',name:'상영관 추가 협상',cost:.85,cap:1.30,demand:1.05,days:2,tip:'높은 좌석 점유율에 대응'},
- {id:'critic',name:'감독 GV·평론 집중',cost:.45,cap:1.10,demand:1.14,days:3,tip:'평단 및 작품성 중심 관객 공략'},
+ {id:'critic',name:'감독과의 대화·평론 홍보',cost:.45,cap:1.10,demand:1.14,days:3,tip:'평단 및 작품성 중심 관객 공략'},
  {id:'digital',name:'디지털 광고 집중',cost:.70,cap:1.04,demand:1.19,days:2,tip:'기대 대비 만족이 낮으면 효율 감소'},
  {id:'fan',name:'배우·팬 특별 상영',cost:.30,cap:1.12,demand:1.12,days:2,tip:'대표 연기와 팬덤을 활용'},
  {id:'region',name:'현지 시장 집중 확대',cost:.65,cap:1.32,demand:1.15,days:3,tip:'상영권이 있는 해외 지역 하나에 집중'},
@@ -854,3 +854,179 @@ const fvOldAct=awAct;
 awAct=function(i,target){const f=F(),show=awPending(f);if(!show||!AW_ACTIONS[i])return fvOldAct(i,target);const key=target||show[3][0],r=awRound(f,show);if(r.stage!=='brief')return fvOldAct(i,target);const odds=awOdds(f,show,key,r).find(x=>x.id==='player')?.prob||0;fvOldAct(i,target);const after=awState(f)?.rounds[show[0]];if(after?.stage==='nominees'&&after.action?.i===i&&r.stage==='nominees'){const next=awOdds(f,show,key,after).find(x=>x.id==='player')?.prob||0;fvNote(f,{title:show[1]+' · '+AW_ACTIONS[i][1],text:'지출 '+mdMoney(f,AW_ACTIONS[i][2])+' · '+AW_CATS[key]+' 수상 판세 '+Math.round(odds*100)+'% → '+Math.round(next*100)+'% · 실제 후보 '+Object.values(after.categories).filter(c=>c.nominees.some(n=>n.id==='player')).length+'개 · 수상 여부는 폐막 발표에서 확정'});update();fvFocus()}};
 const fvOldAdvanceV4=bxAdvance;
 bxAdvance=function(f=F(),fast=false){const prior=bxState(f)?.week;const result=fvOldAdvanceV4(f,fast);if(prior!==bxState(f)?.week&&f.releaseFeedbackV4?.entries?.length)fvFocus();return result};
+
+// V5 · five independent fictional festival invitations. No extra automatic fees or premiere calendar overrides.
+const V5_FEST_ORDER=[0,1,2,3,4];
+function v5Prepare(f){
+ const s=mdState(f),a=awInit(f);if(!s||!a||s.stage!=='plan'||s.locked||f.festivalV5)return;
+ const rounds=V5_FEST_ORDER.map((id,i)=>{
+  const prob=fvProbability(f,id),eligible=(s.snapshot.runtime||0)>=FV_RULES[id].min,selected=eligible&&mdHash(s.seed,'v5:invite:'+id)<prob;
+  if(a.festival?.id===id)return {id,legacy:true,selected:a.festival.selected,prob:a.festival.prob,stage:'legacy',due:i+1};
+  return {id,circuitV4:true,circuitV5:true,prob,eligible,selected,stage:selected?'brief':eligible?'rejected':'ineligible',due:i+1,event:Math.floor(mdHash(s.seed,'v5:jury:'+id)*AW_HEAD.length),jury:fvJury(f,id)};
+ });
+ f.festivalV5={version:1,rounds};
+ if(s.plan==='festival'&&!s.festival){
+  const r=rounds.find(x=>x.selected);s.festival={id:r?.id??0,name:r?AW_FEST[r.id][0]:'국제 영화제',code:r?MD_FEST[r.id][3]:null,selected:!!r,market:!r,prob:r?.prob||0,autoV5:true};
+  if(!r)s.plan='platform';
+ }
+}
+function v5FestPending(f){return f?.phase==='release'&&f.festivalV5?.rounds.find(r=>!r.legacy&&r.selected&&r.stage!=='done'&&r.due<=f.months.length)||null}
+function v5FestShow(r){return awFestShow({festival:r})}
+function v5WithFest(f,r,fn){const a=awState(f),old=a.festival;a.festival=r;try{return fn()}finally{a.festival=old}}
+const v5OldPending=awPending;
+awPending=function(f){const r=v5FestPending(f);return r?v5FestShow(r):v5OldPending(f)};
+const v5OldRound=awRound;
+awRound=function(f,show){return show[0]==='festival'?v5FestPending(f)||awState(f).festival:v5OldRound(f,show)};
+const v5OldCeremony=awCurrentCeremony;
+awCurrentCeremony=function(){const f=F(),r=v5FestPending(f);return r?(r.stage==='ceremony'?{f,r,show:v5FestShow(r)}:null):v5OldCeremony()};
+const v5OldAwAdvance=awAdvance;
+awAdvance=function(){const f=F(),r=v5FestPending(f);if(!r)return v5OldAwAdvance();
+ const show=v5FestShow(r);v5WithFest(f,r,()=>{if(r.stage==='brief')awNominate(f,show,r);else if(r.stage==='nominees'){awResolve(f,show,r);awBegin(r)}
+ else if(r.stage==='ceremony')awNext(r);else if(r.stage==='result'){r.stage='done';r.finishedWeek=bxState(f)?.week||0;if(!r.pulsed){r.pulsed=true;awBoost(f,r.wins)}}});v5Sync(f);update();
+};
+const v5OldAwAct=awAct;
+awAct=function(i,target){if(v5FestPending(F()))return;return v5OldAwAct(i,target)};
+const v5OldBrief=fvBrief;
+fvBrief=function(f,show,r){const h=v5OldBrief(f,show,r);return r.circuitV5?h.replace(FV_RULES[r.id].premiere,'게임용 통합 시즌 · 여러 영화제의 독립 초청 허용').replace('프리미어 / 기자 시사회','기자 시사회'):h};
+const v5OldScore=awScore;
+awScore=function(f,show,k,c,r){const score=v5OldScore(f,show,k,c,r);return r?.circuitV5?score+(mdHash(mdState(f).seed,'v5:festival taste:'+r.id+':'+c.id+':'+k)-.5)*10:score};
+function v5FestivalHTML(f,full=false){
+ const circuit=f.festivalV5;if(!circuit)return '';
+ return '<section class="card" data-v5-festivals><h3>국제 영화제 자동 출품 · 5곳</h3><small>게임 속 통합 시즌 · 최초 공개 독점 규정 완화 · 자동 출품료 없음</small>'+circuit.rounds.map(r=>{
+ const t=r.legacy?awState(f)?.festival||r:r, label=t.stage==='done'?'폐막 · '+(t.wins||0)+'개 수상':t.selected?(t.stage==='brief'?'초청 · '+r.due+'개월 차 예정':'심사 진행'):t.stage==='ineligible'?'장편 자격 없음':'초청 불발';
+ return '<div class="row"><span>'+AW_FEST[r.id][0]+'</span><b>'+label+'</b></div>'+(full&&t.categories?'<details><summary>'+AW_FEST[r.id][0]+' 경쟁작과 수상 내역</summary>'+v5WithFest(f,t,()=>awTable(f,v5FestShow(t),t))+'</details>':'')}).join('')+'</section>'
+}
+const v5OldFVEntry=fvEntryHTML;
+fvEntryHTML=function(f){if(!v5BrowserActive)return v5OldFVEntry(f);const s=mdState(f);if(!s||s.stage!=='plan')return '';return f.festivalV5?v5FestivalHTML(f):'<section class="card" data-v5-entry><h3>국제 영화제 자동 출품</h3><p>개봉 확정 시 선댄스·베를린·칸·베니스·토론토에 모두 자동 출품합니다. 개별 초청 및 폐막 시상은 개봉 후 순서대로 진행됩니다. 게임에서는 독점 최초 공개 규정을 완화하며 별도 출품료를 청구하지 않습니다.</p></section>'};
+const v5OldReady=mdReady;
+mdReady=function(f){const s=mdState(f);if(v5BrowserActive&&s?.plan==='festival'&&!s.festival){const original=s.plan;s.plan=mdOffer(s)?.plans.includes('platform')?'platform':original;try{const r=v5OldReady(f);return r==='영화제 선정 또는 플랫폼 전환이 필요합니다.'?'':r}finally{s.plan=original}}return v5OldReady(f)};
+
+// Reception is a deterministic interpretation of measured production evidence, not a second rating bonus.
+const V5_MEDIA=[['프레임 비평','작품성',0],['연기 저널','연기',2],['이야기의 기술','각본',0],['카메라와 컷','영상·편집',3],['사운드 스크린','음악',3],['극장가 리뷰','대중성',1],['독립영화 통신','독창성',0]];
+const V5_VOICES=['필름노트','오늘의극장','야간상영','엔딩크레딧','무비산책','컷마다','극장열두시','프레임수집','다시보기','팝콘일기','시네마일지','관객석'];
+function v5Evidence(f){
+ const s=mdState(f),q=s?.finalRating||s?.snapshot;if(!q)return [];
+ const out=[],add=(key,topic,score,good,bad)=>{if(Number.isFinite(score))out.push({key,topic,score:Math.round(score),good,bad})},a=q.stats;
+ add('story','각본',f.script||a[0],'이야기의 전개와 주제가 설득력을 갖췄다.','이야기의 연결이 매끄럽지 않아 집중하기 어려웠다.');
+ add('direction','연출',a[3],nameKR(f.director?.name||'감독')+' 감독의 장면 연출이 작품의 분위기를 단단히 잡는다.','장면마다 연출의 밀도가 고르지 않다.');
+ add('commercial','대중성',a[1],'이야기를 따라가기 수월하고 몰입감이 좋다.','장르에서 기대했던 재미를 찾기 어려웠다.');
+ (f.performance||[]).filter(x=>Number.isFinite(x.score)&&f.cast?.[x.slot]).forEach(x=>{const c=f.cast[x.slot],n=nameKR(c.name),role=spRole(f,x.slot)?.name||('배역 '+(x.slot+1));add('actor:'+x.slot,'연기',x.score,n+'의 '+role+' 연기가 인물에게 설득력을 준다.',n+'의 '+role+' 연기는 감정선이 충분히 전달되지 않았다.')});
+ (f.scenes||[]).forEach((x,i)=>{const n=spScene(f,i)?.name||'장면 '+(i+1);add('scene:'+i,'영상·편집',x.score,(x.signature?'명장면으로 남은 ':'')+n+' 장면의 표현이 인상 깊다.',n+' 장면은 전체 흐름에서 다소 힘이 빠진다.')});
+ const rw=f.screenplay?.rewriteV4;if(rw?.choice)add('rewrite','각본',f.script||a[0],nameKR(f.director.name)+'의 각본 수정('+rw.proposal+')이 영화의 색깔을 뚜렷하게 만든다.','각본 수정 방향('+rw.proposal+')이 원안의 균형을 흔든 듯하다.');
+ const cs=(f.scenes||[]).map((x,i)=>sceneChemistry(spSceneSlots(f,i).map(j=>f.cast?.[j]).filter(Boolean),f)).filter(x=>x.value>0);
+ if(cs.length){const i=(f.scenes||[]).findIndex((x,j)=>sceneChemistry(spSceneSlots(f,j).map(k=>f.cast?.[k]).filter(Boolean),f).value>0),ps=spSceneSlots(f,i).map(j=>f.cast[j]).filter(Boolean).map(x=>nameKR(x.name));add('chem','연기',a[2],ps.slice(0,3).join('·')+'의 공동 장면에서 연기 호흡이 돋보인다.','공동 장면의 연기 호흡이 기대만큼 자연스럽지 않았다.')};
+ const post=f.postV2,d=post?.draft,p=postProfile(f);
+ for(const [role,topic] of [['C','영상·편집'],['E','영상·편집'],['M','음악']]){const crew=POST_CREW_MAP.get(post?.contracts?.[role]?.id);if(!crew)continue;const score=role==='M'?(a[0]+a[3]+awMean(crew.stats))/3:role==='E'?(a[0]+a[3]+awMean(crew.stats))/3:(a[3]+awMean(crew.stats))/2;add('crew:'+role,topic,score,nameKR(crew.name)+'의 '+POST_ROLE[role].replace('감독','')+' 작업이 영화의 결을 살린다.',nameKR(crew.name)+'의 '+POST_ROLE[role].replace('감독','')+' 작업은 작품과 완전히 어우러지지는 않는다.')}
+ if(d&&p){const end=d.ending==='base'?p.base:p.variants.find(x=>x.id===d.ending)?.label;const grammar=POST_GRAMMARS[d.grammar]?.name;
+ add('grammar','영상·편집',a[3],grammar+' 방식이 장면의 호흡을 살린다.',grammar+' 방식 탓에 흐름을 따라가기 쉽지 않았다.');
+ if(end)add('ending','각본',a[0],end+' 결말은 이야기를 되돌아보게 한다.',end+' 결말에는 납득하기 어려운 면이 있었다.');
+ const music=POST_ENH.find(x=>d.enh?.includes(x.id)&&x.cat==='음악');if(music)add('music','음악',(a[0]+a[3])/2,music.name+' 음악 연출이 장면의 분위기를 살렸다.',music.name+' 음악 연출은 일부 장면에서 지나치게 느껴졌다.');
+ }
+ if(d&&!out.some(x=>x.topic==='음악'))add('music:basic','음악',(a[0]+a[3])/2,'기본 음악과 소리의 배치가 장면에 자연스럽게 어울린다.','기본 음악과 소리의 배치가 장면을 충분히 살리지 못했다.');
+ const rt=q.runtime||115,base=p?.runtime||115,pace=mdCl(a[1]-Math.max(0,rt-base-4)*.65-Math.max(0,base-rt-12)*.35,25,100);
+ add('runtime','대중성',pace,rt+'분의 상영시간이 영화의 완성도에 어울린다.',rt+'분의 상영시간은 이야기의 호흡에 비해 부담스럽다.');
+ add('art','작품성',a[0],'작품 전체에 일관된 주제 의식이 느껴진다.','주제 의식과 장면 구성 사이의 간극이 아쉽다.');
+ add('original','독창성',bxState(f)?.dna?.[5]||spValues(f)?.[1]||a[0],'익숙한 장르 안에서도 새로운 표현을 찾아냈다.','장르적 관습을 벗어나는 장면이 드물다.');
+ return out
+}
+function v5Critics(f,e){const s=mdState(f),q=s.finalRating||s.snapshot;return V5_MEDIA.map(([name,topic,axis],i)=>{
+ const pool=e.filter(x=>x.topic===topic),all=pool.length?pool:e,rank=all.slice().sort((a,b)=>b.score-a.score),best=rank[0],weak=rank.at(-1);
+ const score=Math.round(mdCl(q.crit*.57+q.stats[axis]*.22+awMean(all.map(x=>x.score))*.21+(mdHash(s.seed,'v5:critic:'+i)-.5)*16,15,100));
+ const main=score>=76?best:weak,other=e.filter(x=>x.key!==main.key).sort((a,b)=>a.score-b.score)[i%Math.min(5,Math.max(1,e.length-1))];
+ return {name,topic,score,text:(main.score>=76?main.good:main.bad)+(other&&other.score<76?' '+other.bad:''),evidence:main.key}
+ })}
+function v5Audience(f,e,week,previous){
+ const b=bxState(f),s=mdState(f),q=s.finalRating||s.snapshot,m=b?.models?.[0],row=b?.rows?.[week-1],past=b?.rows?.[week-2],seen=new Set(previous.map(x=>x.text)),out=[];
+ const mood=mdCl(q.aud+(m?((m.sat-m.expect)*.18):0)+(past?.total&&row?.total?mdCl((row.total/past.total-1)*4,-4,4):0),15,99);
+ for(let j=0;j<3;j++){const n=(week*3+j),idx=Math.floor(mdHash(s.seed,'v5:aud:'+n)*e.length),tone=j===0?10:j===1?-12:0;
+ for(let t=0;t<e.length*2;t++){const facet=e[(idx+t)%e.length],value=mdCl(mood*.55+facet.score*.45+tone+(mdHash(s.seed,'v5:stars:'+n)-.5)*16,10,100),stars=Math.round(mdCl(value/20,.5,5)*2)/2,positive=stars>=3.5&&facet.score>=72;
+ const suffix=['',' 개인적으로 '+(positive?'다시 보고 싶다.':'기대에는 못 미쳤다.'),positive?' 극장을 나오고도 계속 생각났다.':' 보고 나서도 아쉬움이 남는다.',positive?' 이 부분 때문에 추천할 만하다.':' 이 부분은 취향이 갈릴 것 같다.'][Math.floor((n+t)/e.length)%4];
+ const text=(positive?facet.good:facet.bad)+suffix;if(seen.has(text))continue;seen.add(text);
+ out.push({week,user:V5_VOICES[n%V5_VOICES.length]+String(10+Math.floor(mdHash(s.seed,'v5:user:'+n)*89)),stars,text,likes:Math.round(Math.max(1,Math.min(3000,(row?.admit||m?.admissions||1000)*.0003))*(.3+mdHash(s.seed,'v5:likes:'+n))),evidence:facet.key});break}
+ }return out
+}
+function v5News(f){const b=bxState(f),q=mdState(f)?.finalRating||mdState(f)?.snapshot,rows=b?.rows||[],news=[];
+ if(!q)return news;
+ news.push({key:'opening',week:0,title:q.crit>=85?'평단의 호평으로 출발':q.crit<68?'첫 평론에서 혹평이 이어지다':'엇갈리는 첫 평론',text:'가상 매체의 종합 평가 '+q.crit+'점 · 관객 초기 만족 '+q.aud+'점.'});
+ rows.forEach((r,i)=>{const p=rows[i-1];if(!i&&r.total>0)news.push({key:'first',week:1,title:r.rank===1?'개봉 첫 주 북미 1위':'첫 주 흥행 성적 공개',text:'세계 극장 매출 '+money(r.total)+' · '+r.admit.toLocaleString()+'명 관람.'});
+ else if(p?.total&&r.total>p.total*1.15&&r.total>.1)news.push({key:'rise:'+i,week:i+1,title:'입소문 흥행 역주행',text:'전주 '+money(p.total)+' → '+money(r.total)+' · '+Math.round((r.total/p.total-1)*100)+'% 상승.'});
+ else if(p?.total>.5&&r.total<p.total*.48)news.push({key:'fall:'+i,week:i+1,title:'극장가에서 빠르게 힘을 잃다',text:'전주 대비 '+Math.round((1-r.total/p.total)*100)+'% 감소. 실제 주간 매출 기준.'});
+ });
+ for(const x of b?.events||[]){const e=BX_EVENTS[x.id];if(e)news.push({key:'event:'+x.id,week:x.week,title:e[0],text:'배급팀 대응: '+BX_ACTIONS[x.action][0]+' · 추가 비용 '+money(x.cost)})}
+ for(const r of f.festivalV5?.rounds||[])if(r.stage==='done')news.push({key:'fest:'+r.id,week:r.finishedWeek??r.due*4,title:AW_FEST[r.id][0]+(r.wins?' 수상 소식':' 경쟁 부문 폐막'),text:r.wins?'우리 영화 '+r.wins+'개 부문 수상.':'수상에는 이르지 못했다.'});
+ for(const [id,r] of Object.entries(awState(f)?.rounds||{}))if(r.stage==='done')news.push({key:'aw:'+id,week:(AW_SHOW.find(x=>x[0]===id)?.[2]||0)*4,title:(AW_SHOW.find(x=>x[0]===id)?.[1]||id)+(r.wins?' 수상':' 결과 발표'),text:r.nominations+'개 후보 · '+r.wins+'개 수상'});
+ const upcoming=awPending(f);if(upcoming){const r=awRound(f,upcoming);if(r?.stage==='nominees'||r?.stage==='ceremony'){const count=Object.values(r.categories||{}).filter(c=>c.nominees.some(x=>x.id==='player')).length,prob=r.predictions?.picture?.find(x=>x.id==='player')?.prob;news.push({key:'race:'+upcoming[1],week:b?.week||0,title:upcoming[1]+' 판세 공개',text:count+'개 부문 경쟁 진입'+(prob!=null?' · 작품상 초기 판세 '+Math.round(prob*100)+'%':'')+' · 결과는 발표 전입니다.'})}}
+ if(f.result)news.push({key:'settlement',week:52,title:f.result.profit<0?'제작비 회수에 실패하다':'제작비 회수에 성공하다',text:'최종 극장 매출 '+money(f.result.gross)+' · 순손익 '+money(f.result.profit)});
+ return news.sort((a,b)=>b.week-a.week);
+}
+function v5Sync(f){const s=mdState(f),b=bxState(f);if(!s?.locked||!b?.models)return null;
+ const until=Math.min(26,s.plan==='stream'?f.months.length:b.rows.length);let v=f.receptionV5;
+ if(v?.version===1&&v.through>=until){v.news=v5News(f);return v}const e=v5Evidence(f);if(!e.length)return null;
+ if(!v||v.version!==1)v=f.receptionV5={version:1,critics:v5Critics(f,e),audience:[],through:0,autoSpend:0,auto:[],news:[]};
+ for(let w=v.through+1;w<=until;w++){if(s.plan==='stream'||b.rows[w-1]?.admit>0)v.audience.push(...v5Audience(f,e,w,v.audience));v.through=w}
+ v.news=v5News(f);return v
+}
+
+const V5_MAJOR=new Set([2,3,10,11,12,14,16,20,22,23,25,26,28,30,32,33,34,36]);
+function v5Major(f){const p=bxState(f)?.pending;return !!p&&V5_MAJOR.has(p.id)}
+function v5Auto(f){
+ const b=bxState(f),v=v5Sync(f);if(!v||!clWeekOpen(f)||b.week<1||b.week%3!==1||v.auto.some(x=>x.week===b.week))return;
+ const options=CL_ACTIONS.filter(a=>a.cost>0).map(a=>{const q=clQuote(f,a.id);return {q,p:q?.allowed?clProject(f,q):null}}).filter(x=>x.p&&x.q.cost+v.autoSpend<=2.001&&x.p.net>.15&&x.p.gross>.2).sort((a,b)=>b.p.net-a.p.net);
+ const opt=options[0];if(opt){const before=clRelease(f).decisions.length;clDecide(opt.q.a.id,b.week);if(clRelease(f).decisions.length>before){v.autoSpend=mdRound(v.autoSpend+opt.q.cost);v.auto.push({week:b.week,name:opt.q.a.name,cost:opt.q.cost});return}}
+ v.auto.push({week:b.week,name:'기본 홍보 유지',cost:0})
+}
+function v5Advance(limit=4){
+ const f=F(),b=bxState(f),s=mdState(f);if(f?.phase!=='release'||!b||!s||awPending(f)||s.laterOffer||v5Major(f))return;
+ for(let i=0;i<Math.min(4,Math.max(1,limit));i++){
+  if(f.phase!=='release'||awPending(f)||s.laterOffer||v5Major(f))break;
+  if(b.pending)bxChoose(14); // routine incident: no additional spend, natural impact preserved
+  if(b.pending)break;
+  v5Auto(f);const before=b.week,months=f.months.length;bxAdvance(f,false);
+  v5Sync(f);if(b.week===before&&f.months.length===months)break;
+ }
+ v5Sync(f);const h=S.history.find(x=>mdState(x)?.seed===s.seed&&x.title===f.title);if(f.phase==='done'&&h)h.receptionV5=clCopy(f.receptionV5);update();
+ if(typeof document!=='undefined')document.querySelector?.('[data-v5-release]')?.scrollIntoView?.({block:'start'});
+}
+function v5ReviewsHTML(f,archive=false){
+ const v=v5Sync(f);if(!v)return '';const q=mdState(f).finalRating||mdState(f).snapshot,mean=v.audience.length?v.audience.reduce((n,x)=>n+x.stars,0)/v.audience.length:0;
+ const latest=v.audience.slice(-6).reverse(),critics=v.critics;
+ const style='<style>.v5-review{border-top:1px solid #ffffff23;padding:12px 0;overflow-wrap:anywhere}.v5-score{font-size:1.5rem;font-weight:700}.v5-stars{color:#e9bb6a;letter-spacing:1px}.v5-feed button{min-height:44px}.v5-news{border-left:3px solid #a79877;padding-left:12px;margin:12px 0}.v5-review p{margin:6px 0}</style>';
+ const audienceItem=x=>'<article class="v5-review" data-v5-comment><div class="row"><b>'+esc(x.user)+'</b><span class="v5-stars">'+('★'.repeat(Math.floor(x.stars)))+(x.stars%1?'½':'')+' '+x.stars.toFixed(1)+'</span></div><p>'+esc(x.text)+'</p><small>개봉 '+x.week+'주 차 · 공감 '+x.likes.toLocaleString()+'</small></article>';
+ const reviewItem=x=>'<article class="v5-review" data-v5-critic><div class="row"><b>'+esc(x.name)+'</b><b class="'+(x.score>=80?'good':x.score<65?'':'gold')+'">'+x.score+'/100</b></div><small>'+esc(x.topic)+' 전문</small><p>'+esc(x.text)+'</p></article>';
+ return style+'<section class="card v5-feed" data-v5-reviews><h2>'+esc(f.title)+' · 관람 기록</h2><p>'+esc(genreLabel(f))+' · '+(q.runtime||115)+'분 · '+esc(nameKR(f.director?.name||'감독 미상'))+'</p><small>게임 속 가상 매체와 관객의 평가입니다. 실제 인물의 발언이 아니며 영화의 원래 점수를 추가로 변경하지 않습니다.</small><div class="grid"><div class="card"><small>평론가 평가</small><div class="v5-score">'+q.crit+'/100</div></div><div class="card"><small>관객 만족도</small><div class="v5-score">'+q.aud+'/100</div></div><div class="card"><small>표본 평균 별점</small><div class="v5-score">'+(mean?mean.toFixed(1)+'/5':'공개 전')+'</div></div></div><h3>전문 평론</h3>'+critics.slice(0,3).map(reviewItem).join('')+'<details '+(archive?'open':'')+'><summary>나머지 전문 매체 ('+(critics.length-3)+')</summary>'+critics.slice(3).map(reviewItem).join('')+'</details><h3>관객 한줄평 · '+v.audience.length+'개</h3>'+(latest.length?latest.map(audienceItem).join(''):'<p>첫 관객 반응은 실제 개봉 성적이 집계된 후 공개됩니다.</p>')+(v.audience.length>6?'<details><summary>이전 한줄평 '+(v.audience.length-6)+'개</summary>'+v.audience.slice(0,-6).reverse().map(audienceItem).join('')+'</details>':'')+'</section>'
+}
+function v5NewsHTML(f,full=false){const v=f.receptionV5;if(!v)return '';const news=v.news||[];const item=x=>'<article class="v5-news" data-v5-news><small>'+(x.week===0?'시사회':x.week===52?'1년 결산':'개봉 '+x.week+'주 전후')+'</small><h3>'+esc(x.title)+'</h3><p>'+esc(x.text)+'</p></article>';
+ return '<section class="card"><h2>영화계 소식</h2><small>게임 내 실제 흥행·수상 기록에 기반한 가상 기사</small>'+news.slice(0,4).map(item).join('')+(news.length>4?'<details '+(full?'open':'')+'><summary>이전 소식 '+(news.length-4)+'건</summary>'+news.slice(4).map(item).join('')+'</details>':'')+'</section>'}
+function v5IncidentHTML(f){const b=bxState(f),s=mdState(f),p=b.pending;if(!p||!v5Major(f))return '';const e=BX_EVENTS[p.id];
+ return '<section class="card" data-bx-event data-v5-major><h2>제작자의 결단 · '+esc(e[0])+'</h2><p>현재 상황: '+(e[5]>1?'관심과 수요가 늘어나고 있습니다.':e[5]<1?'기존 수요가 줄어드는 상황입니다.':'현재 시장의 변화를 지켜보고 있습니다.')+' 자연 발생 효과는 이미 반영됐습니다. 대응 여부를 결정하세요.</p><p>추가 투자 가능 '+money(Math.max(0,Math.min(8-b.spend,s.budget-mdTotal(f))))+'</p>'+[...new Set([e[3],e[4],14])].map(i=>{const a=BX_ACTIONS[i];return '<div class="card"><b>'+esc(a[0])+'</b><p>'+money(a[1])+' · '+(i===14?'추가 비용 없이 자연 흐름 유지':a[4]+'주 · 목표 상영 요청 '+Math.round((a[2]-1)*100)+'% · 목표 수요 '+Math.round((a[3]-1)*100)+'% · 실패 가능')+'</p>'+mdBtn('이 대응 선택','bxChoose('+i+')',b.spend+a[1]>8||!mdCanSpend(f,a[1]))+'</div>'}).join('')+'</section>'
+}
+function v5RightsHTML(f){const s=mdState(f),o=s?.laterOffer;if(!o)return '';return '<section class="card" data-md-later><h2>추가 공개권 판매 제안</h2><p>'+esc(MD_REG[o.region])+' · '+({svod:'온라인 구독 서비스',tv:'TV 방영',home:'가정용 영상'}[o.channel]||o.channel)+' · '+money(o.amount)+'</p><p>판매하면 확정 수익을 정산에 포함합니다. 거절하면 이 권리는 보유하지만 이번 제안의 수익은 받지 못합니다.</p>'+mdBtn('확정 금액 판매','mdLaterChoice(0)',false,'primary')+mdBtn('판매하지 않기','mdLaterChoice(1)')+'</section>'}
+function v5ReleaseHTML(f){const b=bxState(f),s=mdState(f),v=v5Sync(f);if(!v||!b?.models)return v5OldReleaseHTML(f);
+ const r=v5FestPending(f),show=awPending(f),m=b.models[0],last=b.rows.at(-1);
+ const top='<section class="card" data-v5-release data-md-release><h2>'+esc(f.title)+' · 개봉 이후</h2><p>'+ (b.week<26&&s.plan!=='stream'?'개봉 '+b.week+'주 경과':'개봉 '+f.months.length+'개월 경과')+' · 정산 '+f.months.length+'/12개월</p><div class="grid"><div class="card"><small>세계 극장 누적 매출</small><b class="big">'+money(clSum(m.gross))+'</b></div><div class="card"><small>관객</small><b class="big">'+Math.round(m.admissions/10000).toLocaleString()+'만 명</b></div></div>'+(last?'<p>최근 주간 매출 '+money(last.total)+' · 북미 '+(last.rank?last.rank+'위':'순위권 밖')+'</p>':'<p>첫 주 성적을 기다리고 있습니다.</p>')+'<p>배급팀이 일상 홍보를 자동 운영합니다. 주요 사건·시상식·추가 계약에서만 멈춥니다.</p>'+mdBtn((b.week>=26||s.plan==='stream'?'최대 4개월':'최대 4주')+' 진행 · 주요 사건에서 정지','v5Advance(4)',!!show||v5Major(f)||!!s.laterOffer,'primary','data-v5-run')+mdBtn(b.week>=26||s.plan==='stream'?'1개월씩 살펴보기':'1주씩 살펴보기','v5Advance(1)',!!show||v5Major(f)||!!s.laterOffer,'','data-v5-one')+'</section>';
+ let urgent=show?(r?v5WithFest(f,r,()=>awPanel(f,show,r)):awPanel(f,show,awRound(f,show))):v5IncidentHTML(f)+v5RightsHTML(f);
+ let chart='<details class="card"><summary>흥행 상세 기록 및 경쟁작</summary>'+b.rows.slice().reverse().map((x,i)=>'<p>'+(b.rows.length-i)+'주 · '+money(x.total)+' · 북미 '+(x.rank||'–')+'위 · 좌석 점유율 '+x.occupancy+'%</p>').join('')+b.rivals.map((x,i)=>'<p>'+esc(x.title)+' · '+esc(x.genre)+' · 누적 '+money(clSum(b.models[i+1]?.gross||[]))+'</p>').join('')+'</details>';
+ let auto='<details class="card"><summary>자동 배급 운영 · 사용 '+money(v.autoSpend)+'</summary><p>예상 수익이 양수일 때만 투자하며 자동 추가 투자 한도는 $2M입니다. 전체 기존 예산 한도도 적용합니다.</p>'+v.auto.slice().reverse().map(x=>'<p>'+(x.week+1)+'주 · '+esc(x.name)+' · '+money(x.cost)+'</p>').join('')+'</details>';
+ let impact=fvFeedbackHTML(f),lastEvent=b.events.at(-1),immediate=!!impact&&lastEvent?.week===b.week&&V5_MAJOR.has(lastEvent.id);return top+urgent+(immediate?impact:'')+v5NewsHTML(f)+v5ReviewsHTML(f)+v5FestivalHTML(f)+chart+auto+(impact&&!immediate?'<details class="card"><summary>대응 결과와 실제 수익 기여도</summary>'+impact+'</details>':'')+awSummary(f)
+}
+const v5OldReleaseHTML=mdReleaseHTML;
+mdReleaseHTML=function(f){return v5BrowserActive&&bxState(f)?.models?v5ReleaseHTML(f):v5OldReleaseHTML(f)};
+let v5ArchiveIndex=-1;
+function v5Archive(f){const v=v5Sync(f);if(!v)return '';const index=S.history.indexOf(f),p=f.studioV3,x=p&&clStudio()?.catalog.find(z=>z.id===p.id),legacy=x?.legacy||f.legacyV3;
+ return '<details class="card" id="v5-archive-'+index+'" data-v5-archive '+(index===v5ArchiveIndex||f===F()?'open':'')+'><summary>영화 기록관 · '+esc(f.title)+'</summary><h2>'+esc(f.title)+'</h2><p>'+esc(genreLabel(f))+' · 감독 '+esc(nameKR(f.director?.name||''))+'</p><p>제작비 '+money(f.cost)+' · 극장 매출 '+money(f.result?.gross||0)+' · 순손익 '+money(f.result?.profit||0)+'</p><h3>출연진과 연기 기록</h3>'+ (f.cast||[]).filter(Boolean).map(c=>'<p>'+esc(nameKR(c.name))+' · '+esc(spRole(f,c.slot)?.name||'배역 '+(c.slot+1))+' · '+(f.performance?.find(x=>x.slot===c.slot)?.score??'미기록')+'</p>').join('')+'<h3>제작진</h3>'+Object.entries(f.postV2?.contracts||{}).map(([role,c])=>'<p>'+esc(POST_ROLE[role]||role)+' · '+esc(nameKR(POST_CREW_MAP.get(c.id)?.name||'기본 제작팀'))+'</p>').join('')+'<h3>대표 장면</h3>'+(f.scenes||[]).map((s,i)=>'<p>'+esc(spScene(f,i)?.name||'장면 '+(i+1))+' · '+s.score+'점'+(s.signature?' · 명장면':'')+'</p>').join('')+v5ReviewsHTML(f,true)+v5NewsHTML(f,true)+v5FestivalHTML(f,true)+'<h3>수상 기록</h3>'+((f.awards||[]).length?f.awards.map(x=>'<p>'+esc(x)+'</p>').join(''):'<p>수상 기록 없음</p>')+(legacy?'<h3>시간에 따른 재평가</h3><p>개봉 당시 '+legacy.initial+'/100</p>'+legacy.checkpoints.map(k=>'<p>'+k.age+'년 후 · '+esc(k.label)+' · '+k.score+'/100</p>').join(''):'')+'</details>'
+}
+function v5OpenArchive(index){if(!S.history[index])return;v5ArchiveIndex=index;view='history';render();document.getElementById('v5-archive-'+index)?.scrollIntoView?.({block:'start'})}
+const v5OldResult=mdResultHTML;
+mdResultHTML=function(f){return (v5BrowserActive?v5Archive(f):'')+v5OldResult(f)};
+const v5OldStudio=clStudioHTML;
+clStudioHTML=function(){const h=v5OldStudio(),c=clStudio();if(!c?.catalog.length)return h;return h+'<details class="card"><summary>제작사 영화 기록관</summary>'+c.catalog.slice().reverse().map(x=>{const i=S.history.findIndex(f=>f.studioV3?.id===x.id);return i>=0?mdBtn(x.title+' · 관람 기록 열기','v5OpenArchive('+i+')'):''}).join('')+'</details>'};
+const V5_TERMS=[['P&A','배급·홍보비'],['MG','최소 보장금'],['FYC','시상식 홍보'],['ROI','투자 수익률'],['SVOD','구독형 온라인 공개'],['PVOD','유료 온라인 대여'],['VFX','시각 특수효과'],['GV','관객과의 대화'],['프리미어','최초 공개'],['픽업 촬영','보완 촬영'],['홀드오버','다음 주 상영 유지'],['파이널 컷','최종 편집 결정권'],['백엔드','흥행 추가 수익 배분'],['편집 문법','장면을 연결하는 편집 방식'],['러닝타임','상영시간'],['가안','임시 편집본'],['명예의 전당','명예의 전당']];
+function v5Plain(root){if(!root||typeof document.createTreeWalker!=='function')return;const walker=document.createTreeWalker(root,4);let n;while(n=walker.nextNode()){if(['SCRIPT','STYLE','TEXTAREA'].includes(n.parentElement?.tagName))continue;let x=n.nodeValue;for(const [a,b] of V5_TERMS)if(a!==b)x=x.replaceAll(a,b);if(x!==n.nodeValue)n.nodeValue=x}}
+let v5BrowserActive=false;
+function v5Install(){if(v5BrowserActive)return;v5BrowserActive=true;
+ const oldLock=mdLock,oldUpdate=update,oldRender=render;
+ mdLock=function(){const f=F();if(f?.phase==='marketing'&&mdState(f)?.stage==='plan'&&!mdState(f).locked){v5Prepare(f);if(mdState(f).plan==='festival'&&!mdState(f).festival?.selected)mdState(f).plan='platform'}const result=oldLock();if(f?.phase==='release'){v5Sync(f);update()}return result};
+ update=function(){const f=F();if(mdState(f)?.locked&&bxState(f)?.models){v5Sync(f);if(f.phase==='done'){const h=S.history.find(x=>mdState(x)?.seed===mdState(f).seed&&x.title===f.title);if(h)h.receptionV5=clCopy(f.receptionV5)}}return oldUpdate()};
+ render=function(){oldRender();const root=document.getElementById('app');v5Plain(root);if(view==='game'&&F()?.phase==='release'&&root){const nodes=[...root.querySelectorAll('[data-style-panel],[data-d7-panel]')];if(nodes.length){const details=document.createElement('details');details.className='card';const summary=document.createElement('summary');summary.textContent='제작 과정 및 감독 전략 기록';details.append(summary);nodes.forEach(n=>details.append(n));root.append(details)}}};render()
+}
+if(typeof document!=='undefined'&&typeof document.addEventListener==='function')document.addEventListener('DOMContentLoaded',v5Install,{once:true});
