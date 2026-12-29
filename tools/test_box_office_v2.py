@@ -245,8 +245,14 @@ with sync_playwright() as pw:
         assert page.evaluate('F().legacyV3.checkpoints.length===2&&!S.studioV3')
         page.get_by_role('button',name='명예의 전당',exact=True).tap()
     page.locator('[data-awards-career]').wait_for()
-    page.locator('[data-v5-archive] summary').first.tap()
-    assert page.locator('[data-v5-archive]').count()>=1
+    archive=page.locator('[data-v5-archive]').first
+    if not archive.evaluate('x=>x.open'):archive.locator('summary').first.tap()
+    archive.locator('[data-v5-open-film]').tap()
+    page.locator('[data-v5-close-film]').wait_for()
+    assert page.locator('[data-v5-archive]').count()==1
+    assert page.locator('[data-v5-critic]').count()==7
+    page.locator('[data-v5-close-film]').tap()
+    page.locator('[data-awards-career]').wait_for()
     width()
     assert not errors,errors
     print('RECEPTION V5 MOBILE PASS',a.engine,page.evaluate("JSON.stringify({distributor:S.history[0].marketingV2.selected,rights:S.history[0].marketingV2.rightsLedger.length,profit:S.history[0].result.profit,months:S.history[0].months.length})"),flush=True)
