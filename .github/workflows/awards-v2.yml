@@ -2,7 +2,7 @@ name: Awards V2 validation
 on:
   push:
     branches: [main]
-    paths: ['marketing-v2.js', 'tools/verify-awards-v2.cjs', 'tools/test_box_office_v2.py', '.github/workflows/awards-v2.yml']
+    paths: ['marketing-v2.js', 'crew-data.js', 'post-production-v2.js', 'tools/verify-crew-awards-v3.cjs', 'tools/verify-awards-v2.cjs', 'tools/test_box_office_v2.py', '.github/workflows/awards-v2.yml']
   workflow_dispatch:
 permissions:
   contents: read
@@ -15,6 +15,8 @@ jobs:
         with:
           node-version: 22
       - run: node tools/verify-awards-v2.cjs
+      - run: node tools/verify-crew-awards-v3.cjs
+      - run: node tools/verify-post-production-v2.cjs
   mobile:
     runs-on: ubuntu-latest
     strategy:
@@ -31,10 +33,14 @@ jobs:
       - name: Wait for exact public deployment
         shell: bash
         run: |
-          expected=$(sha256sum marketing-v2.js | cut -d' ' -f1)
           for i in $(seq 1 60); do
-            actual=$(curl -fsSL "https://cwj1119.github.io/cinema-legacy/marketing-v2.js?v=2" | sha256sum | cut -d' ' -f1)
-            if [ "$actual" = "$expected" ]; then exit 0; fi
+            matched=1
+            for asset in marketing-v2.js crew-data.js post-production-v2.js; do
+              expected=$(sha256sum "$asset" | cut -d' ' -f1)
+              actual=$(curl -fsSL "https://cwj1119.github.io/cinema-legacy/$asset?commit=${{ github.sha }}" | sha256sum | cut -d' ' -f1)
+              if [ "$actual" != "$expected" ]; then matched=0; fi
+            done
+            if [ "$matched" = 1 ]; then exit 0; fi
             sleep 10
           done
           exit 1

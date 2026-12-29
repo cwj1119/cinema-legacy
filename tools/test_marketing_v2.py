@@ -20,7 +20,7 @@ with sync_playwright() as pw:
     page.on('pageerror',lambda e:errors.append(str(e)))
     page.route('**/*',lambda r:r.continue_() if r.request.url.startswith(base) else r.abort())
     page.goto(base+'index.html',wait_until='domcontentloaded')
-    page.wait_for_function("typeof POST_CREW!=='undefined'&&POST_CREW.length===80")
+    page.wait_for_function("typeof POST_CREW!=='undefined'&&POST_CREW.length===130")
     page.locator('#genre').select_option('드라마')
     page.locator('#budget').select_option('180')
     page.locator('button[onclick="start()"]').click()
@@ -52,7 +52,7 @@ with sync_playwright() as pw:
         assert page.evaluate('document.documentElement.scrollWidth<=innerWidth'),page.evaluate('[document.documentElement.scrollWidth,innerWidth]')
     resolve()
     panel=page.locator('[data-post-role="C"]')
-    assert panel.locator('[data-post-candidate]').count()==3
+    assert panel.locator('[data-post-candidate]').count()==5
     offers=page.evaluate('JSON.stringify(F().postV2.offers.C)')
     page.reload(wait_until='domcontentloaded')
     assert page.evaluate('JSON.stringify(F().postV2.offers.C)')==offers
@@ -148,6 +148,7 @@ with sync_playwright() as pw:
                 previous=page.evaluate('JSON.stringify(F().awardsV2)')
                 page.reload(wait_until='domcontentloaded')
                 assert page.evaluate('JSON.stringify(F().awardsV2)')==previous
+            elif page.locator('[onclick="awSkip()"]').count():page.locator('[onclick="awSkip()"]').tap()
             else:page.locator('[data-awards-v2] [onclick="awAdvance()"]').tap()
             width()
             continue

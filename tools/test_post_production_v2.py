@@ -22,7 +22,7 @@ with sync_playwright() as pw:
     page.on('pageerror',lambda e:errors.append(str(e)))
     page.route('**/*',lambda r:r.continue_() if r.request.url.startswith(base) else r.abort())
     page.goto(base+'index.html',wait_until='domcontentloaded')
-    page.wait_for_function("typeof POST_CREW!=='undefined'&&POST_CREW.length===80")
+    page.wait_for_function("typeof POST_CREW!=='undefined'&&POST_CREW.length===130")
     page.locator('#genre').select_option('드라마')
     page.locator('#budget').select_option('180' if a.crew_case=='standard' else '70')
     page.locator('button[onclick="start()"]').click()
@@ -62,7 +62,7 @@ with sync_playwright() as pw:
         assert chosen['fee']>1.25
         assert '3.25' in page.locator('[data-post-budget="crew"]').inner_text()
     panel=page.locator('[data-post-role="C"]')
-    assert panel.locator('[data-post-candidate]').count()==3
+    assert panel.locator('[data-post-candidate]').count()==5
     offers=page.evaluate('JSON.stringify(F().postV2.offers.C)')
     page.reload(wait_until='domcontentloaded')
     assert page.evaluate('JSON.stringify(F().postV2.offers.C)')==offers

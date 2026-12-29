@@ -20,7 +20,7 @@ with sync_playwright() as pw:
     page.on('pageerror',lambda e:errors.append(str(e)))
     page.route('**/*',lambda r:r.continue_() if r.request.url.startswith(base) else r.abort())
     page.goto(base+'index.html',wait_until='domcontentloaded')
-    page.wait_for_function("typeof POST_CREW!=='undefined'&&POST_CREW.length===80")
+    page.wait_for_function("typeof POST_CREW!=='undefined'&&POST_CREW.length===130")
     page.locator('#genre').select_option('드라마')
     page.locator('#budget').select_option('180')
     page.locator('button[onclick="start()"]').click()
@@ -51,10 +51,13 @@ with sync_playwright() as pw:
         assert page.evaluate('document.documentElement.scrollWidth<=innerWidth'),page.evaluate('[document.documentElement.scrollWidth,innerWidth]')
     resolve()
     panel=page.locator('[data-post-role="C"]')
-    assert panel.locator('[data-post-candidate]').count()==3
+    assert panel.locator('[data-post-candidate]').count()==5
     offers=page.evaluate('JSON.stringify(F().postV2.offers.C)')
     page.reload(wait_until='domcontentloaded')
     assert page.evaluate('JSON.stringify(F().postV2.offers.C)')==offers
+    panel.locator('[data-post-reroll]').tap()
+    assert panel.locator('[data-post-reroll]').is_disabled()
+    assert not set(__import__('json').loads(offers)) & set(page.evaluate('F().postV2.offers.C'))
     panel.locator('[data-post-candidate]').first.get_by_text('상세 및 계약 조건',exact=True).click()
     panel.locator('[data-post-candidate]').first.get_by_text('일반 계약',exact=False).click()
     assert page.evaluate("F().postV2.contracts.C.id!=='house'")
@@ -138,7 +141,8 @@ with sync_playwright() as pw:
     page.reload(wait_until='domcontentloaded')
     assert page.evaluate("JSON.stringify(F().marketingV2.rightsLedger)")==before
     width()
-    for _ in range(110):
+    played_ceremony=False
+    for _ in range(150):
         if page.evaluate("F().phase==='done'"):break
         if page.locator('[data-awards-v2]').count():
             if page.locator('[onclick="awAct(0)"]').count():
@@ -148,16 +152,29 @@ with sync_playwright() as pw:
                 previous=page.evaluate('JSON.stringify(F().awardsV2)')
                 page.reload(wait_until='domcontentloaded')
                 assert page.evaluate('JSON.stringify(F().awardsV2)')==previous
+            elif page.locator('[data-aw-stage]').count():
+                if not played_ceremony:
+                    page.locator('[onclick="awReveal()"]').tap()
+                    page.locator('[data-aw-envelope]').wait_for()
+                    assert not page.locator('.aw-winner').count()
+                    page.locator('.aw-winner').wait_for(timeout=7000)
+                    assert page.locator('[data-aw-nominee]').count()==5
+                    page.reload(wait_until='domcontentloaded')
+                    assert page.locator('.aw-winner').count()==1
+                    played_ceremony=True
+                page.locator('[onclick="awSkip()"]').tap()
             else:page.locator('[data-awards-v2] [onclick="awAdvance()"]').tap()
             width()
             continue
         if page.locator('[data-bx-event]').count():page.locator('[data-bx-event] button').last.click()
         if page.locator('[data-md-later]').count():page.locator('[data-md-later] button').first.click()
         page.locator('[data-md-release] [onclick="month()"]').click()
+    assert played_ceremony
     assert page.evaluate("F().phase==='done'&&F().months.length===12&&F().result&&F().marketingV2.settlement&&F().boxOfficeV2.week===26")
     page.locator('[data-bx-result]').wait_for()
     width()
     page.reload(wait_until='domcontentloaded')
+    assert played_ceremony
     assert page.evaluate("F().phase==='done'&&F().marketingV2.settlement&&S.history[0].marketingV2.stage==='done'")
     assert page.evaluate('Object.keys(F().awardsV2.rounds).length===9 && F().awardsV2.spent<=8')
     page.get_by_role('button',name='명예의 전당',exact=True).tap()

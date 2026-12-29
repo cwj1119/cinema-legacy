@@ -240,7 +240,13 @@ mdResultHTML=function(f){let h=bxOriginalResultHTML(f),b=bxState(f);if(b?.stage!
 /* AWARDS V2 — timeless fictional competition; amounts in existing marketing units.
    The festival premiere is exclusive. Award calendar is compressed relative to release,
    not a claim about the real organizations' dates or qualification rules. */
-const AW_CATS={picture:'작품상',director:'감독상',lead:'주연상',support:'조연상',ensemble:'앙상블상',writing:'각본상',camera:'촬영상',edit:'편집상',music:'음악상'};
+const AW_FEMALE=new Set(["Adriana Barraza", "Alicia Silverstone", "Amy Adams", "Amy Ryan", "Anamaria Marinca", "Angela Bassett", "Angelina Jolie", "Anjelica Huston", "Anna Paquin", "Anne Hathaway", "Anne Parillaud", "Annette Bening", "Audrey Hepburn", "Audrey Tautou", "Bae Doona", "Björk", "Brenda Blethyn", "Brigitte Lin", "Cameron Diaz", "Carey Mulligan", "Carrie-Anne Moss", "Cate Blanchett", "Catherine Deneuve", "Catherine Keener", "Catherine Zeta-Jones", "Cecilia Roth", "Charlize Theron", "Chloë Sevigny", "Christina Ricci", "Claire Danes", "Claire Foy", "Connie Nielsen", "Constance Wu", "Courtney Love", "Demi Moore", "Diane Keaton", "Diane Lane", "Dianne Wiest", "Elisabeth Shue", "Ellen Burstyn", "Elsie Fisher", "Emily Blunt", "Emily Watson", "Emma Stone", "Emma Thompson", "Eva Green", "Faye Wong", "Felicity Huffman", "Fernanda Montenegro", "Frances McDormand", "Gabourey Sidibe", "Geena Davis", "Glenn Close", "Gong Li", "Gwyneth Paltrow", "Halle Berry", "Helen Hunt", "Helen Mirren", "Helena Bonham Carter", "Hilary Swank", "Holly Hunter", "Imelda Staunton", "Irène Jacob", "Isabelle Huppert", "Jamie Lee Curtis", "Jennifer Connelly", "Jennifer Hudson", "Jennifer Lopez", "Jeon Do-yeon", "Jeon Jong-seo", "Jessica Lange", "Joan Allen", "Joanna Kulig", "Jodie Foster", "Joey Wong", "Judi Dench", "Judy Davis", "Julia Roberts", "Julianne Moore", "Julie Christie", "Julie Delpy", "Julie Walters", "Juliette Binoche", "Juliette Lewis", "Jun Ji-hyun", "Kang Soo-yeon", "Kate Hudson", "Kate Winslet", "Katharine Hepburn", "Kathy Bates", "Kati Outinen", "Keira Knightley", "Kim Basinger", "Kim Hye-ja", "Kim Ok-vin", "Kirsten Dunst", "Kristen Stewart", "Kristin Scott Thomas", "Lady Gaga", "Laura Dern", "Laura Harring", "Laura Linney", "Lee Young-ae", "Linda Hamilton", "Lindsay Lohan", "Lorraine Bracco", "Lucy Liu", "Lupita Nyong'o", "Maggie Cheung", "Maggie Smith", "Marcia Gay Harden", "Maria Bello", "Marianne Jean-Baptiste", "Marion Cotillard", "Marisa Tomei", "Meg Ryan", "Megan Fox", "Melissa Leo", "Melissa McCarthy", "Mercedes Ruehl", "Meryl Streep", "Michelle Pfeiffer", "Michelle Williams", "Michelle Yeoh", "Miho Nakayama", "Milla Jovovich", "Mira Sorvino", "Mo'Nique", "Moon So-ri", "Mélanie Laurent", "Naomi Watts", "Natalie Portman", "Neve Campbell", "Nicole Kidman", "Olivia Colman", "Pam Grier", "Patricia Clarkson", "Penelope Cruz", "Pernilla August", "Rachel McAdams", "Rachel Weisz", "Reese Witherspoon", "Regina King", "Renee Zellweger", "Rinko Kikuchi", "Robin Wright", "Sakura Ando", "Sally Field", "Salma Hayek", "Sandra Bullock", "Saoirse Ronan", "Scarlett Johansson", "Sharon Stone", "Shim Eun-ha", "Shu Qi", "Sibel Kekilli", "Sigourney Weaver", "Sissy Spacek", "Sophie Marceau", "Sophie Okonedo", "Susan Sarandon", "Tang Wei", "Thomasin McKenzie", "Thora Birch", "Tilda Swinton", "Toni Collette", "Tran Nu Yen Khe", "Uma Thurman", "Vera Farmiga", "Viola Davis", "Whitney Houston", "Whoopi Goldberg", "Winona Ryder", "Yalitza Aparicio", "Zhang Ziyi", "Zoe Saldana", "Zooey Deschanel", "갤 가돗", "그레타 리", "김민희", "김태리", "나오미 스콧", "나오미 왓츠", "나오미 해리스", "나탈리 포트만", "노에미 메를랑", "니콜 키드먼", "다니엘 데드와일러", "다니엘라 베가", "다이앤 크루거", "다프네 킨", "더바인 조이 랜돌프", "데미 무어", "데이지 리들리", "레나테 레인스베", "레베카 퍼거슨", "레슬리 맨빌", "레아 세두", "레이디 가가", "레이첼 맥아담스", "레이첼 지글러", "레일라 하타미", "로라 던", "로리 멧캐프", "로자먼드 파이크", "로즈 번", "루니 마라", "루브나 아자발", "루스 네가", "루피타 뇽오", "르네 젤위거", "리즈 위더스푼", "릴리 글래드스톤", "릴리 로즈 뎁", "마가렛 퀄리", "마고 로비", "마리아 바칼로바", "마리아나 스피바크", "마리옹 코티야르", "마이키 매디슨", "매리앤 장바티스트", "메리 J. 블라이즈", "메릴 스트립", "멜리사 레오", "멜리사 맥카시", "모니카 바바로", "미셸 윌리엄스", "미아 고스", "미아 와시코브스카", "밀라 쿠니스", "밀리 앨콕", "바네사 커비", "베레니스 베조", "브리 라슨", "비르지니 에피라", "비올라 데이비스", "비키 크립스", "사레 바야트", "산드라 블록", "산드라 휠러", "샐리 필드", "샐리 호킨스", "샤를로트 갱스부르", "샤를리즈 테론", "샬롯 램플링", "서기", "세실 드 프랑스", "세이디 싱크", "소피 오코네도", "쉐일린 우들리", "스칼렛 요한슨", "스테파니 수", "시드니 플래니건", "시얼샤 로넌", "신시아 에리보", "아가타 쿠레샤", "아가트 루셀", "아나 데 아르마스", "아네트 베닝", "아델 에넬", "아델 엑사르코풀로스", "아리아나 그란데", "아리아나 드보즈", "아만다 사이프리드", "아콰피나", "안 도르발", "안야 테일러조이", "안저뉴 엘리스 테일러", "안젤리나 졸리", "알라나 하임", "알리시아 비칸데르", "알마 포이스티", "앤 다우드", "앤 해서웨이", "앨리슨 윌리엄스", "앨리슨 재니", "야스나 주리치치", "양자경", "언저뉴 엘리스테일러", "에마뉘엘 리바", "에밀리 블런트", "에이미 매디건", "에이미 아담스", "엘 패닝", "엘레나 아나야", "엘리자베스 데비키", "엘리자베스 모스", "엘리자베스 올슨", "엠마 스톤", "엠마 왓슨", "엠마 톰슨", "옐레나 랴도바", "오브리 플라자", "옥타비아 스펜서", "올리비아 콜먼", "올리비아 쿡", "우미 모사쿠", "윤여정", "윤정희", "이자벨 위페르", "인데 나바레트", "일라이자 스캔런", "잉가 입스도테르 릴리아스", "자오 타오", "자오슈전", "자흐라 아미르 에브라히미", "재클린 호세", "재키 위버", "전도연", "제니퍼 로렌스", "제니퍼 로페즈", "제니퍼 제이슨 리", "제시 버클리", "제시카 차스테인", "제이미 리 커티스", "젠데이아", "조 샐다나", "조디 코머", "조디 포스터", "조민수", "조여정", "조이 살다나", "조이 크래비츠", "주디 덴치", "줄리 델피", "줄리아 가너", "줄리아 로버츠", "줄리안 무어", "줄리앤 무어", "줄리엣 비노쉬", "체이스 인피니티", "카를라 소피아 가스콘", "캐리 멀리건", "캐서린 클린치", "커스틴 던스트", "커트리나 밸프", "케리 콘던", "케이트 블란쳇", "케이트 윈슬렛", "케이트 허드슨", "케일리 스패니", "쿠벤자네 월리스", "크리스틴 밀리오티", "크리스틴 스튜어트", "크리스틴 위그", "클레어 포이", "클로이 모레츠", "키이라 나이틀리", "타라지 P. 헨슨", "탕웨이", "테야나 테일러", "테일러 러셀", "틸다 스윈튼", "패트리샤 아퀘트", "페넬로페 크루즈", "페르난다 토레스", "펠리시티 존스", "프란시스 맥도먼드", "프랜시스 맥도먼드", "프랭키 코리오", "플로렌스 퓨", "헤일리 스타인펠드", "헬레나 본햄 카터", "헬레나 젱겔", "헬렌 헌트", "홀리 헌터", "홍 차우"]);
+const AW_MALE=new Set(["Aamir Khan", "Aaron Eckhart", "Adam Driver", "Adam Sandler", "Adrien Brody", "Ahn Sung-ki", "Al Pacino", "Alan Arkin", "Alan Rickman", "Albert Finney", "Alec Baldwin", "Alexandre Rodrigues", "Alfred Molina", "Andy Garcia", "Andy Lau", "Andy Serkis", "Anthony Hopkins", "Anthony Mackie", "Anthony Wong", "Antonio Banderas", "Arnold Schwarzenegger", "Ben Affleck", "Ben Foster", "Ben Kingsley", "Ben Stiller", "Benicio del Toro", "Benoît Magimel", "Bill Murray", "Bill Paxton", "Billy Bob Thornton", "Bob Gunton", "Brad Pitt", "Bradley Cooper", "Branko Đurić", "Brendan Fraser", "Brendan Gleeson", "Bruce Willis", "Bruno Ganz", "Burt Reynolds", "Casey Affleck", "Chadwick Boseman", "Charlie Chaplin", "Chazz Palminteri", "Choi Min-sik", "Chow Yun-fat", "Chris Cooper", "Chris Hemsworth", "Chris Pine", "Chris Tucker", "Christian Bale", "Christoph Waltz", "Christopher Plummer", "Christopher Walken", "Cillian Murphy", "Clint Eastwood", "Clive Owen", "Colin Farrell", "Colin Firth", "Cuba Gooding Jr.", "Daniel Auteuil", "Daniel Craig", "Daniel Day-Lewis", "Daniel Kaluuya", "Daniel Radcliffe", "Danny DeVito", "David Carradine", "David Strathairn", "David Thewlis", "Dennis Hopper", "Denzel Washington", "Djimon Hounsou", "Don Cheadle", "Donnie Yen", "Dustin Hoffman", "Ed Harris", "Eddie Murphy", "Edward Furlong", "Edward Norton", "Elijah Wood", "Elliot Page", "Emile Hirsch", "Eric Bana", "Ethan Hawke", "Ewan McGregor", "Forest Whitaker", "Frank Langella", "Gabriel Byrne", "Gael García Bernal", "Gary Oldman", "Gary Sinise", "Ge You", "Gene Hackman", "Geoffrey Rush", "George Clooney", "Gerard Butler", "Guy Pearce", "Gérard Depardieu", "Ha Jung-woo", "Haley Joel Osment", "Han Suk-kyu", "Harrison Ford", "Harvey Keitel", "Hayden Christensen", "Heath Ledger", "Henry Cavill", "Hugh Grant", "Hugh Jackman", "Hugo Weaving", "Humphrey Bogart", "Ian McKellen", "Irrfan Khan", "J. K. 시몬스", "Jack Black", "Jack Lemmon", "Jack Nicholson", "Jack Palance", "Jackie Chan", "Jackie Earle Haley", "Jake Gyllenhaal", "James Coburn", "James Cromwell", "James McAvoy", "James Woods", "Jamie Bell", "Jamie Foxx", "Jang Dong-gun", "Jared Leto", "Jason Momoa", "Jason Statham", "Javier Bardem", "Javier Cámara", "Jaye Davidson", "Jean Reno", "Jean-Claude Van Damme", "Jean-Louis Trintignant", "Jeff Bridges", "Jeff Daniels", "Jeff Goldblum", "Jeremy Irons", "Jeremy Renner", "Jet Li", "Jim Broadbent", "Jim Carrey", "Jim Caviezel", "Joaquin Phoenix", "Joe Pesci", "John C. Reilly", "John Cusack", "John David Washington", "John Goodman", "John Krasinski", "John Malkovich", "John Travolta", "John Turturro", "Johnny Depp", "Jon Voight", "Joseph Gordon-Levitt", "Josh Brolin", "Josh Hartnett", "Jude Law", "Kazunari Ninomiya", "Keanu Reeves", "Ken Watanabe", "Kevin Bacon", "Kevin Costner", "Kevin Spacey", "Kim Yoon-seok", "Koji Yakusho", "Laurence Fishburne", "Leandro Firmino", "Lee Byung-hun", "Lee Joon-gi", "Leon Lai", "Leonardo DiCaprio", "Leslie Cheung", "Liam Neeson", "Lily Franky", "Macaulay Culkin", "Mads Mikkelsen", "Mahershala Ali", "Mark Ruffalo", "Mark Wahlberg", "Marlon Brando", "Martin Landau", "Masahiro Motoki", "Mathieu Amalric", "Matt Damon", "Mel Gibson", "Michael B Jordan", "Michael Caine", "Michael Clarke Duncan", "Michael Douglas", "Michael Fassbender", "Michael J. Fox", "Michael Keaton", "Michael Sheen", "Michael Stuhlbarg", "Mickey Rourke", "Mike Myers", "Miki Manojlović", "Morgan Freeman", "N. T. 라마 라오 주니어", "Nathan Lane", "Nick Nolte", "Nicolas Cage", "Nigel Hawthorne", "Oliver Reed", "Owen Wilson", "Patrick Fugit", "Patrick Swayze", "Paul Dano", "Paul Giamatti", "Paul Newman", "Pete Postlethwaite", "Peter Stormare", "Philip Seymour Hoffman", "Pierce Brosnan", "Ralph Fiennes", "Rami Malek", "Raul Julia", "Ray Liotta", "Ricardo Darín", "Richard E. Grant", "Richard Farnsworth", "Richard Gere", "Richard Jenkins", "River Phoenix", "Robert Carlyle", "Robert De Niro", "Robert Downey Jr.", "Robert Duvall", "Robert Forster", "Robert Patrick", "Robert Pattinson", "Roberto Benigni", "Robin Williams", "Romain Duris", "Rowan Atkinson", "Russell Crowe", "Ryan Gosling", "Ryan Reynolds", "Sacha Baron Cohen", "Sam Elliott", "Sam Neill", "Sam Rockwell", "Sam Worthington", "Samuel L Jackson", "Samuel L. Jackson", "Saïd Taghmaoui", "Sean Astin", "Sean Bean", "Sean Connery", "Sean Penn", "Sergi López", "Sharlto Copley", "Shia LaBeouf", "Shin Ha-kyun", "Simon Pegg", "Sol Kyung-gu", "Song Kang-ho", "Stanley Tucci", "Stephen Chow", "Stephen Lang", "Stephen Rea", "Steve Buscemi", "Steve Carell", "Steve Martin", "Steven Yeun", "Sylvester Stallone", "Tadanobu Asano", "Tahar Rahim", "Takeshi Kaneshiro", "Takeshi Kitano", "Terence Stamp", "Terrence Howard", "Thomas Haden Church", "Tim Robbins", "Tim Roth", "Timothee Chalamet", "Timothy Spall", "Tobey Maguire", "Tom Cruise", "Tom Hanks", "Tom Wilkinson", "Tommy Lee Jones", "Toni Servillo", "Tony Leung", "Tony Leung Ka-fai", "Tyrin Turner", "Ulrich Mühe", "Ulrich Thomsen", "Val Kilmer", "Viggo Mortensen", "Vin Diesel", "Vincent Cassel", "Warren Beatty", "Wesley Snipes", "Will Ferrell", "Will Smith", "Willem Dafoe", "William H. Macy", "William Hurt", "Won Bin", "Woody Harrelson", "Wu Nien-jen", "Yoo Ah-in", "Yoo Ji-tae", "Yuya Yagira", "Zach Galifianakis", "Zachary Quinto", "Zain Al Rafeea", "Zhang Fengyi", "가이 피어스", "게리 올드만", "게리 올드먼", "게자 뢰리히", "견자단", "공유", "곽도원", "글렌 파월", "김윤석", "나우엘 페레스 비스카야르트", "니시지마 히데토시", "니콜라스 케이지", "니콜라스 홀트", "닉 놀테", "다니엘 데이 루이스", "다니엘 래드클리프", "다니엘 브륄", "다니엘 칼루야", "다니엘 크레이그", "데미안 비치르", "데브 파텔", "데이브 존스", "데이비드 오옐러워", "데이비드 존슨", "데이비드 코렌스웻", "덴젤 워싱턴", "델로이 린도", "드니 라방", "드웨인 존슨", "디에고 칼바", "딜런 오브라이언", "라이언 고슬링", "라이언 레이놀즈", "랄프 파인즈", "람 차란", "레슬리 오덤 주니어", "레오나르도 디카프리오", "로건 레먼", "로먼 그리핀 데이비스", "로버트 다우니 주니어", "로버트 듀발", "로버트 드 니로", "로버트 레드포드", "로버트 패틴슨", "루카 마리넬리", "루카스 헤지스", "리암 니슨", "리즈 아메드", "마이클 B. 조던", "마이클 섀넌", "마이클 세라", "마이클 케인", "마이클 키튼", "마이클 패스벤더", "마일스 케이턴", "마일스 텔러", "마크 라이런스", "마크 러팔로", "마크 월버그", "마티아스 쇼에나에츠", "마틴 프리먼", "마허샬라 알리", "매즈 미켈슨", "매튜 맥커너히", "맷 데이먼", "바그너 모라", "바크하드 압디", "박해일", "배리 키오건", "뱅상 랭동", "뱅상 카셀", "베네딕트 컴버배치", "베니시오 델 토로", "벤 멘델슨", "벤 스틸러", "벤 애플렉", "벤 킹슬리", "벤 포스터", "보 번햄", "브라이언 크랜스턴", "브라이언 타이리 헨리", "브래드 피트", "브래들리 쿠퍼", "브렌던 글리슨", "브렌던 프레이저", "브루스 던", "브루스 윌리스", "비고 모텐슨", "빌 나이", "빌 머레이", "빌 스카스가드", "사무엘 L. 잭슨", "사샤 바론 코헨", "샘 록웰", "샤이아 라보프", "샤하브 호세이니", "세바스찬 스탠", "송강호", "숀 펜", "수라즈 샤르마", "스텔란 스카스가드", "스티브 카렐", "스티븐 연", "시무 리우", "실베스터 스탤론", "아담 드라이버", "아담 샌들러", "아론 에크하트", "아미 해머", "아미르 자디디", "안데르스 다니엘센 리", "안셀 엘고트", "안토니오 반데라스", "알 파치노", "알렉산더 스카스가드", "알렉세이 세레브랴코프", "앙투안 올리비에 필롱", "애덤 드라이버", "애드리언 브로디", "앤드류 가필드", "앤드류 스콧", "앤디 샘버그", "앤디 서키스", "앤서니 이폴리토", "앤서니 홉킨스", "앨버트 브룩스", "야쿠쇼 코지", "양조위", "에단 호크", "에덴 담브린", "에드가 라미레즈", "에드워드 노튼", "에디 레드메인", "에디 머피", "에이사 버터필드", "오마르 시", "오스카 아이작", "오스틴 버틀러", "원빈", "월튼 고긴스", "윌 스미스", "윌렘 대포", "유라 보리소프", "유아인", "이드리스 엘바", "이르판 칸", "이병헌", "이정재", "자레드 레토", "자파 잭슨", "장 뒤자르댕", "장 루이 트랭티냥", "잭 에프론", "잭 오코넬", "제레미 레너", "제레미 스트롱", "제레미 앨런 화이트", "제시 아이젠버그", "제시 플레먼스", "제이미 폭스", "제이슨 모모아", "제이슨 스타뎀", "제이콥 엘로디", "제이콥 트렘블레이", "제이크 질렌할", "제임스 갠돌피니", "제임스 맥어보이", "제임스 프랭코", "제프 브리지스", "제프리 라이트", "제프리 러시", "조 페시", "조나 힐", "조너선 프라이스", "조니 뎁", "조셉 고든 레빗", "조쉬 오코너", "조엘 에저턴", "조지 맥케이", "조지 클루니", "존 데이비드 워싱턴", "존 마가로", "존 말코비치", "존 호크스", "짐 캐리", "찰스 멜튼", "채닝 테이텀", "채드윅 보스먼", "최민식", "최우식", "치웨텔 에지오포", "커트 러셀", "케이시 애플렉", "켈빈 해리슨 주니어", "코디 스밋맥피", "콜린 파렐", "콜린 퍼스", "콜먼 도밍고", "쿠로카와 소야", "쿠퍼 호프먼", "크리스 에반스", "크리스 프랫", "크리스 헴스워스", "크리스찬 베일", "크리스토퍼 플러머", "크리스토프 왈츠", "크리스티안 프리델", "클라에스 방", "클래런스 매클린", "키 호이 콴", "키아누 리브스", "키어런 컬킨", "킬리언 머피", "킹슬리 벤어디르", "태런 에저턴", "토니 레볼로리", "토니 세르빌로", "토미 리 존스", "톰 크루즈", "톰 하디", "톰 행크스", "톰 홀랜드", "트레반테 로즈", "트로이 코처", "티모시 샬라메", "티모시 스폴", "패트릭 스튜어트", "페드로 파스칼", "페이만 모아디", "페터 지모니셰크", "폴 다노", "폴 레이시", "폴 메스칼", "폴 지아마티", "프랑수아 클뤼제", "필립 세이모어 호프먼", "하비에르 바르뎀", "하정우", "할루크 빌기네르", "해리슨 포드", "호아킨 피닉스", "황정민", "후쿠야마 마사하루", "휴 그랜트", "휴 잭맨", "휴 키스번"]);
+function awGender(x){return AW_FEMALE.has(x?.name)?"F":AW_MALE.has(x?.name)?"M":null}
+const awActing=k=>/^(lead|support)[MF]$/.test(k);
+const awBase=k=>awActing(k)?k.slice(0,-1):k;
+const awOrder=ks=>ks.filter(k=>k!=="picture").concat(ks.includes("picture")?["picture"]:[]);
+const AW_CATS={picture:'작품상',director:'감독상',lead:'주연상 (기존 기록)',support:'조연상 (기존 기록)',leadM:'남우주연상',leadF:'여우주연상',supportM:'남우조연상',supportF:'여우조연상',ensemble:'앙상블상',writing:'각본상',camera:'촬영상',edit:'편집상',music:'음악상'};
 const AW_FEST=[
  ['선댄스','독립·신인·각본', ['picture','writing','director','ensemble'],['드라마','코미디','미스터리'],.6],
  ['베를린','사회적 메시지·실험', ['picture','director','lead','writing'],['드라마','전쟁','시대극·역사'],.7],
@@ -257,8 +263,11 @@ const AW_SHOW=[
  ['pga','PGA 제작자조합상',6,['picture'],'작품성과 관객 지지'],
  ['wga','WGA 작가조합상',7,['writing'],'각본'],
  ['bafta','BAFTA',8,['picture','director','lead','support','writing','camera','edit','music'],'작품성과 기술'],
- ['oscar','아카데미 시상식',9,Object.keys(AW_CATS),'전 부문 종합 경쟁']
+ ['oscar','아카데미 시상식',9,Object.keys(AW_CATS).filter(k=>!['lead','support'].includes(k)),'전 부문 종합 경쟁']
 ];
+// Each game-mode jury uses the same four acting branches; old records keep their original labels.
+for(const z of AW_FEST)z[2]=awOrder(z[2].flatMap(k=>k==='lead'||k==='support'?[k+'M',k+'F']:[k]));
+for(const z of AW_SHOW)z[3]=awOrder(z[3].flatMap(k=>k==='lead'||k==='support'?[k+'M',k+'F']:[k]));
 const AW_ACTIONS=[
  ['none','무캠페인',0,[],0],
  ['fyc','FYC 광고',.8,['picture','director','lead','support','writing','camera','edit','music','ensemble'],3],
@@ -291,25 +300,28 @@ function awEligible(f,id){
 }
 function awPeople(f,k){
  const list=(f.performance||[]).filter(x=>x.slot<8&&(x.count===undefined||x.count>=2));
- if(k==='lead'||k==='support')return list.filter(x=>k==='lead'?x.slot<2:x.slot>=2).sort((x,y)=>y.score-x.score);
+ if(awActing(k)||k==='lead'||k==='support')return list.filter(x=>(awBase(k)==='lead'?x.slot<2:x.slot>=2)&&(!awActing(k)||awGender(f.cast?.[x.slot]||x)===k.slice(-1))).sort((x,y)=>y.score-x.score);
  return list;
 }
 function awCrew(f,k){const role={camera:'C',edit:'E',music:'M'}[k],st=f.postV2?.contracts||{};const aliases={camera:['cinematographer','camera','cinema'],edit:['editor','edit'],music:['composer','music']}[k]||[];const c=aliases.map(x=>st[x]).find(Boolean)||st[role];return c&&typeof POST_CREW_MAP!=='undefined'?POST_CREW_MAP.get(c.id):null}
 function awPlayer(f,k){
  const q=mdState(f).finalRating||mdState(f).snapshot,a=q.stats,p=awPeople(f,k),crew=awCrew(f,k),top=p[0],crit=q.crit,aud=q.aud;
- if((k==='lead'||k==='support')&&!top)return null;
+ const base=awBase(k);if(['lead','support'].includes(base)&&!top)return null;
  const writer=Number(f.script)||a[0],tech=k==='camera'?a[3]:k==='edit'?(a[0]+a[3])/2:(a[0]+a[1])/2;
- let score={picture:.45*crit+.25*a[0]+.15*a[3]+.15*aud,director:.55*a[3]+.30*crit+.15*(f.director?.stats?.[7]||a[3]),lead:top?.score,support:top?.score,ensemble:.65*awMean(p.map(x=>x.score))+.35*a[2],writing:.55*writer+.45*a[0],camera:.65*tech+.35*(crew?awMean(crew.stats):tech),edit:.65*tech+.35*(crew?awMean(crew.stats):tech),music:.65*tech+.35*(crew?awMean(crew.stats):tech)}[k];
- let person=k==='lead'||k==='support'?nameKR(top.name):k==='director'?nameKR(f.director?.name||'감독'):crew?nameKR(crew.name):'';
+ let score={picture:.45*crit+.25*a[0]+.15*a[3]+.15*aud,director:.55*a[3]+.30*crit+.15*(f.director?.stats?.[7]||a[3]),lead:top?.score,support:top?.score,ensemble:.65*awMean(p.map(x=>x.score))+.35*a[2],writing:.55*writer+.45*a[0],camera:.65*tech+.35*(crew?awMean(crew.stats):tech),edit:.65*tech+.35*(crew?awMean(crew.stats):tech),music:.65*tech+.35*(crew?awMean(crew.stats):tech)}[base];
+ let person=['lead','support'].includes(base)?nameKR(top.name):k==='director'?nameKR(f.director?.name||'감독'):crew?nameKR(crew.name):'';
  return {id:'player',title:f.title,person,score:awClamp(score),crit,aud,hype:q.hype,genre:f.genre};
 }
 function awRivals(f,k){
  const s=mdState(f),b=bxState(f),pool=b?.rivals||mdCompetitors(f).map((c,i)=>({id:'legacy-'+i,title:c.title,crit:72+i*4,aud:c.expect||75,hype:c.expect||75,genre:c.genre,cast:[]}));
  return pool.map((x,i)=>{
- const cast=x.cast||[],actor=cast[k==='support'?1:0],noise=(mdHash(s.seed,'awcraft:'+x.id+k)-.5)*18;
+ const cast=x.cast||[],base=awBase(k),gender=k.slice(-1);
+ // Keep the existing box office cast unchanged; missing acting slots are fictional award-only supporting cast.
+ const acting=awActing(k),group=cast.filter((c,j)=>(base==='lead'?j<2:j>=2)&&awGender(c)===gender);
+ const actor=acting?group[0]:cast[base==='support'?1:0],noise=(mdHash(s.seed,'awcraft:'+x.id+k)-.5)*18;
  const perf=actor?awMean(actor.stats):x.crit;
- let score={picture:.65*x.crit+.35*x.aud,director:x.crit,lead:.7*perf+.3*x.crit,support:.7*perf+.3*x.crit,ensemble:.55*awMean(cast.map(c=>awMean(c.stats)))+.45*x.crit,writing:x.crit,camera:.75*x.crit+.25*x.hype,edit:.85*x.crit+.15*x.aud,music:.65*x.crit+.35*x.aud}[k];
- return {id:String(x.id),title:x.title,person:actor&&['lead','support'].includes(k)?nameKR(actor.name):k==='director'&&x.director?nameKR(x.director.name):'',score:awClamp(score+noise),crit:x.crit,aud:x.aud,hype:x.hype,genre:x.genre};
+ let score={picture:.65*x.crit+.35*x.aud,director:x.crit,lead:.7*perf+.3*x.crit,support:.7*perf+.3*x.crit,ensemble:.55*awMean(cast.map(c=>awMean(c.stats)))+.45*x.crit,writing:x.crit,camera:.75*x.crit+.25*x.hype,edit:.85*x.crit+.15*x.aud,music:.65*x.crit+.35*x.aud}[base];
+ return {id:String(x.id),title:x.title,person:['lead','support'].includes(base)?actor?nameKR(actor.name):((gender==='F'?['엘라','마라','니나','리아','소피','클라라','에바','미라']:['레온','루카','노아','이안','라파엘','아론','테오','밀로'])[i%8]+' '+(base==='lead'?'벨':'로렌')+' (가상)'):k==='director'&&x.director?nameKR(x.director.name):'',score:awClamp(score+noise),crit:x.crit,aud:x.aud,hype:x.hype,genre:x.genre};
  })
 }
 function awScore(f,show,k,c,round){
@@ -321,9 +333,9 @@ function awScore(f,show,k,c,round){
  v+=Math.min(5,prior)*1.1;
  if(c.id==='player'){
  const campaign=round?.action;
- if(campaign){const ac=AW_ACTIONS[campaign.i],matches=ac[0]==='focus'?campaign.target===k:ac[3].includes(k);if(matches)v+=ac[4]/(1+.28*a.campaigns.filter(x=>x.i===campaign.i).length);}
+ if(campaign){const ac=AW_ACTIONS[campaign.i],matches=ac[0]==='focus'?campaign.target===k:ac[3].includes(awBase(k));if(matches)v+=ac[4]/(1+.28*a.campaigns.filter(x=>x.i===campaign.i).length);}
  v+=Math.min(2.5,(mdDistributor(s)?.stats?.[4]||50)/40);
- if(round?.event===2)v-=2;if(round?.event===0&&['picture','director','writing'].includes(k))v+=2;if(round?.event===3&&k==='picture')v+=2;if(round?.event===4&&['lead','support','ensemble'].includes(k))v+=2;if(round?.event===5&&['camera','edit','music'].includes(k))v+=2;
+ if(round?.event===2)v-=2;if(round?.event===0&&['picture','director','writing'].includes(k))v+=2;if(round?.event===3&&k==='picture')v+=2;if(round?.event===4&&['lead','support','ensemble'].includes(awBase(k)))v+=2;if(round?.event===5&&['camera','edit','music'].includes(k))v+=2;
  }else if(round?.event===1)v+=2;
  return v;
 }
@@ -333,8 +345,8 @@ function awOdds(f,show,k,round,only=null){
 }
 function awNominate(f,show,round){
  const seed=mdState(f).seed;round.categories={};round.predictions={};
- for(const k of show[3]){
- const all=awOdds(f,show,k,round);round.predictions[k]=all.map(c=>({id:c.id,prob:c.prob}));let nominees=all.map(c=>({...c,v:c.rating+(mdHash(seed,'awNom:'+show[0]+k+c.id)-.5)*20})).sort((x,y)=>y.v-x.v).slice(0,show[0]==='oscar'&&k==='picture'?8:5);
+ for(const k of awOrder(show[3])){
+ const all=awOdds(f,show,k,round);round.predictions[k]=all.map(c=>({id:c.id,prob:c.prob}));let nominees=all.map(c=>({...c,v:c.rating+(mdHash(seed,'awNom:'+show[0]+k+c.id)-.5)*20})).sort((x,y)=>y.v-x.v).slice(0,5);
  round.categories[k]={nominees:nominees.map(c=>({id:c.id,title:c.title,person:c.person})),winner:null};
  }
  round.stage='nominees';
@@ -386,22 +398,75 @@ function awAdvance(){
  const f=F(),a=awState(f),s=mdState(f);if(!a)return;
  if(f.phase==='marketing'&&a.festival?.selected){
  const r=a.festival,show=awFestShow(a);
- if(r.stage==='brief')awNominate(f,show,r);else if(r.stage==='nominees')awResolve(f,show,r);else if(r.stage==='result')r.stage='done';update();return}
+ if(r.stage==='brief')awNominate(f,show,r);else if(r.stage==='nominees'){awResolve(f,show,r);awBegin(r)}else if(r.stage==='ceremony')awNext(r);else if(r.stage==='result')r.stage='done';update();return}
  const show=awPending(f);if(!show)return;
  const r=a.rounds[show[0]];if(!r)return;
- if(r.stage==='nominees'){awResolve(f,show,r);awBoost(f,r.wins);if(show[0]==='oscar'&&r.wins&&!a.relicense&&!s.laterOffer){a.relicense=true;/* quote only previously unsold rights */for(const ch of (s.year>=2015?['svod','tv','home']:['tv','home'])){for(let region=0;region<6;region++){if(s.rightsLedger.some(x=>x.region===region&&x.channel===ch)||s.rightsLedger.some(x=>x.region===region&&x.channel==='theater'&&x.holdback>=365))continue;s.laterOffer={region,channel:ch,start:Math.max(270,s.rightsLedger.find(x=>x.region===region&&x.channel==='theater')?.holdback||0),end:365,owner:'license',kind:'fixed',contract:'award-later',amount:mdRound(mdBase(s.finalRating)*MD_W[region]*.055*(1+Math.min(.3,.06*r.wins)))};break}if(s.laterOffer)break}}}
- else if(r.stage==='result')r.stage='done';update()
+ if(r.stage==='nominees'){awResolve(f,show,r);awBegin(r);awBoost(f,r.wins);if(show[0]==='oscar'&&r.wins&&!a.relicense&&!s.laterOffer){a.relicense=true;/* quote only previously unsold rights */for(const ch of (s.year>=2015?['svod','tv','home']:['tv','home'])){for(let region=0;region<6;region++){if(s.rightsLedger.some(x=>x.region===region&&x.channel===ch)||s.rightsLedger.some(x=>x.region===region&&x.channel==='theater'&&x.holdback>=365))continue;s.laterOffer={region,channel:ch,start:Math.max(270,s.rightsLedger.find(x=>x.region===region&&x.channel==='theater')?.holdback||0),end:365,owner:'license',kind:'fixed',contract:'award-later',amount:mdRound(mdBase(s.finalRating)*MD_W[region]*.055*(1+Math.min(.3,.06*r.wins)))};break}if(s.laterOffer)break}}}
+ else if(r.stage==='ceremony')awNext(r);else if(r.stage==='result')r.stage='done';update()
+}
+function awCurrentCeremony(){
+ const f=F(),a=awState(f);if(!a)return null;
+ const show=f.phase==='marketing'&&a.festival?.selected?awFestShow(a):awPending(f);
+ const r=show?.[0]==='festival'?a.festival:a.rounds[show?.[0]];
+ return r?.stage==='ceremony'?{f,show,r}:null
+}
+function awBegin(r){r.stage='ceremony';r.revealIndex=0;r.revealed=false}
+function awNext(r){if(!r.revealed)return;r.revealIndex++;r.revealed=false;if(r.revealIndex>=Object.keys(r.categories).length)r.stage='result'}
+let awTimer=null,awAudio=null;
+function awSound(kind){
+ if(typeof S==='undefined'||!S.sound||typeof window==='undefined')return;
+ try{
+  const A=window.AudioContext||window.webkitAudioContext;if(!A)return;
+  awAudio??=new A();awAudio.resume().catch(()=>{});const a=awAudio,t=a.currentTime;
+  // Procedural non-musical percussion / crowd claps, no prerecorded music.
+  const n=kind==='roll'?32:24;
+  for(let i=0;i<n;i++){
+   const duration=kind==='roll'?.055:.12,b=a.createBuffer(1,Math.ceil(a.sampleRate*duration),a.sampleRate),v=b.getChannelData(0);
+   for(let j=0;j<v.length;j++)v[j]=(Math.random()*2-1)*Math.exp(-j/v.length*5);
+   const src=a.createBufferSource(),g=a.createGain(),filter=a.createBiquadFilter();filter.type='bandpass';filter.frequency.value=kind==='roll'?800:1800;filter.Q.value=.8;src.buffer=b;src.connect(filter);filter.connect(g);g.connect(a.destination);g.gain.value=kind==='roll'?.16:.10;
+   src.start(t+(kind==='roll'?i*.09:i*.06+Math.random()*.07))
+  }
+ }catch(e){}
+}
+function awReveal(){
+ const x=awCurrentCeremony();if(!x||x.r.revealed||awTimer)return;
+ const {r}=x,index=r.revealIndex,root=document.querySelector('[data-aw-stage]');if(!root)return;
+ if(S.sound){try{const A=window.AudioContext||window.webkitAudioContext;if(A){awAudio??=new A();awAudio.resume().catch(()=>{})}}catch(e){}}
+ const cards=[...root.querySelectorAll('[data-aw-nominee]')],button=root.querySelector('[onclick="awReveal()"]');button.disabled=true;
+ const label=root.querySelector('[data-aw-envelope]');label.textContent='후보 발표 중…';
+ const times=[];cards.forEach((c,i)=>times.push(setTimeout(()=>{if(root.isConnected)c.style.visibility='visible'},i*240)));
+ times.push(setTimeout(()=>{if(root.isConnected){label.textContent='봉투를 개봉합니다…';awSound('roll')}},Math.max(0,cards.length*240)));
+ awTimer={r,times};times.push(setTimeout(()=>{
+  awTimer=null;const now=awCurrentCeremony();if(!now||now.r!==r||r.revealIndex!==index||r.revealed)return;
+  r.revealed=true;if(root.isConnected)awSound('clap');update()
+ },4400))
+}
+function awSkip(){
+ if(awTimer){awTimer.times.forEach(clearTimeout);awTimer=null}
+ const x=awCurrentCeremony();if(!x)return;x.r.stage='result';x.r.revealIndex=Object.keys(x.r.categories).length;x.r.revealed=true;update()
+}
+function awStage(f,show,r){
+ const keys=awOrder(Object.keys(r.categories)),k=keys[r.revealIndex],cat=r.categories[k];if(!cat)return mdBtn('전체 결과','awSkip()',false,'primary');
+ const winner=cat.nominees.find(c=>c.id===cat.winner),favorite=cat.odds?.slice().sort((a,b)=>b.prob-a.prob)[0],upset=favorite&&favorite.id!==cat.winner;
+ const style='<style>@keyframes awGold{0%{transform:scale(.96);opacity:.4}100%{transform:scale(1);opacity:1}}.aw-stage{border:1px solid #a98942;background:radial-gradient(ellipse at top,#34291c,#111 65%);padding:14px;border-radius:12px;color:#fff}.aw-stage .aw-winner{border:2px solid #e7be68;background:#3d301b;animation:awGold .55s ease-out}.aw-stage .aw-person{border:1px solid #665941;border-radius:8px;padding:10px;margin:7px 0;overflow-wrap:anywhere}.aw-stage button{min-height:44px}@media(prefers-reduced-motion:reduce){.aw-stage .aw-winner{animation:none}}</style>';
+ let h=style+'<div class="aw-stage" data-aw-stage><p class="gold">'+(r.revealIndex+1)+' / '+keys.length+'</p><h2>'+esc(AW_CATS[k])+'</h2><p data-aw-envelope aria-live="polite">'+(r.revealed?'그리고 수상자는…':'후보 소개 및 봉투 개봉')+'</p>';
+ h+=cat.nominees.map(c=>'<div data-aw-nominee class="aw-person '+(r.revealed&&c.id===cat.winner?'aw-winner':'')+'" style="visibility:'+(r.revealed?'visible':'hidden')+'"><b>'+esc(c.person||c.title)+'</b>'+(c.person?'<div>'+esc(c.title)+'</div>':'')+'<small>'+ (c.id==='player'?'우리 영화 · ':'')+Math.round((cat.odds?.find(z=>z.id===c.id)?.prob||0)*100)+'%'+(r.revealed&&c.id===cat.winner?' · 🏆 수상':'')+'</small></div>').join('');
+ if(r.revealed){h+='<h3 aria-live="polite" class="gold">🏆 '+esc(winner?.person||winner?.title||'')+'</h3><p>'+esc(upset?'이변! 예상 1위 후보를 제치고 수상했습니다.':winner?.id==='player'?'관객석의 박수! 우리 영화가 수상했습니다.':'예상 선두가 트로피를 차지했습니다.')+'</p>'+mdBtn(r.revealIndex===keys.length-1?'전체 결과 보기':'다음 부문','awAdvance()',false,'primary')}
+ else h+=mdBtn('후보 공개 · 봉투 개봉','awReveal()',false,'primary','data-aw-reveal');
+ return h+mdBtn('연출 스킵 · 전체 결과','awSkip()')+'</div>'
 }
 function awTable(f,show,r){
  return Object.entries(r.categories||{}).map(([k,cat])=>'<div class="card"><b>'+AW_CATS[k]+'</b>'+cat.nominees.map(c=>{let p=(cat.odds||awOdds(f,show,k,r,cat.nominees.map(z=>z.id))).find(x=>x.id===c.id)?.prob||0;return '<p style="overflow-wrap:anywhere" class="'+(cat.winner===c.id?'gold':'')+'">'+(cat.winner===c.id?'🏆 ':'')+esc(c.title+(c.person?' · '+c.person:''))+(c.id==='player'?' · 우리 영화':'')+' · '+Math.round(p*100)+'%</p>'}).join('')+'</div>').join('')
 }
 function awPanel(f,show,r){
  const a=awState(f),s=mdState(f),fest=show[0]==='festival';
- let h='<section class="card" data-awards-v2><div class="eyebrow">AWARDS SEASON V2</div><h2>'+esc(show[1])+'</h2><p>'+esc(show[4])+' · '+AW_HEAD[r.event]+'</p><small>게임용 시즌 · 연기상은 성별 구분 없이 경쟁합니다.</small>';
+ let h='<section class="card" data-awards-v2><div class="eyebrow">AWARDS SEASON V2</div><h2>'+esc(show[1])+'</h2><p>'+esc(show[4])+' · '+AW_HEAD[r.event]+'</p><small>게임용 시즌 · 남녀 주연·조연 부문 분리</small>';
  if(r.stage==='brief'){
  if(fest)return h+'<p>경쟁 부문 초청 확률 '+Math.round(a.festival.prob*100)+'% · 프리미어 확정</p>'+mdBtn('경쟁 부문 후보 발표','awAdvance()',false,'primary')+'</section>';
  h+='<p>시상식 캠페인 가용 '+mdMoney(f,Math.max(0,Math.min(8-a.spent,s.budget-mdTotal(f))))+' · 누적 '+mdMoney(f,a.spent)+'</p><h3>예상 판세 (후보 발표 전)</h3>'+awOdds(f,show,show[3][0],r).slice(0,5).map(c=>{const past=AW_SHOW.filter(z=>z[2]<show[2]).reverse().map(z=>a.rounds[z[0]]?.predictions?.[show[3][0]]).find(Boolean),prior=past?.find(x=>x.id===c.id),delta=prior?Math.round((c.prob-prior.prob)*100):0;return '<div class="row"><span>'+esc(c.title)+'</span><b>'+Math.round(c.prob*100)+'%'+(prior?' ('+(delta>0?'+':'')+delta+'%p)':'')+'</b></div>'}).join('')+'<h3>캠페인 전략 선택</h3>'+AW_ACTIONS.slice(0,6).map((ac,i)=>mdBtn(ac[1]+' · '+mdMoney(f,ac[2]),'awAct('+i+')',!awCan(f,i))).join('')+'<details><summary>특정 부문 집중</summary>'+show[3].map(k=>mdBtn(AW_CATS[k]+' · '+mdMoney(f,AW_ACTIONS[6][2]),'awAct(6,"'+k+'")',!awCan(f,6))).join('')+'</details>';
- }else if(r.stage==='nominees'||r.stage==='result'){h+=(r.stage==='result'?'<h3>'+r.nominations+'개 후보 · '+r.wins+'개 수상</h3>':'<h3>후보 발표 · 예상 수상 확률</h3>')+awTable(f,show,r)+mdBtn(r.stage==='nominees'?'수상 결과 공개':'시상식 종료 · 다음 일정','awAdvance()',false,'primary')}
+ }else if(r.stage==='nominees'){h+='<h3>후보 명단 확정</h3><p>부문별 후보가 무대에서 순서대로 공개됩니다.</p>'+mdBtn('시상식 입장','awAdvance()',false,'primary')}
+ else if(r.stage==='ceremony')h+=awStage(f,show,r);
+ else if(r.stage==='result')h+='<h3>'+r.nominations+'개 후보 · '+r.wins+'개 수상</h3>'+awTable(f,show,r)+mdBtn('시상식 종료 · 다음 일정','awAdvance()',false,'primary');
  return h+'</section>'
 }
 function awSummary(f){const a=awState(f);if(!a)return '';let rounds=AW_SHOW.filter(z=>a.rounds[z[0]]?.stage==='done'),nom=rounds.reduce((n,z)=>n+a.rounds[z[0]].nominations,0),wins=rounds.reduce((n,z)=>n+a.rounds[z[0]].wins,0);

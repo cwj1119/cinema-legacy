@@ -6,9 +6,9 @@ console.log(JSON.stringify(vm.runInNewContext(ext+'\n'+src.slice(0,stop)+'\n('+f
  const ok=(x,m)=>{if(!x)throw Error(m)};update=()=>{};celebrate=()=>{};S.sound=false;
  const raw=JSON.stringify(DB);
  ok(DB.cards.length===1865&&DB.directors.length===132,'DB counts');
- ok(POST_CREW.length===80&&new Set(POST_CREW.map(x=>x.id)).size===80,'crew count');for(let [r,n] of [['C',30],['E',20],['M',30]])ok(POST_CREW.filter(x=>x.role===r).length===n,'role');
+ ok(POST_CREW.length===130&&new Set(POST_CREW.map(x=>x.id)).size===130,'crew count');for(let [r,n] of [['C',50],['E',30],['M',50]])ok(POST_CREW.filter(x=>x.role===r).length===n,'role');
  for(const c of POST_CREW){ok(c.stats.length===4&&c.stats[c.skill]>=80&&c.genres.every(g=>genreNames.includes(g)),'crew '+c.id);ok(c.sources.length>0&&c.films&&c.condition,'crew metadata')}
- ok(POST_CHEMISTRY.length===88&&new Set(POST_CHEMISTRY.map(x=>x.crew+'|'+x.director)).size===88&&POST_CHEMISTRY.every(x=>POST_CREW_MAP.has(x.crew)&&DB.directors.some(d=>d.id===x.director)),'chem refs');
+ ok(POST_CHEMISTRY.length===138&&new Set(POST_CHEMISTRY.map(x=>x.crew+'|'+x.director)).size===138&&POST_CHEMISTRY.every(x=>POST_CREW_MAP.has(x.crew)&&DB.directors.some(d=>d.id===x.director)),'chem refs');
  ok(POST_SCREENPLAYS.length===51&&POST_SCREENPLAYS.flatMap(p=>p.variants).length===102,'ending count');
  const cast=[...new Map(DB.cards.map(c=>[personKey(c),c])).values()].filter(x=>x.fee<5).slice(0,10).map((c,slot)=>({...c,slot}));
  function make(k,phase='editFilm',budget=180){const p=SCREENPLAYS_V1[k%51];let f={title:'POST QA',genre:p.genre,subGenre:'',genreSystemVersion:1,budget,spent:20,cast:cast.map(x=>({...x})),phase,script:82,director:DB.directors[k%132],scenes:[],take:null,retakes:0,active:[],skill:false,months:[],awards:[],contracts:[],contractRevenue:0,productionCost:0,screenplay:{version:1,id:p.id,values:p.values.slice(),developed:p.values.slice()}};styleInit(f);d7Init(f);directorEventInit(f);aeInit(f);svInit(f);postInit(f);if(phase==='editFilm')f.scenes=p.scenes.map((x,i)=>({mode:x.modes[0],score:85+i,signature:false,individual:x.slots.map(j=>({id:f.cast[j].id,score:85,expected:80}))}));S.film=f;return f}
@@ -47,5 +47,5 @@ console.log(JSON.stringify(vm.runInNewContext(ext+'\n'+src.slice(0,stop)+'\n('+f
  // All seven event selections and no double charge.
  for(const e of POST_EVENTS){for(let i=0;i<2;i++){f=make(0);f.postV2.draft=postBlank();f.postV2.pending=e.id;postEventChoice(e.id,i);ok(f.postV2.events.length===1&&!f.postV2.pending,'event '+e.id);let cost=f.productionCost;postEventChoice(e.id,i);ok(f.productionCost===cost,'event once')}}
  ok(JSON.stringify(DB)===raw,'DB preserved');
- return {crew:80,chem:88,endings:covers,sceneRuntimeCombinations:rt,scoreCombinations:combos,realEngineFilms:runs,meanDelta:aggregate.map(x=>x/runs),pickup:true,preview:true,eventChoices:14,legacy:true}
+ return {crew:130,chem:138,endings:covers,sceneRuntimeCombinations:rt,scoreCombinations:combos,realEngineFilms:runs,meanDelta:aggregate.map(x=>x/runs),pickup:true,preview:true,eventChoices:14,legacy:true}
 }.toString()+')()',sandbox,{timeout:240000})));

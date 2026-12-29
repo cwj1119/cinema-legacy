@@ -57,14 +57,31 @@ const postGenre=(c,g)=>[94,90,86][c.genres.indexOf(g)]??68;
 function postFit(f,c){let q=postGenre(c,f.genre),sub=f.subGenre&&f.subGenre!==f.genre?f.subGenre:null;return sub?.length?q*.7+postGenre(c,sub)*.3:q}
 function postFee(f,c,chem=false){return eraMoney(c.fee*(chem ? .92 : 1),f)}
 function postPair(f,c){return POST_REL.get(c.id+'|'+f.director?.id)}
-function postOffers(f,role){const s=postState(f);if(!s||!POST_ROLE[role]||!f.director)return [];
- if(s.offers[role])return s.offers[role];
- const a=POST_CREW.filter(c=>c.role===role),available=postAvailable(f,'crew');
- const price=c=>postFee(f,c,!!postPair(f,c)), score=c=>postFit(f,c)*.55+c.ovr*.30+(role==='C'?c.ovr:c.stats[c.skill])*.15;
- const low=a.slice().sort((x,y)=>price(x)-price(y)||postHash(s.seed,x.id)-postHash(s.seed,y.id))[0];
- const fit=a.filter(c=>c.id!==low.id).sort((x,y)=>score(y)-score(x)||postHash(s.seed,x.id)-postHash(s.seed,y.id))[0];
- const wild=a.filter(c=>![low.id,fit.id].includes(c.id)).sort((x,y)=>postHash(s.seed,'wild'+x.id)-postHash(s.seed,'wild'+y.id))[0];
- s.offers[role]=[low.id,fit.id,wild.id];return s.offers[role]
+function postOffers(f,role){
+ const s=postState(f);if(!s||!POST_ROLE[role]||!f.director)return [];
+ const existing=(s.offers[role]||[]).filter(id=>POST_CREW_MAP.get(id)?.role===role);
+ if(existing.length>=5||s.contracts[role])return existing;
+ const pool=POST_CREW.filter(c=>c.role===role),available=postAvailable(f,'crew'),price=c=>postFee(f,c,!!postPair(f,c));
+ const recent=new Set((typeof S!=='undefined'&&Array.isArray(S.history)?S.history.slice(0,2):[]).flatMap(x=>x.postV2?.offers?.[role]||[]));
+ const excluded=new Set(s.previousOffers?.[role]||[]),chosen=existing.slice(),reroll=s.rerolls?.[role]||0;
+ const rank=pool.slice().sort((a,b)=>price(a)-price(b)),low=new Set(rank.slice(0,Math.ceil(rank.length*.4)).map(c=>c.id));
+ const hash=(id,n)=>{let h=Math.imul(s.seed^Math.imul(n+1,0x9e3779b9)^Math.imul(reroll+1,0x85ebca6b),0x27d4eb2d);return postHash(h>>>0,role+id)};
+ function pick(kind){
+  let candidates=pool.filter(c=>!chosen.includes(c.id)&&!excluded.has(c.id)&&(!kind||low.has(c.id)));
+  if(!candidates.length)candidates=pool.filter(c=>!chosen.includes(c.id)&&(!kind||low.has(c.id)));
+  if(kind&&candidates.some(c=>price(c)<=available))candidates=candidates.filter(c=>price(c)<=available);
+  if(candidates.some(c=>!recent.has(c.id)))candidates=candidates.filter(c=>!recent.has(c.id));
+  const weight=c=>kind?1:Math.exp((postFit(f,c)-80)/18)*(.7+c.ovr/150)*(price(c)<=available?1.25:.55)*(postPair(f,c)?1.3:1);
+  let total=candidates.reduce((n,c)=>n+weight(c),0),r=hash('draw',chosen.length)*total;
+  for(const c of candidates){r-=weight(c);if(r<=0)return c.id}return candidates.at(-1).id;
+ }
+ if(!chosen.length)chosen.push(pick(true));
+ while(chosen.length<5)chosen.push(pick(false));
+ s.offers[role]=chosen;return chosen
+}
+function postReroll(role){
+ const f=F(),s=postState(f);if(!s||!postRoleOpen(f,role)||s.contracts[role]||s.rerolls?.[role]||s.pending||directorEventPending(f))return;
+ (s.previousOffers??={})[role]=postOffers(f,role).slice();(s.rerolls??={})[role]=1;delete s.offers[role];if(s.selected)delete s.selected[role];postOffers(f,role);update()
 }
 function postRoleOpen(f,r){return r==='C'?f.phase==='script'&&!f.scenes.length:['E','M'].includes(r)&&f.phase==='editFilm'&&!postState(f)?.locked}
 function postHire(role,id,chem=false){const f=F(),s=postState(f);if(!s||!postRoleOpen(f,role)||Object.prototype.hasOwnProperty.call(s.contracts,role)||directorEventPending(f)||s.pending)return;
@@ -79,7 +96,7 @@ function postCrew(f,role){const x=postState(f)?.contracts[role];return x&&!x.che
 function postCrewReady(f,c){return c&&c.stats[c.skill]>=80&&postFit(f,c)>=80}
 function postShotQuote(f,i,q){const s=postState(f),c=postCrew(f,'C'),n=f.scenes.length,sc=postProfile(f)?.scenes[n],slots=spSceneSlots(f,n),scale=postScale(f);if(!s||s.dpEnabled===false||!postCrewReady(f,c)||!sc||f.retakes)return q;
  const m=i,w=sc.weight,d=sc.difficulty,a=slots.length,p=slots.includes(0)||slots.includes(1),both=slots.includes(0)&&slots.includes(1),j=n+1,has=(...xs)=>xs.includes(m);
- const ok=[has(0,4)&&(w>=24||d>=85),has(3,4)&&d>=80,has(1,4)&&d>=75,m===3&&[3,4].includes(j),m===3&&d>=85,has(0,4)&&j>=2&&j<=4,has(1,4)&&both,has(0,4)&&[1,5].includes(j),has(3,4)&&j>=2&&j<=4,m===4&&[1,5].includes(j),m===0&&w>=20,m===3&&a>=4,has(2,4)&&p,has(4,1)&&a>=3,has(1,3)&&[3,4].includes(j),m===4&&p,m===3&&d>=80&&scale>=2,has(0,4)&&j<=3,m===3&&w>=24,has(2,3)&&p,m===4&&j<=4,has(2,3)&&d>=70,has(4,1)&&d>=75,has(0,4)&&scale<=2,has(2,3)&&scale<=2,has(0,4)&&[2,3].includes(j),has(3,2)&&d>=75,m===4&&a>=3,has(2,4)&&j>=2,has(0,4)&&p][+c.id.slice(1)-1];
+ const ok=c.rule?c.rule.split(',').map(Number).includes(m)&&d>=75:[has(0,4)&&(w>=24||d>=85),has(3,4)&&d>=80,has(1,4)&&d>=75,m===3&&[3,4].includes(j),m===3&&d>=85,has(0,4)&&j>=2&&j<=4,has(1,4)&&both,has(0,4)&&[1,5].includes(j),has(3,4)&&j>=2&&j<=4,m===4&&[1,5].includes(j),m===0&&w>=20,m===3&&a>=4,has(2,4)&&p,has(4,1)&&a>=3,has(1,3)&&[3,4].includes(j),m===4&&p,m===3&&d>=80&&scale>=2,has(0,4)&&j<=3,m===3&&w>=24,has(2,3)&&p,m===4&&j<=4,has(2,3)&&d>=70,has(4,1)&&d>=75,has(0,4)&&scale<=2,has(2,3)&&scale<=2,has(0,4)&&[2,3].includes(j),has(3,2)&&d>=75,m===4&&a>=3,has(2,4)&&j>=2,has(0,4)&&p][+c.id.slice(1)-1];
  if(!ok)return q;
  const next={...q};if(c.effect==='fatigue')next.load=Math.max(0,q.load-2);else next.days=Math.max(1,q.days-1);
  if(next.load!==q.load||next.days!==q.days)s.benefitUsed.C={id:c.id,scene:n+1,effect:c.effect};
@@ -106,10 +123,11 @@ function postGrammarScene(f,id,x){switch(id){case 1:return [0,4].includes(x.mode
 function postGrammarCount(f,id){return id===0?2:postEvidence(f).filter(x=>postGrammarScene(f,id,x)).length}
 function postGrammarOK(f,id){return !!POST_GRAMMARS[id]&&(postGrammarCount(f,id)>=2||postState(f).pickup?.grammar===id&&postGrammarCount(f,id)===1)}
 function postEditBenefit(f,d){let c=postCrew(f,'E');if(!postCrewReady(f,c))return false;const e=postEvidence(f),v=spValues(f),g=d.grammar,adj=d.length.some(Boolean),cont=g===0&&adj,cross=g===4,mont=g===3,non=g===2,min=g===5,long=g===1,has=(...ms)=>e.some(x=>ms.includes(x.mode)),inc=(...ns)=>e.some(x=>ns.includes(x.n));
- const ok=[(cross||mont)&&e.some(x=>x.weight>=24),(cont||cross)&&inc(4),(non||mont)&&v[1]>=75,(non||cross)&&inc(3)&&inc(4),(cont||cross)&&inc(2,3),(cross||cont)&&postScale(f)>=2,(mont||cross)&&inc(4),(non||cross)&&v[3]>=75,(mont||cross)&&has(2,3),cross&&has(3),(non||min)&&has(4),(non||cross)&&!!f.subGenre,(non||cross)&&inc(3),(mont||cross)&&has(1),(non||cross)&&v[4]>=65,mont&&v[1]>=75,(cont||long)&&e.some(x=>x.slots.includes(0)&&x.slots.includes(1)),(cont||cross)&&e.some(x=>x.slots.length>=4),cont||cross,mont||cross][+c.id.slice(1)-1];
+ const ok=c.rule?c.rule.split(',').map(Number).includes(g)&&e.some(x=>x.score>=75):[(cross||mont)&&e.some(x=>x.weight>=24),(cont||cross)&&inc(4),(non||mont)&&v[1]>=75,(non||cross)&&inc(3)&&inc(4),(cont||cross)&&inc(2,3),(cross||cont)&&postScale(f)>=2,(mont||cross)&&inc(4),(non||cross)&&v[3]>=75,(mont||cross)&&has(2,3),cross&&has(3),(non||min)&&has(4),(non||cross)&&!!f.subGenre,(non||cross)&&inc(3),(mont||cross)&&has(1),(non||cross)&&v[4]>=65,mont&&v[1]>=75,(cont||long)&&e.some(x=>x.slots.includes(0)&&x.slots.includes(1)),(cont||cross)&&e.some(x=>x.slots.length>=4),cont||cross,mont||cross][+c.id.slice(1)-1];
  return !!ok
 }
 function postMusicBenefit(f,d,o){const c=postCrew(f,'M');if(!postCrewReady(f,c)||o.cat!=='음악')return false;const e=postEvidence(f),v=spValues(f),mel=o.id==='music-mel',min=o.id==='music-min',both=min||mel,mode=d.mode,end=d.ending,g=d.grammar,scale=postScale(f),has=(...ms)=>e.some(x=>ms.includes(x.mode)),two=e.filter(x=>x.slots.includes(0)&&x.slots.includes(1)).length;
+ if(c.rule)return (c.rule==='min'?min:mel)&&e.some(x=>x.score>=75);
  return !![mel&&two>=2,mel&&[0,3].includes(mode),both&&scale>=2,mel&&(scale>=2||f.genre==='판타지'||f.subGenre==='판타지'),both&&['B','base'].includes(end),both&&e.some(x=>x.difficulty>=85),mel&&[2,3].includes(mode),min&&e.filter(x=>x.mode===0).length>=2,mel&&[f.genre,f.subGenre].some(x=>['판타지','공포','코미디'].includes(x)),mel&&[1,2].includes(mode),min&&['A','base'].includes(end),both&&['A','base'].includes(end),min&&v[1]>=75,min&&has(1),min&&has(4),both&&has(3),mel&&['base','B'].includes(end),min&&[0,3].includes(mode),min&&[2,0].includes(mode),min&&[2,5].includes(g),min&&[1,5].includes(g),min&&[3,2].includes(g),both&&v[2]>=75,both&&scale<=2,mel&&has(2),both&&[0,4].includes(e[4]?.mode),mel&&has(3),mel&&e[3]?.difficulty>=80,min&&two>=2,both&&scale<=3][+c.id.slice(1)-1]
 }
 function postEnhOK(f,o){return o.id==='vfx-repair'?postProfile(f).scenes.some(x=>x.difficulty>=75):o.id==='vfx-spectacle'?postEvidence(f).some(x=>x.mode===3&&x.difficulty>=85):true}
@@ -203,7 +221,7 @@ function postCrewCard(f,c,detail=false){const pair=postPair(f,c),fee=postFee(f,c
 }
 function postCrewPanel(f,role){const s=postState(f);if(!s)return '';const c=s.contracts[role],p=c&&POST_CREW_MAP.get(c.id);
  if(c)return '<section class="card" data-post-role="'+role+'"><h3>'+POST_ROLE[role]+' · 계약 확정</h3><p>'+esc(p?.name||'기본 제작팀')+' · '+money(c.fee)+' '+(c.chem?'· 호흡 계약':'')+'</p>'+(p?'<small>'+esc(p.trait)+(s.benefitUsed[role]?' · 발동 완료':'')+'</small>':'')+'</section>';
- const ids=postOffers(f,role),sel=s.selected?.[role];return '<section class="card" data-post-role="'+role+'"><h3>'+POST_ROLE[role]+' 영입</h3><p>공유 제작진 계약 예산 · 배우 섭외비와 별도<br><b class="gold" data-post-budget="crew">'+postBudgetText(f,'crew')+'</b></p><small>세 직군이 계약 예산을 공유합니다. 후보 3명 또는 무료팀 중 한 명 확정. 확정 후 변경 불가. 사용한 계약비만 실제 제작비에 합산됩니다.</small>'+postBtn('무료 기본 제작팀','postHire('+JSON.stringify(role)+',"house")',false,'data-post-hire="house"')+ids.map(id=>postCrewCard(f,POST_CREW_MAP.get(id),sel===id)).join('')+'</section>'
+ const ids=postOffers(f,role),sel=s.selected?.[role];return '<section class="card" data-post-role="'+role+'"><h3>'+POST_ROLE[role]+' 영입</h3><p>공유 제작진 계약 예산 · 배우 섭외비와 별도<br><b class="gold" data-post-budget="crew">'+postBudgetText(f,'crew')+'</b></p><small>세 직군이 계약 예산을 공유합니다. 후보 5명 또는 무료팀 중 한 명 확정. 확정 후 변경 불가. 사용한 계약비만 실제 제작비에 합산됩니다.</small>'+postBtn(s.rerolls?.[role]?'재추첨 사용 완료':'후보 재추첨 (1회)', 'postReroll('+JSON.stringify(role)+')',!!s.rerolls?.[role]||!!s.pending||directorEventPending(f),'data-post-reroll')+postBtn('무료 기본 제작팀','postHire('+JSON.stringify(role)+',"house")',false,'data-post-hire="house"')+ids.map(id=>postCrewCard(f,POST_CREW_MAP.get(id),sel===id)).join('')+'</section>'
 }
 function postBeforeShootHTML(f){const s=postState(f);return s&&postProfile(f)?postCrewPanel(f,'C'):''}
 function postToggleDP(){const f=F(),s=postState(f);if(!s||f.phase!=='shoot'||f.take||!postCrew(f,'C')||directorEventPending(f)||d7ConflictPending(f)||svBlocked(f))return;s.dpEnabled=s.dpEnabled===false;update()}

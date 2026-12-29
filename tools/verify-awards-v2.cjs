@@ -6,7 +6,7 @@ const shard=process.env.BX_SHARD===undefined?-1:Number(process.env.BX_SHARD);if(
 const sandbox={BX_FROM:shard<0?0:shard*25000,BX_TO:shard<0?100000:(shard+1)*25000,document:{getElementById:()=>({textContent:data})},localStorage:{getItem:()=>null,setItem:()=>{}},location:{pathname:'/',search:''},window:{scrollTo:()=>{}},URLSearchParams,console,confirm:()=>true};
 console.log(JSON.stringify(vm.runInNewContext(ext+'\n'+src.slice(0,stop)+'\n('+function(){
  const ok=(x,m)=>{if(!x)throw Error(m)};update=()=>{};celebrate=()=>{};S.sound=false;
- ok(DB.cards.length===1865&&DB.directors.length===132&&POST_CREW.length===80&&POST_CHEMISTRY.length===88&&POST_SCREENPLAYS.flatMap(p=>p.variants).length===102,'existing data');
+ ok(DB.cards.length===1865&&DB.directors.length===132&&POST_CREW.length===130&&POST_CHEMISTRY.length===138&&POST_SCREENPLAYS.flatMap(p=>p.variants).length===102,'existing data');
  ok(MD_DATA.distributors.length===20&&MD_DATA.distributors.every(d=>d.stats.length===8&&d.genres.length===17&&d.access.length===6),'approved distribution data');
  ok(MD_DATA.campaigns.length===14&&Object.keys(MD_DATA.releasePlans).length===7&&MD_DATA.targets.length===8&&MD_DATA.competitors.length===12&&MD_DATA.events.length===10&&MD_DATA.festivals.length===5&&MD_DATA.rightsTypes.length===7,'exact approved design counts');
  let cast=[...new Map(DB.cards.map(c=>[personKey(c),c])).values()].filter(x=>x.fee<5).slice(0,10).map((c,slot)=>({...c,slot}));
@@ -21,8 +21,8 @@ console.log(JSON.stringify(vm.runInNewContext(ext+'\n'+src.slice(0,stop)+'\n('+f
    let z=awPending(f);if(z){
      let a=awState(f),r=awRound(f,z);
      if(r.stage==='brief'){let i=awCan(f,3)?3:0,spend=mdTotal(f);awAct(i);let after=mdTotal(f);awAct(i);ok(mdTotal(f)===after&&Math.abs(after-spend-AW_ACTIONS[i][2])<.011,'double spend');paid+=i!==0?1:0;}
-     else if(r.stage==='nominees'){let n=mdTotal(f);awAdvance();ok(mdTotal(f)===n,'reveal cost');for(let cat of Object.values(r.categories)){ok(cat.nominees.some(x=>x.id===cat.winner),'eligible winner');ok(Math.abs(cat.odds.reduce((n,z)=>n+z.prob,0)-1)<1e-8,'odds sum');}wins+=r.wins;nom+=r.nominations;let prev=JSON.stringify(f.awards);f=JSON.parse(JSON.stringify(f));S.film=f;s=mdState(f);b=bxState(f);ok(JSON.stringify(f.awards)===prev,'save migration');reloads++;}
-     else awAdvance();
+     else if(r.stage==='nominees'){let n=mdTotal(f);awAdvance();ok(mdTotal(f)===n,'reveal cost');for(let cat of Object.values(r.categories)){ok(cat.nominees.some(x=>x.id===cat.winner)&&cat.nominees.length===5,'eligible winner');ok(Math.abs(cat.odds.reduce((n,z)=>n+z.prob,0)-1)<1e-8,'odds sum');}wins+=r.wins;nom+=r.nominations;let prev=JSON.stringify(f.awards);f=JSON.parse(JSON.stringify(f));S.film=f;s=mdState(f);b=bxState(f);ok(JSON.stringify(f.awards)===prev,'save migration');reloads++;}
+     else if(r.stage==='ceremony')awSkip();else awAdvance();
    }else if(b.pending)bxChoose(14);else if(s.laterOffer)mdLaterChoice(1);else month();
   }
   ok(f.phase==='done'&&f.months.length===12,'finish '+k);
@@ -36,7 +36,7 @@ console.log(JSON.stringify(vm.runInNewContext(ext+'\n'+src.slice(0,stop)+'\n('+f
  for(let i=0;i<5;i++)for(let k=0;k<40;k++){
   let f=make(k),s=mdState(f);mdBid();mdChoose('SELF');s.plan='festival';s.budget=8;s.seed=k+1200;
   mdFestApply(i);let a=awState(f),r=a.festival;ok(r.id===i,'festival type');let spent=mdTotal(f);mdFestApply((i+1)%5);ok(mdTotal(f)===spent,'exclusive premiere');
-  if(r.selected){festivalSelected++;awAdvance();awAdvance();awAdvance();ok(r.stage==='done'&&Number.isFinite(r.wins),'festival ceremony')}else festivalRejected++;
+  if(r.selected){festivalSelected++;awAdvance();awAdvance();awSkip();awAdvance();ok(r.stage==='done'&&Number.isFinite(r.wins),'festival ceremony')}else festivalRejected++;
  }
  // Same competitors and random draw, weak versus excellent player.
  let f=make(0),s=mdState(f);mdBid();mdChoose('SELF');awInit(f);let rates={};
