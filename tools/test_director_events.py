@@ -52,18 +52,19 @@ with sync_playwright() as p:
       a(!cinemaDetail(DB.cards[0],ast).includes('data-director-event-catalogue'),'actor unaffected');
       const f=__makeEventFilm(ds[0]);f.director=ds[0];styleInit(f);f.phase='script';
       a(!directorEventState(f)&&!directorEventOffer(f),'legacy saved game');
-      S.sound=false;view='game';S.film=__makeEventFilm(ds.find(d=>d.name==='David Fincher'));hireDir(0);delete F().directorDecisions;styleChoosePrep(1);
-      a(!!directorEventPending(F()),'prep offered');a(F().productionCost===0,'no premature event cost');
+      S.sound=false;view='game';S.film=__makeEventFilm(ds.find(d=>d.name==='David Fincher'));hireDir(0);F().spent=F().budget;styleChoosePrep(1);
+      a(directorEventAvailableBudget(F())>0,'fully spent cast budget independent');a(!!directorEventPending(F()),'prep offered');a(F().productionCost===0,'no premature event cost');
     }""")
-    # Dismiss existing card/chemistry overlay before touching the event control.
-    if page.locator("#modal:not(.hide)").count():
-        page.locator("#modal button").last.click()
     # Real mobile control: choose the paid or free option, then invoke normal game logic.
-    page.locator('[data-director-event] [data-director-event-choice="0"]').click()
+    assert page.locator('[data-director-event-budget]').is_visible()
+    assert page.locator('[data-director-event] [data-director-event-choice="0"]').is_enabled()
+    page.locator('[data-director-event] [data-director-event-choice="0"]').tap()
+    page.reload(wait_until='domcontentloaded')
+    page.wait_for_function("typeof directorEventSpent==='function'&&F()?.directorEventState?.log?.length===1")
     result=page.evaluate("""() => {
       const a=(ok,m)=>{if(!ok)throw Error(m)},f=F(),st=directorEventState(f),ops=styleState(f);
       a(st.log.length===1&&!directorEventPending(f),'prep click');let p=st.log[0];
-      a(p.cost===1.27&&ops.days===3&&f.productionCost===p.cost,'approved Fincher prep amounts');
+      a(p.cost===1.27&&ops.days===3&&f.productionCost===p.cost,'approved Fincher prep amounts');a(directorEventSpent(f)===p.cost&&directorEventAvailableBudget(f)===roundMoney(directorEventBudgetCap(f)-p.cost),'paid choice survives reload');
       directorEventChoose(0,p.id);a(st.log.length===1&&f.productionCost===p.cost,'double tap');
       const plan=ops.plan;styleChoosePrep(2);a(ops.plan===plan,'prep locked');
       scriptChoice(1);a(f.phase==='shoot','script allowed');
@@ -89,6 +90,7 @@ with sync_playwright() as p:
       const log=st.log.map(e=>({title:e.title,cost:e.cost,days:e.days}));
       // Validate budget and persisted pending ID with a JSON round-trip.
       let d=DB.directors.find(x=>x.name==='James Cameron');S.film=__makeEventFilm(d,35);hireDir(0);styleChoosePrep(1);
+      d7State(F()).ledger.push({kind:'skill',cost:directorEventBudgetCap(F())});F().productionCost=directorEventBudgetCap(F());
       let pending=directorEventPending(F());a(pending&&!directorEventAffordable(F(),pending.options[0]),'budget guard');
       const snapshot=JSON.stringify(F());directorEventChoose(0,pending.id);a(JSON.stringify(F())===snapshot,'cannot bypass budget');
       S.film=JSON.parse(snapshot);a(directorEventPending(F())?.id===pending.id,'saved pending');

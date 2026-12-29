@@ -39,7 +39,7 @@ jobs:
           expected=$(sha256sum post-production-v2.js | cut -d' ' -f1)
           expected_events=$(sha256sum director-events.js | cut -d' ' -f1)
           for i in $(seq 1 180); do
-            if curl -fsS --max-time 15 'https://cwj1119.github.io/cinema-legacy/post-production-v2.js?v=3' -o /tmp/live-post.js && [ "$(sha256sum /tmp/live-post.js | cut -d' ' -f1)" = "$expected" ] && curl -fsS --max-time 15 'https://cwj1119.github.io/cinema-legacy/director-events.js?v=20261229-crew-fix' -o /tmp/live-events.js && [ "$(sha256sum /tmp/live-events.js | cut -d' ' -f1)" = "$expected_events" ] && curl -fsS --max-time 15 'https://cwj1119.github.io/cinema-legacy/index.html' -o /tmp/live-index.html && grep -q 'post-production-v2.js?v=3' /tmp/live-index.html && grep -q 'director-events.js?v=20261229-crew-fix' /tmp/live-index.html; then
+            if curl -fsS --max-time 15 'https://cwj1119.github.io/cinema-legacy/post-production-v2.js?v=3' -o /tmp/live-post.js && [ "$(sha256sum /tmp/live-post.js | cut -d' ' -f1)" = "$expected" ] && curl -fsS --max-time 15 'https://cwj1119.github.io/cinema-legacy/director-events.js?v=20261229-event-budget' -o /tmp/live-events.js && [ "$(sha256sum /tmp/live-events.js | cut -d' ' -f1)" = "$expected_events" ] && curl -fsS --max-time 15 'https://cwj1119.github.io/cinema-legacy/index.html' -o /tmp/live-index.html && grep -q 'post-production-v2.js?v=3' /tmp/live-index.html && grep -q 'director-events.js?v=20261229-event-budget' /tmp/live-index.html; then
               echo "Public crew engine SHA256 matches: $expected"
               exit 0
             fi

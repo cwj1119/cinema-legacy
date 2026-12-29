@@ -55,7 +55,7 @@ with sync_playwright() as pw:
     if a.crew_case!='standard':
         # Valid equivalent maxed-out casting-budget save; leave all other production state intact.
         page.evaluate("""()=>{const f=F();f.cast[0].fee+=f.budget-f.spent;f.spent=f.budget;F().postV2.seed=42;update()}""")
-        assert page.evaluate('directorEventAvailableBudget(F())===0')
+        assert page.evaluate('directorEventAvailableBudget(F())===directorEventBudgetCap(F())')
     if a.crew_case=='tight-premium':
         assert page.evaluate("postAvailable(F(),'crew')===3.25&&postAvailable(F(),'post')===3")
         chosen=page.evaluate('''()=>{const f=F(),p=['C','E','M'].map(r=>postOffers(f,r).map(id=>POST_CREW_MAP.get(id)));let best=null;for(const c of p[0])for(const e of p[1])for(const m of p[2]){const a=[c,e,m],fee=a.reduce((n,x)=>n+postFee(f,x),0),score=a.reduce((n,x)=>n+x.ovr,0);if(fee<=postAvailable(f,'crew')+1e-8&&(!best||score>best.score))best={ids:a.map(x=>x.id),fee,score}}return best}''')

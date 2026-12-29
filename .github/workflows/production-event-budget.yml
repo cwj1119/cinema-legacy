@@ -1,0 +1,50 @@
+name: Production event budget
+on:
+  push:
+    branches: [main, production-event-budget-validation]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  engine:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node tools/verify-production-event-budget.cjs
+      - run: |
+          for suite in director-decisions-v2 actor-events shooting-v2 post-production-v2 marketing-v2 screenplays casting-v2 box-office-v2; do
+            node "tools/verify-${suite}.cjs" || exit 1
+          done
+  mobile:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        engine: [chromium, webkit]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install playwright
+      - run: python -m playwright install --with-deps ${{ matrix.engine }}
+      - name: Wait for exact public event engine and index
+        if: github.ref_name == 'main'
+        run: |
+          expected=$(sha256sum director-events.js | cut -d' ' -f1)
+          for i in $(seq 1 180); do
+            if curl -fsS --max-time 15 'https://cwj1119.github.io/cinema-legacy/director-events.js?v=20261229-event-budget' -o /tmp/live-events.js && [ "$(sha256sum /tmp/live-events.js | cut -d' ' -f1)" = "$expected" ] && curl -fsS --max-time 15 'https://cwj1119.github.io/cinema-legacy/index.html' -o /tmp/live-index.html && grep -q 'director-events.js?v=20261229-event-budget' /tmp/live-index.html; then
+              echo "Public event engine SHA256 matches: $expected"
+              exit 0
+            fi
+            sleep 10
+          done
+          exit 1
+      - name: Paid mobile touch and persisted budget
+        run: |
+          url=()
+          if [ "${{ github.ref_name }}" = main ]; then url=(--url https://cwj1119.github.io/cinema-legacy/); fi
+          python tools/test_director_events.py --engine ${{ matrix.engine }} "${url[@]}"

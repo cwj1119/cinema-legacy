@@ -24,7 +24,7 @@ console.log(JSON.stringify(vm.runInNewContext(ext+'\n'+src.slice(0,stop)+'\n('+f
  // Director pair and fee: real contract, repeat tap, save/load.
  let f=make(0,'script',300);let pair=POST_CHEMISTRY.find(x=>x.crew.startsWith('C'));f.director=DB.directors.find(d=>d.id===pair.director);d7Init(f);let c=POST_CREW_MAP.get(pair.crew);f.postV2.offers.C=[c.id];let fee=postFee(f,c,true);postHire('C',c.id,true);ok(f.postV2.contracts.C.chem&&Math.abs(f.productionCost-fee)<.011&&!postCrew(f,'C'),'chem contract');postHire('C',c.id,true);ok(f.productionCost===fee,'contract idempotent');S.film=f=JSON.parse(JSON.stringify(f));ok(postPair(f,c)&&postState(f).contracts.C.id===c.id,'saved contract');
  // Exhausted actor-only budget: paid crew and technical work have independent bounded envelopes.
- f=make(0,'script',70);f.spent=70;let before=directorEventAvailableBudget(f),crewStart=postAvailable(f,'crew');ok(before===0&&crewStart>0,'tight budget repro');
+ f=make(0,'script',70);f.spent=70;let before=directorEventAvailableBudget(f),crewStart=postAvailable(f,'crew');ok(before===directorEventBudgetCap(f)&&crewStart>0,'tight budget repro');
  let cheap=postOffers(f,'C')[0];postHire('C',cheap);ok(f.postV2.contracts.C.id===cheap&&postSpent(f,'crew')>0,'tight paid DP');
  ok(directorEventAvailableBudget(f)===before,'no leak from dedicated budget');
  const paid=f.productionCost;postHire('C',cheap);ok(f.productionCost===paid,'no repeat charge');

@@ -55,8 +55,20 @@ function directorEventOffer(f){
 function directorEventPrepLocked(f){
  const s=directorEventState(f);return !!(directorEventPending(f)||s?.log.some(x=>x.phase==='사전 제작'));
 }
+// Discretionary production allowance, separate from casting, base production, crew, post and marketing.
+const DIRECTOR_EVENT_CAP=[4.5,6,8,10,12];
+function directorEventBudgetCap(f){
+ const scale=typeof d7State==='function'?d7State(f)?.scale:undefined;
+ return eraMoney(DIRECTOR_EVENT_CAP[scale]??DIRECTOR_EVENT_CAP[1],f);
+}
+function directorEventSpent(f){
+ // Existing serialized subsystem ledgers are the source of truth; never charge/restore a second ledger.
+ const d=directorEventState(f)?.log||[], g=typeof d7State==='function'?d7State(f)?.ledger||[]:[],
+  a=typeof aeState==='function'?aeState(f)?.log||[]:[], s=typeof svState==='function'?svState(f)?.events||[]:[];
+ return roundMoney([...d,...g.filter(x=>x.kind==='skill'||x.kind==='conflict'),...a,...s].reduce((sum,x)=>sum+Math.max(0,Number(x.cost)||0),0));
+}
 function directorEventAvailableBudget(f){
- return Math.max(0,roundMoney((Number(f.budget)||0)-(Number(f.spent)||0)-(f.productionCost||0)+(typeof postDedicatedSpent==='function'?postDedicatedSpent(f):0)-(typeof d7BaseCost==='function'?d7BaseCost(f):eraMoney(25,f))-eraMoney(8,f)));
+ return Math.max(0,roundMoney(directorEventBudgetCap(f)-directorEventSpent(f)));
 }
 function directorEventQuote(f,o){return eraMoney(o.cost,f)}
 function directorEventAffordable(f,o){return directorEventQuote(f,o)<=directorEventAvailableBudget(f)+1e-8}
@@ -92,11 +104,11 @@ function directorEventOptionHTML(e,o,i,f=null){
  const details='<small style="display:block;white-space:normal">'+esc(effects)+'</small><small class="good" style="display:block;white-space:normal">장점: '+esc(o.pros)+'</small><small class="muted" style="display:block;white-space:normal">단점: '+esc(o.cons)+'</small>';
  if(!f)return '<div class="card"><b>'+['A','B'][i]+'. '+esc(o.label)+'</b>'+details+'</div>';
  const affordable=directorEventAffordable(f,o);
- return '<button class="full" style="text-align:left;white-space:normal" '+(affordable?'':'disabled')+' data-director-event-choice="'+i+'" onclick="directorEventChoose('+i+','+esc(JSON.stringify(e.id))+')"><b>'+['A','B'][i]+'. '+esc(o.label)+'</b>'+details+(affordable?'':'<small class="muted">예비 제작비를 제외한 가용 예산 부족</small>')+'</button>';
+ return '<button class="full" style="text-align:left;white-space:normal" '+(affordable?'':'disabled')+' data-director-event-choice="'+i+'" onclick="directorEventChoose('+i+','+esc(JSON.stringify(e.id))+')"><b>'+['A','B'][i]+'. '+esc(o.label)+'</b>'+details+(affordable?'':'<small class="muted">공용 제작 이벤트 예산 부족</small>')+'</button>';
 }
 function directorEventPanelHTML(f){
  const e=directorEventPending(f);if(!e)return '';
- return '<section class="card" data-director-event="'+esc(e.id)+'" aria-label="감독 고유 제작 이벤트" style="border-color:var(--gold)"><div class="eyebrow">감독 고유 제작 이벤트 · '+esc(e.phase)+'</div><h2>'+esc(e.title)+'</h2><p>'+esc(nameKR(f.director.name))+' 감독 · '+esc(e.profile)+'</p><p class="muted">'+esc(e.trigger)+'</p><p>이벤트 가용 예산 <b class="gold">'+money(directorEventAvailableBudget(f))+'</b></p>'+e.options.map((o,i)=>directorEventOptionHTML(e,o,i,f)).join('')+'<small>'+esc(e.scope)+' · 작품성은 편집 완료 시 합산 -3~+2 범위에서 한 번 적용됩니다.</small></section>';
+ return '<section class="card" data-director-event="'+esc(e.id)+'" aria-label="감독 고유 제작 이벤트" style="border-color:var(--gold)"><div class="eyebrow">감독 고유 제작 이벤트 · '+esc(e.phase)+'</div><h2>'+esc(e.title)+'</h2><p>'+esc(nameKR(f.director.name))+' 감독 · '+esc(e.profile)+'</p><p class="muted">'+esc(e.trigger)+'</p><p>이벤트 가용 예산 <b class="gold" data-director-event-budget>'+money(directorEventAvailableBudget(f))+'</b><br><small class="muted">총 '+money(directorEventBudgetCap(f))+' · 사용 '+money(directorEventSpent(f))+' · 감독 스킬/중재, 배우 및 현장 이벤트 공용</small></p>'+e.options.map((o,i)=>directorEventOptionHTML(e,o,i,f)).join('')+'<small>'+esc(e.scope)+' · 작품성은 편집 완료 시 합산 -3~+2 범위에서 한 번 적용됩니다.</small></section>';
 }
 function directorEventLogHTML(f){
  const st=directorEventState(f);if(!st||!st.log.length)return '';
