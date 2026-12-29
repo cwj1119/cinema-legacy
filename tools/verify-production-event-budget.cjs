@@ -42,7 +42,7 @@ console.log(JSON.stringify(vm.runInNewContext(ext+'\n'+src.slice(0,stop)+'\n('+f
     for(const r of ['E','M'])postHire(r,'house');editFilm(2);ok(f.phase==='marketing','edit finished');
     const m=mdState(f),b=bxState(f);ok(Math.abs(m.snapshot.cost-(f.spent+d7BaseCost(f)+f.productionCost))<.011,'actual cost once');
     mdBid();mdChoose('SELF');mdPreset(0);m.checkedEvents=['campaign','release'];for(let r=1;r<6;r++)mdRegion(r,'variable');mdFollow(0,'tv','fixed');ok(!mdReady(f),'release ready');mdLock();
-    for(let n=0;n<110&&f.phase==='release';n++){if(awPending(f)){let z=awPending(f),r=awRound(f,z);if(r.stage==='brief')awAct(0);else awAdvance()}else if(b.pending)bxChoose(14);else if(m.laterOffer)mdLaterChoice(1);else month()}
+    for(let n=0;n<110&&f.phase==='release';n++){if(awPending(f)){let z=awPending(f),r=awRound(f,z);if(r.stage==='brief')awAct(0);else if(r.stage==='ceremony')awSkip();else awAdvance()}else if(b.pending)bxChoose(14);else if(m.laterOffer)mdLaterChoice(1);else month()}
     ok(f.phase==='done'&&b.week===26&&f.months.length===12,'26 weeks/12 months');const z=m.settlement;ok(Math.abs(z.profit-(z.theater+z.rights-z.producerCost))<.04&&Number.isFinite(z.profit),'settlement');S.history=[];return {profit:z.profit,producerCost:z.producerCost,charged};
   }
   for(let k=0;k<51;k++)for(let scale=0;scale<5;scale++){let a=run(k,scale,false),b=run(k,scale,true),r=aggregates[scale];ok(Math.abs(b.producerCost-a.producerCost-b.charged)<.03,'no extra reserve charge');r.films++;r.freeProf+=a.profit;r.paidProf+=b.profit;r.paidCost+=b.charged;r.freePositive+=a.profit>=0;r.paidPositive+=b.profit>=0;}

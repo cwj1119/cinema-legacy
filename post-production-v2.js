@@ -62,7 +62,7 @@ function postOffers(f,role){
  const existing=(s.offers[role]||[]).filter(id=>POST_CREW_MAP.get(id)?.role===role);
  if(existing.length>=5||s.contracts[role])return existing;
  const pool=POST_CREW.filter(c=>c.role===role),available=postAvailable(f,'crew'),price=c=>postFee(f,c,!!postPair(f,c));
- const recent=new Set((typeof S!=='undefined'&&Array.isArray(S.history)?S.history.slice(0,2):[]).flatMap(x=>x.postV2?.offers?.[role]||[]));
+ const recent=new Set((typeof S!=='undefined'&&Array.isArray(S.history)?S.history.slice(0,2):[]).flatMap(x=>[...(x.postV2?.offers?.[role]||[]),...(x.postV2?.previousOffers?.[role]||[])]));
  const excluded=new Set(s.previousOffers?.[role]||[]),chosen=existing.slice(),reroll=s.rerolls?.[role]||0;
  const rank=pool.slice().sort((a,b)=>price(a)-price(b)),low=new Set(rank.slice(0,Math.ceil(rank.length*.4)).map(c=>c.id));
  const hash=(id,n)=>{let h=Math.imul(s.seed^Math.imul(n+1,0x9e3779b9)^Math.imul(reroll+1,0x85ebca6b),0x27d4eb2d);return postHash(h>>>0,role+id)};
@@ -70,7 +70,7 @@ function postOffers(f,role){
   let candidates=pool.filter(c=>!chosen.includes(c.id)&&!excluded.has(c.id)&&(!kind||low.has(c.id)));
   if(!candidates.length)candidates=pool.filter(c=>!chosen.includes(c.id)&&(!kind||low.has(c.id)));
   if(kind&&candidates.some(c=>price(c)<=available))candidates=candidates.filter(c=>price(c)<=available);
-  if(candidates.some(c=>!recent.has(c.id)))candidates=candidates.filter(c=>!recent.has(c.id));
+  if(candidates.some(c=>!recent.has(c.id)))candidates=candidates.filter(c=>!recent.has(c.id));else if(kind){const alt=rank.filter(c=>!chosen.includes(c.id)&&!excluded.has(c.id)&&!recent.has(c.id)&&price(c)<=available);if(alt.length)candidates=alt.slice(0,Math.max(1,Math.ceil(rank.length*.4)))}
   const weight=c=>kind?1:Math.exp((postFit(f,c)-80)/18)*(.7+c.ovr/150)*(price(c)<=available?1.25:.55)*(postPair(f,c)?1.3:1);
   let total=candidates.reduce((n,c)=>n+weight(c),0),r=hash('draw',chosen.length)*total;
   for(const c of candidates){r-=weight(c);if(r<=0)return c.id}return candidates.at(-1).id;

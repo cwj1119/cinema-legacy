@@ -42,6 +42,7 @@ console.log(JSON.stringify(vm.runInNewContext(ext+'\n'+src.slice(0,stop)+'\n('+f
  let f=make(0),s=mdState(f);mdBid();mdChoose('SELF');awInit(f);let rates={};
  for(let q of [55,70,85,95]){s.snapshot.stats=Array(5).fill(q);s.snapshot.crit=q;s.snapshot.aud=q;s.snapshot.hype=q;let r=awOdds(f,AW_SHOW[8],'picture',{}).find(c=>c.id==='player');rates[q]=r.prob;}
  ok(rates[55]<rates[70]&&rates[70]<rates[85]&&rates[85]<rates[95]&&rates[95]<1,'monotonic but no guaranteed win');
+ let oldSave=JSON.parse(JSON.stringify(f));delete oldSave.marketingV2;ok(awSummary(oldSave)==='', 'legacy marketing summary safe');
  ok(awCareerHTML().includes("data-awards-career")&&awCareerHTML().includes("인물별 수상 기록"),"career records");
  return {films,nom,wins,paid,reloads,festivalSelected,festivalRejected,rates};
  }.toString()+')()',sandbox,{timeout:600000})));
