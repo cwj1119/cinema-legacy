@@ -155,7 +155,7 @@ with sync_playwright() as pw:
         if page.locator('[data-bx-event]').count():page.locator('[data-bx-event] button').last.click()
         if page.locator('[data-md-later]').count():page.locator('[data-md-later] button').first.click()
         page.locator('[data-md-release] [onclick="month()"]').click()
-    assert page.evaluate("F().phase==='done'&&F().months.length===12&&F().result&&F().marketingV2.settlement")
+    assert page.evaluate("F().phase==='done'&&F().months.length===12&&F().result&&F().marketingV2.settlement"),page.evaluate("JSON.stringify({phase:F().phase,months:F().months.length,pending:awPending(F()),round:awPending(F())?awRound(F(),awPending(F())).stage:null,later:mdState(F()).laterOffer,budget:mdState(F()).budget,spend:mdTotal(F()),box:!!bxState(F),festival:F().festivalV5?.rounds.map(r=>[r.id,r.stage])})")
     page.locator('[data-md-result]').wait_for()
     width()
     page.reload(wait_until='domcontentloaded')

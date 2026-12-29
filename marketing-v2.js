@@ -897,7 +897,7 @@ function v5FestivalHTML(f,full=false){
  return '<div class="row"><span>'+AW_FEST[r.id][0]+'</span><b>'+label+'</b></div>'+(full&&t.categories?'<details><summary>'+AW_FEST[r.id][0]+' 경쟁작과 수상 내역</summary>'+v5WithFest(f,t,()=>awTable(f,v5FestShow(t),t))+'</details>':'')}).join('')+'</section>'
 }
 const v5OldFVEntry=fvEntryHTML;
-fvEntryHTML=function(f){if(!v5BrowserActive)return v5OldFVEntry(f);const s=mdState(f);if(!s||s.stage!=='plan')return '';return f.festivalV5?v5FestivalHTML(f):'<section class="card" data-v5-entry><h3>국제 영화제 자동 출품</h3><p>개봉 확정 시 선댄스·베를린·칸·베니스·토론토에 모두 자동 출품합니다. 개별 초청 및 폐막 시상은 개봉 후 순서대로 진행됩니다. 게임에서는 독점 최초 공개 규정을 완화하며 별도 출품료를 청구하지 않습니다.</p></section>'};
+fvEntryHTML=function(f){if(!v5BrowserActive||!bxState(f))return v5OldFVEntry(f);const s=mdState(f);if(!s||s.stage!=='plan')return '';return f.festivalV5?v5FestivalHTML(f):'<section class="card" data-v5-entry><h3>국제 영화제 자동 출품</h3><p>개봉 확정 시 선댄스·베를린·칸·베니스·토론토에 모두 자동 출품합니다. 개별 초청 및 폐막 시상은 개봉 후 순서대로 진행됩니다. 게임에서는 독점 최초 공개 규정을 완화하며 별도 출품료를 청구하지 않습니다.</p></section>'};
 const v5OldReady=mdReady;
 mdReady=function(f){const s=mdState(f);if(v5BrowserActive&&s?.plan==='festival'&&!s.festival){const original=s.plan;s.plan=mdOffer(s)?.plans.includes('platform')?'platform':original;try{const r=v5OldReady(f);return r==='영화제 선정 또는 플랫폼 전환이 필요합니다.'?'':r}finally{s.plan=original}}return v5OldReady(f)};
 
@@ -1026,7 +1026,7 @@ function v5Plain(root){if(!root||typeof document.createTreeWalker!=='function')r
 let v5BrowserActive=false;
 function v5Install(){if(v5BrowserActive)return;v5BrowserActive=true;
  const oldLock=mdLock,oldUpdate=update,oldRender=render;
- mdLock=function(){const f=F();if(f?.phase==='marketing'&&mdState(f)?.stage==='plan'&&!mdState(f).locked){v5Prepare(f);if(mdState(f).plan==='festival'&&!mdState(f).festival?.selected)mdState(f).plan='platform'}const result=oldLock();if(f?.phase==='release'){v5Sync(f);update()}return result};
+ mdLock=function(){const f=F();if(f?.phase==='marketing'&&bxState(f)&&mdState(f)?.stage==='plan'&&!mdState(f).locked){v5Prepare(f);if(mdState(f).plan==='festival'&&!mdState(f).festival?.selected)mdState(f).plan='platform'}const result=oldLock();if(f?.phase==='release'){v5Sync(f);update()}return result};
  update=function(){const f=F();if(mdState(f)?.locked&&bxState(f)?.models){v5Sync(f);if(f.phase==='done'){const h=S.history.find(x=>mdState(x)?.seed===mdState(f).seed&&x.title===f.title);if(h)h.receptionV5=clCopy(f.receptionV5)}}return oldUpdate()};
  render=function(){if(view!=='history')v5ArchiveIndex=-1;oldRender();const root=document.getElementById('app');if(view==='history'&&v5ArchiveIndex>=0&&S.history[v5ArchiveIndex])root.innerHTML=mdBtn('전체 영화 기록으로 돌아가기','v5CloseArchive()',false,'','data-v5-close-film')+v5Archive(S.history[v5ArchiveIndex]);v5Plain(root);if(view==='game'&&F()?.phase==='release'&&root){const nodes=[...root.querySelectorAll('[data-style-panel],[data-d7-panel]')];if(nodes.length){const details=document.createElement('details');details.className='card';const summary=document.createElement('summary');summary.textContent='제작 과정 및 감독 전략 기록';details.append(summary);nodes.forEach(n=>details.append(n));root.append(details)}}};render()
 }
