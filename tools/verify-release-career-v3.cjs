@@ -9,6 +9,7 @@ console.log(JSON.stringify(vm.runInNewContext(ext+'\n'+src.slice(0,stop)+'\n('+f
  ok(DB.cards.length===1865&&DB.directors.length===132&&POST_CREW.length===130&&POST_CHEMISTRY.length===138&&POST_SCREENPLAYS.flatMap(p=>p.variants).length===102,'existing data');
  ok(MD_DATA.distributors.length===20&&MD_DATA.distributors.every(d=>d.stats.length===8&&d.genres.length===17&&d.access.length===6),'approved distribution data');
  ok(MD_DATA.campaigns.length===14&&Object.keys(MD_DATA.releasePlans).length===7&&MD_DATA.targets.length===8&&MD_DATA.competitors.length===12&&MD_DATA.events.length===10&&MD_DATA.festivals.length===5&&MD_DATA.rightsTypes.length===7,'exact approved design counts');
+ ok(Object.keys(RW_PROFILES).length===132&&DB.directors.every(d=>RW_PROFILES[d.id]?.basis),'132 screenplay profiles');
  let cast=[...new Map(DB.cards.map(c=>[personKey(c),c])).values()].filter(x=>x.fee<5).slice(0,10).map((c,slot)=>({...c,slot}));
  function make(k,legacy=false){let p=SCREENPLAYS_V1[k%51];let f={title:'MD QA',genre:p.genre,subGenre:'',genreSystemVersion:1,budget:180,spent:20,cast:cast.map(x=>({...x})),phase:'editFilm',script:82,director:DB.directors[k%132],scenes:p.scenes.map((x,i)=>({mode:x.modes[0],score:83+i,signature:false,individual:x.slots.map(j=>({id:cast[j].id,score:82+j%3,expected:80}))})),take:null,retakes:0,active:[],skill:false,months:[],awards:[],contracts:[],contractRevenue:0,productionCost:0,screenplay:{version:1,id:p.id,values:p.values.slice(),developed:p.values.slice()}};
  styleInit(f);d7Init(f);directorEventInit(f);aeInit(f);svInit(f);if(!legacy){postInit(f);f.postV2.checkedEvents=['entry','draft','delivery'];mdInit(f);f.marketingV2.seed=1234+k}S.film=f;editFilm(2);ok(f.phase==='marketing','edit '+k);return f}
@@ -37,6 +38,7 @@ console.log(JSON.stringify(vm.runInNewContext(ext+'\n'+src.slice(0,stop)+'\n('+f
    month()
   }
   ok(f.phase==='done'&&b.week===26&&f.months.length===12,'settlement '+k);
+  for(const x of f.releaseFeedbackV4?.entries||[]){ok(x.weeks.length>0&&x.weeks.every(w=>w.total===b.rows[w.week].total&&Math.abs(w.gross-(w.total-w.base))<.011&&Number.isFinite(w.payout)),'actual impact audit');ok(s.ledger.filter(l=>l.id===(x.id.startsWith('strategy:')?'cl-week:'+x.week:'bx:'+x.id.split(':')[1])).length===1,'one charge');}
   ok(JSON.stringify([f.stats,f.performance,f.cast,f.director])===frozen,'original ratings');
   const r=s.settlement;ok(Math.abs(r.profit-(r.theater+r.rights-r.producerCost))<.04,'profit exactly once');
   ok(mdTotal(f)<=s.budget+.001&&b.spend<=8.001,'shared budget');ok(Math.abs(v.spend-v.decisions.reduce((n,x)=>n+x.cost,0))<.011,'weekly ledger');
@@ -67,6 +69,14 @@ console.log(JSON.stringify(vm.runInNewContext(ext+'\n'+src.slice(0,stop)+'\n('+f
  ok(Math.abs(c.cash-(300+clSum(c.ledger.map(x=>x.amount))))<.04,'portfolio financial ledger');
  ok(c.catalog[0].legacy.checkpoints.some(x=>x.age===5),'portfolio milestone');
  const portfolioSummary={films:portfolio.length,profit:mdRound(clSum(portfolio)),cash:c.cash,debt:c.debt,reputation:c.reputation,sequence};
+ // Exercise every individual rewrite with a fresh pre-production state; ensure base data untouched.
+ const baseScripts=JSON.stringify(SCREENPLAYS_V1);
+ for(let i=0;i<132;i++){const f=make(i),p=SCREENPLAYS_V1[i%51];S.film=f;f.phase='script';f.screenplay={version:1,id:p.id,values:p.values.slice(),developed:null};f.productionCost=0;
+  const q=rwQuote(f,2);ok(q&&q.delta.some(x=>x>0)&&q.delta.some(x=>x<0),'rewrite tradeoff');
+  rwChoose(2);ok(f.screenplay.rewriteV4?.choice===2,'rewrite applied');const cost=f.productionCost;rwChoose(2);ok(f.productionCost===cost&&d7State(f).ledger.filter(x=>x.kind==='rewrite').length===1,'rewrite once');
+  ok(spValues(f).join()===q.vals.join()&&spScene(f,f.screenplay.rewriteV4.sceneIndex).modes[0]===f.screenplay.rewriteV4.mode,'rewrite overlay');
+  const val=spFinalize(f,1);ok(Number.isFinite(val)&&JSON.stringify(SCREENPLAYS_V1)===baseScripts,'screenplay originals');
+ }
  // Financing loss, emergency recap once, and repayment accounting.
  S.film=null;delete S.studioV3;clCreateStudio('Stress');const stress=clStudio();clCash(stress,'loss',-390,'stress loss');ok(stress.debt===90&&stress.cash===0&&!clCanStart(stress,45),'funding limit');clRestructure();let rec=stress.cash;clRestructure();ok(stress.cash===rec&&stress.equity===.25&&clCanStart(stress,45),'single recap');clRepay();ok(stress.debt===0&&Math.abs(stress.cash-(300+clSum(stress.ledger.map(x=>x.amount))))<.03,'repay ledger');
  delete S.studioV3;S.film=null;

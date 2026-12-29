@@ -56,6 +56,14 @@ with sync_playwright() as pw:
     def width():
         assert page.evaluate('document.documentElement.scrollWidth<=innerWidth'),page.evaluate('[document.documentElement.scrollWidth,innerWidth]')
     resolve()
+    page.locator('[data-rw-panel]').wait_for()
+    before_rw=page.evaluate('F().productionCost')
+    page.locator('[data-rw-choice="1"]').tap()
+    assert page.evaluate('F().screenplay.rewriteV4.choice===1 && F().productionCost>0')
+    rewrite=page.evaluate('JSON.stringify(F().screenplay.rewriteV4)')
+    page.reload(wait_until='domcontentloaded')
+    assert page.evaluate('JSON.stringify(F().screenplay.rewriteV4)')==rewrite
+    assert page.evaluate('F().directorDecisions.ledger.filter(x=>x.kind==="rewrite").length===1')
     panel=page.locator('[data-post-role="C"]')
     assert panel.locator('[data-post-candidate]').count()==5
     offers=page.evaluate('JSON.stringify(F().postV2.offers.C)')
@@ -127,6 +135,32 @@ with sync_playwright() as pw:
     assert page.evaluate("JSON.stringify(F().marketingV2.offers)")==offers
     page.locator('[data-md-offer="SELF"] button').click()
     page.locator('[data-md-field="plan"]').select_option('platform')
+    # All three festivals through actual touch controls, using a deterministic accepted seed.
+    mark=page.evaluate("JSON.stringify(F())")
+    for fid,label in [(1,'황금곰상'),(2,'황금종려상'),(3,'황금사자상')]:
+        if fid!=1:page.evaluate("(saved)=>{S.film=JSON.parse(saved);update()}",mark)
+        page.evaluate("(i)=>{const s=mdState(F());while(mdHash(s.seed,'festival:'+i)>=fvProbability(F(),i))s.seed++;update()}",fid)
+        button=page.locator(f'[data-fv-entry] [onclick="mdFestApply({fid})"]')
+        assert button.is_enabled()
+        button.tap()
+        assert page.evaluate("F().marketingV2.plan==='platform' && F().awardsV2.festival.selected")
+        page.locator('[data-fv-brief]').wait_for()
+        page.locator('[data-awards-v2] [onclick="awAdvance()"]').tap()
+        page.locator('[data-awards-v2] [onclick="awAdvance()"]').tap()
+        assert page.evaluate("Object.keys(F().awardsV2.festival.categories).at(-1)==='picture'")
+        assert page.evaluate("new Set(Object.values(F().awardsV2.festival.categories).map(x=>x.winner)).size===Object.keys(F().awardsV2.festival.categories).length")
+        if fid==2:
+            page.evaluate("F().awardsV2.festival.revealIndex=Object.keys(F().awardsV2.festival.categories).length-1;update()")
+            assert page.locator('[data-aw-stage] h2').inner_text()==label
+            page.locator('[onclick="awReveal()"]').tap()
+            page.locator('.aw-winner').wait_for(timeout=7000)
+        page.locator('[onclick="awSkip()"]').tap()
+        assert label in page.locator('[data-awards-v2]').inner_text()
+        page.locator('[data-awards-v2] [onclick="awAdvance()"]').tap()
+        assert page.evaluate("F().awardsV2.festival.stage==='done'")
+        width()
+    page.reload(wait_until='domcontentloaded')
+    assert page.evaluate("F().awardsV2.festival.id===3 && F().awardsV2.festival.stage==='done'")
     page.locator('[onclick="mdPreset(0)"]').click()
     assert page.evaluate("F().marketingV2.campaigns.length>0")
     rights=page.locator('details').filter(has=page.get_by_text('해외 지역 판권 및 후속 창구',exact=True))
@@ -155,6 +189,8 @@ with sync_playwright() as pw:
     assert paid_action.is_enabled()
     paid_action.tap()
     assert page.evaluate('F().releaseV3.decisions.length===1&&F().releaseV3.decisions[0].id==="talk"')
+    page.locator('[data-fv-feedback]').wait_for()
+    assert page.evaluate('F().releaseFeedbackV4.entries[0].expected.total>=0')
     after_week=page.evaluate('mdTotal(F())')
     assert after_week>before_week
     page.evaluate('clDecide("talk",0)')
@@ -162,6 +198,9 @@ with sync_playwright() as pw:
     page.reload(wait_until='domcontentloaded')
     assert page.locator('[data-cl-selected]').count()==1
     assert page.evaluate('F().releaseV3.decisions.length===1')
+    page.locator('[data-md-release] [onclick="month()"]').tap()
+    assert page.evaluate('F().releaseFeedbackV4.entries[0].weeks.length===1 && F().releaseFeedbackV4.entries[0].weeks[0].total===F().boxOfficeV2.rows[0].total')
+    assert '실제 누적 추가 매출' in page.locator('[data-fv-feedback]').inner_text()
     played_ceremony=False
     for _ in range(150):
         if page.evaluate("F().phase==='done'"):break
@@ -187,7 +226,9 @@ with sync_playwright() as pw:
             else:page.locator('[data-awards-v2] [onclick="awAdvance()"]').tap()
             width()
             continue
-        if page.locator('[data-bx-event]').count():page.locator('[data-bx-event] button').last.click()
+        if page.locator('[data-bx-event]').count():
+            page.locator('[data-bx-event] button').last.tap()
+            assert page.evaluate('F().releaseFeedbackV4.entries.at(-1).id.startsWith("event:")')
         if page.locator('[data-md-later]').count():page.locator('[data-md-later] button').first.click()
         page.locator('[data-md-release] [onclick="month()"]').click()
     assert played_ceremony
