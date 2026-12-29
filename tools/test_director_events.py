@@ -56,6 +56,8 @@ with sync_playwright() as p:
       a(directorEventAvailableBudget(F())>0,'fully spent cast budget independent');a(!!directorEventPending(F()),'prep offered');a(F().productionCost===0,'no premature event cost');
     }""")
     # Real mobile control: choose the paid or free option, then invoke normal game logic.
+    if page.locator('#modal:not(.hide)').count():
+        page.locator('#modal button').last.tap()
     assert page.locator('[data-director-event-budget]').is_visible()
     assert page.locator('[data-director-event] [data-director-event-choice="0"]').is_enabled()
     page.locator('[data-director-event] [data-director-event-choice="0"]').tap()
