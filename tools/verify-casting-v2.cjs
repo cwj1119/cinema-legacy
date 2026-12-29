@@ -1,6 +1,6 @@
 const fs=require('node:fs'),vm=require('node:vm');
 const html=fs.readFileSync('index.html','utf8'),data=html.match(/<script id="data"[^>]*>([\s\S]*?)<\/script>/)[1],src=html.match(/<script>([\s\S]*?)<\/script><\/body><\/html>/)[1],stop=src.lastIndexOf('syncChemistry();save();render();');
-const ext=['screenplays-data.js','screenplays.js','director-events-data.js','director-events.js','actor-performance-data.js','actor-events.js','casting-strategy.js','shooting-v2.js'].map(p=>fs.readFileSync(p,'utf8')).join('\n');
+const ext=['screenplays-data.js','screenplays.js','director-events-data.js','director-events.js','actor-performance-data.js','actor-genre-v2.js','actor-events.js','casting-strategy.js','shooting-v2.js'].map(p=>fs.readFileSync(p,'utf8')).join('\n');
 const sandbox={document:{getElementById:()=>({textContent:data})},localStorage:{getItem:()=>null,setItem:()=>{}},location:{pathname:'/',search:''},window:{scrollTo:()=>{}},URLSearchParams,console,confirm:()=>true};
 console.log(JSON.stringify(vm.runInNewContext(ext+'\n'+src.slice(0,stop)+'\n('+function(){
  const ok=(b,m)=>{if(!b)throw Error(m)},eq=(a,b)=>Math.abs(a-b)<.011;update=()=>{};celebrate=()=>{};S.sound=false;
