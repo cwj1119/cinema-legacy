@@ -5,11 +5,12 @@ import json,re,collections,math,unicodedata
 from pathlib import Path
 R=Path(__file__).resolve().parent.parent
 db=json.loads(re.search(r'<script id="data"[^>]*>(.*?)</script>',(R/'index.html').read_text(),re.S)[1])
+annual=json.loads((R/'all-card-photos.json').read_text()).get('annual',{})
 cards=db['cards']; G=db['genreSystem']['genres']; ix={g:i for i,g in enumerate(G)}
 def norm(t):return re.sub(r'[^\w]','',str(t).casefold())
 def identity(name):return "".join(c for c in unicodedata.normalize("NFKD",name).lower() if c.isalnum())
 def person(c):return identity(c["id"].split(":",1)[1])
-def tag(g):return {'모험':'어드벤처','호러':'공포','음악':'뮤지컬'}.get(g,g)
+def tag(g):return {'모험':'어드벤처','호러':'공포'}.get(g,g)
 def dump(x):return json.dumps(x,ensure_ascii=False,separators=(',',':'))
 def year(c):return c['year'] if isinstance(c['year'],int) else c['filmYear']
 def clip(x,a,b):return max(a,min(b,round(x)))
@@ -68,8 +69,8 @@ for c in cards:
         if c['cls'] in {'ICONIC','TRANSFORMATION','CLASSIC LEGEND','MODERN LEGEND'}:score+=2
         if c.get('awardYear',9999)<=cutoff and c.get('awardName'):score+=2
         if y>=2026:score=min(score,89)
-        credits[person(c)].append((y,film,g,clip(score,68,96),'대표작' if g in direct else '작품 장르 보완'))
-    for f in c.get('yearFilms',[]):
+        credits[person(c)].append((y,film,g,clip(score,68,96),('2026 잠정 대표작' if y>=2026 else '대표작') if g in direct else ('2026 잠정 장르 보완' if y>=2026 else '작품 장르 보완')))
+    for f in [*c.get('yearFilms',[]),*annual.get(c['id'],[])]:
         fy=f.get('filmYear',f.get('year',y))
         if not isinstance(fy,int) or fy>cutoff:continue
         title=f.get('title','')
