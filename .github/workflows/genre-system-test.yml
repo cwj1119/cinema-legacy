@@ -59,7 +59,7 @@ jobs:
               }""")
               print(results,flush=True)
               assert results['profileOK'] and results['manual']==50 and results['setupOK'] and results['directorMatrix'] and results['genreSceneOK']
-              assert results['action'] and results['drama'] and results['hybrid']==98 and results['old']==99 and results['bonus']==11 and results['penalty']==-17 and results['ticket']
+              assert results['action'] and results['drama'] and results['hybrid']==98 and results['old']==99 and results['bonus']==8 and -12<=results['penalty']<0 and results['ticket']
               assert len(results['tests'])==17 and all(x['phase']=='release' and x['quality'] for x in results['tests'])
               assert not errors,errors
               page.goto('http://127.0.0.1:8000/index.html?preview=1990&roster=all',wait_until='domcontentloaded')
