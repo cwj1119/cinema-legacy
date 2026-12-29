@@ -1,0 +1,81 @@
+const fs=require('node:fs'),vm=require('node:vm'),crypto=require('node:crypto');
+const html=fs.readFileSync('index.html','utf8'),data=html.match(/<script id="data"[^>]*>([\s\S]*?)<\/script>/)[1],src=html.match(/<script>([\s\S]*?)<\/script><\/body><\/html>/)[1],stop=src.lastIndexOf('syncChemistry();save();render();');
+if(crypto.createHash('sha256').update(data).digest('hex')!=='ac6c238e92abebb971d831f97bdacc39836967a3da9d88928b51f0b0ae07bb27')throw Error('approved existing DB changed');
+const ext=['screenplays-data.js','screenplays.js','director-events-data.js','director-events.js','actor-performance-data.js','actor-events.js','casting-strategy.js','shooting-v2.js','crew-data.js','post-production-data.js','post-production-v2.js','distribution-data.js','marketing-v2.js'].map(p=>fs.readFileSync(p,'utf8')).join('\n');
+const shard=process.env.BX_SHARD===undefined?-1:Number(process.env.BX_SHARD);if(![-1,0,1,2,3].includes(shard))throw Error('Invalid simulation shard');
+const sandbox={BX_FROM:shard<0?0:shard*25000,BX_TO:shard<0?100000:(shard+1)*25000,document:{getElementById:()=>({textContent:data})},localStorage:{getItem:()=>null,setItem:()=>{}},location:{pathname:'/',search:''},window:{scrollTo:()=>{}},URLSearchParams,console,confirm:()=>true};
+console.log(JSON.stringify(vm.runInNewContext(ext+'\n'+src.slice(0,stop)+'\n('+function(){
+ const ok=(x,m)=>{if(!x)throw Error(m)};update=()=>{};celebrate=()=>{};S.sound=false;
+ ok(DB.cards.length===1865&&DB.directors.length===132&&POST_CREW.length===130&&POST_CHEMISTRY.length===138&&POST_SCREENPLAYS.flatMap(p=>p.variants).length===102,'existing data');
+ ok(MD_DATA.distributors.length===20&&MD_DATA.distributors.every(d=>d.stats.length===8&&d.genres.length===17&&d.access.length===6),'approved distribution data');
+ ok(MD_DATA.campaigns.length===14&&Object.keys(MD_DATA.releasePlans).length===7&&MD_DATA.targets.length===8&&MD_DATA.competitors.length===12&&MD_DATA.events.length===10&&MD_DATA.festivals.length===5&&MD_DATA.rightsTypes.length===7,'exact approved design counts');
+ let cast=[...new Map(DB.cards.map(c=>[personKey(c),c])).values()].filter(x=>x.fee<5).slice(0,10).map((c,slot)=>({...c,slot}));
+ function make(k,legacy=false){let p=SCREENPLAYS_V1[k%51];let f={title:'MD QA',genre:p.genre,subGenre:'',genreSystemVersion:1,budget:180,spent:20,cast:cast.map(x=>({...x})),phase:'editFilm',script:82,director:DB.directors[k%132],scenes:p.scenes.map((x,i)=>({mode:x.modes[0],score:83+i,signature:false,individual:x.slots.map(j=>({id:cast[j].id,score:82+j%3,expected:80}))})),take:null,retakes:0,active:[],skill:false,months:[],awards:[],contracts:[],contractRevenue:0,productionCost:0,screenplay:{version:1,id:p.id,values:p.values.slice(),developed:p.values.slice()}};
+ styleInit(f);d7Init(f);directorEventInit(f);aeInit(f);svInit(f);if(!legacy){postInit(f);f.postV2.checkedEvents=['entry','draft','delivery'];mdInit(f);f.marketingV2.seed=1234+k}S.film=f;editFilm(2);ok(f.phase==='marketing','edit '+k);return f}
+ 
+ const counts={},results=[];let paid=0,changed=0,projected=0,reloads=0,totalIncidents=0,rivalMoves=0;
+ // All film attributes preserved; real distribution, 26 weeks and awards.
+ for(let k=0;k<24;k++){
+  S.history=[];delete S.studioV3;S.film=null;if(k%2===0)ok(clCreateStudio('QA studio'),'career');let f=make(k),s=mdState(f),b=bxState(f);f.budget=70;
+  if(k%2===0)ok(clAttach(f),'attach');
+  const frozen=JSON.stringify([f.stats,f.performance,f.cast,f.director]);
+  mdBid();mdChoose('SELF');mdPreset(0);s.checkedEvents=['campaign','release'];
+  if(k%3===0)mdRegion(1,'variable');mdLock();ok(f.phase==='release','lock');let m=b.models[0],v=clRelease(f);ok(v.reviews.length===4&&v.reviews.every(x=>Number.isFinite(x.score)&&x.quote),'grounded reviews');
+  counts[m.trajectory]=(counts[m.trajectory]||0)+1;
+  for(let n=0;n<160&&f.phase==='release';n++){
+   const show=awPending(f);
+   if(show){const r=awRound(f,show);if(r.stage==='brief')awAct(0);else if(r.stage==='ceremony')awSkip();else awAdvance();continue}
+   if(b.pending){bxChoose(14);continue}
+   if(s.laterOffer){mdLaterChoice(1);continue}
+   if(clWeekOpen(f)&&b.week<12&&k%3!==1){
+    const id=CL_ACTIONS[(k+b.week)%CL_ACTIONS.length].id,q=clQuote(f,id),week=b.week;
+    if(q.allowed){const snap=JSON.stringify(b.models),before=mdTotal(f),p=clProject(f,q);ok(JSON.stringify(b.models)===snap&&p&&Number.isFinite(p.net),'pure projection');projected++;
+     clDecide(id,week);ok(Math.abs(mdTotal(f)-before-q.cost)<.011&&v.decisions.at(-1).id===id,'weekly expense');let after=mdTotal(f);clDecide(id,week);ok(mdTotal(f)===after&&v.decisions.filter(x=>x.week===week).length===1,'double click');if(q.cost)paid++;if(Math.abs(p.gross)>.01)changed++;
+     if(week===2){f=clCopy(f);S.film=f;s=mdState(f);b=bxState(f);v=clRelease(f);ok(v.decisions.some(x=>x.week===week)&&mdTotal(f)===after,'resume decision');reloads++}
+    }
+   }
+   month()
+  }
+  ok(f.phase==='done'&&b.week===26&&f.months.length===12,'settlement '+k);
+  ok(JSON.stringify([f.stats,f.performance,f.cast,f.director])===frozen,'original ratings');
+  const r=s.settlement;ok(Math.abs(r.profit-(r.theater+r.rights-r.producerCost))<.04,'profit exactly once');
+  ok(mdTotal(f)<=s.budget+.001&&b.spend<=8.001,'shared budget');ok(Math.abs(v.spend-v.decisions.reduce((n,x)=>n+x.cost,0))<.011,'weekly ledger');
+  ok(b.models.every(z=>z.remaining.every(x=>x>=0)),'no negative demand');ok(f.legacyV3&&Number.isFinite(f.legacyV3.potential),'legacy');
+  totalIncidents+=b.events.length;rivalMoves+=b.models.slice(1).flatMap(x=>x.moves).length;
+  if(f.studioV3){let c=clStudio();ok(c.catalog.length===1&&c.ledger.filter(x=>x.key===f.studioV3.id+':film').length===1,'career settlement once');let cash=c.cash;mdFinish(f);ok(c.cash===cash,'repeat finish');
+   const x=c.catalog[0];for(let i=0;i<10;i++)clTick(c);ok(x.legacy.checkpoints.length===2&&x.legacy.checkpoints.map(x=>x.age).join(',')==='5,10','legacy aging');let expected=300+c.ledger.reduce((n,x)=>n+x.amount,0);ok(Math.abs(c.cash-expected)<.03,'studio cash ledger');ok(c.rivals.every(x=>x.films===1),'persistent rivalry');ok(c.genres[f.genre]===1&&Object.keys(c.relations).length>0,'career growth');
+   let f2={budget:45,genre:f.genre,phase:'screenplay',spent:3,productionCost:0};if(clCanStart(c,45)){clSelectSequel(x.id);ok(clAttach(f2)&&f2.studioV3.parent===x.id,'sequel');clAbandon(f2);let after=c.cash;clAbandon(f2);ok(c.cash===after,'abandon once');}
+  }else{ok(!clStudio(),'standalone untouched');clLegacyPreview(10);ok(f.legacyV3.checkpoints.length===2,'single legacy preview')}
+  results.push(r.profit)
+ }
+ ok(paid>10&&changed>10&&projected>30&&rivalMoves>10&&totalIncidents>10,'decisions meaningful');
+ // Repeat a single studio portfolio under commercial financing rather than resetting cash.
+ S.film=null;S.history=[];delete S.studioV3;ok(clCreateStudio('Portfolio QA'),'portfolio create');let c=clStudio(),portfolio=[],sequence=[];
+ for(let k=0;k<8;k++){
+  if(!clCanStart(c,45)){clRestructure();if(!clCanStart(c,45))break}
+  let f=make(28+k),s=mdState(f),b=bxState(f);f.budget=45;
+  if(k&&k%3===0)c.sequel=c.catalog[0].id;
+  ok(clAttach(f),'portfolio attach');mdBid();
+  const offer=s.offers.find(o=>o.id!=='SELF'&&o.plans.includes('platform'))||s.offers.find(o=>o.id==='SELF');
+  mdChoose(offer.id);mdSet('plan','platform');mdPreset(0);
+  for(let r=0;r<6;r++){mdRegion(r,'fixed');mdFollow(r,'tv','fixed');mdFollow(r,'svod','fixed');}
+  s.checkedEvents=['campaign','release'];mdLock();ok(f.phase==='release','portfolio release');
+  for(let n=0;n<160&&f.phase==='release';n++){const show=awPending(f);if(show){let r=awRound(f,show);if(r.stage==='brief')awAct(0);else if(r.stage==='ceremony')awSkip();else awAdvance()}else if(b.pending)bxChoose(14);else if(s.laterOffer)mdLaterChoice(0);else{if(clWeekOpen(f)&&b.week<5){const opts=CL_ACTIONS.map(a=>clQuote(f,a.id)).filter(q=>q.allowed).map(q=>({q,p:clProject(f,q)})).filter(x=>x.p.net>.1).sort((a,z)=>z.p.net-a.p.net);if(opts.length)clDecide(opts[0].q.a.id,b.week)}month()}}
+  ok(f.phase==='done'&&c.catalog.length===k+1,'portfolio finish');portfolio.push(f.result.profit);sequence.push(c.cash);
+ }
+ ok(portfolio.length===8&&c.catalog.length===8&&c.rivals.every(x=>x.films===8),'sustained portfolio');
+ ok(Math.abs(c.cash-(300+clSum(c.ledger.map(x=>x.amount))))<.04,'portfolio financial ledger');
+ ok(c.catalog[0].legacy.checkpoints.some(x=>x.age===5),'portfolio milestone');
+ const portfolioSummary={films:portfolio.length,profit:mdRound(clSum(portfolio)),cash:c.cash,debt:c.debt,reputation:c.reputation,sequence};
+ // Financing loss, emergency recap once, and repayment accounting.
+ S.film=null;delete S.studioV3;clCreateStudio('Stress');const stress=clStudio();clCash(stress,'loss',-390,'stress loss');ok(stress.debt===90&&stress.cash===0&&!clCanStart(stress,45),'funding limit');clRestructure();let rec=stress.cash;clRestructure();ok(stress.cash===rec&&stress.equity===.25&&clCanStart(stress,45),'single recap');clRepay();ok(stress.debt===0&&Math.abs(stress.cash-(300+clSum(stress.ledger.map(x=>x.amount))))<.03,'repay ledger');
+ delete S.studioV3;S.film=null;
+ // Model trajectories produce distinct actual curves at fixed demand; no cap inflation.
+ const profiles={};for(const id of Object.keys(CL_TRAJECTORIES)){
+  const m=bxModel('player',1,'platform',[100,0,0,0,0,0],[90,0,0,0,0,0],79,82,Array(12).fill(80),110,0);m.trajectory=id;
+  for(let w=0;w<26;w++)bxWeek([m],w,444,[365,0,0,0,0,0]);ok(clSum(m.gross)<=100.01,'cap');profiles[id]=[m.history[0],m.history[1],clSum(m.history.slice(4))];
+ }ok(new Set(Object.values(profiles).map(JSON.stringify)).size>=6,'distinct curves');
+ // Old saved active film: lazy migration without changing scores or completed rows, and legacy summary with no marketing.
+ let f=make(0);mdBid();mdChoose('SELF');mdPreset(0);mdState(f).checkedEvents=['campaign','release'];mdLock();month();const hist=JSON.stringify(bxState(f).rows);delete f.releaseV3;clEnsure(f);ok(JSON.stringify(bxState(f).rows)===hist&&f.releaseV3.startWeek===1,'old save migration');
+ return {films:results.length,paid,changed,projected,reloads,totalIncidents,rivalMoves,trajectories:counts,profiles,profit:{min:Math.min(...results),max:Math.max(...results),mean:mdRound(clSum(results)/results.length)},career:true,portfolio:portfolioSummary};
+ }.toString()+')()',sandbox,{timeout:600000})));

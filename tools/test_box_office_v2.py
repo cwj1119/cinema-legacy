@@ -7,6 +7,7 @@ from playwright.sync_api import sync_playwright
 p=argparse.ArgumentParser()
 p.add_argument('--engine',choices=['chromium','webkit'],default='chromium')
 p.add_argument('--url',default='')
+p.add_argument('--career',action='store_true')
 a=p.parse_args()
 base=a.url.rstrip('/')+'/' if a.url else ''
 if not base:
@@ -22,9 +23,14 @@ with sync_playwright() as pw:
     page.goto(base+'index.html',wait_until='domcontentloaded')
     page.wait_for_function("typeof POST_CREW!=='undefined'&&POST_CREW.length===130")
     page.locator('#genre').select_option('드라마')
-    page.locator('#budget').select_option('180')
+    page.locator('[data-cl-studio]').wait_for()
+    if a.career:
+        page.locator("""[onclick='clChooseMode("career")']""").tap()
+        assert page.evaluate("S.studioV3.mode==='career'&&S.studioV3.cash===300")
+    page.locator('#budget').select_option('70' if a.career else '180')
     page.locator('button[onclick="start()"]').click()
     assert page.evaluate("F().postV2.version===2")
+    assert page.evaluate('!!F().studioV3')==a.career
     page.locator('[data-sp-offer="SP01"] button').click()
     for i in range(10):
         page.evaluate("""i=>{const f=F(),c=DB.cards.filter(a=>a.year===1995&&a.fee<=5&&!f.cast.some(x=>x&&personKey(x)===personKey(a)))[0];f.draw=1995;f.offer=[c.id];choose(0)}""",i)
@@ -141,6 +147,21 @@ with sync_playwright() as pw:
     page.reload(wait_until='domcontentloaded')
     assert page.evaluate("JSON.stringify(F().marketingV2.rightsLedger)")==before
     width()
+    page.locator('[data-cl-weekly]').wait_for()
+    assert page.locator('[data-cl-reviews]').count()==1
+    assert page.locator('[data-cl-action]').count()==8
+    before_week=page.evaluate('mdTotal(F())')
+    paid_action=page.locator('[data-cl-action="talk"] button')
+    assert paid_action.is_enabled()
+    paid_action.tap()
+    assert page.evaluate('F().releaseV3.decisions.length===1&&F().releaseV3.decisions[0].id==="talk"')
+    after_week=page.evaluate('mdTotal(F())')
+    assert after_week>before_week
+    page.evaluate('clDecide("talk",0)')
+    assert page.evaluate('mdTotal(F())')==after_week
+    page.reload(wait_until='domcontentloaded')
+    assert page.locator('[data-cl-selected]').count()==1
+    assert page.evaluate('F().releaseV3.decisions.length===1')
     played_ceremony=False
     for _ in range(150):
         if page.evaluate("F().phase==='done'"):break
@@ -177,9 +198,29 @@ with sync_playwright() as pw:
     assert played_ceremony
     assert page.evaluate("F().phase==='done'&&F().marketingV2.settlement&&S.history[0].marketingV2.stage==='done'")
     assert page.evaluate('Object.keys(F().awardsV2.rounds).length===9 && F().awardsV2.spent<=8')
-    page.get_by_role('button',name='명예의 전당',exact=True).tap()
+    assert page.locator('[data-cl-legacy]').count()==1
+    if a.career:
+        assert page.evaluate("S.studioV3.catalog.length===1&&S.studioV3.ledger.filter(x=>x.key.endsWith(':film')).length===1")
+        budget=page.evaluate('S.studioV3.cash')
+        page.reload(wait_until='domcontentloaded')
+        assert page.evaluate('S.studioV3.cash')==budget
+        for _ in range(5):page.locator('[onclick="clWaitYear()"]').tap()
+        assert page.evaluate('S.studioV3.catalog[0].legacy.checkpoints.some(x=>x.age===5)')
+        page.locator('[onclick^="clSelectSequel("]').first.tap()
+        assert page.evaluate('S.studioV3.sequel===S.studioV3.catalog[0].id')
+        page.locator('[onclick="next()"]').tap()
+        assert page.locator('[data-cl-studio]').count()==1
+        page.locator('#budget').select_option('45')
+        if page.evaluate('clCanStart(clStudio(),45)'):
+            page.locator('[onclick="start()"]').tap()
+            assert page.evaluate('F().studioV3.parent===S.studioV3.catalog[0].id')
+        page.get_by_role('button',name='명예의 전당',exact=True).tap()
+    else:
+        page.locator('[onclick="clLegacyPreview(10)"]').tap()
+        assert page.evaluate('F().legacyV3.checkpoints.length===2&&!S.studioV3')
+        page.get_by_role('button',name='명예의 전당',exact=True).tap()
     page.locator('[data-awards-career]').wait_for()
     width()
     assert not errors,errors
-    print('BOX OFFICE V2 MOBILE PASS',a.engine,page.evaluate("JSON.stringify({distributor:F().marketingV2.selected,rights:F().marketingV2.rightsLedger.length,profit:F().result.profit,months:F().months.length})"),flush=True)
+    print('BOX OFFICE V2 MOBILE PASS',a.engine,page.evaluate("JSON.stringify({distributor:S.history[0].marketingV2.selected,rights:S.history[0].marketingV2.rightsLedger.length,profit:S.history[0].result.profit,months:S.history[0].months.length})"),flush=True)
     browser.close()

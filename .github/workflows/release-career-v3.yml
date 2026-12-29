@@ -1,0 +1,50 @@
+name: Release & Studio Career V3 validation
+on:
+  push:
+    branches: [main]
+    paths: ['marketing-v2.js','tools/verify-release-career-v3.cjs','tools/test_box_office_v2.py','.github/workflows/release-career-v3.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  engine:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node tools/verify-release-career-v3.cjs
+      - run: node tools/verify-awards-v2.cjs
+      - run: node tools/verify-post-production-v2.cjs
+  mobile:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        engine: [chromium, webkit]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install playwright
+      - run: python -m playwright install --with-deps ${{ matrix.engine }}
+      - name: Wait for exact public deployment
+        shell: bash
+        run: |
+          for i in $(seq 1 60); do
+            matched=1
+            for asset in marketing-v2.js crew-data.js post-production-v2.js index.html; do
+              expected=$(sha256sum "$asset" | cut -d' ' -f1)
+              actual=$(curl -fsSL "https://cwj1119.github.io/cinema-legacy/$asset?commit=${{ github.sha }}" | sha256sum | cut -d' ' -f1)
+              if [ "$actual" != "$expected" ]; then matched=0; fi
+            done
+            if [ "$matched" = 1 ]; then exit 0; fi
+            sleep 10
+          done
+          exit 1
+      - name: Single film play on public deployment
+        run: python tools/test_box_office_v2.py --engine ${{ matrix.engine }} --url https://cwj1119.github.io/cinema-legacy/
+      - name: Studio career play on public deployment
+        run: python tools/test_box_office_v2.py --career --engine ${{ matrix.engine }} --url https://cwj1119.github.io/cinema-legacy/
