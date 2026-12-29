@@ -61,10 +61,13 @@ with sync_playwright() as p:
     assert page.locator('[data-director-event-budget]').is_visible()
     assert page.locator('[data-director-event] [data-director-event-choice="0"]').is_enabled()
     page.locator('[data-director-event] [data-director-event-choice="0"]').tap()
+    page.evaluate("history.replaceState(null,'',location.pathname)")
     page.reload(wait_until='domcontentloaded')
     page.wait_for_function("typeof directorEventSpent==='function'&&F()?.directorEventState?.log?.length===1")
     result=page.evaluate("""() => {
       const a=(ok,m)=>{if(!ok)throw Error(m)},f=F(),st=directorEventState(f),ops=styleState(f);
+      const cast=DB.cards.filter((x,i,l)=>l.findIndex(y=>y.name===x.name)===i).slice(0,10).map((x,i)=>({...x,slot:i}));
+      window.__makeEventFilm=(d,budget=250)=>({title:'이벤트 검수',genre:'드라마',subGenre:'',genreSystemVersion:1,budget,spent:30,cast:cast.map(x=>({...x})),phase:'director',dirOffer:[d.id],dirSelected:d.id,active:[],scenes:[],take:null,retakes:0,skill:false,productionCost:0,months:[],contracts:[],awards:[],contractRevenue:0,productionEra:2020});
       a(st.log.length===1&&!directorEventPending(f),'prep click');let p=st.log[0];
       a(p.cost===1.27&&ops.days===3&&f.productionCost===p.cost,'approved Fincher prep amounts');a(directorEventSpent(f)===p.cost&&directorEventAvailableBudget(f)===roundMoney(directorEventBudgetCap(f)-p.cost),'paid choice survives reload');
       directorEventChoose(0,p.id);a(st.log.length===1&&f.productionCost===p.cost,'double tap');
@@ -78,6 +81,7 @@ with sync_playwright() as p:
           directorEventChoose(0,e.id);a(Math.abs(f.productionCost-before-eraMoney(o.cost,f))<.011&&ops.days===days+o.days,'shoot ledger');
           a(ops.fatigue.every((v,i)=>v===Math.max(0,Math.min(100,oldFat[i]+(sceneSlots[n].includes(i)?o.fatigue:0)))),'individual fatigue');
         }
+        if(d7ConflictPending(f))d7ResolveConflict(0);
         shoot(3);
         if(n===0){retry();shoot(3)}
         accept();
