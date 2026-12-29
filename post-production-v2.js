@@ -3,7 +3,7 @@ const POST_CREW_MAP=new Map(POST_CREW.map(x=>[x.id,x]));
 const POST_SP_MAP=new Map(POST_SCREENPLAYS.map(x=>[x.id,x]));
 const POST_REL=new Map(POST_CHEMISTRY.map(x=>[x.crew+'|'+x.director,x]));
 const POST_ROLE={C:'촬영감독',E:'편집감독',M:'음악감독'};
-const POST_SCALE=[.75,1,1.25,1.5,2],POST_CREW_CAP=[.65,1.25,2,3,4.5],POST_CAP=[.9,1.6,2.8,4.2,6];
+const POST_SCALE=[.75,1,1.25,1.5,2],POST_CREW_CAP=[1.8,3.25,3.6,4,4.5],POST_CAP=[1.5,3,4.5,6,8];
 const POST_MODES=['감독판','극장판','공동 편집','영화제 출품판'];
 const POST_GRAMMARS=[
  {name:'연속 편집',cost:0,days:0,d:[0,0,0],req:'항상 가능'},
@@ -41,10 +41,10 @@ function postReserve(f){// Legacy cost and minimum marketing budget are already 
 }
 // Casting budget is for actors. The approved per-scale crew and post caps
 // are independent production envelopes. Every contract still enters actual film cost.
-function postAvailable(f,kind){
- const cap=eraMoney((kind==='crew'?POST_CREW_CAP:POST_CAP)[postScale(f)],f);
- return Number(f.budget)>0?Math.max(0,roundMoney(cap-postSpent(f,kind))):0
-}
+function postBudgetCap(f,kind){return Number(f.budget)>0?eraMoney((kind==='crew'?POST_CREW_CAP:POST_CAP)[postScale(f)],f):0}
+function postAvailable(f,kind){return Math.max(0,roundMoney(postBudgetCap(f,kind)-postSpent(f,kind)))}
+function postBudgetText(f,kind){return '총 한도 '+money(postBudgetCap(f,kind))+' · 계약/집행 '+money(postSpent(f,kind))+' · 잔여 '+money(postAvailable(f,kind))}
+
 function postDedicatedSpent(f){return (postState(f)?.ledger||[]).filter(x=>x.funding==='post-v2').reduce((sum,x)=>sum+x.cost,0)}
 function postCharge(f,kind,key,label,cost,days,slots=[],fatigue=0){
  const s=postState(f),ops=styleState(f);if(!s||s.ledger.some(x=>x.key===key)||!Number.isFinite(cost)||cost<0||cost>postAvailable(f,kind)+1e-8)return false;
@@ -203,7 +203,7 @@ function postCrewCard(f,c,detail=false){const pair=postPair(f,c),fee=postFee(f,c
 }
 function postCrewPanel(f,role){const s=postState(f);if(!s)return '';const c=s.contracts[role],p=c&&POST_CREW_MAP.get(c.id);
  if(c)return '<section class="card" data-post-role="'+role+'"><h3>'+POST_ROLE[role]+' · 계약 확정</h3><p>'+esc(p?.name||'기본 제작팀')+' · '+money(c.fee)+' '+(c.chem?'· 호흡 계약':'')+'</p>'+(p?'<small>'+esc(p.trait)+(s.benefitUsed[role]?' · 발동 완료':'')+'</small>':'')+'</section>';
- const ids=postOffers(f,role),sel=s.selected?.[role];return '<section class="card" data-post-role="'+role+'"><h3>'+POST_ROLE[role]+' 영입</h3><p>공유 제작진 계약 예산 <b class="gold">'+money(postAvailable(f,'crew'))+'</b> · 배우 섭외비와 별도</p><small>후보 3명 또는 무료팀 중 한 명 확정. 확정 후 변경 불가. 계약비는 실제 제작비에 합산됩니다.</small>'+postBtn('무료 기본 제작팀','postHire('+JSON.stringify(role)+',"house")',false,'data-post-hire="house"')+ids.map(id=>postCrewCard(f,POST_CREW_MAP.get(id),sel===id)).join('')+'</section>'
+ const ids=postOffers(f,role),sel=s.selected?.[role];return '<section class="card" data-post-role="'+role+'"><h3>'+POST_ROLE[role]+' 영입</h3><p>공유 제작진 계약 예산 · 배우 섭외비와 별도<br><b class="gold" data-post-budget="crew">'+postBudgetText(f,'crew')+'</b></p><small>세 직군이 계약 예산을 공유합니다. 후보 3명 또는 무료팀 중 한 명 확정. 확정 후 변경 불가. 사용한 계약비만 실제 제작비에 합산됩니다.</small>'+postBtn('무료 기본 제작팀','postHire('+JSON.stringify(role)+',"house")',false,'data-post-hire="house"')+ids.map(id=>postCrewCard(f,POST_CREW_MAP.get(id),sel===id)).join('')+'</section>'
 }
 function postBeforeShootHTML(f){const s=postState(f);return s&&postProfile(f)?postCrewPanel(f,'C'):''}
 function postToggleDP(){const f=F(),s=postState(f);if(!s||f.phase!=='shoot'||f.take||!postCrew(f,'C')||directorEventPending(f)||d7ConflictPending(f)||svBlocked(f))return;s.dpEnabled=s.dpEnabled===false;update()}
@@ -220,7 +220,7 @@ function postEditHTML(f){const s=postState(f),p=postProfile(f);if(!s||!p)return 
  if(s.pending)return postEventHTML(f);
  const changed=postCheckEvent(f,'entry');if(changed)return postEventHTML(f);
  if(s.draft&&!postDraftValid(f,s.draft)&&!s.ready){s.draft=postBlank();s.locked=false;s.notice='유효하지 않은 가안을 기본으로 복구했습니다. 기존 지출은 유지됩니다.'}const d=s.draft||postBlank(),q=postPlan(f,d),locked=s.locked,avail=postAvailable(f,'post');
- let h='<section class="card" data-post-v2><h2>후반 제작 V2</h2><p>'+esc(p.title)+' · 추가 작업 가용 '+money(avail)+' · 배우 섭외비·제작진 계약 별도</p><small>신규 점수 영향: 작품성 / 대중성 / 연출 ±2 / ±2 / ±1, 순증 최대 +1.</small>'+(s.notice?'<p class="gold">'+esc(s.notice)+'</p>':'')+'</section>';
+ let h='<section class="card" data-post-v2><h2>후반 제작 V2</h2><p>'+esc(p.title)+' · 배우 섭외비·제작진 계약 별도<br><b data-post-budget="post" class="gold">'+postBudgetText(f,'post')+'</b></p><small>신규 점수 영향: 작품성 / 대중성 / 연출 ±2 / ±2 / ±1, 순증 최대 +1.</small>'+(s.notice?'<p class="gold">'+esc(s.notice)+'</p>':'')+'</section>';
  if(!locked)h+=postCrewPanel(f,'E')+postCrewPanel(f,'M');
  h+='<section class="card"><h3>편집판</h3>';
  for(let i=0;i<(d7State(f)?4:3);i++)h+=postBtn((d.mode===i&&s.draft?'✓ ':'')+POST_MODES[i]+d7EditHint(f,i),'postChange("mode",'+i+')',locked);

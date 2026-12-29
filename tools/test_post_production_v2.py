@@ -7,7 +7,7 @@ from playwright.sync_api import sync_playwright
 p=argparse.ArgumentParser()
 p.add_argument('--engine',choices=['chromium','webkit'],default='chromium')
 p.add_argument('--url',default='')
-p.add_argument('--crew-case',choices=['standard','tight-paid','tight-free'],default='standard')
+p.add_argument('--crew-case',choices=['standard','tight-paid','tight-free','tight-premium'],default='standard')
 p.add_argument('--executable',default='')
 a=p.parse_args()
 base=a.url.rstrip('/')+'/' if a.url else ''
@@ -56,6 +56,11 @@ with sync_playwright() as pw:
         # Valid equivalent maxed-out casting-budget save; leave all other production state intact.
         page.evaluate("""()=>{const f=F();f.cast[0].fee+=f.budget-f.spent;f.spent=f.budget;F().postV2.seed=42;update()}""")
         assert page.evaluate('directorEventAvailableBudget(F())===0')
+    if a.crew_case=='tight-premium':
+        assert page.evaluate("postAvailable(F(),'crew')===3.25&&postAvailable(F(),'post')===3")
+        chosen=page.evaluate('''()=>{const f=F(),p=['C','E','M'].map(r=>postOffers(f,r).map(id=>POST_CREW_MAP.get(id)));let best=null;for(const c of p[0])for(const e of p[1])for(const m of p[2]){const a=[c,e,m],fee=a.reduce((n,x)=>n+postFee(f,x),0),score=a.reduce((n,x)=>n+x.ovr,0);if(fee<=postAvailable(f,'crew')+1e-8&&(!best||score>best.score))best={ids:a.map(x=>x.id),fee,score}}return best}''')
+        assert chosen['fee']>1.25
+        assert '3.25' in page.locator('[data-post-budget="crew"]').inner_text()
     panel=page.locator('[data-post-role="C"]')
     assert panel.locator('[data-post-candidate]').count()==3
     offers=page.evaluate('JSON.stringify(F().postV2.offers.C)')
@@ -65,7 +70,7 @@ with sync_playwright() as pw:
         panel=page.locator(f'[data-post-role="{role}"]')
         before=page.evaluate('F().productionCost||0')
         if paid:
-            candidate=panel.locator('[data-post-candidate]').first
+            candidate=panel.locator(f'[data-post-candidate="{chosen["ids"][["C","E","M"].index(role)]}"]') if a.crew_case=='tight-premium' else panel.locator('[data-post-candidate]').first
             candidate.get_by_text('상세 및 계약 조건',exact=True).tap()
             assert candidate.get_by_text('상세 닫기',exact=True).is_visible()
             button=candidate.locator('[data-post-hire="normal"]')
@@ -100,7 +105,11 @@ with sync_playwright() as pw:
     width()
     # Actual UI: crew, edit mode, alternative ending, technical option, test screening.
     for role in ('E','M'):
-        hire(role,a.crew_case=='tight-paid')
+        hire(role,a.crew_case in ('tight-paid','tight-premium'))
+    if a.crew_case=='tight-premium':
+        assert abs(page.evaluate("postSpent(F(),'crew')")-chosen['fee'])<.011
+        assert page.evaluate("postAvailable(F(),'crew')>=0")
+        assert '3.0' in page.locator('[data-post-budget="post"]').inner_text()
     page.locator('[onclick=\'postChange("mode",0)\']').click()
     page.locator('[onclick=\'postChange("ending","A")\']').click()
     page.locator('[onclick=\'postChange("enh","music-min")\']').click()
@@ -109,6 +118,11 @@ with sync_playwright() as pw:
     assert page.evaluate("F().postV2.draft.enh.includes('sound-clear')")
     page.get_by_role('button',name='음향 · 무료 기본 작업',exact=False).tap()
     assert page.evaluate("!F().postV2.draft.enh.includes('sound-clear')")
+    if a.crew_case=='tight-premium':
+        # Two paid departments + final cut, not a free-only smoke test.
+        page.get_by_role('button',name='음악 · 선율형',exact=False).tap()
+        page.get_by_role('button',name='음향 · 몰입형',exact=False).tap()
+        assert page.evaluate("F().postV2.draft.enh.includes('music-mel')&&F().postV2.draft.enh.includes('sound-impact')")
     # Director-specific preview suppression is valid; otherwise run preview and revise.
     preview=page.locator('[onclick="postPreview()"]')
     if preview.is_enabled():
