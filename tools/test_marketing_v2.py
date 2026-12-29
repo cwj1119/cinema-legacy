@@ -138,8 +138,20 @@ with sync_playwright() as pw:
     page.reload(wait_until='domcontentloaded')
     assert page.evaluate("JSON.stringify(F().marketingV2.rightsLedger)")==before
     width()
-    for _ in range(18):
+    for _ in range(110):
         if page.evaluate("F().phase==='done'"):break
+        if page.locator('[data-awards-v2]').count():
+            if page.locator('[onclick="awAct(0)"]').count():
+                paid=page.locator('[onclick="awAct(3)"]')
+                if paid.count() and paid.is_enabled():paid.tap()
+                else:page.locator('[onclick="awAct(0)"]').tap()
+                previous=page.evaluate('JSON.stringify(F().awardsV2)')
+                page.reload(wait_until='domcontentloaded')
+                assert page.evaluate('JSON.stringify(F().awardsV2)')==previous
+            else:page.locator('[data-awards-v2] [onclick="awAdvance()"]').tap()
+            width()
+            continue
+        if page.locator('[data-bx-event]').count():page.locator('[data-bx-event] button').last.click()
         if page.locator('[data-md-later]').count():page.locator('[data-md-later] button').first.click()
         page.locator('[data-md-release] [onclick="month()"]').click()
     assert page.evaluate("F().phase==='done'&&F().months.length===12&&F().result&&F().marketingV2.settlement")
@@ -147,6 +159,7 @@ with sync_playwright() as pw:
     width()
     page.reload(wait_until='domcontentloaded')
     assert page.evaluate("F().phase==='done'&&F().marketingV2.settlement&&S.history[0].marketingV2.stage==='done'")
+    assert page.evaluate('Object.keys(F().awardsV2.rounds).length===9 && F().awardsV2.spent<=8')
     assert not errors,errors
     print('MARKETING V2 MOBILE PASS',a.engine,page.evaluate("JSON.stringify({distributor:F().marketingV2.selected,rights:F().marketingV2.rightsLedger.length,profit:F().result.profit,months:F().months.length})"),flush=True)
     browser.close()

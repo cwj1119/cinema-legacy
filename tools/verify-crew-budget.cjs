@@ -28,7 +28,7 @@ console.log(JSON.stringify(vm.runInNewContext(ext+'\n'+src.slice(0,stop)+'\n('+f
     const costBefore=f.productionCost;editFilm(2);ok(f.phase==='marketing'&&s.finalized,'finished edit');ok(s.delta.reduce((a,b)=>a+b,0)<=1,'score cap');
     const m=mdState(f),b=bxState(f);ok(Math.abs(m.snapshot.cost-(f.spent+d7BaseCost(f)+f.productionCost))<.011,'actual cost once');
     mdBid();mdChoose('SELF');mdPreset(0);m.checkedEvents=['campaign','release'];for(let r=1;r<6;r++)mdRegion(r,'variable');mdFollow(0,'tv','fixed');ok(!mdReady(f),'release ready');mdLock();
-    for(let n=0;n<60&&f.phase==='release';n++){if(b.pending)bxChoose(14);else if(m.laterOffer)mdLaterChoice(1);else month()}
+    for(let n=0;n<110&&f.phase==='release';n++){if(awPending(f)){let z=awPending(f),r=awRound(f,z);if(r.stage==='brief')awAct(0);else awAdvance()}else if(b.pending)bxChoose(14);else if(m.laterOffer)mdLaterChoice(1);else month()}
     ok(f.phase==='done'&&b.week===26&&f.months.length===12,'actual 26 weeks/12 months');
     const z=m.settlement;ok(Math.abs(z.profit-(z.theater+z.rights-z.producerCost))<.04,'settlement');
     const charged=postSpent(f,'crew')+postSpent(f,'post');ok(charged<=newCaps[scale]+newPost[scale]+.01&&Number.isFinite(z.profit),'budget and profit');
