@@ -14,6 +14,25 @@ def tag(g):return {'모험':'어드벤처','호러':'공포'}.get(g,g)
 def dump(x):return json.dumps(x,ensure_ascii=False,separators=(',',':'))
 def year(c):return c['year'] if isinstance(c['year'],int) else c['filmYear']
 def clip(x,a,b):return max(a,min(b,round(x)))
+
+# The approved audit is the source of truth. Do not regenerate it from the old
+# narrow credit snapshot or infer new ratings for missing film evidence.
+approved=R/'tools/actor-genre-reaudit-07.json'
+if approved.exists():
+    payload=json.loads(approved.read_text())
+    pool,data=payload['credits'],payload['data']
+    assert set(data)=={c['id'] for c in cards}
+    assert len(data)==1865 and len(G)==17 and pool[0] is None
+    for c in cards:
+        scores,proofs,cutoff=data[c['id']]
+        assert len(scores)==len(proofs)==17 and cutoff==year(c)
+        assert all(type(v) is int and 25<=v<=99 for v in scores)
+        assert all(type(i) is int and 0<=i<len(pool) and (not i or pool[i][0]<=cutoff) for i in proofs)
+    out='/* Actor genre V2: approved 2026-12-31 re-audit. Missing evidence retains previous score. */\nconst AGV2_CREDITS='+dump(pool)+';\nconst AGV2_DATA=Object.freeze('+dump(data)+');\n'
+    (R/'actor-genre-v2.js').write_text(out)
+    print('Approved audit',len(data),'cards',sum(len(x[0]) for x in data.values()),'ratings')
+    raise SystemExit(0)
+
 extra=json.loads((R/'tools/actor-genre-films-v2.json').read_text())
 films=collections.defaultdict(set)
 for g,titles in extra.items():
