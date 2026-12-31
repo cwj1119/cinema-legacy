@@ -2,7 +2,7 @@ name: Actor Genre V2 validation
 on:
   push:
     branches: [main]
-    paths: ['index.html','actor-genre-v2.js','casting-strategy.js','tools/actor-genre-films-v2.json','tools/build-actor-genre-v2.py','tools/verify-actor-genre-v2.cjs','tools/test_actor_genre_v2.py','.github/workflows/actor-genre-v2.yml']
+    paths: ['index.html','actor-genre-v2.js','casting-strategy.js','tools/actor-genre-films-v2.json','tools/actor-genre-reaudit-07.json','tools/build-actor-genre-v2.py','tools/verify-actor-genre-v2.cjs','tools/test_actor_genre_v2.py','.github/workflows/actor-genre-v2.yml']
   workflow_dispatch:
 permissions:
   contents: read
