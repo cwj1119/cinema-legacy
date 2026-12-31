@@ -9,3 +9,7 @@
 - Player-entered custom genre ratings continue to override the generated catalogue scores.
 - Selected dated milestone spot-checks: https://schwarzenegger.com/filmography ; https://en.wikipedia.org/wiki/Jim_Carrey_filmography
 - Rebuild using python tools/build-actor-genre-v2.py; verify using node tools/verify-actor-genre-v2.cjs.
+
+
+## Approved re-audit, 2026-12-31
+1,865 cards, 31,705 ratings. 23,385 ratings have dated film or previously documented stage evidence pointers; 8,320 without an eligible evidence pointer retain the prior score. Evidence is not a claim of exhaustive individual verification. User approved skipping further non-film research and deploying the audit. Canonical source: tools/actor-genre-reaudit-07.json. The old builder is retained as fallback only; the canonical snapshot prevents overwriting approved ratings.
