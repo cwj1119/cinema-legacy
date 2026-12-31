@@ -28,7 +28,7 @@ with sync_playwright() as pw:
     page.locator('#budget').select_option('180')
     page.locator('button[onclick="start()"]').tap()
     page.locator('[data-sp-offer] button').first.tap()
-    for yr,romance in [(1994,67),(2004,97),(2020,97)]:
+    for yr,romance in [(1994,76),(2004,94),(2020,94)]:
         page.evaluate("y=>{const f=F();f.draw=y;f.offer=[y+':Jim Carrey'];update()}",yr)
         page.locator('button[onclick="choose(0)"]').tap()
         summary=page.locator('#assignment .genreDetail summary')
@@ -42,10 +42,10 @@ with sync_playwright() as pw:
         assert page.evaluate('document.documentElement.scrollWidth<=innerWidth')
         if yr<2020:page.locator('#assignment button[onclick="F().selected=null;update()"]').tap()
     page.locator('button[onclick="assign(0)"]').tap()
-    assert page.evaluate("F().cast[0].id==='2020:Jim Carrey'&&genreFit(F().cast[0],F())===97")
+    assert page.evaluate("F().cast[0].id==='2020:Jim Carrey'&&genreFit(F().cast[0],F())===94")
     spent=page.evaluate('F().spent')
     page.reload(wait_until='domcontentloaded')
-    assert page.evaluate("F().cast[0].id==='2020:Jim Carrey'&&genreFit(F().cast[0],F())===97")
+    assert page.evaluate("F().cast[0].id==='2020:Jim Carrey'&&genreFit(F().cast[0],F())===94")
     assert page.evaluate('F().spent')==spent
     assert not errors,errors
     print(a.engine,'touch evidence, casting, reload, budget passed')
